@@ -1,0 +1,11 @@
+.cache/
+tmp/
+.venv/
+node_modules
+.expo/
+dist/
+data/
+__pycache__/
+.env*
+*.sqlite*
+backend/rules.private.json

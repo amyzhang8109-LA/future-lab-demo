@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "NextStep",
+    "slug": "nextstep-rebuild",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "backgroundColor": "#F5F4ED",
+    "ios": {"bundleIdentifier": "local.nextstep.rebuild"},
+    "android": {"package": "local.nextstep.rebuild"}
+  }
+}

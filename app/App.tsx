@@ -4,6 +4,7 @@ import {
   StyleSheet, Text, TextInput, TextInputProps, View,
 } from 'react-native';
 import {SafeAreaProvider, SafeAreaView} from 'react-native-safe-area-context';
+import {demoRequest} from './src/demoApi';
 
 type Option = {title: string; condition: string; done: string};
 type Message = {id: string; role: 'user' | 'advisor'; text: string; title?: string;
@@ -29,6 +30,7 @@ const summaryKinds: Record<string, string> = {user_report:'用户陈述', feedba
 // the same origin. Native builds still use a reachable backend address.
 const local = Platform.OS === 'web' ? '' : Platform.OS === 'android' ? 'http://10.0.2.2:8765' : 'http://127.0.0.1:8765';
 const endpoint = (process.env.EXPO_PUBLIC_NEXTSTEP_URL || local).replace(/\/$/, '');
+const browserDemo = Platform.OS === 'web' && process.env.EXPO_PUBLIC_STATIC_DEMO === '1';
 const defaultAction = {id: '', title: '', goal: '', due: '', done: ''};
 
 class RequestError extends Error {
@@ -36,6 +38,7 @@ class RequestError extends Error {
 }
 
 async function request<T>(path: string, token: string, method = 'GET', body?: unknown): Promise<T> {
+  if (browserDemo) return demoRequest(path, method, body) as Promise<T>;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 10000);
   try {
@@ -79,8 +82,9 @@ export default function App() {
 
 function NextStep() {
   const [ruleSource, setRuleSource] = useState('');
-  const [token, setToken] = useState('');
-  const [profile, setProfile] = useState<Profile | null>(null);
+  const [token, setToken] = useState(browserDemo ? 'browser-demo' : '');
+  const [profile, setProfile] = useState<Profile | null>(browserDemo ?
+    {email:'演示访客（仅此浏览器）',role:null,onboarded:1} : null);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [tab, setTab] = useState<Tab>('AI参谋');
@@ -102,6 +106,7 @@ function NextStep() {
 
   React.useEffect(() => {
     void request<{rule_source: string}>('/health', '').then(result => setRuleSource(result.rule_source)).catch(() => {});
+    if (browserDemo) void refresh('browser-demo');
   }, []);
 
   async function run(work: () => Promise<void>) {
@@ -304,7 +309,8 @@ function NextStep() {
         {submit('保留现有摘要', () => change('/summary/resolve','POST',{accept:false}), true)}
       </View>}
       {userMessages.map(message => <View key={message.id} style={[s.card,message.role === 'user' && s.userCard]}>
-        <Text style={s.muted}>{message.role === 'user' ? '你 · 陈述' : '参谋 · 本地规则诊断'}</Text>
+        <Text style={s.muted}>{message.role === 'user' ? '你 · 陈述' :
+          browserDemo ? '参谋 · 浏览器交互模拟' : '参谋 · 本地规则诊断'}</Text>
         <Text style={s.body}>{message.text}</Text>
         {message.risk ? <Text style={s.risk}>{message.risk}</Text> : null}
         {message.options?.map(option => <View key={option.title} style={s.option}>
@@ -355,6 +361,9 @@ function NextStep() {
         {ruleSource === 'demo_identifiers' && <Text style={s.demoNotice}>
           规则编号演示版 · 请用虚构资料测试。当前回答未接入真实大模型或专家原始知识库。
         </Text>}
+        {browserDemo && <Text style={s.demoNotice}>
+          浏览器交互演示 · 记录只保存在当前浏览器。无真实账号或后端数据库，不验证专家规则或大模型。请用虚构资料。
+        </Text>}
         {error ? <Text accessibilityLiveRegion="polite" style={s.risk}>{error}</Text> : null}
         {!token ? <>
           <Text style={s.pageTitle}>登录或注册</Text>
@@ -375,8 +384,9 @@ function NextStep() {
             <Text style={s.heading}>{profile?.email}</Text>
             <Text style={s.muted}>{profile?.role || '未设置角色'}</Text>
           </View>
-          <Text style={s.muted}>诊断由本地规则提供，账户和对话存储在本地服务。</Text>
-          {submit('退出登录', async () => {await request('/logout',token,'POST'); resetAccount();}, true)}
+          <Text style={s.muted}>{browserDemo ? '这是浏览器本地交互演示，关闭页面后可在同一浏览器继续。' :
+            '诊断由本地规则提供，账户和对话存储在本地服务。'}</Text>
+          {!browserDemo && submit('退出登录', async () => {await request('/logout',token,'POST'); resetAccount();}, true)}
         </> : tab === '我的事项' ? <>
           <Text style={s.pageTitle}>我的事项</Text>
           <View style={s.row}>{(['问题','日期'] as const).map(mode =>

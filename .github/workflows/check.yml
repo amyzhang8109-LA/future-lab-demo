@@ -39,3 +39,4 @@ jobs:
         env:
           EXPO_OFFLINE: '1'
           EXPO_NO_TELEMETRY: '1'
+      - run: sh scripts/build-pages-demo.sh

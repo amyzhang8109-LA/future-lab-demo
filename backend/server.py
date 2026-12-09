@@ -8,11 +8,12 @@ import sqlite3
 from contextlib import asynccontextmanager, contextmanager
 from datetime import date, datetime, timezone
 from pathlib import Path
+from urllib.parse import parse_qs
 from uuid import uuid4
 
-from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
@@ -40,6 +41,8 @@ def database():
 async def lifespan(_app):
     if {f'RULE-{p[0]}' for p in PATHS} != set(RULES):
         raise RuntimeError('Rule inventory mismatch')
+    if os.environ.get('NEXTSTEP_DEMO_ACCESS_CODE') and RULE_SOURCE != 'demo_identifiers':
+        raise RuntimeError('Shared demo access requires identifier-only rules')
     DB.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
     with database() as db:
         db.executescript("""
@@ -60,6 +63,39 @@ async def lifespan(_app):
     yield
 
 app = FastAPI(title='NextStep Local', lifespan=lifespan)
+
+
+@app.middleware('http')
+async def demo_access_gate(request: Request, call_next):
+    code = os.environ.get('NEXTSTEP_DEMO_ACCESS_CODE', '')
+    if not code:
+        return await call_next(request)
+    if len(code) < 16:
+        return JSONResponse({'detail': '演示访问码配置长度不足'}, status_code=503)
+    cookie = hmac.new(code.encode(), b'nextstep-demo-access', hashlib.sha256).hexdigest()
+    if request.url.path == '/demo-access':
+        if request.method == 'POST':
+            body = await request.body()
+            if len(body) > 1024 or not request.headers.get('content-type', '').startswith('application/x-www-form-urlencoded'):
+                return JSONResponse({'detail': '无效的访问码请求'}, status_code=400)
+            supplied = parse_qs(body.decode('utf-8', errors='replace')).get('code', [''])[0]
+            if not hmac.compare_digest(supplied, code):
+                return HTMLResponse('访问码不正确，请返回重试。', status_code=403)
+            response = RedirectResponse('/', status_code=303)
+            response.set_cookie('_nextstep_demo', cookie, max_age=3600, httponly=True,
+                                secure=True, samesite='lax')
+            return response
+        return HTMLResponse('''<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NextStep 测试版</title><body style="font:18px system-ui;max-width:28rem;margin:15vh auto;padding:1rem">
+<h1>NextStep 测试版</h1><p>请输入单独提供的访问码。仅用虚构资料测试。</p>
+<form method="post"><label>访问码 <input name="code" type="password" required autocomplete="off"></label>
+<button type="submit">进入</button></form></body></html>''', headers={'X-Robots-Tag': 'noindex, nofollow'})
+    if not hmac.compare_digest(request.cookies.get('_nextstep_demo', ''), cookie):
+        if request.method == 'GET' and request.url.path in ('/', '/index.html'):
+            return RedirectResponse('/demo-access', status_code=303)
+        return JSONResponse({'detail': '需要演示访问码'}, status_code=401)
+    return await call_next(request)
 
 @app.exception_handler(RequestValidationError)
 async def invalid_input(_request, _exc):

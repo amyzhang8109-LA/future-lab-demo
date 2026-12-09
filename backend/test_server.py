@@ -2,6 +2,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 import os
+from unittest.mock import patch
 
 # Source-only CI uses identifiers; a Mac checkout with the private catalog
 # still tests the full imported rules.
@@ -31,6 +32,24 @@ class LoopTests(unittest.TestCase):
 
     def account(self, email='alpha@example.test'):
         return self.api('POST','/register',201,email=email,password='test-account-pass')['token']
+
+    def test_demo_access_gate_protects_browser_and_api(self):
+        with patch.dict(os.environ, {'NEXTSTEP_DEMO_ACCESS_CODE': 'fictional-access-code-123456'}):
+            with TestClient(server.app, base_url='https://testserver') as browser:
+                self.assertEqual(browser.get('/', follow_redirects=False).status_code, 303)
+                self.assertEqual(browser.get('/health').status_code, 401)
+                self.assertIn('访问码', browser.get('/demo-access').text)
+                self.assertEqual(browser.post('/demo-access', data={'code': 'wrong'}).status_code, 403)
+                accepted = browser.post('/demo-access',
+                                        data={'code': 'fictional-access-code-123456'},
+                                        follow_redirects=False)
+                self.assertEqual(accepted.status_code, 303)
+                self.assertIn('Secure', accepted.headers['set-cookie'])
+                self.assertEqual(browser.get('/health').status_code, 200)
+            with patch.object(server, 'RULE_SOURCE', 'private_catalog'):
+                with self.assertRaisesRegex(RuntimeError, 'identifier-only rules'):
+                    with TestClient(server.app):
+                        pass
 
     def test_complete_flow_and_restart(self):
         self.assertEqual(self.api('GET','/health')['rules'], 20)

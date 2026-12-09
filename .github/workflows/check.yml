@@ -34,3 +34,8 @@ jobs:
         env:
           EXPO_OFFLINE: '1'
           EXPO_NO_TELEMETRY: '1'
+      - run: npx expo export --platform web --output-dir dist --max-workers 2
+        working-directory: app
+        env:
+          EXPO_OFFLINE: '1'
+          EXPO_NO_TELEMETRY: '1'

@@ -13,6 +13,7 @@ from uuid import uuid4
 from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from advisor import PATHS, RULES, RULE_SOURCE, feedback
@@ -373,3 +374,9 @@ def change_status(identifier: str, status: str, user=Depends(owner)):
         conv['status'] = status
         audit(conv, f'problem_{status}')
     return conv
+
+# Mount last: API routes above keep precedence, while an exported Expo web
+# build can share the same origin and avoid browser CORS configuration.
+WEB_DIST = Path(os.environ.get('NEXTSTEP_WEB_DIST', Path(__file__).resolve().parents[1] / 'app/dist'))
+if (WEB_DIST / 'index.html').is_file():
+    app.mount('/', StaticFiles(directory=WEB_DIST, html=True), name='web')

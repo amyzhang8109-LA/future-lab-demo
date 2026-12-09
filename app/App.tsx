@@ -25,7 +25,9 @@ const states: Record<string, string> = {
 };
 const summaryKinds: Record<string, string> = {user_report:'用户陈述', feedback:'行动反馈',
   corrected:'用户编辑', conflict_accepted:'用户确认更正'};
-const local = Platform.OS === 'android' ? 'http://10.0.2.2:8765' : 'http://127.0.0.1:8765';
+// The exported web app is served by FastAPI, so browser API calls stay on
+// the same origin. Native builds still use a reachable backend address.
+const local = Platform.OS === 'web' ? '' : Platform.OS === 'android' ? 'http://10.0.2.2:8765' : 'http://127.0.0.1:8765';
 const endpoint = (process.env.EXPO_PUBLIC_NEXTSTEP_URL || local).replace(/\/$/, '');
 const defaultAction = {id: '', title: '', goal: '', due: '', done: ''};
 
@@ -76,6 +78,7 @@ export default function App() {
 }
 
 function NextStep() {
+  const [ruleSource, setRuleSource] = useState('');
   const [token, setToken] = useState('');
   const [profile, setProfile] = useState<Profile | null>(null);
   const [email, setEmail] = useState('');
@@ -96,6 +99,10 @@ function NextStep() {
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const lock = React.useRef(false);
+
+  React.useEffect(() => {
+    void request<{rule_source: string}>('/health', '').then(result => setRuleSource(result.rule_source)).catch(() => {});
+  }, []);
 
   async function run(work: () => Promise<void>) {
     if (lock.current) return;
@@ -193,6 +200,12 @@ function NextStep() {
 
   const closeProblem = (closed: boolean) => {
     const label = closed ? '确认结束' : '确认重开';
+    if (Platform.OS === 'web') {
+      if (globalThis.confirm(`${label}？对话、反馈与行动记录会保留。`)) {
+        void run(() => change('/status/' + (closed ? 'closed' : 'open'), 'POST'));
+      }
+      return;
+    }
     Alert.alert(label, closed ? '对话、反馈与行动记录会保留。' : '在原对话继续跟进。', [
       {text:'取消', style:'cancel'},
       {text:label, onPress:() => void run(() => change('/status/' + (closed ? 'closed' : 'open'), 'POST'))},
@@ -339,6 +352,9 @@ function NextStep() {
     <KeyboardAvoidingView style={s.fill} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={s.container}>
         <Text style={s.brand}>NextStep</Text>
+        {ruleSource === 'demo_identifiers' && <Text style={s.demoNotice}>
+          规则编号演示版 · 请用虚构资料测试。当前回答未接入真实大模型或专家原始知识库。
+        </Text>}
         {error ? <Text accessibilityLiveRegion="polite" style={s.risk}>{error}</Text> : null}
         {!token ? <>
           <Text style={s.pageTitle}>登录或注册</Text>
@@ -401,6 +417,7 @@ const s = StyleSheet.create({
   body:{fontSize:16,color:'#263B33',lineHeight:24},
   muted:{fontSize:14,color:'#4B5E55',lineHeight:20},
   risk:{fontSize:15,color:'#8B381F',lineHeight:22,backgroundColor:'#FFF0DE',borderRadius:10,padding:10},
+  demoNotice:{fontSize:13,color:'#66450F',lineHeight:19,backgroundColor:'#FFF4D9',borderRadius:10,padding:10},
   card:{backgroundColor:'#FFFFFF',borderRadius:16,padding:15,gap:8,borderWidth:1,borderColor:'#DCE5DB'},
   userCard:{backgroundColor:'#E5EEE5',marginLeft:24},
   option:{backgroundColor:'#F6F8F3',borderRadius:12,padding:12,gap:8,borderWidth:1,borderColor:'#DCE5DB'},

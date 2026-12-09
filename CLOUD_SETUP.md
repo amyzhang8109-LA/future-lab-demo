@@ -23,6 +23,19 @@ mkdir -p tmp
 
 源码测试在没有原始专家归档时会跳过溯源对照测试；其余 7 项仍运行。测试使用临时 SQLite 数据库及规则编号，不调用付费 API。
 
+## 浏览器测试版
+
+网页沿用现有移动端界面与 API。先安装依赖、生成网页包，再启动后端；浏览器请求与 API 共用一个地址，无须单独配置 CORS。公开仓库没有私有专家目录，以下命令须显式使用规则编号演示模式，并只输入虚构测试资料：
+
+```sh
+(cd app && npx expo export --platform web --output-dir dist)
+export NEXTSTEP_DEMO_RULES=1
+export NEXTSTEP_DB="$PWD/data/web-demo.sqlite3"
+.venv/bin/python -m uvicorn --app-dir backend server:app --host 0.0.0.0 --port 3000
+```
+
+云端环境需给端口 3000 配置**仅本人可访问的 HTTP Preview**，才能在自己的浏览器打开该环境的预览链接。仅克隆 GitHub 仓库不会自动生成在线测试地址；不要把 `localhost:3000` 当作给其他设备的链接。此网页测试版目前验证本地规则演示流程，不包含真实大模型或语音。
+
 ## 本地手机联调
 
 Mac 和 iPhone 在同一可信局域网时，先从系统网络设置查出 Mac 当前 IP，以下以 `192.168.20.165` **举例**，不可照搬旧地址。两个终端分别运行：

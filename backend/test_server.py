@@ -46,6 +46,11 @@ class LoopTests(unittest.TestCase):
                 self.assertEqual(accepted.status_code, 303)
                 self.assertIn('Secure', accepted.headers['set-cookie'])
                 self.assertEqual(browser.get('/health').status_code, 200)
+                account = browser.post('/register', json={
+                    'email': 'demo-gate@example.test', 'password': 'fictional-pass-1234'})
+                self.assertEqual(account.status_code, 201)
+                self.assertEqual(browser.get('/me', headers={
+                    'Authorization': 'Bearer ' + account.json()['token']}).status_code, 200)
             with patch.object(server, 'RULE_SOURCE', 'private_catalog'):
                 with self.assertRaisesRegex(RuntimeError, 'identifier-only rules'):
                     with TestClient(server.app):

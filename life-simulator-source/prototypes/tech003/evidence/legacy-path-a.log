@@ -1,0 +1,482 @@
+{
+  "enroll": [
+    {
+      "year": 2009,
+      "age": 19,
+      "education": "高中",
+      "salary": 0,
+      "job": "",
+      "wealth": 24360,
+      "debt": 0,
+      "path": {
+        "version": 1,
+        "status": "enrolled",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "enrolled_age": 18,
+        "finish_age": 22
+      }
+    },
+    {
+      "year": 2011,
+      "age": 21,
+      "education": "高中",
+      "salary": 0,
+      "job": "",
+      "wealth": -8496,
+      "debt": 8496,
+      "path": {
+        "version": 1,
+        "status": "enrolled",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "enrolled_age": 18,
+        "finish_age": 22
+      }
+    },
+    {
+      "year": 2013,
+      "age": 23,
+      "education": "本科",
+      "salary": 95271,
+      "job": "高级工程师",
+      "wealth": 62836,
+      "debt": 29739,
+      "path": {
+        "version": 1,
+        "status": "graduated",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          },
+          {
+            "action_id": "ACT010",
+            "year": 2012,
+            "age": 22,
+            "details": {
+              "school": "211",
+              "credential": "本科"
+            }
+          },
+          {
+            "action_id": "ACT012",
+            "year": 2012,
+            "age": 22,
+            "details": {
+              "nature": "国企",
+              "role": "tech",
+              "year": 2012,
+              "credential": "本科"
+            }
+          },
+          {
+            "action_id": "ACT013",
+            "year": 2012,
+            "age": 22,
+            "details": {
+              "job": "高级工程师",
+              "salary": 89879,
+              "credential_used": "本科"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "enrolled_age": 18,
+        "finish_age": 22,
+        "application": {
+          "nature": "国企",
+          "role": "tech",
+          "year": 2012,
+          "credential": "本科"
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "age": 28,
+      "education": "本科",
+      "salary": 252391,
+      "job": "技术经理",
+      "wealth": 661260,
+      "debt": 357189,
+      "path": {
+        "version": 1,
+        "status": "graduated",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          },
+          {
+            "action_id": "ACT010",
+            "year": 2012,
+            "age": 22,
+            "details": {
+              "school": "211",
+              "credential": "本科"
+            }
+          },
+          {
+            "action_id": "ACT012",
+            "year": 2012,
+            "age": 22,
+            "details": {
+              "nature": "国企",
+              "role": "tech",
+              "year": 2012,
+              "credential": "本科"
+            }
+          },
+          {
+            "action_id": "ACT013",
+            "year": 2012,
+            "age": 22,
+            "details": {
+              "job": "高级工程师",
+              "salary": 89879,
+              "credential_used": "本科"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "enrolled_age": 18,
+        "finish_age": 22,
+        "application": {
+          "nature": "国企",
+          "role": "tech",
+          "year": 2012,
+          "credential": "本科"
+        }
+      }
+    }
+  ],
+  "withdraw": [
+    {
+      "year": 2009,
+      "age": 19,
+      "education": "高中",
+      "salary": 37822,
+      "job": "工程师",
+      "wealth": 61112,
+      "debt": 0,
+      "path": {
+        "version": 1,
+        "status": "withdrawn",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          },
+          {
+            "action_id": "ACT012",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "nature": "国企",
+              "role": "tech",
+              "year": 2008,
+              "credential": "高中"
+            }
+          },
+          {
+            "action_id": "ACT013",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "job": "工程师",
+              "salary": 35681,
+              "credential_used": "高中"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "application": {
+          "nature": "国企",
+          "role": "tech",
+          "year": 2008,
+          "credential": "高中"
+        }
+      }
+    },
+    {
+      "year": 2011,
+      "age": 21,
+      "education": "高中",
+      "salary": 43767,
+      "job": "技术员",
+      "wealth": 77862,
+      "debt": 0,
+      "path": {
+        "version": 1,
+        "status": "withdrawn",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          },
+          {
+            "action_id": "ACT012",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "nature": "国企",
+              "role": "tech",
+              "year": 2008,
+              "credential": "高中"
+            }
+          },
+          {
+            "action_id": "ACT013",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "job": "工程师",
+              "salary": 35681,
+              "credential_used": "高中"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "application": {
+          "nature": "国企",
+          "role": "tech",
+          "year": 2008,
+          "credential": "高中"
+        }
+      }
+    },
+    {
+      "year": 2013,
+      "age": 23,
+      "education": "高中",
+      "salary": 46112,
+      "job": "技术员",
+      "wealth": 88000,
+      "debt": 0,
+      "path": {
+        "version": 1,
+        "status": "withdrawn",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          },
+          {
+            "action_id": "ACT012",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "nature": "国企",
+              "role": "tech",
+              "year": 2008,
+              "credential": "高中"
+            }
+          },
+          {
+            "action_id": "ACT013",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "job": "工程师",
+              "salary": 35681,
+              "credential_used": "高中"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "application": {
+          "nature": "国企",
+          "role": "tech",
+          "year": 2008,
+          "credential": "高中"
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "age": 28,
+      "education": "高中",
+      "salary": 81595,
+      "job": "技术员",
+      "wealth": 225892,
+      "debt": 0,
+      "path": {
+        "version": 1,
+        "status": "withdrawn",
+        "steps": [
+          {
+            "action_id": "ACT008",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "score": 470
+            }
+          },
+          {
+            "action_id": "ACT009",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "school": "211",
+              "highest_completed": "高中"
+            }
+          },
+          {
+            "action_id": "ACT012",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "nature": "国企",
+              "role": "tech",
+              "year": 2008,
+              "credential": "高中"
+            }
+          },
+          {
+            "action_id": "ACT013",
+            "year": 2008,
+            "age": 18,
+            "details": {
+              "job": "工程师",
+              "salary": 35681,
+              "credential_used": "高中"
+            }
+          }
+        ],
+        "school": "211",
+        "credential": "本科",
+        "prior_credential": "高中",
+        "prior_school": "",
+        "application": {
+          "nature": "国企",
+          "role": "tech",
+          "year": 2008,
+          "credential": "高中"
+        }
+      }
+    }
+  ]
+}

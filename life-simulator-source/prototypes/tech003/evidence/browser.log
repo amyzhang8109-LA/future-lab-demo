@@ -1,0 +1,13 @@
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "POST /command HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "POST /command HTTP/1.1" 409 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "GET /favicon.ico HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:32] "POST /command HTTP/1.1" 200 -
+127.0.0.1 - - [11/Dec/2026 17:08:33] "GET / HTTP/1.1" 200 -
+PASS Chromium: two tabs loaded revision 0; stale write 409; refresh and replay returned original receipt; one charge.

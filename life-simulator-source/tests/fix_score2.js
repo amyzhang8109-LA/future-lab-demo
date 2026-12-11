@@ -339,13 +339,16 @@ console.log('\n=== 五、创建流程：真的能选，选了真的存下来 ===
     return {wishTag: build.wishTag, has: !!build.wishTag};
   })()`);
   ok('build 里有 wishTag 这个位置', ready.has === false && ready.wishTag === '', JSON.stringify(ready));
-  ok('没选"这一生想怎么过"时，开始按钮不通过', run(ctx, 'checkStartReady(); true') === true && run(ctx, '$("startHint").textContent').indexOf('请先完成') === 0,
-     run(ctx, '$("startHint").textContent'));
-
+  run(ctx,'checkStartReady()');
+  ok('起点资料齐全时，不选愿望也可以开局',run(ctx,'!$("creationStart").disabled'));
+  ok('可选愿望不放宽必填起点的校验',
+    run(ctx,'build.wishTag="freedom";build.region="";checkStartReady();$("creationStart").disabled'));
+  run(ctx,'seedRandom(54);build.region="县城";build.era=yearToEra(1990);build.rebirth="0";build.wishTag="";confirmStart();');
+  ok('实际开局保存空愿望，评分仍有有效回退',
+    run(ctx,'life.wishTag==="" && life.startNode.length>0 && Number.isFinite(calcLifeScore().fulfil)'));
   // 选一个
   run(ctx, `build.wishTag = "freedom"; checkStartReady();`);
-  ok('选了之后，提示变成可以开始', run(ctx, '$("startHint").textContent').indexOf('✅') === 0,
-     run(ctx, '$("startHint").textContent'));
+  ok('选愿望后也可以开局',run(ctx,'!$("creationStart").disabled'));
   // pickWish 会写说明
   run(ctx, `pickWish("freedom", {classList:{add:function(){}}});`);
   ok('选完给了权重说明', run(ctx, '$("wishHint").innerHTML').indexOf('自主自由 35%') > 0,

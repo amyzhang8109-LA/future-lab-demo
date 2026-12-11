@@ -10,12 +10,20 @@ const audit=JSON.parse(fs.readFileSync("assets/dual-core/review.html","utf8").ma
 assert.equal(Object.keys(audit.events).length,527);
 assert.equal(Object.keys(audit.opportunities).length,109);
 assert.equal(Object.keys(audit.evidence).length,11);
-assert.equal(Object.values(audit.states).filter(x=>x.fact==="source_matched").length,17);
+const matchedIds=[...new Set([...Object.keys(audit.evidence),...Object.keys(audit.evidence_v4),
+  ...Object.values(audit.events).filter(event=>event.verification_status==="source_matched_pending_review").map(event=>event.id)])].sort();
+assert.equal(matchedIds.length,17);
+assert.deepEqual(Object.keys(audit.states).filter(id=>["source_matched","display_allowed","human_reviewed"].includes(audit.states[id].fact)).sort(),matchedIds);
 assert.equal(Object.values(audit.states).filter(x=>x.rule==="execution_allowed").length,0);
 assert.equal(audit.events.CN_1986_02.month,null);
 assert.equal(audit.evidence.CN_1986_02.month,11);
 assert.deepEqual(audit.index["2026"],["WORLD_2026_01"]);
-assert.deepEqual(read("DUAL_BATCH3"),{history:[],rules:[]});
+const reviewed=JSON.parse(fs.readFileSync("data/batch3/approvals.json","utf8"));
+const manifest=read("DUAL_BATCH3");
+assert.deepEqual(manifest.rules,[]);
+assert.deepEqual(manifest.history.map(row=>[row.id,row.date]).sort(),Object.entries(reviewed.history)
+  .filter(([,row])=>row.allow_display).map(([id,row])=>[id,row.event_date]).sort());
+assert(manifest.history.every(row=>matchedIds.includes(row.id) && audit.states[row.id].fact==="display_allowed"));
 assert(!code.includes("WORLD_2026_01") && !code.includes("2026年世界杯开幕"));
 run(`
   var verified={id:"TEST_ASSET",title:"测试用机会",kind:"opportunity",

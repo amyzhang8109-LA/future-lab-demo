@@ -1,0 +1,14 @@
+# 默认本机 mock。用于实时模型时报文由本机代理发送。
+# 将此示例复制为 llm/.env.local。凭据仅留在本机。
+PORT=8787
+LLM_BASE_URL=https://api.deepseek.com/v1
+LLM_MODEL=deepseek-chat
+LLM_API_KEY=
+LLM_PROXY_TOKEN=
+LLM_ALLOW_ORIGIN=
+LLM_RATE_MAX=30
+LLM_MAX_INFLIGHT=4
+
+IMAGE_API_KEY=
+IMAGE_BASE_URL=https://api.openai.com/v1
+IMAGE_MODEL=gpt-image-1

@@ -1,0 +1,68 @@
+[
+  {
+    "event_id": "CN_1977_01",
+    "month": 10,
+    "day": 12,
+    "date_precision": "day",
+    "evidence_url": "https://www.xinhuanet.com/politics/2019-09/27/c_1125049752.htm",
+    "evidence_summary": "国务院批转招生意见，恢复考试招生",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false,
+    "date_semantics": "source milestone; do not overwrite event date until reviewed"
+  },
+  {
+    "event_id": "CN_1978_02",
+    "month": 3,
+    "day": 18,
+    "date_precision": "day",
+    "evidence_url": "https://www.xinhuanet.com/politics/2019-09/27/c_1125049752.htm",
+    "evidence_summary": "全国科学大会开幕",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false,
+    "date_semantics": "source milestone; do not overwrite event date until reviewed"
+  },
+  {
+    "event_id": "CN_1984_01",
+    "month": 5,
+    "day": 4,
+    "date_precision": "day",
+    "evidence_url": "https://www.xinhuanet.com/politics/2019-09/27/c_1125049752.htm",
+    "evidence_summary": "决定进一步开放14个沿海港口城市",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false,
+    "date_semantics": "source milestone; do not overwrite event date until reviewed"
+  },
+  {
+    "event_id": "CN_1985_01",
+    "month": 5,
+    "day": 27,
+    "date_precision": "day",
+    "evidence_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+    "evidence_summary": "教育体制改革决定",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false,
+    "date_semantics": "source milestone; do not overwrite event date until reviewed"
+  },
+  {
+    "event_id": "CN_1986_01",
+    "month": 4,
+    "day": 12,
+    "date_precision": "day",
+    "evidence_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+    "evidence_summary": "义务教育法通过，非实施日期",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false,
+    "date_semantics": "source milestone; do not overwrite event date until reviewed"
+  },
+  {
+    "event_id": "CN_1986_02",
+    "month": 11,
+    "day": 18,
+    "date_precision": "day",
+    "evidence_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+    "evidence_summary": "高技术研究发展计划纲要转发；不是首次提出日期",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false,
+    "date_semantics": "source milestone; do not overwrite event date until reviewed"
+  }
+]

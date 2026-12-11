@@ -1,0 +1,22 @@
+已重建：life-sim/ 、life-sim.zip 、人生模拟器_单文件版.html
+
+================================================================
+权威源   life.html                bdc116650fd98243bf952e6d5a5c1a78  1,970,982 字节
+目录版   life-sim/index.html     bdc116650fd98243bf952e6d5a5c1a78  1,970,982  一致
+单文件   人生模拟器_单文件版.html  51dc45a8f0d447aa5a88c14355a46d1e  8,876,564 字节
+压缩包   life-sim.zip            bdc116650fd98243bf952e6d5a5c1a78  28 个文件  与源码一致
+密钥自检 通过            无 .env / 无 Key 明文 / zip 内无敏感文件
+================================================================
+自检通过：目录版 / 压缩包 / 单文件版 全部来自 life.html
+1955 false 253 步，结局及归档完成
+1955 true 281 步，结局及归档完成
+1980 false 275 步，结局及归档完成
+1980 true 280 步，结局及归档完成
+2005 false 260 步，结局及归档完成
+2005 true 257 步，结局及归档完成
+PASS 旧模式原始基线及新版天赋扩展后的固定种子基线
+PASS Chromium 390px causal parent, actual choice, NPC and verified outcome
+PASS Chromium 1440px causal parent, actual choice, NPC and verified outcome
+PASS 516 元旧档兼容、幼儿学生成人退休转账、音效迁移、数学动作绑定、可选愿望规则
+PASS course charge, real talent receipt, stage resume, exit, duplicate and approval gates
+PASS third-batch evidence and 120 vector dispositions (29 blocked)

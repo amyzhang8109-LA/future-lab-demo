@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "ACT001",
+    "name": "学习基础",
+    "tags": [
+      "study",
+      "memory",
+      "focus",
+      "reading",
+      "early_learning"
+    ],
+    "eligibility": "适龄且有学习资源",
+    "cost": "学习时间",
+    "success": "实际学习进度",
+    "failure": "进度不足",
+    "evidence": "学习记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT002",
+    "name": "专项解题",
+    "tags": [
+      "math",
+      "problem_solving",
+      "transfer"
+    ],
+    "eligibility": "具备基础知识",
+    "cost": "练习时间",
+    "success": "解题能力成长",
+    "failure": "未掌握",
+    "evidence": "练习记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT003",
+    "name": "阅读探索",
+    "tags": [
+      "reading",
+      "general_learning",
+      "culture"
+    ],
+    "eligibility": "有适龄材料",
+    "cost": "阅读时间",
+    "success": "知识积累",
+    "failure": "未完成",
+    "evidence": "阅读记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT004",
+    "name": "语言练习",
+    "tags": [
+      "language",
+      "memory"
+    ],
+    "eligibility": "有语言材料或交流对象",
+    "cost": "练习时间",
+    "success": "语言能力成长",
+    "failure": "未达目标",
+    "evidence": "语言练习",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT005",
+    "name": "研究课题",
+    "tags": [
+      "research",
+      "experiment"
+    ],
+    "eligibility": "有研究资源及指导",
+    "cost": "研究时间与材料",
+    "success": "研究经验及成果",
+    "failure": "假设未获支持",
+    "evidence": "研究记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT006",
+    "name": "全力备考",
+    "tags": [
+      "study",
+      "persistence",
+      "goal",
+      "focus"
+    ],
+    "eligibility": "考试资格且可调整工作",
+    "cost": "学习时间及实际减少收入",
+    "success": "备考进度",
+    "failure": "准备不足",
+    "evidence": "备考记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT007",
+    "name": "业余备考",
+    "tags": [
+      "study",
+      "habit",
+      "planning"
+    ],
+    "eligibility": "考试资格且有空余时间",
+    "cost": "业余时间",
+    "success": "备考进度",
+    "failure": "时间不足",
+    "evidence": "备考记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT008",
+    "name": "参加考试",
+    "tags": [
+      "study",
+      "math",
+      "language"
+    ],
+    "eligibility": "报名成功且考试开放",
+    "cost": "考试时间及合法费用",
+    "success": "实际考试成绩",
+    "failure": "未达录取线",
+    "evidence": "考试结果",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT009",
+    "name": "申请入学",
+    "tags": [
+      "study",
+      "exploration"
+    ],
+    "eligibility": "满足招生资格及窗口",
+    "cost": "申请时间及费用",
+    "success": "录取审核结果",
+    "failure": "未录取",
+    "evidence": "录取记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT010",
+    "name": "完成学业",
+    "tags": [
+      "study",
+      "persistence",
+      "responsibility"
+    ],
+    "eligibility": "在读且满足毕业要求",
+    "cost": "学期时间及学费",
+    "success": "真实学历",
+    "failure": "延期或未毕业",
+    "evidence": "毕业记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT011",
+    "name": "职业技能训练",
+    "tags": [
+      "technology",
+      "craft",
+      "precision",
+      "adult_learning"
+    ],
+    "eligibility": "培训资源及适龄",
+    "cost": "培训时间及费用",
+    "success": "技能进度",
+    "failure": "未达标准",
+    "evidence": "培训记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT012",
+    "name": "求职",
+    "tags": [
+      "exploration",
+      "adaptation"
+    ],
+    "eligibility": "合法就业且岗位存在",
+    "cost": "求职时间及交通费",
+    "success": "面试或录用结果",
+    "failure": "未录用",
+    "evidence": "求职记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT013",
+    "name": "接受岗位",
+    "tags": [
+      "execution",
+      "responsibility"
+    ],
+    "eligibility": "真实有效录用且同意",
+    "cost": "工作时间",
+    "success": "职业合同与收入规则",
+    "failure": "合同未成立",
+    "evidence": "入职记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT014",
+    "name": "内部转岗",
+    "tags": [
+      "adaptation",
+      "transfer",
+      "coordination"
+    ],
+    "eligibility": "在职且单位有岗位",
+    "cost": "培训及适应时间",
+    "success": "岗位变更",
+    "failure": "未获批准",
+    "evidence": "转岗记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT015",
+    "name": "项目协作",
+    "tags": [
+      "teamwork",
+      "coordination",
+      "execution"
+    ],
+    "eligibility": "存在项目及参与许可",
+    "cost": "项目时间",
+    "success": "项目经验及交付",
+    "failure": "未达目标",
+    "evidence": "项目记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT016",
+    "name": "申请晋升",
+    "tags": [
+      "lead",
+      "strategy",
+      "decision"
+    ],
+    "eligibility": "满足岗位要求且有空缺",
+    "cost": "准备时间",
+    "success": "晋升审核结果",
+    "failure": "未晋升",
+    "evidence": "岗位记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT017",
+    "name": "离职",
+    "tags": [
+      "decision",
+      "risk_review"
+    ],
+    "eligibility": "在职且符合合同规则",
+    "cost": "通知期及收入变化",
+    "success": "结束原岗位",
+    "failure": "手续未完成",
+    "evidence": "离职记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT018",
+    "name": "质量改进",
+    "tags": [
+      "systems",
+      "precision",
+      "engineering"
+    ],
+    "eligibility": "有实际工作流程及授权",
+    "cost": "工作时间",
+    "success": "质量改进记录",
+    "failure": "改善未达标",
+    "evidence": "项目记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT019",
+    "name": "招聘评估",
+    "tags": [
+      "recruiting",
+      "observation"
+    ],
+    "eligibility": "有招聘授权及真实候选人",
+    "cost": "面试时间",
+    "success": "候选人评估",
+    "failure": "未匹配",
+    "evidence": "招聘记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT020",
+    "name": "团队管理",
+    "tags": [
+      "lead",
+      "organize",
+      "responsibility"
+    ],
+    "eligibility": "有管理职责及成员",
+    "cost": "管理时间",
+    "success": "团队交付与经验",
+    "failure": "目标未达",
+    "evidence": "团队记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT021",
+    "name": "考察异地",
+    "tags": [
+      "migration",
+      "exploration",
+      "trend"
+    ],
+    "eligibility": "目的地可合法访问",
+    "cost": "路费与时间",
+    "success": "当地岗位及生活信息",
+    "failure": "未发现合适机会",
+    "evidence": "考察记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT022",
+    "name": "迁移试工",
+    "tags": [
+      "migration",
+      "adaptation",
+      "outdoor"
+    ],
+    "eligibility": "迁移合法且真实试工机会",
+    "cost": "路费住宿及时间",
+    "success": "异地试工状态",
+    "failure": "试工失败",
+    "evidence": "迁移记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT023",
+    "name": "正式迁居",
+    "tags": [
+      "migration",
+      "planning"
+    ],
+    "eligibility": "有居住及迁移条件",
+    "cost": "搬迁成本",
+    "success": "实际居住地变更",
+    "failure": "迁居未成",
+    "evidence": "居住记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT024",
+    "name": "返乡",
+    "tags": [
+      "migration",
+      "recovery"
+    ],
+    "eligibility": "返乡可行",
+    "cost": "交通及搬迁费",
+    "success": "居住地变更",
+    "failure": "延期",
+    "evidence": "居住记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT025",
+    "name": "市场调查",
+    "tags": [
+      "business",
+      "market",
+      "trend",
+      "observation"
+    ],
+    "eligibility": "当地市场可接触",
+    "cost": "调查时间及费用",
+    "success": "需求证据",
+    "failure": "需求不足",
+    "evidence": "市场记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT026",
+    "name": "经营筹备",
+    "tags": [
+      "entrepreneurship",
+      "resources",
+      "planning"
+    ],
+    "eligibility": "经营合法且有预算",
+    "cost": "筹备时间及实际费用",
+    "success": "经营准备进度",
+    "failure": "筹备不足",
+    "evidence": "筹备记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT027",
+    "name": "小批试卖",
+    "tags": [
+      "sales",
+      "business",
+      "market"
+    ],
+    "eligibility": "商品合法且渠道可用",
+    "cost": "库存及渠道成本",
+    "success": "真实销售与利润",
+    "failure": "滞销",
+    "evidence": "交易记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT028",
+    "name": "合伙协商",
+    "tags": [
+      "negotiation",
+      "resources",
+      "teamwork"
+    ],
+    "eligibility": "真实伙伴且双方同意协商",
+    "cost": "协商时间",
+    "success": "合作协议或拒绝",
+    "failure": "未达成",
+    "evidence": "协议记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT029",
+    "name": "启动经营",
+    "tags": [
+      "entrepreneurship",
+      "execution"
+    ],
+    "eligibility": "筹备完成且许可资金满足",
+    "cost": "实际启动资金",
+    "success": "经营实体及账务",
+    "failure": "未开业",
+    "evidence": "经营记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT030",
+    "name": "经营复盘",
+    "tags": [
+      "accounting",
+      "reflection",
+      "risk_review"
+    ],
+    "eligibility": "有真实经营账目",
+    "cost": "分析时间",
+    "success": "经营问题与改进计划",
+    "failure": "未找到可行方案",
+    "evidence": "复盘记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT031",
+    "name": "经营调整",
+    "tags": [
+      "strategy",
+      "decision",
+      "systems"
+    ],
+    "eligibility": "有经营实体及可行方案",
+    "cost": "调整费用及时间",
+    "success": "经营结构变化",
+    "failure": "调整未达标",
+    "evidence": "经营记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT032",
+    "name": "退出经营",
+    "tags": [
+      "risk_review",
+      "recovery"
+    ],
+    "eligibility": "有经营实体且清算可行",
+    "cost": "清算成本",
+    "success": "终止经营及实际债务",
+    "failure": "清算未完",
+    "evidence": "清算记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT033",
+    "name": "预算规划",
+    "tags": [
+      "budgeting",
+      "planning",
+      "living"
+    ],
+    "eligibility": "有实际收支记录",
+    "cost": "规划时间",
+    "success": "预算与支出上限",
+    "failure": "预算不可行",
+    "evidence": "预算记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT034",
+    "name": "储蓄",
+    "tags": [
+      "budgeting",
+      "planning"
+    ],
+    "eligibility": "有可支配资金",
+    "cost": "减少可用现金",
+    "success": "储蓄账户变动",
+    "failure": "资金不足",
+    "evidence": "账务记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT035",
+    "name": "住房申请",
+    "tags": [
+      "planning",
+      "risk_review"
+    ],
+    "eligibility": "当地住房资格及真实房源",
+    "cost": "申请费用及时间",
+    "success": "申请审核",
+    "failure": "未获批准",
+    "evidence": "住房记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT036",
+    "name": "租住",
+    "tags": [
+      "living",
+      "negotiation"
+    ],
+    "eligibility": "合法房源及合同",
+    "cost": "租金押金",
+    "success": "租赁关系及账务",
+    "failure": "未签约",
+    "evidence": "租赁记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT037",
+    "name": "家庭筹资",
+    "tags": [
+      "resources",
+      "negotiation"
+    ],
+    "eligibility": "真实家庭成员同意且有资金",
+    "cost": "协商时间及真实转账",
+    "success": "资金与产权约定",
+    "failure": "未达成",
+    "evidence": "账务协议",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT038",
+    "name": "购房结算",
+    "tags": [
+      "budgeting",
+      "risk_review"
+    ],
+    "eligibility": "审批合同及资金满足",
+    "cost": "实际房款及费用",
+    "success": "产权资产与债务",
+    "failure": "交易未成",
+    "evidence": "产权账务",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT039",
+    "name": "偿还债务",
+    "tags": [
+      "accounting",
+      "budgeting"
+    ],
+    "eligibility": "真实债务及可用资金",
+    "cost": "还款现金",
+    "success": "债务余额减少",
+    "failure": "资金不足",
+    "evidence": "账务记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT040",
+    "name": "家庭协商",
+    "tags": [
+      "empathy",
+      "listening",
+      "negotiation"
+    ],
+    "eligibility": "相关成员存在且可互动",
+    "cost": "协商时间",
+    "success": "同意或分歧记录",
+    "failure": "未达成",
+    "evidence": "关系记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT041",
+    "name": "亲属照护",
+    "tags": [
+      "care",
+      "loyalty"
+    ],
+    "eligibility": "亲属愿意且具备照护能力",
+    "cost": "照护时间及实际支出",
+    "success": "照护安排",
+    "failure": "安排失败",
+    "evidence": "家庭记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "guardian"
+  },
+  {
+    "id": "ACT042",
+    "name": "托育安排",
+    "tags": [
+      "care",
+      "living"
+    ],
+    "eligibility": "监护人同意且当地服务可用",
+    "cost": "服务费用",
+    "success": "托育安排",
+    "failure": "无名额",
+    "evidence": "家庭记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "guardian"
+  },
+  {
+    "id": "ACT043",
+    "name": "调整工作安排",
+    "tags": [
+      "planning",
+      "responsibility"
+    ],
+    "eligibility": "监护人或本人有合法调整条件",
+    "cost": "实际工时收入变化",
+    "success": "工作照护安排",
+    "failure": "未获批准",
+    "evidence": "工作记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "guardian"
+  },
+  {
+    "id": "ACT044",
+    "name": "建立联系",
+    "tags": [
+      "meet",
+      "rapport",
+      "humor"
+    ],
+    "eligibility": "真实可接触NPC",
+    "cost": "互动时间",
+    "success": "认识或拒绝",
+    "failure": "未建立关系",
+    "evidence": "互动记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT045",
+    "name": "深度交流",
+    "tags": [
+      "empathy",
+      "listening",
+      "emotion",
+      "observation"
+    ],
+    "eligibility": "真实NPC愿意交流",
+    "cost": "互动时间",
+    "success": "信任变化",
+    "failure": "沟通失败",
+    "evidence": "互动记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT046",
+    "name": "引荐合作",
+    "tags": [
+      "introduction",
+      "resources"
+    ],
+    "eligibility": "真实联系人及双方同意",
+    "cost": "沟通时间",
+    "success": "引荐机会",
+    "failure": "拒绝",
+    "evidence": "引荐记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT047",
+    "name": "组织活动",
+    "tags": [
+      "organize",
+      "lead"
+    ],
+    "eligibility": "有参与者及场地",
+    "cost": "组织时间及费用",
+    "success": "活动经验与关系",
+    "failure": "活动取消",
+    "evidence": "活动记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT048",
+    "name": "表达观点",
+    "tags": [
+      "debate",
+      "storytelling"
+    ],
+    "eligibility": "有真实交流场景",
+    "cost": "准备时间",
+    "success": "表达经验及反馈",
+    "failure": "未获认同",
+    "evidence": "交流记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT049",
+    "name": "履行承诺",
+    "tags": [
+      "loyalty",
+      "responsibility"
+    ],
+    "eligibility": "有真实未完成承诺",
+    "cost": "承诺所需资源",
+    "success": "信任及履约记录",
+    "failure": "违约",
+    "evidence": "承诺记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT050",
+    "name": "同学合作",
+    "tags": [
+      "teamwork",
+      "transfer"
+    ],
+    "eligibility": "真实同学及合作任务",
+    "cost": "学习或项目时间",
+    "success": "合作成果及关系",
+    "failure": "合作失败",
+    "evidence": "项目记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT051",
+    "name": "缩小合作范围",
+    "tags": [
+      "negotiation",
+      "planning"
+    ],
+    "eligibility": "真实合作且对方同意",
+    "cost": "协商时间",
+    "success": "任务范围变化",
+    "failure": "未达成",
+    "evidence": "协议记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT052",
+    "name": "兴趣实践",
+    "tags": [
+      "exploration",
+      "general_learning",
+      "contentment",
+      "solitude"
+    ],
+    "eligibility": "适龄且有资源",
+    "cost": "活动时间",
+    "success": "兴趣经验",
+    "failure": "未持续",
+    "evidence": "兴趣记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT053",
+    "name": "艺术练习",
+    "tags": [
+      "music",
+      "painting",
+      "writing",
+      "acting",
+      "aesthetics",
+      "photography",
+      "dance",
+      "storytelling"
+    ],
+    "eligibility": "对应媒介及适龄",
+    "cost": "练习时间材料",
+    "success": "对应艺术技能",
+    "failure": "未达目标",
+    "evidence": "作品记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT054",
+    "name": "手工制作",
+    "tags": [
+      "craft",
+      "spatial",
+      "design",
+      "precision"
+    ],
+    "eligibility": "工具材料及安全条件",
+    "cost": "制作时间材料",
+    "success": "作品及技能",
+    "failure": "制作失败",
+    "evidence": "作品记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT055",
+    "name": "技术实验",
+    "tags": [
+      "experiment",
+      "invention",
+      "engineering",
+      "technology"
+    ],
+    "eligibility": "安全设施及指导",
+    "cost": "实验时间材料",
+    "success": "技术经验",
+    "failure": "实验未达目标",
+    "evidence": "实验记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT056",
+    "name": "数字技能",
+    "tags": [
+      "digital",
+      "technology"
+    ],
+    "eligibility": "当地技术设备可用",
+    "cost": "学习时间费用",
+    "success": "数字技能",
+    "failure": "未掌握",
+    "evidence": "培训记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT057",
+    "name": "体育训练",
+    "tags": [
+      "endurance",
+      "sprint",
+      "coordination",
+      "reaction",
+      "balance",
+      "strength",
+      "flexibility",
+      "sports",
+      "outdoor"
+    ],
+    "eligibility": "适龄及安全条件",
+    "cost": "训练时间",
+    "success": "对应运动能力",
+    "failure": "未完成",
+    "evidence": "训练记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT058",
+    "name": "生活习惯实践",
+    "tags": [
+      "habit",
+      "living",
+      "emotion",
+      "contentment",
+      "solitude",
+      "optimism"
+    ],
+    "eligibility": "适龄且可行",
+    "cost": "日常时间",
+    "success": "习惯持续记录",
+    "failure": "中断",
+    "evidence": "习惯记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT059",
+    "name": "烹饪实践",
+    "tags": [
+      "cooking",
+      "craft"
+    ],
+    "eligibility": "适龄且安全条件",
+    "cost": "食材时间",
+    "success": "烹饪技能",
+    "failure": "未完成",
+    "evidence": "生活记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT060",
+    "name": "居住环境改善",
+    "tags": [
+      "home",
+      "aesthetics",
+      "living"
+    ],
+    "eligibility": "有居住权限及预算",
+    "cost": "材料时间",
+    "success": "实际环境改善",
+    "failure": "未完成",
+    "evidence": "生活记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT061",
+    "name": "指导他人",
+    "tags": [
+      "teaching",
+      "empathy"
+    ],
+    "eligibility": "有实际学习者及能力",
+    "cost": "指导时间",
+    "success": "教学经验及学习反馈",
+    "failure": "未达目标",
+    "evidence": "教学记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT062",
+    "name": "目标复盘",
+    "tags": [
+      "reflection",
+      "goal",
+      "planning"
+    ],
+    "eligibility": "有真实目标及行动记录",
+    "cost": "复盘时间",
+    "success": "调整目标与计划",
+    "failure": "无有效改进",
+    "evidence": "复盘记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT063",
+    "name": "危机评估",
+    "tags": [
+      "crisis",
+      "risk_review"
+    ],
+    "eligibility": "存在真实风险",
+    "cost": "分析时间",
+    "success": "风险及应对方案",
+    "failure": "信息不足",
+    "evidence": "风险记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT064",
+    "name": "接受临时降薪",
+    "tags": [
+      "adaptation",
+      "risk_review"
+    ],
+    "eligibility": "真实合法协商且本人同意",
+    "cost": "实际收入减少",
+    "success": "合同收入变化",
+    "failure": "未达成",
+    "evidence": "合同记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT065",
+    "name": "重新学习",
+    "tags": [
+      "recovery",
+      "persistence",
+      "late_learning",
+      "adult_learning"
+    ],
+    "eligibility": "有学习资源",
+    "cost": "学习时间费用",
+    "success": "新技能进度",
+    "failure": "未达目标",
+    "evidence": "培训记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT066",
+    "name": "退休申请",
+    "tags": [
+      "planning",
+      "living"
+    ],
+    "eligibility": "适用制度及本人资格",
+    "cost": "办理时间",
+    "success": "退休审核及待遇",
+    "failure": "未获批准",
+    "evidence": "退休记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT067",
+    "name": "职责调整",
+    "tags": [
+      "coordination",
+      "negotiation"
+    ],
+    "eligibility": "单位有安排且双方同意",
+    "cost": "协商时间",
+    "success": "实际职责变化",
+    "failure": "未达成",
+    "evidence": "工作记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT068",
+    "name": "伴侣异地协商",
+    "tags": [
+      "empathy",
+      "loyalty",
+      "planning"
+    ],
+    "eligibility": "真实伴侣及异地机会",
+    "cost": "协商及实际交通成本",
+    "success": "双方同意的期限安排",
+    "failure": "未达成",
+    "evidence": "关系记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT069",
+    "name": "继续现有路径",
+    "tags": [
+      "goal",
+      "responsibility"
+    ],
+    "eligibility": "现有路径有效",
+    "cost": "原路径正常成本",
+    "success": "延续原状态并记录放弃机会",
+    "failure": "原路径中断",
+    "evidence": "路径记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT070",
+    "name": "短期岗位协作",
+    "tags": [
+      "teamwork",
+      "language",
+      "adaptation"
+    ],
+    "eligibility": "真实岗位及单位授权",
+    "cost": "协作时间",
+    "success": "岗位试行经验",
+    "failure": "未达目标",
+    "evidence": "项目记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT071",
+    "name": "继续线下经营",
+    "tags": [
+      "business",
+      "sales"
+    ],
+    "eligibility": "真实线下经营实体",
+    "cost": "正常经营成本",
+    "success": "维持经营及账务",
+    "failure": "经营困难",
+    "evidence": "经营记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT072",
+    "name": "等待并复核机会",
+    "tags": [
+      "patience",
+      "risk_review"
+    ],
+    "eligibility": "机会尚未关闭",
+    "cost": "等待时间及机会成本",
+    "success": "复核资格或机会过期",
+    "failure": "窗口关闭",
+    "evidence": "机会记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT073",
+    "name": "建立伴侣关系",
+    "tags": [
+      "rapport",
+      "empathy"
+    ],
+    "eligibility": "双方适龄且自愿",
+    "cost": "互动时间",
+    "success": "双方确认关系",
+    "failure": "拒绝",
+    "evidence": "关系记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT074",
+    "name": "结婚登记",
+    "tags": [
+      "responsibility",
+      "loyalty"
+    ],
+    "eligibility": "双方自愿且符合当地制度",
+    "cost": "办理时间及实际费用",
+    "success": "婚姻状态变更",
+    "failure": "未登记",
+    "evidence": "婚姻记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  },
+  {
+    "id": "ACT075",
+    "name": "持续照护与教育",
+    "tags": [
+      "care",
+      "teaching"
+    ],
+    "eligibility": "真实被照护者及适龄资源",
+    "cost": "照护时间及实际支出",
+    "success": "照护和教育记录",
+    "failure": "安排中断",
+    "evidence": "家庭记录",
+    "handler_ref": null,
+    "enabled": false,
+    "settlement": "调用现有权威模块",
+    "idempotency": "life_id+action_instance_id+phase",
+    "actor": "context_actor"
+  }
+]

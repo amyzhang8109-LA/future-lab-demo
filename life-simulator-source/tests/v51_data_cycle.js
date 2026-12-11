@@ -1,0 +1,34 @@
+const assert=require("node:assert/strict");
+const vm=require("node:vm");
+const {makeContext,code}=require("./life_ui");
+const c=vm.createContext(makeContext());
+vm.runInContext(code,c);
+const run=s=>vm.runInContext(s,c);
+run(`
+  seedRandom(54);localStorage.setItem("life-causal-v51","on");
+  Object.assign(build,{birthYear:"1990",family:"中产",era:yearToEra(1990),region:"二线城市",gender:"女",talent:"",rebirth:"0"});
+  confirmStart();life.age=10;curYear=yearOf(life.age);life.cash=100000;
+  life.dualCore=dualPlan(dualDraftFor("english"));
+  life.dualCore.active=[{id:"T006",rank:"common"}];life.dualCore.challenges=[];
+  var course=INTEREST_CLASS_DB.find(c=>c.key==="english");
+  life.interests=[{key:course.key,name:course.name,tree:course.tree,baseCost:course.cost,
+    startYear:curYear-1,lastPaidYear:curYear-1,level:1,cycle:course.cycle,certified:[]}];
+  var initial=life.cash;
+  applyInterestPay(0);
+`);
+assert.equal(run('v51Ledger()[0].standard_action_id'),"ACT004");
+assert.equal(run('v51Ledger()[0].path_id'),"PATH-11");
+assert(run("v51Ledger()[0].cost.cash===initial-life.cash && v51Ledger()[0].cost.cash>0"));
+assert(run("v51Ledger()[0].talents[0].cards.some(card=>card.id==='T006')"));
+assert(run("loadGame().life.causalV51.coursePaths[0].status==='active'"));
+run("var after=life.cash; applyInterestPay(0);");
+assert(run("after===life.cash && v51Ledger().length===1"));
+run("++curYear;++life.age;v51ReconcileCoursePaths();");
+assert.equal(run("life.causalV51.coursePaths[0].status"),"paused");
+run("applyInterestPay(0);");
+assert.equal(run("life.causalV51.coursePaths[0].status"),"active");
+run("curYear+=2; life.age+=2; settleInterests();v51ReconcileCoursePaths();");
+assert.equal(run("life.causalV51.coursePaths[0].status"),"exited");
+assert.equal(run("DUAL_BATCH3.rules.length"),0);
+assert.equal(run("DECISION_V1.filter(row=>row.execution_enabled).length"),0);
+console.log("PASS course charge, real talent receipt, stage resume, exit, duplicate and approval gates");

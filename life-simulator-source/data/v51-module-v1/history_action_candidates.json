@@ -1,0 +1,239 @@
+[
+  {
+    "opportunity_id": "OP_CN_1977_01",
+    "history_id": "CN_1977_01",
+    "name": "重新备考",
+    "action_ids": [
+      "ACT006",
+      "ACT007",
+      "ACT008",
+      "ACT009"
+    ],
+    "existing_entry_hint": "s_gaokao / s_work_gaokao1977",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1980_01",
+    "history_id": "CN_1980_01",
+    "name": "南下寻找工作",
+    "action_ids": [
+      "ACT021",
+      "ACT022",
+      "ACT012"
+    ],
+    "existing_entry_hint": "annualEvents → migrateTo",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1992_01",
+    "history_id": "CN_1992_01",
+    "name": "探索经营机会",
+    "action_ids": [
+      "ACT025",
+      "ACT026",
+      "ACT029"
+    ],
+    "existing_entry_hint": "下海",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / business_or_activity_legal / market_or_service_available / required_resources_available",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1994_01",
+    "history_id": "CN_1994_01",
+    "name": "接触互联网",
+    "action_ids": [
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1998_01",
+    "history_id": "CN_1998_01",
+    "name": "重新规划住房",
+    "action_ids": [
+      "ACT033",
+      "ACT035",
+      "ACT036"
+    ],
+    "existing_entry_hint": "enterHouseFlow",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / housing_policy_applicable / housing_service_available / budget_if_transaction",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1999_01",
+    "history_id": "CN_1999_01",
+    "name": "探索升学路径",
+    "action_ids": [
+      "ACT009"
+    ],
+    "existing_entry_hint": "gaokaoExpandBonus",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_2001_01",
+    "history_id": "CN_2001_01",
+    "name": "外贸职业探索",
+    "action_ids": [
+      "ACT004",
+      "ACT012",
+      "ACT070"
+    ],
+    "existing_entry_hint": "careerRolesForNature",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_2003_02",
+    "history_id": "CN_2003_02",
+    "name": "尝试网络经营",
+    "action_ids": [
+      "ACT025",
+      "ACT027"
+    ],
+    "existing_entry_hint": "创业",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / business_or_activity_legal / market_or_service_available / required_resources_available",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_WORLD_2008_01",
+    "history_id": "WORLD_2008_01",
+    "name": "应对经营压力",
+    "action_ids": [
+      "ACT063",
+      "ACT030",
+      "ACT031"
+    ],
+    "existing_entry_hint": "资产账单 / 转行",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_2009_01",
+    "history_id": "CN_2009_01",
+    "name": "学习移动通信",
+    "action_ids": [
+      "ACT011",
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_2021_02",
+    "history_id": "CN_2021_02",
+    "name": "重新规划教培职业",
+    "action_ids": [
+      "ACT065",
+      "ACT012"
+    ],
+    "existing_entry_hint": "转行",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_WORLD_2022_02",
+    "history_id": "WORLD_2022_02",
+    "name": "探索生成式AI",
+    "action_ids": [
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_2025_02",
+    "history_id": "CN_2025_02",
+    "name": "探索AI应用",
+    "action_ids": [
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1950_03",
+    "history_id": "CN_1950_03",
+    "name": "报考新式高校",
+    "action_ids": [
+      "ACT009"
+    ],
+    "existing_entry_hint": "s_gaokao / lifeActionCheck / interestClassesFor",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1952_01",
+    "history_id": "CN_1952_01",
+    "name": "调整专业志愿",
+    "action_ids": [
+      "ACT009"
+    ],
+    "existing_entry_hint": "s_gaokao / lifeActionCheck / interestClassesFor",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available / recruitment_window_open",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1952_03",
+    "history_id": "CN_1952_03",
+    "name": "铁路沿线就业",
+    "action_ids": [
+      "ACT012"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1953_03",
+    "history_id": "CN_1953_03",
+    "name": "工业技术学徒",
+    "action_ids": [
+      "ACT011"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1956_03",
+    "history_id": "CN_1956_03",
+    "name": "汽车制造学徒",
+    "action_ids": [
+      "ACT011"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1956_05",
+    "history_id": "CN_1956_05",
+    "name": "学习普通话",
+    "action_ids": [
+      "ACT004"
+    ],
+    "existing_entry_hint": "s_gaokao / lifeActionCheck / interestClassesFor",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false
+  },
+  {
+    "opportunity_id": "OP_CN_1957_01",
+    "history_id": "CN_1957_01",
+    "name": "接触外贸业务",
+    "action_ids": [
+      "ACT004",
+      "ACT070"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false
+  }
+]

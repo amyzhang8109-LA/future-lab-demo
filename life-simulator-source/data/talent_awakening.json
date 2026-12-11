@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "AW001",
+    "talent_id": "T001",
+    "condition": {
+      "activity_tag": "study",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "聪慧好学觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW002",
+    "talent_id": "T002",
+    "condition": {
+      "activity_tag": "memory",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "过目不忘觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW003",
+    "talent_id": "T003",
+    "condition": {
+      "activity_tag": "math",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "逻辑缜密觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW004",
+    "talent_id": "T004",
+    "condition": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "举一反三觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW005",
+    "talent_id": "T005",
+    "condition": {
+      "activity_tag": "reading",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "求知若渴觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW006",
+    "talent_id": "T006",
+    "condition": {
+      "activity_tag": "language",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "语言敏锐觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW007",
+    "talent_id": "T007",
+    "condition": {
+      "activity_tag": "focus",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "专注入微觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW008",
+    "talent_id": "T008",
+    "condition": {
+      "activity_tag": "problem_solving",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "思维敏捷觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW009",
+    "talent_id": "T009",
+    "condition": {
+      "activity_tag": "research",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "独立思考觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW010",
+    "talent_id": "T010",
+    "condition": {
+      "activity_tag": "general_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "博闻广识觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW011",
+    "talent_id": "T011",
+    "condition": {
+      "activity_tag": "persistence",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "坚韧不拔觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW012",
+    "talent_id": "T012",
+    "condition": {
+      "activity_tag": "optimism",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "乐观开朗觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW013",
+    "talent_id": "T013",
+    "condition": {
+      "activity_tag": "crisis",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "沉着冷静觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW014",
+    "talent_id": "T014",
+    "condition": {
+      "activity_tag": "habit",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "高度自律觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW015",
+    "talent_id": "T015",
+    "condition": {
+      "activity_tag": "exploration",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "勇于尝试觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW016",
+    "talent_id": "T016",
+    "condition": {
+      "activity_tag": "risk_review",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "谨慎稳健觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW017",
+    "talent_id": "T017",
+    "condition": {
+      "activity_tag": "adaptation",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "适应力强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW018",
+    "talent_id": "T018",
+    "condition": {
+      "activity_tag": "patience",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "耐心十足觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW019",
+    "talent_id": "T019",
+    "condition": {
+      "activity_tag": "goal",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "内心坚定觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW020",
+    "talent_id": "T020",
+    "condition": {
+      "activity_tag": "reflection",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "反思能力强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW021",
+    "talent_id": "T021",
+    "condition": {
+      "activity_tag": "meet",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "天性外向觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW022",
+    "talent_id": "T022",
+    "condition": {
+      "activity_tag": "empathy",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "善解人意觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW023",
+    "talent_id": "T023",
+    "condition": {
+      "activity_tag": "debate",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "能言善辩觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW024",
+    "talent_id": "T024",
+    "condition": {
+      "activity_tag": "rapport",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "亲和力强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW025",
+    "talent_id": "T025",
+    "condition": {
+      "activity_tag": "observation",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "察言观色觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW026",
+    "talent_id": "T026",
+    "condition": {
+      "activity_tag": "loyalty",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "重情重义觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW027",
+    "talent_id": "T027",
+    "condition": {
+      "activity_tag": "listening",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "善于倾听觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW028",
+    "talent_id": "T028",
+    "condition": {
+      "activity_tag": "introduction",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "社交桥梁觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW029",
+    "talent_id": "T029",
+    "condition": {
+      "activity_tag": "humor",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "幽默风趣觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW030",
+    "talent_id": "T030",
+    "condition": {
+      "activity_tag": "organize",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "组织达人觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW031",
+    "talent_id": "T031",
+    "condition": {
+      "activity_tag": "business",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "商业嗅觉觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW032",
+    "talent_id": "T032",
+    "condition": {
+      "activity_tag": "accounting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "数字敏感觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW033",
+    "talent_id": "T033",
+    "condition": {
+      "activity_tag": "budgeting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "精打细算觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW034",
+    "talent_id": "T034",
+    "condition": {
+      "activity_tag": "negotiation",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "谈判高手觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW035",
+    "talent_id": "T035",
+    "condition": {
+      "activity_tag": "market",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "市场洞察觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW036",
+    "talent_id": "T036",
+    "condition": {
+      "activity_tag": "resources",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "资源整合觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW037",
+    "talent_id": "T037",
+    "condition": {
+      "activity_tag": "planning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "长线思维觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW038",
+    "talent_id": "T038",
+    "condition": {
+      "activity_tag": "risk_review",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "风险敏感觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW039",
+    "talent_id": "T039",
+    "condition": {
+      "activity_tag": "sales",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "销售潜质觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW040",
+    "talent_id": "T040",
+    "condition": {
+      "activity_tag": "entrepreneurship",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "创业精神觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW041",
+    "talent_id": "T041",
+    "condition": {
+      "activity_tag": "lead",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "领导潜质觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW042",
+    "talent_id": "T042",
+    "condition": {
+      "activity_tag": "execution",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "执行力强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW043",
+    "talent_id": "T043",
+    "condition": {
+      "activity_tag": "responsibility",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "责任心强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW044",
+    "talent_id": "T044",
+    "condition": {
+      "activity_tag": "strategy",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "战略思维觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW045",
+    "talent_id": "T045",
+    "condition": {
+      "activity_tag": "coordination",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "善于协调觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW046",
+    "talent_id": "T046",
+    "condition": {
+      "activity_tag": "decision",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "决策果断觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW047",
+    "talent_id": "T047",
+    "condition": {
+      "activity_tag": "recruiting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "人才识别觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW048",
+    "talent_id": "T048",
+    "condition": {
+      "activity_tag": "planning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "计划周密觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW049",
+    "talent_id": "T049",
+    "condition": {
+      "activity_tag": "teamwork",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "团队意识觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW050",
+    "talent_id": "T050",
+    "condition": {
+      "activity_tag": "systems",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "系统思维觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW051",
+    "talent_id": "T051",
+    "condition": {
+      "activity_tag": "technology",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "技术天赋觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW052",
+    "talent_id": "T052",
+    "condition": {
+      "activity_tag": "craft",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "动手能力强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW053",
+    "talent_id": "T053",
+    "condition": {
+      "activity_tag": "design",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "创意无限觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW054",
+    "talent_id": "T054",
+    "condition": {
+      "activity_tag": "spatial",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "空间想象力觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW055",
+    "talent_id": "T055",
+    "condition": {
+      "activity_tag": "experiment",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "科学好奇心觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW056",
+    "talent_id": "T056",
+    "condition": {
+      "activity_tag": "invention",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "发明家潜质觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW057",
+    "talent_id": "T057",
+    "condition": {
+      "activity_tag": "digital",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "数字化思维觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW058",
+    "talent_id": "T058",
+    "condition": {
+      "activity_tag": "engineering",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "工程思维觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW059",
+    "talent_id": "T059",
+    "condition": {
+      "activity_tag": "precision",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "精密操作觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW060",
+    "talent_id": "T060",
+    "condition": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "跨界创新觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW061",
+    "talent_id": "T061",
+    "condition": {
+      "activity_tag": "music",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "音乐天赋觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW062",
+    "talent_id": "T062",
+    "condition": {
+      "activity_tag": "painting",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "绘画天赋觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW063",
+    "talent_id": "T063",
+    "condition": {
+      "activity_tag": "writing",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "文学才华觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW064",
+    "talent_id": "T064",
+    "condition": {
+      "activity_tag": "acting",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "表演天赋觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW065",
+    "talent_id": "T065",
+    "condition": {
+      "activity_tag": "aesthetics",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "审美敏锐觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW066",
+    "talent_id": "T066",
+    "condition": {
+      "activity_tag": "photography",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "摄影眼光觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW067",
+    "talent_id": "T067",
+    "condition": {
+      "activity_tag": "storytelling",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "故事表达觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW068",
+    "talent_id": "T068",
+    "condition": {
+      "activity_tag": "dance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "舞蹈潜质觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW069",
+    "talent_id": "T069",
+    "condition": {
+      "activity_tag": "craft",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "手工匠心觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW070",
+    "talent_id": "T070",
+    "condition": {
+      "activity_tag": "culture",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "文化洞察觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW071",
+    "talent_id": "T071",
+    "condition": {
+      "activity_tag": "endurance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "耐力出众觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW072",
+    "talent_id": "T072",
+    "condition": {
+      "activity_tag": "sprint",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "爆发力强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW073",
+    "talent_id": "T073",
+    "condition": {
+      "activity_tag": "coordination",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "身体协调觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW074",
+    "talent_id": "T074",
+    "condition": {
+      "activity_tag": "reaction",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "反应迅速觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW075",
+    "talent_id": "T075",
+    "condition": {
+      "activity_tag": "balance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "平衡感强觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW076",
+    "talent_id": "T076",
+    "condition": {
+      "activity_tag": "strength",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "力量潜质觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW077",
+    "talent_id": "T077",
+    "condition": {
+      "activity_tag": "flexibility",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "柔韧性好觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW078",
+    "talent_id": "T078",
+    "condition": {
+      "activity_tag": "sports",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "运动悟性觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW079",
+    "talent_id": "T079",
+    "condition": {
+      "activity_tag": "outdoor",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "户外适应觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW080",
+    "talent_id": "T080",
+    "condition": {
+      "activity_tag": "habit",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "健康意识觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW081",
+    "talent_id": "T081",
+    "condition": {
+      "activity_tag": "living",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "善于经营生活觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW082",
+    "talent_id": "T082",
+    "condition": {
+      "activity_tag": "cooking",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "烹饪天赋觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW083",
+    "talent_id": "T083",
+    "condition": {
+      "activity_tag": "emotion",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "情绪觉察觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW084",
+    "talent_id": "T084",
+    "condition": {
+      "activity_tag": "care",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "善于照顾他人觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW085",
+    "talent_id": "T085",
+    "condition": {
+      "activity_tag": "teaching",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "教育潜质觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW086",
+    "talent_id": "T086",
+    "condition": {
+      "activity_tag": "planning",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "生活规划觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW087",
+    "talent_id": "T087",
+    "condition": {
+      "activity_tag": "home",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "环境营造觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW088",
+    "talent_id": "T088",
+    "condition": {
+      "activity_tag": "loyalty",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "珍惜关系觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW089",
+    "talent_id": "T089",
+    "condition": {
+      "activity_tag": "contentment",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "知足常乐觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW090",
+    "talent_id": "T090",
+    "condition": {
+      "activity_tag": "solitude",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "独处自在觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW091",
+    "talent_id": "T091",
+    "condition": {
+      "activity_tag": "trend",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "时代敏锐觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW092",
+    "talent_id": "T092",
+    "condition": {
+      "activity_tag": "exploration",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "机会捕手觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW093",
+    "talent_id": "T093",
+    "condition": {
+      "activity_tag": "recovery",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "逆境成长觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW094",
+    "talent_id": "T094",
+    "condition": {
+      "activity_tag": "late_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 40
+    },
+    "title": "大器晚成觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW095",
+    "talent_id": "T095",
+    "condition": {
+      "activity_tag": "early_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "少年早慧觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW096",
+    "talent_id": "T096",
+    "condition": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "跨界达人觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW097",
+    "talent_id": "T097",
+    "condition": {
+      "activity_tag": "recruiting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "伯乐之眼觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW098",
+    "talent_id": "T098",
+    "condition": {
+      "activity_tag": "adult_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 18
+    },
+    "title": "终身学习者觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW099",
+    "talent_id": "T099",
+    "condition": {
+      "activity_tag": "migration",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "开拓精神觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW100",
+    "talent_id": "T100",
+    "condition": {
+      "activity_tag": "general_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "多才多艺觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW101",
+    "talent_id": "L001",
+    "condition": {
+      "activity_tag": "study",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "百年一遇觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW102",
+    "talent_id": "L002",
+    "condition": {
+      "activity_tag": "trend",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "时代弄潮儿觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW103",
+    "talent_id": "L003",
+    "condition": {
+      "activity_tag": "business",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "商业奇才觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW104",
+    "talent_id": "L004",
+    "condition": {
+      "activity_tag": "lead",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "天生领袖觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW105",
+    "talent_id": "L005",
+    "condition": {
+      "activity_tag": "technology",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "科技先驱觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW106",
+    "talent_id": "L006",
+    "condition": {
+      "activity_tag": "recovery",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "绝处逢生觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW107",
+    "talent_id": "L007",
+    "condition": {
+      "activity_tag": "late_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 40
+    },
+    "title": "晚年新星觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW108",
+    "talent_id": "L008",
+    "condition": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "跨界天才觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW109",
+    "talent_id": "L009",
+    "condition": {
+      "activity_tag": "introduction",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "贵人缘觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW110",
+    "talent_id": "L010",
+    "condition": {
+      "activity_tag": "craft",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "传奇匠人觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW111",
+    "talent_id": "L011",
+    "condition": {
+      "activity_tag": "research",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "学术先锋觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW112",
+    "talent_id": "L012",
+    "condition": {
+      "activity_tag": "teaching",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "金牌教练觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW113",
+    "talent_id": "L013",
+    "condition": {
+      "activity_tag": "music",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "艺术灵感觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW114",
+    "talent_id": "L014",
+    "condition": {
+      "activity_tag": "language",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "语言奇才觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW115",
+    "talent_id": "L015",
+    "condition": {
+      "activity_tag": "crisis",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "危机舵手觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW116",
+    "talent_id": "L016",
+    "condition": {
+      "activity_tag": "organize",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "title": "社群发动机觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW117",
+    "talent_id": "L017",
+    "condition": {
+      "activity_tag": "invention",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "title": "创新工匠觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW118",
+    "talent_id": "L018",
+    "condition": {
+      "activity_tag": "endurance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "长跑之星觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW119",
+    "talent_id": "L019",
+    "condition": {
+      "activity_tag": "storytelling",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "title": "叙事大师觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  },
+  {
+    "id": "AW120",
+    "talent_id": "L020",
+    "condition": {
+      "activity_tag": "adult_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 18
+    },
+    "title": "终身探索者觉醒",
+    "once_per_life": true,
+    "reward": "activate_existing_talent_only"
+  }
+]

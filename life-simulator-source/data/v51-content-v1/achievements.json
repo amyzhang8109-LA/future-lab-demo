@@ -1,0 +1,441 @@
+[
+  {
+    "id": "ACH001",
+    "name": "持续学习",
+    "action_ids": [
+      "ACT001",
+      "ACT003",
+      "ACT004"
+    ],
+    "evidence_condition": "不同年度有效学习记录",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH002",
+    "name": "解题进步",
+    "action_ids": [
+      "ACT002"
+    ],
+    "evidence_condition": "实际能力提升记录",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH003",
+    "name": "研究探索者",
+    "action_ids": [
+      "ACT005"
+    ],
+    "evidence_condition": "完成真实研究课题",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH004",
+    "name": "改变命运的考试",
+    "action_ids": [
+      "ACT008",
+      "ACT009"
+    ],
+    "evidence_condition": "同一教育路径考试及实际录取",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH005",
+    "name": "完成学业",
+    "action_ids": [
+      "ACT010"
+    ],
+    "evidence_condition": "真实毕业记录",
+    "min_distinct_evidence": 1,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH006",
+    "name": "技能积累者",
+    "action_ids": [
+      "ACT011"
+    ],
+    "evidence_condition": "不同年度技能训练成果",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH007",
+    "name": "职业新起点",
+    "action_ids": [
+      "ACT012",
+      "ACT013"
+    ],
+    "evidence_condition": "同一岗位求职及录用入职",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH008",
+    "name": "专业贡献",
+    "action_ids": [
+      "ACT015",
+      "ACT018"
+    ],
+    "evidence_condition": "真实项目成果",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH009",
+    "name": "团队担当",
+    "action_ids": [
+      "ACT020"
+    ],
+    "evidence_condition": "实际团队管理成果",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH010",
+    "name": "异乡新生活",
+    "action_ids": [
+      "ACT022",
+      "ACT023"
+    ],
+    "evidence_condition": "真实试工与迁居",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH011",
+    "name": "从零开始",
+    "action_ids": [
+      "ACT026",
+      "ACT029"
+    ],
+    "evidence_condition": "同一经营实体筹备及实际开业",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH012",
+    "name": "经营改进",
+    "action_ids": [
+      "ACT030",
+      "ACT031"
+    ],
+    "evidence_condition": "同一企业复盘后实际改善",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH013",
+    "name": "有序退出",
+    "action_ids": [
+      "ACT032"
+    ],
+    "evidence_condition": "实际清算且债务依法处理",
+    "min_distinct_evidence": 1,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH014",
+    "name": "量入为出",
+    "action_ids": [
+      "ACT033",
+      "ACT034"
+    ],
+    "evidence_condition": "不同年度预算执行及储蓄",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH015",
+    "name": "安居",
+    "action_ids": [
+      "ACT038"
+    ],
+    "evidence_condition": "实际产权与账务记录",
+    "min_distinct_evidence": 1,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH016",
+    "name": "偿债里程碑",
+    "action_ids": [
+      "ACT039"
+    ],
+    "evidence_condition": "真实债务余额下降至零",
+    "min_distinct_evidence": 1,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH017",
+    "name": "家庭协作",
+    "action_ids": [
+      "ACT040"
+    ],
+    "evidence_condition": "双方同意且实际履行",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH018",
+    "name": "照护承诺",
+    "action_ids": [
+      "ACT041",
+      "ACT075"
+    ],
+    "evidence_condition": "不同年度真实照护记录",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH019",
+    "name": "一生挚友",
+    "action_ids": [
+      "ACT044",
+      "ACT045",
+      "ACT049"
+    ],
+    "evidence_condition": "同一NPC跨至少十年真实互动",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH020",
+    "name": "合作伙伴",
+    "action_ids": [
+      "ACT046",
+      "ACT050"
+    ],
+    "evidence_condition": "实际合作成果",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH021",
+    "name": "艺术创作者",
+    "action_ids": [
+      "ACT053"
+    ],
+    "evidence_condition": "不同真实作品",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH022",
+    "name": "手工匠心",
+    "action_ids": [
+      "ACT054"
+    ],
+    "evidence_condition": "不同真实作品",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH023",
+    "name": "技术探索",
+    "action_ids": [
+      "ACT055"
+    ],
+    "evidence_condition": "不同实验及实际记录",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH024",
+    "name": "数字学习者",
+    "action_ids": [
+      "ACT056"
+    ],
+    "evidence_condition": "实际数字技能提升",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH025",
+    "name": "坚持运动",
+    "action_ids": [
+      "ACT057"
+    ],
+    "evidence_condition": "不同年度适龄训练",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH026",
+    "name": "生活经营者",
+    "action_ids": [
+      "ACT058",
+      "ACT059",
+      "ACT060"
+    ],
+    "evidence_condition": "不同年度生活实践",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH027",
+    "name": "经验传承",
+    "action_ids": [
+      "ACT061"
+    ],
+    "evidence_condition": "真实受指导者及教学记录",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH028",
+    "name": "逆境再起",
+    "action_ids": [
+      "ACT063",
+      "ACT065",
+      "ACT013"
+    ],
+    "evidence_condition": "真实危机后再学习并重新入职",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH029",
+    "name": "晚年新篇",
+    "action_ids": [
+      "ACT066",
+      "ACT052"
+    ],
+    "evidence_condition": "退休后持续兴趣实践",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH030",
+    "name": "共同生活",
+    "action_ids": [
+      "ACT073",
+      "ACT074"
+    ],
+    "evidence_condition": "双方同意且真实婚姻登记",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  }
+]

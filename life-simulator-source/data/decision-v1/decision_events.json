@@ -1,0 +1,913 @@
+[
+  {
+    "id": "DEC001",
+    "history_id": "CN_1977_01",
+    "history_title": "恢复高考",
+    "earliest_year": 1977,
+    "age_range": [
+      16,
+      40
+    ],
+    "actor": "self",
+    "required_context": [
+      "当年报考资格已核实",
+      "有工作或生产任务",
+      "存在备考资源"
+    ],
+    "scene": "报名通知贴在门口，你多年没碰课本，家里却需要你的收入。",
+    "talent_ids": [
+      "T001",
+      "T011"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC001_1",
+        "label": "压缩工作时间全力备考",
+        "immediate_tradeoff": "收入和休息减少",
+        "commitment": "备考投入",
+        "followup": {
+          "id": "DEC001_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "考试资格与实际成绩",
+          "favorable_outcome": "进入录取竞争，后续专业与迁移分支",
+          "adverse_outcome": "落榜后面临复工或再次备考"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC001_2",
+        "label": "保留工作，利用业余时间备考",
+        "immediate_tradeoff": "学习时间不足",
+        "commitment": "兼顾工作与学习",
+        "followup": {
+          "id": "DEC001_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "实际学习投入与考试成绩",
+          "favorable_outcome": "保住收入并争取升学",
+          "adverse_outcome": "成绩不足，工作仍可延续"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC001_3",
+        "label": "放弃本轮考试，争取单位技术岗位",
+        "immediate_tradeoff": "错过本轮招生",
+        "commitment": "职业技能积累",
+        "followup": {
+          "id": "DEC001_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "单位存在培训岗位",
+          "favorable_outcome": "获得技能岗位竞争机会",
+          "adverse_outcome": "岗位未开放，继续原工作"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC002",
+    "history_id": "CN_1980_01",
+    "history_title": "深圳等经济特区设立",
+    "earliest_year": 1980,
+    "age_range": [
+      18,
+      55
+    ],
+    "actor": "self",
+    "required_context": [
+      "当地存在可核实岗位",
+      "迁移合法可行",
+      "家庭存在收入需求"
+    ],
+    "scene": "同乡寄来消息，南方有招工机会，但家里老人需要照料。",
+    "talent_ids": [
+      "T017",
+      "T099"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC002_1",
+        "label": "先独自南下试工",
+        "immediate_tradeoff": "路费与分居",
+        "commitment": "异地求职",
+        "followup": {
+          "id": "DEC002_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "试工结果与家庭照护安排",
+          "favorable_outcome": "形成异地职业与同乡网络",
+          "adverse_outcome": "求职失败，承担返乡成本"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC002_2",
+        "label": "留乡学习当地技术",
+        "immediate_tradeoff": "放弃当前异地岗位",
+        "commitment": "本地技能",
+        "followup": {
+          "id": "DEC002_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "当地培训和岗位需求",
+          "favorable_outcome": "本地职业发展",
+          "adverse_outcome": "培训未转化为收入"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC002_3",
+        "label": "与家人商量后延期迁移",
+        "immediate_tradeoff": "可能错过招聘",
+        "commitment": "家庭协商",
+        "followup": {
+          "id": "DEC002_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "照护安排与后续招聘",
+          "favorable_outcome": "家庭支持下迁移",
+          "adverse_outcome": "机会关闭，保留本地路径"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC003",
+    "history_id": "CN_1998_01",
+    "history_title": "城镇住房制度改革深化",
+    "earliest_year": 1998,
+    "age_range": [
+      18,
+      65
+    ],
+    "actor": "self",
+    "required_context": [
+      "当地住房政策已核实",
+      "存在住房选择",
+      "家庭预算可核算"
+    ],
+    "scene": "单位通知住房安排有变化，家里攒的钱只够支持一种方案。",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC003_1",
+        "label": "核实资格后申请购买",
+        "immediate_tradeoff": "占用储蓄与后续支出",
+        "commitment": "住房申请",
+        "followup": {
+          "id": "DEC003_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "资格审批与还款能力",
+          "favorable_outcome": "获得稳定居住路径",
+          "adverse_outcome": "申请失败或现金流紧张"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC003_2",
+        "label": "继续租住并保留储蓄",
+        "immediate_tradeoff": "承担租金与搬迁风险",
+        "commitment": "租住",
+        "followup": {
+          "id": "DEC003_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "租赁合同与收入变化",
+          "favorable_outcome": "保留职业迁移弹性",
+          "adverse_outcome": "租金上涨或被迫搬迁"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC003_3",
+        "label": "与家人共同筹资",
+        "immediate_tradeoff": "增加家庭财务依赖",
+        "commitment": "家庭筹资",
+        "followup": {
+          "id": "DEC003_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "家庭同意及产权约定",
+          "favorable_outcome": "共同解决住房需求",
+          "adverse_outcome": "家庭资金不足或协商失败"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC004",
+    "history_id": "CN_1997_02",
+    "history_title": "国企改革深化",
+    "earliest_year": 1997,
+    "age_range": [
+      18,
+      60
+    ],
+    "actor": "self",
+    "required_context": [
+      "实际国企岗位受到调整",
+      "存在可核实安置方案"
+    ],
+    "scene": "车间通知岗位调整，你的技能在外面是否值钱还不知道。",
+    "talent_ids": [
+      "T011",
+      "T096"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC004_1",
+        "label": "接受安置并学习新工种",
+        "immediate_tradeoff": "短期收入可能下降",
+        "commitment": "内部转岗",
+        "followup": {
+          "id": "DEC004_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "安置资格与培训成绩",
+          "favorable_outcome": "形成新岗位路径",
+          "adverse_outcome": "安置不成，转入求职"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC004_2",
+        "label": "参加外部招聘",
+        "immediate_tradeoff": "求职期收入不稳定",
+        "commitment": "外部求职",
+        "followup": {
+          "id": "DEC004_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "岗位需求与技能匹配",
+          "favorable_outcome": "进入新行业",
+          "adverse_outcome": "失业期延长"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC004_3",
+        "label": "核算补偿后尝试小生意",
+        "immediate_tradeoff": "经营风险与资金占用",
+        "commitment": "经营探索",
+        "followup": {
+          "id": "DEC004_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "合法经营资格与市场验证",
+          "favorable_outcome": "形成经营路径",
+          "adverse_outcome": "亏损后重新求职"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC005",
+    "history_id": "CN_2001_01",
+    "history_title": "加入世界贸易组织",
+    "earliest_year": 2001,
+    "age_range": [
+      18,
+      60
+    ],
+    "actor": "self",
+    "required_context": [
+      "所在行业存在外贸需求",
+      "有真实岗位或培训"
+    ],
+    "scene": "公司准备拓展海外客户，主管问你是否愿意转岗。",
+    "talent_ids": [
+      "T006",
+      "T035"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC005_1",
+        "label": "接受转岗并补语言",
+        "immediate_tradeoff": "学习压力与原岗位机会损失",
+        "commitment": "外贸转岗",
+        "followup": {
+          "id": "DEC005_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "语言与业务考核",
+          "favorable_outcome": "进入国际业务网络",
+          "adverse_outcome": "考核不通过，协商回岗"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC005_2",
+        "label": "留在生产岗位提升质量管理",
+        "immediate_tradeoff": "放弃本次外贸岗位",
+        "commitment": "质量技能",
+        "followup": {
+          "id": "DEC005_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "实际质量项目表现",
+          "favorable_outcome": "形成生产管理路径",
+          "adverse_outcome": "项目取消或晋升停滞"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC005_3",
+        "label": "先申请短期协作",
+        "immediate_tradeoff": "额外时间投入",
+        "commitment": "跨部门试岗",
+        "followup": {
+          "id": "DEC005_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "主管授权与协作结果",
+          "favorable_outcome": "获得后续转岗资格",
+          "adverse_outcome": "协作结束回原岗位"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC006",
+    "history_id": "CN_2003_02",
+    "history_title": "淘宝网成立",
+    "earliest_year": 2003,
+    "age_range": [
+      18,
+      65
+    ],
+    "actor": "self",
+    "required_context": [
+      "平台当时可用",
+      "有设备及合法经营条件"
+    ],
+    "scene": "朋友建议把店里的货放到网上卖，你只有有限的时间和资金。",
+    "talent_ids": [
+      "T031",
+      "T036"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC006_1",
+        "label": "小批量试卖",
+        "immediate_tradeoff": "试错资金与业余时间",
+        "commitment": "电商试验",
+        "followup": {
+          "id": "DEC006_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "真实订单与履约成本",
+          "favorable_outcome": "积累客户并考虑扩大",
+          "adverse_outcome": "停止试验，承担小额损失"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC006_2",
+        "label": "与朋友合作经营",
+        "immediate_tradeoff": "分成与合作风险",
+        "commitment": "合作经营",
+        "followup": {
+          "id": "DEC006_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "NPC同意与账务约定",
+          "favorable_outcome": "形成合作网络",
+          "adverse_outcome": "合作终止，按约清算"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC006_3",
+        "label": "继续线下经营",
+        "immediate_tradeoff": "错过早期线上经验",
+        "commitment": "线下经营",
+        "followup": {
+          "id": "DEC006_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "本地需求变化",
+          "favorable_outcome": "稳定老客户",
+          "adverse_outcome": "客流下降，重新评估渠道"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC007",
+    "history_id": "WORLD_2008_01",
+    "history_title": "国际金融危机",
+    "earliest_year": 2008,
+    "age_range": [
+      18,
+      65
+    ],
+    "actor": "self",
+    "required_context": [
+      "所在企业实际受订单或融资冲击"
+    ],
+    "scene": "公司订单下降，老板提出降薪保岗，另一家公司却有招聘。",
+    "talent_ids": [
+      "T013",
+      "T044"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC007_1",
+        "label": "接受暂时降薪",
+        "immediate_tradeoff": "收入下降",
+        "commitment": "留任",
+        "followup": {
+          "id": "DEC007_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "企业恢复与现金流",
+          "favorable_outcome": "保留工龄与团队",
+          "adverse_outcome": "企业继续收缩，启动求职"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC007_2",
+        "label": "寻找新工作后离开",
+        "immediate_tradeoff": "求职时间与转换成本",
+        "commitment": "转职",
+        "followup": {
+          "id": "DEC007_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "真实录用与合同",
+          "favorable_outcome": "进入新岗位",
+          "adverse_outcome": "求职未成，重新评估留任"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC007_3",
+        "label": "与团队提出降本转型方案",
+        "immediate_tradeoff": "额外工作且未必获批",
+        "commitment": "内部改善",
+        "followup": {
+          "id": "DEC007_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "主管授权与项目成效",
+          "favorable_outcome": "获得新职责",
+          "adverse_outcome": "方案未获批，保留原选择"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC008",
+    "history_id": "CN_2021_02",
+    "history_title": "双减政策出台",
+    "earliest_year": 2021,
+    "age_range": [
+      18,
+      65
+    ],
+    "actor": "self",
+    "required_context": [
+      "从业业务确实受政策影响",
+      "当地政策适用性已核实"
+    ],
+    "scene": "原来的教学业务需要调整，你的收入与职业方向都面临变化。",
+    "talent_ids": [
+      "T085",
+      "T096"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC008_1",
+        "label": "寻找合规学校或教育岗位",
+        "immediate_tradeoff": "资格审核与求职期",
+        "commitment": "教育转岗",
+        "followup": {
+          "id": "DEC008_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "招聘与资质",
+          "favorable_outcome": "继续教育职业",
+          "adverse_outcome": "岗位未成，重新求职"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC008_2",
+        "label": "转向其他行业培训岗位",
+        "immediate_tradeoff": "重新学习与收入波动",
+        "commitment": "跨行业转型",
+        "followup": {
+          "id": "DEC008_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "合法业务与技能匹配",
+          "favorable_outcome": "形成新职业",
+          "adverse_outcome": "转型失败，继续积累技能"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC008_3",
+        "label": "暂停工作并完成再培训",
+        "immediate_tradeoff": "储蓄消耗",
+        "commitment": "再培训",
+        "followup": {
+          "id": "DEC008_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "家庭预算与课程完成",
+          "favorable_outcome": "获得新技能",
+          "adverse_outcome": "资金不足，调整学习计划"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC009",
+    "history_id": "CN_2025_01",
+    "history_title": "渐进式延迟退休开始实施",
+    "earliest_year": 2025,
+    "age_range": [
+      45,
+      70
+    ],
+    "actor": "self",
+    "required_context": [
+      "实际退休年龄规则适用",
+      "个人缴费与资格已核实"
+    ],
+    "scene": "退休安排发生变化，你需要重新考虑工作、家庭照护和收入。",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC009_1",
+        "label": "按适用规则继续工作",
+        "immediate_tradeoff": "可支配时间减少",
+        "commitment": "继续就业",
+        "followup": {
+          "id": "DEC009_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "岗位与健康条件",
+          "favorable_outcome": "延续收入及职业联系",
+          "adverse_outcome": "岗位变化，重新规划"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC009_2",
+        "label": "核实资格后申请弹性退休",
+        "immediate_tradeoff": "收入与待遇需核算",
+        "commitment": "退休申请",
+        "followup": {
+          "id": "DEC009_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "法定资格与申请结果",
+          "favorable_outcome": "增加自主时间",
+          "adverse_outcome": "申请不符合条件，继续原安排"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC009_3",
+        "label": "与单位协商调整职责",
+        "immediate_tradeoff": "可能减少收入或职责",
+        "commitment": "岗位协商",
+        "followup": {
+          "id": "DEC009_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "单位同意与合同",
+          "favorable_outcome": "兼顾照护与工作",
+          "adverse_outcome": "协商失败，保留现有安排"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC010",
+    "history_id": null,
+    "history_title": null,
+    "earliest_year": null,
+    "age_range": [
+      0,
+      3
+    ],
+    "actor": "guardian",
+    "required_context": [
+      "真实监护人存在",
+      "家庭照护安排发生变化"
+    ],
+    "scene": "主要照护者即将恢复工作，家里必须重新安排孩子白天由谁照顾。",
+    "talent_ids": [],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC010_1",
+        "label": "由愿意且有能力的亲属照护",
+        "immediate_tradeoff": "亲属时间与家庭协商",
+        "commitment": "亲属照护",
+        "followup": {
+          "id": "DEC010_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "亲属意愿与照护稳定性",
+          "favorable_outcome": "形成稳定照护关系",
+          "adverse_outcome": "照护安排变化，重新协商"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC010_2",
+        "label": "选择当地可用的托育服务",
+        "immediate_tradeoff": "家庭账户支出",
+        "commitment": "托育安排",
+        "followup": {
+          "id": "DEC010_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "服务可用性与家庭预算",
+          "favorable_outcome": "形成稳定日常与同龄互动",
+          "adverse_outcome": "服务不适合，重新安排"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC010_3",
+        "label": "监护人调整工作安排",
+        "immediate_tradeoff": "家庭收入或职业机会减少",
+        "commitment": "家庭照护",
+        "followup": {
+          "id": "DEC010_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "单位同意与家庭现金流",
+          "favorable_outcome": "增加共同生活时间",
+          "adverse_outcome": "收入压力上升，重新安排"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC011",
+    "history_id": null,
+    "history_title": null,
+    "earliest_year": null,
+    "age_range": [
+      7,
+      15
+    ],
+    "actor": "self",
+    "required_context": [
+      "真实同学存在",
+      "学校存在合作活动"
+    ],
+    "scene": "同学邀请你一起完成作品，但你原本打算用这段时间准备考试。",
+    "talent_ids": [
+      "T001",
+      "T049"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC011_1",
+        "label": "与同学合作",
+        "immediate_tradeoff": "减少个人复习时间",
+        "commitment": "合作项目",
+        "followup": {
+          "id": "DEC011_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "双方投入与作品完成",
+          "favorable_outcome": "形成共同经历与合作关系",
+          "adverse_outcome": "分工冲突，需要沟通"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC011_2",
+        "label": "专注复习",
+        "immediate_tradeoff": "错过本次合作",
+        "commitment": "学习投入",
+        "followup": {
+          "id": "DEC011_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "实际学习与考试表现",
+          "favorable_outcome": "提升学业准备",
+          "adverse_outcome": "成绩未达预期，仍可寻求帮助"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC011_3",
+        "label": "协商缩小合作范围",
+        "immediate_tradeoff": "需要协调时间",
+        "commitment": "有限合作",
+        "followup": {
+          "id": "DEC011_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "同学同意与时间预算",
+          "favorable_outcome": "兼顾学习与合作",
+          "adverse_outcome": "协商不成，选择其一"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  },
+  {
+    "id": "DEC012",
+    "history_id": null,
+    "history_title": null,
+    "earliest_year": null,
+    "age_range": [
+      18,
+      70
+    ],
+    "actor": "self",
+    "required_context": [
+      "真实伴侣存在",
+      "双方已有异地职业或照护冲突"
+    ],
+    "scene": "伴侣获得异地工作机会，你也有不能轻易放弃的事业。",
+    "talent_ids": [
+      "T022",
+      "T045"
+    ],
+    "execution_enabled": false,
+    "approval": "draft",
+    "once_per_life": true,
+    "choices": [
+      {
+        "id": "DEC012_1",
+        "label": "共同迁移并重新求职",
+        "immediate_tradeoff": "原岗位与迁移成本",
+        "commitment": "共同迁移",
+        "followup": {
+          "id": "DEC012_F1",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "双方同意与当地岗位",
+          "favorable_outcome": "建立共同生活与新职业",
+          "adverse_outcome": "求职困难，重新协商"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC012_2",
+        "label": "约定有限期异地生活",
+        "immediate_tradeoff": "见面时间与交通支出",
+        "commitment": "异地安排",
+        "followup": {
+          "id": "DEC012_F2",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "双方同意与实际联系",
+          "favorable_outcome": "维持关系及双方职业",
+          "adverse_outcome": "关系压力增加，触发协商"
+        },
+        "engine_action_ref": null
+      },
+      {
+        "id": "DEC012_3",
+        "label": "协商一方暂缓机会",
+        "immediate_tradeoff": "放弃或推迟职业机会",
+        "commitment": "共同规划",
+        "followup": {
+          "id": "DEC012_F3",
+          "after_years": [
+            1,
+            3
+          ],
+          "trigger": "双方意愿与补偿安排",
+          "favorable_outcome": "维持共同生活",
+          "adverse_outcome": "一方产生不满，触发再协商"
+        },
+        "engine_action_ref": null
+      }
+    ]
+  }
+]

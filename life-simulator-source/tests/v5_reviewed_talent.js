@@ -1,0 +1,41 @@
+const assert = require("node:assert/strict");
+const vm = require("node:vm");
+const {makeContext, code} = require("./life_ui");
+const ctx = vm.createContext(makeContext());
+vm.runInContext(code, ctx);
+const run = text => vm.runInContext(text, ctx);
+run(`
+  seedRandom(54);
+  Object.assign(build,{birthYear:"1990",family:"中产",era:yearToEra(1990),region:"二线城市",
+    gender:"女",talent:"",rebirth:"0"});
+  confirmStart();
+  life.age=10;curYear=2000;life.cash=1e7;
+  var state=dualPlan(dualDraftFor("course-test"));
+  Object.assign(state,{active:[{id:"T006",rank:"common"}],hidden:[],challenges:[]});
+  life.dualCore=state;
+  var english=INTEREST_CLASS_DB.find(row=>row.key==="english");
+  life.interests=[{key:english.key,name:english.name,tree:english.tree,baseCost:english.cost,
+    level:1,cycle:english.cycle,lastPaidYear:1999,certified:[]}];
+  var effortBefore=life.studyEffort||0;
+  applyInterestPay(0);
+`);
+assert(run("life.studyEffort > effortBefore && life.dualCore.counts.language.length===1"));
+run("var result=life.studyEffort; dualCoursePractice(life.interests[0]);");
+assert(run("life.studyEffort===result && life.dualCore.counts.language.length===1"));
+run("curYear=1980; dualCoursePractice(life.interests[0]);");
+assert(run("life.studyEffort===result && life.dualCore.counts.language.length===1"));
+run('curYear=2001; life.region="农村"; dualCoursePractice(life.interests[0]);');
+assert(run("life.studyEffort===result && life.dualCore.counts.language.length===1"));
+run('life.region="二线城市"; life.age=11; applyInterestPay(0);');
+assert(run("life.studyEffort>result && life.dualCore.counts.language.length===2"));
+run("var beforeAwakening=life.studyEffort; state.hidden=state.active; state.active=[]; life.age=12; curYear=2002; applyInterestPay(0);");
+assert(run("life.studyEffort===beforeAwakening && state.awakened.includes('T006')"));
+run("life.age=13; curYear=2003; applyInterestPay(0);");
+assert(run("life.studyEffort>beforeAwakening && state.awakened.filter(id=>id==='T006').length===1"));
+assert.equal(run("DUAL_BATCH3.history.length"),8);
+assert.equal(run("DUAL_BATCH3.rules.length"),0);
+run("curYear=1994; dualHistoryPaint();");
+assert(!run('$("dualHistoryCards").innerHTML.includes("世界贸易组织成立")'));
+run("curYear=1995; dualHistoryPaint();");
+assert(run('$("dualHistoryCards").innerHTML.includes("1995-01-01") && $("dualHistoryCards").innerHTML.includes("世界贸易组织成立")'));
+console.log("PASS course settlement, early-year and regional exclusion, year-to-year progress, duplicate growth protection, and reviewed history");

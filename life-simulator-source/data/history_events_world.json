@@ -1,0 +1,2624 @@
+[
+  {
+    "id": "WORLD_1950_01",
+    "year": 1950,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "朝鲜战争爆发",
+    "historical_fact": "朝鲜战争爆发",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1951_01",
+    "year": 1951,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "欧洲煤钢共同体条约签署",
+    "historical_fact": "欧洲煤钢共同体条约签署",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1952_01",
+    "year": 1952,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "英国伊丽莎白二世即位",
+    "historical_fact": "英国伊丽莎白二世即位",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1953_01",
+    "year": 1953,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "朝鲜停战协定签署",
+    "historical_fact": "朝鲜停战协定签署",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1954_01",
+    "year": 1954,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "日内瓦会议",
+    "historical_fact": "日内瓦会议",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1955_01",
+    "year": 1955,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "万隆会议",
+    "historical_fact": "万隆会议",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1956_01",
+    "year": 1956,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "苏伊士运河危机",
+    "historical_fact": "苏伊士运河危机",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1957_01",
+    "year": 1957,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "苏联发射首颗人造地球卫星",
+    "historical_fact": "苏联发射首颗人造地球卫星",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1958_01",
+    "year": 1958,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "欧洲经济共同体成立",
+    "historical_fact": "欧洲经济共同体成立",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1959_01",
+    "year": 1959,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "古巴革命取得胜利",
+    "historical_fact": "古巴革命取得胜利",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1960_01",
+    "year": 1960,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "非洲多国独立",
+    "historical_fact": "非洲多国独立",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1961_01",
+    "year": 1961,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "加加林首次进入太空",
+    "historical_fact": "加加林首次进入太空",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1962_01",
+    "year": 1962,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "古巴导弹危机",
+    "historical_fact": "古巴导弹危机",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1963_01",
+    "year": 1963,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "非洲统一组织成立",
+    "historical_fact": "非洲统一组织成立",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1964_01",
+    "year": 1964,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "东京奥运会",
+    "historical_fact": "东京奥运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1965_01",
+    "year": 1965,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "新加坡独立",
+    "historical_fact": "新加坡独立",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1966_01",
+    "year": 1966,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "联合国通过两项国际人权公约",
+    "historical_fact": "联合国通过两项国际人权公约",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1967_01",
+    "year": 1967,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "欧洲共同体机构合并",
+    "historical_fact": "欧洲共同体机构合并",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1968_01",
+    "year": 1968,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "墨西哥城奥运会",
+    "historical_fact": "墨西哥城奥运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1969_01",
+    "year": 1969,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "人类首次登月",
+    "historical_fact": "人类首次登月",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1970_01",
+    "year": 1970,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "首个地球日",
+    "historical_fact": "首个地球日",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1971_01",
+    "year": 1971,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "英特尔推出4004微处理器",
+    "historical_fact": "英特尔推出4004微处理器",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1972_01",
+    "year": 1972,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "联合国人类环境会议",
+    "historical_fact": "联合国人类环境会议",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1973_01",
+    "year": 1973,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "国际石油危机",
+    "historical_fact": "国际石油危机",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1974_01",
+    "year": 1974,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "世界人口会议在布加勒斯特召开",
+    "historical_fact": "世界人口会议在布加勒斯特召开",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1975_01",
+    "year": 1975,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "越南战争结束",
+    "historical_fact": "越南战争结束",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1976_01",
+    "year": 1976,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "蒙特利尔奥运会",
+    "historical_fact": "蒙特利尔奥运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1977_01",
+    "year": 1977,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "苹果II电脑上市",
+    "historical_fact": "苹果II电脑上市",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1978_01",
+    "year": 1978,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "首例试管婴儿出生",
+    "historical_fact": "首例试管婴儿出生",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1979_01",
+    "year": 1979,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "第二次石油危机",
+    "historical_fact": "第二次石油危机",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1980_01",
+    "year": 1980,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "世界卫生大会宣布消灭天花",
+    "historical_fact": "世界卫生大会宣布消灭天花",
+    "category": "health",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解公共卫生安排",
+      "talent_ids": [
+        "T080",
+        "T013",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1981_01",
+    "year": 1981,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "IBM个人电脑推出",
+    "historical_fact": "IBM个人电脑推出",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1982_01",
+    "year": 1982,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "马岛战争",
+    "historical_fact": "马岛战争",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1983_01",
+    "year": 1983,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "TCP/IP成为ARPANET标准协议",
+    "historical_fact": "TCP/IP成为ARPANET标准协议",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1984_01",
+    "year": 1984,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "洛杉矶奥运会",
+    "historical_fact": "洛杉矶奥运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1985_01",
+    "year": 1985,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "维也纳保护臭氧层公约通过",
+    "historical_fact": "维也纳保护臭氧层公约通过",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1986_01",
+    "year": 1986,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "切尔诺贝利核事故",
+    "historical_fact": "切尔诺贝利核事故",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1987_01",
+    "year": 1987,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "蒙特利尔议定书签署",
+    "historical_fact": "蒙特利尔议定书签署",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1988_01",
+    "year": 1988,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "政府间气候变化专门委员会成立",
+    "historical_fact": "政府间气候变化专门委员会成立",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1989_01",
+    "year": 1989,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "柏林墙开放",
+    "historical_fact": "柏林墙开放",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1990_01",
+    "year": 1990,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "德国统一",
+    "historical_fact": "德国统一",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1991_01",
+    "year": 1991,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "苏联解体",
+    "historical_fact": "苏联解体",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1991_02",
+    "year": 1991,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "万维网向公众开放",
+    "historical_fact": "万维网向公众开放",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1992_01",
+    "year": 1992,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "里约环境与发展大会",
+    "historical_fact": "里约环境与发展大会",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1993_01",
+    "year": 1993,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "欧洲联盟成立",
+    "historical_fact": "欧洲联盟成立",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1994_01",
+    "year": 1994,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "北美自由贸易协定生效",
+    "historical_fact": "北美自由贸易协定生效",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1995_01",
+    "year": 1995,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "世界贸易组织成立",
+    "historical_fact": "世界贸易组织成立",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1996_01",
+    "year": 1996,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "克隆羊多莉出生",
+    "historical_fact": "克隆羊多莉出生",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1997_01",
+    "year": 1997,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "亚洲金融危机",
+    "historical_fact": "亚洲金融危机",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1997_02",
+    "year": 1997,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "京都议定书通过",
+    "historical_fact": "京都议定书通过",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_1998_01",
+    "year": 1998,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "国际空间站开始组装",
+    "historical_fact": "国际空间站开始组装",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_1999_01",
+    "year": 1999,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "欧元启动",
+    "historical_fact": "欧元启动",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2000_01",
+    "year": 2000,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "互联网泡沫破裂",
+    "historical_fact": "互联网泡沫破裂",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2001_01",
+    "year": 2001,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "美国九一一事件",
+    "historical_fact": "美国九一一事件",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2002_01",
+    "year": 2002,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "欧元现钞流通",
+    "historical_fact": "欧元现钞流通",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2003_01",
+    "year": 2003,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "人类基因组计划完成",
+    "historical_fact": "人类基因组计划完成",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2004_01",
+    "year": 2004,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "印度洋海啸",
+    "historical_fact": "印度洋海啸",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2005_01",
+    "year": 2005,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "京都议定书生效",
+    "historical_fact": "京都议定书生效",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2006_01",
+    "year": 2006,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "Twitter上线",
+    "historical_fact": "Twitter上线",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2007_01",
+    "year": 2007,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "第一代iPhone发布",
+    "historical_fact": "第一代iPhone发布",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2008_01",
+    "year": 2008,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "国际金融危机",
+    "historical_fact": "国际金融危机",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2009_01",
+    "year": 2009,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "甲型H1N1流感大流行",
+    "historical_fact": "甲型H1N1流感大流行",
+    "category": "health",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解公共卫生安排",
+      "talent_ids": [
+        "T080",
+        "T013",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2010_01",
+    "year": 2010,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "海地地震",
+    "historical_fact": "海地地震",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2011_01",
+    "year": 2011,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "日本东日本大地震",
+    "historical_fact": "日本东日本大地震",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2012_01",
+    "year": 2012,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "伦敦奥运会",
+    "historical_fact": "伦敦奥运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2013_01",
+    "year": 2013,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "一带一路国际合作倡议提出",
+    "historical_fact": "一带一路国际合作倡议提出",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2014_01",
+    "year": 2014,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "西非埃博拉疫情",
+    "historical_fact": "西非埃博拉疫情",
+    "category": "health",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解公共卫生安排",
+      "talent_ids": [
+        "T080",
+        "T013",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2015_01",
+    "year": 2015,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "巴黎协定通过",
+    "historical_fact": "巴黎协定通过",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2015_02",
+    "year": 2015,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "联合国通过2030可持续发展议程",
+    "historical_fact": "联合国通过2030可持续发展议程",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2016_01",
+    "year": 2016,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "AlphaGo战胜李世石",
+    "historical_fact": "AlphaGo战胜李世石",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2017_01",
+    "year": 2017,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "首次探测到双中子星并合引力波",
+    "historical_fact": "首次探测到双中子星并合引力波",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2018_01",
+    "year": 2018,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "全球贸易摩擦加剧",
+    "historical_fact": "全球贸易摩擦加剧",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2019_01",
+    "year": 2019,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "首张黑洞照片公布",
+    "historical_fact": "首张黑洞照片公布",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2020_01",
+    "year": 2020,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "新冠疫情全球流行",
+    "historical_fact": "新冠疫情全球流行",
+    "category": "health",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解公共卫生安排",
+      "talent_ids": [
+        "T080",
+        "T013",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2020_02",
+    "year": 2020,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "RCEP签署",
+    "historical_fact": "RCEP签署",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2021_01",
+    "year": 2021,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "苏伊士运河航运受阻",
+    "historical_fact": "苏伊士运河航运受阻",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2022_01",
+    "year": 2022,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "俄乌冲突全面升级",
+    "historical_fact": "俄乌冲突全面升级",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2022_02",
+    "year": 2022,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "ChatGPT发布",
+    "historical_fact": "ChatGPT发布",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2023_01",
+    "year": 2023,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "世界卫生组织结束新冠国际关注突发公共卫生事件状态",
+    "historical_fact": "世界卫生组织结束新冠国际关注突发公共卫生事件状态",
+    "category": "health",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解公共卫生安排",
+      "talent_ids": [
+        "T080",
+        "T013",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "WORLD_2024_01",
+    "year": 2024,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "巴黎奥运会",
+    "historical_fact": "巴黎奥运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "WORLD_2025_01",
+    "year": 2025,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "WORLD",
+    "title": "大阪世博会",
+    "historical_fact": "大阪世博会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "UN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  }
+]

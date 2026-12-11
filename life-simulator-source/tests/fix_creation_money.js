@@ -1,0 +1,36 @@
+const vm = require("node:vm");
+const assert = require("node:assert/strict");
+const {makeContext, code} = require("./life_ui");
+const context = vm.createContext(makeContext());
+vm.runInContext(code,context);
+const run = expression => vm.runInContext(expression,context);
+run(`
+Object.assign(life,{age:1,birthYear:1980,familyBg:"中产",region:"二线城市",schoolYear:"",cash:100,parentsFund:1000});
+curYear=1981;
+var father={rel:"父亲",name:"父亲",alive:true,health:"健康"};
+var mother={rel:"母亲",name:"母亲",alive:true};
+life.familyMembers=[father,mother];
+var offered=[];
+showChoices=function(options){offered=options;};
+dispatchParentIllness([father]);
+`);
+assert.equal(run("life.cash"),100);
+assert(run("life.parentsFund < 1000"));
+assert.equal(run("offered.length"),1);
+assert.equal(run("offered[0].text"),"继续这一年");
+assert.equal(run("getMonthlyIncome()"),0);
+run(`
+life.age=28; life.cash=0; life.debt=[]; life.familyMembers=[];
+livingCost=function(){return 500;};
+mortgagePayment=function(){return 0;};
+syncSalaryToYear=function(){};
+syncPensionToYear=function(){};
+life.salaryYear=0;
+advanceYearCore=function(options){options.afterCash();};
+`);
+run("settleOneYear()");
+assert.equal(run("life.cash"),0);
+assert.equal(run("totalDebt()"),500);
+assert(run('life.moneyLog.some(row=>row.label==="年度生活开支" && row.delta.cash===-500)'));
+assert(run('life.moneyLog.some(row=>row.delta.debt===500)'));
+console.log("PASS 1-year-old options, separate family budget, no infant allowance, itemized adult deficit");

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "CAUSE097",
+    "source_choice": "DEC033_1",
+    "source_action": "ACT061",
+    "title": "导师交接完成",
+    "required_outcome": "mentor_handover_completed",
+    "followup_action": "ACT011",
+    "gate_description": "导师及技能记录仍有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE098",
+    "source_choice": "DEC033_2",
+    "source_action": "ACT015",
+    "title": "独立项目完成",
+    "required_outcome": "project_completed",
+    "followup_action": "ACT016",
+    "gate_description": "真实岗位及晋升资格",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE099",
+    "source_choice": "DEC033_3",
+    "source_action": "ACT069",
+    "title": "维持职责",
+    "required_outcome": "current_duties_continued",
+    "followup_action": "ACT062",
+    "gate_description": "当前岗位仍有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE100",
+    "source_choice": "DEC034_1",
+    "source_action": "ACT033",
+    "title": "现金流核算",
+    "required_outcome": "cashflow_review_completed",
+    "followup_action": "ACT030",
+    "gate_description": "客户邀约有效；仅复核现金流，赊账合同须独立真实处理器",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE101",
+    "source_choice": "DEC034_2",
+    "source_action": "ACT051",
+    "title": "缩小订单",
+    "required_outcome": "order_scope_reduced",
+    "followup_action": "ACT030",
+    "gate_description": "企业仍经营且订单有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE102",
+    "source_choice": "DEC034_3",
+    "source_action": "ACT071",
+    "title": "拒绝赊账",
+    "required_outcome": "credit_offer_declined",
+    "followup_action": "ACT025",
+    "gate_description": "仍有经营需求",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE103",
+    "source_choice": "DEC035_1",
+    "source_action": "ACT033",
+    "title": "培训支出核算",
+    "required_outcome": "training_cost_reviewed",
+    "followup_action": "ACT040",
+    "gate_description": "家庭预算存在且培训仍可申请",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE104",
+    "source_choice": "DEC035_2",
+    "source_action": "ACT040",
+    "title": "家庭分担协商",
+    "required_outcome": "training_budget_agreed",
+    "followup_action": "ACT065",
+    "gate_description": "预算及培训资源仍可用",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE105",
+    "source_choice": "DEC035_3",
+    "source_action": "ACT069",
+    "title": "推迟培训",
+    "required_outcome": "training_deferred",
+    "followup_action": "ACT062",
+    "gate_description": "复核家庭预算与职业需求",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE106",
+    "source_choice": "DEC036_1",
+    "source_action": "ACT050",
+    "title": "共同作品完成",
+    "required_outcome": "joint_work_completed",
+    "followup_action": "ACT047",
+    "gate_description": "双方同意展示且作品存在",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE107",
+    "source_choice": "DEC036_2",
+    "source_action": "ACT051",
+    "title": "部分创作完成",
+    "required_outcome": "partial_work_completed",
+    "followup_action": "ACT045",
+    "gate_description": "合作仍有效且双方愿意复盘",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE108",
+    "source_choice": "DEC036_3",
+    "source_action": "ACT053",
+    "title": "独立创作完成",
+    "required_outcome": "solo_work_completed",
+    "followup_action": "ACT053",
+    "gate_description": "兴趣及资源仍有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE109",
+    "source_choice": "DEC037_1",
+    "source_action": "ACT012",
+    "title": "返乡求职",
+    "required_outcome": "job_search_completed",
+    "followup_action": "ACT013",
+    "gate_description": "真实岗位邀约有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE110",
+    "source_choice": "DEC037_2",
+    "source_action": "ACT065",
+    "title": "技能调整",
+    "required_outcome": "training_completed",
+    "followup_action": "ACT012",
+    "gate_description": "具备当地岗位资格",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE111",
+    "source_choice": "DEC037_3",
+    "source_action": "ACT021",
+    "title": "重新考察异地",
+    "required_outcome": "region_review_completed",
+    "followup_action": "ACT022",
+    "gate_description": "当地岗位与迁移条件有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE112",
+    "source_choice": "DEC038_1",
+    "source_action": "ACT049",
+    "title": "续订照护",
+    "required_outcome": "care_commitment_renewed",
+    "followup_action": "ACT041",
+    "gate_description": "照护需求及承诺仍有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE113",
+    "source_choice": "DEC038_2",
+    "source_action": "ACT040",
+    "title": "重新分工",
+    "required_outcome": "care_plan_agreed",
+    "followup_action": "ACT049",
+    "gate_description": "各方真实同意",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "CAUSE114",
+    "source_choice": "DEC038_3",
+    "source_action": "ACT043",
+    "title": "工作调整申请",
+    "required_outcome": "work_adjustment_requested",
+    "followup_action": "ACT043",
+    "gate_description": "雇佣关系及照护需求仍有效",
+    "window_years": [
+      0,
+      3
+    ],
+    "window_status": "proposed",
+    "cancel_if": "来源证据无效、实体失效或窗口过期；不回滚实际账务",
+    "dedup": "life_id+source_instance_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  }
+]

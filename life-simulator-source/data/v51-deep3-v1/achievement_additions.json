@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ACH031",
+    "name": "首次入职",
+    "dimension": "职业",
+    "action_ids": [
+      "ACT013"
+    ],
+    "evidence_type": "employment_started",
+    "min_distinct_evidence": 1,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH032",
+    "name": "专业晋升",
+    "dimension": "职业",
+    "action_ids": [
+      "ACT016"
+    ],
+    "evidence_type": "promotion_confirmed",
+    "min_distinct_evidence": 1,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH033",
+    "name": "质量改进者",
+    "dimension": "职业",
+    "action_ids": [
+      "ACT018"
+    ],
+    "evidence_type": "quality_improvement_verified",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH034",
+    "name": "团队建设者",
+    "dimension": "职业",
+    "action_ids": [
+      "ACT020"
+    ],
+    "evidence_type": "team_project_completed",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH035",
+    "name": "语言实践者",
+    "dimension": "教育",
+    "action_ids": [
+      "ACT004"
+    ],
+    "evidence_type": "language_skill_gain",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH036",
+    "name": "研究项目实践者",
+    "dimension": "教育",
+    "action_ids": [
+      "ACT005"
+    ],
+    "evidence_type": "research_project_completed",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH037",
+    "name": "重新出发",
+    "dimension": "教育",
+    "action_ids": [
+      "ACT065"
+    ],
+    "evidence_type": "retraining_completed",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH038",
+    "name": "预算守护者",
+    "dimension": "财富",
+    "action_ids": [
+      "ACT033"
+    ],
+    "evidence_type": "budget_met",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH039",
+    "name": "稳定储蓄",
+    "dimension": "财富",
+    "action_ids": [
+      "ACT034"
+    ],
+    "evidence_type": "net_savings_positive",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH040",
+    "name": "经营调整者",
+    "dimension": "财富",
+    "action_ids": [
+      "ACT031"
+    ],
+    "evidence_type": "business_adjustment_verified",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH041",
+    "name": "共同决策",
+    "dimension": "家庭",
+    "action_ids": [
+      "ACT040"
+    ],
+    "evidence_type": "joint_agreement_fulfilled",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH042",
+    "name": "照护分工",
+    "dimension": "家庭",
+    "action_ids": [
+      "ACT041"
+    ],
+    "evidence_type": "care_plan_fulfilled",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH043",
+    "name": "教育陪伴",
+    "dimension": "家庭",
+    "action_ids": [
+      "ACT075"
+    ],
+    "evidence_type": "child_education_support_completed",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH044",
+    "name": "可靠伙伴",
+    "dimension": "社交",
+    "action_ids": [
+      "ACT049"
+    ],
+    "evidence_type": "commitment_fulfilled",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH045",
+    "name": "合作桥梁",
+    "dimension": "社交",
+    "action_ids": [
+      "ACT046"
+    ],
+    "evidence_type": "referral_accepted",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH046",
+    "name": "社区组织者",
+    "dimension": "社交",
+    "action_ids": [
+      "ACT047"
+    ],
+    "evidence_type": "group_activity_completed",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH047",
+    "name": "技术实验者",
+    "dimension": "成长",
+    "action_ids": [
+      "ACT055"
+    ],
+    "evidence_type": "experiment_completed",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH048",
+    "name": "手工创作者",
+    "dimension": "成长",
+    "action_ids": [
+      "ACT054"
+    ],
+    "evidence_type": "craft_completed",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH049",
+    "name": "生活习惯坚持",
+    "dimension": "健康生活",
+    "action_ids": [
+      "ACT058"
+    ],
+    "evidence_type": "habit_practice_completed",
+    "min_distinct_evidence": 3,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  },
+  {
+    "id": "ACH050",
+    "name": "后辈指导者",
+    "dimension": "社会价值",
+    "action_ids": [
+      "ACT061"
+    ],
+    "evidence_type": "mentee_progress_verified",
+    "min_distinct_evidence": 2,
+    "threshold_status": "proposed",
+    "requires_actual_outcome": true,
+    "award_once": true,
+    "score_delta": null,
+    "enabled": false
+  }
+]

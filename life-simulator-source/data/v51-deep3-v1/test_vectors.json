@@ -1,0 +1,602 @@
+[
+  {
+    "rule_id": "NPC_EVT001",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT001",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT001",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT001",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT002",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT002",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT002",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT002",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT003",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT003",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT003",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT003",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT004",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT004",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT004",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT004",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT005",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT005",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT005",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT005",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT006",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT006",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT006",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT006",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT007",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT007",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT007",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT007",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT008",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT008",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT008",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT008",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT009",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT009",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT009",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT009",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT010",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT010",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT010",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT010",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT011",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT011",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT011",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT011",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT012",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "NPC_EVT012",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT012",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "NPC_EVT012",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE097",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE097",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE097",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE097",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE098",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE098",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE098",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE098",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE099",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE099",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE099",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE099",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE100",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE100",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE100",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE100",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE101",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE101",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE101",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE101",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE102",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE102",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE102",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE102",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE103",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE103",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE103",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE103",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE104",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE104",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE104",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE104",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE105",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE105",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE105",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE105",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE106",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE106",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE106",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE106",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE107",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE107",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE107",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE107",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE108",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE108",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE108",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE108",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE109",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE109",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE109",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE109",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE110",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE110",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE110",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE110",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE111",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE111",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE111",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE111",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE112",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE112",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE112",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE112",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE113",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE113",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE113",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE113",
+    "case": "duplicate",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE114",
+    "case": "valid",
+    "expected": "candidate_only"
+  },
+  {
+    "rule_id": "CAUSE114",
+    "case": "missing_evidence",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE114",
+    "case": "expired_or_invalid_entity",
+    "expected": "deny"
+  },
+  {
+    "rule_id": "CAUSE114",
+    "case": "duplicate",
+    "expected": "deny"
+  }
+]

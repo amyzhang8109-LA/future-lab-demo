@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>历史候选审核 · 人生模拟器</title>
+<style>
+:root{color-scheme:dark;font:16px/1.55 system-ui,sans-serif;background:#19232b;color:#f0ebe2}
+body{max-width:56rem;margin:auto;padding:clamp(1rem,5vw,3rem)}
+h1{margin:.4rem 0} h2{font-size:1.15rem;margin:0} p{margin:.45rem 0}
+a,small{color:#e8c68e} article{background:#29343e;border-radius:14px;padding:1rem;margin:.8rem 0}
+.controls[hidden]{display:none}.controls{display:flex;gap:1rem;flex-wrap:wrap;margin:1.4rem 0} select{font:inherit;padding:.47rem;min-height:44px;border-radius:8px}
+nav{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}button,input{font:inherit;color:inherit;background:#29343e;border:1px solid #75848c;padding:.5rem .75rem;border-radius:8px;min-height:44px}
+button[aria-pressed=true]{color:#19232b;background:#e8c68e} button{cursor:pointer}
+.opportunity-preview{padding:1rem;border-radius:12px;background:#1b242d}
+.opportunity-preview figure{margin:0 0 .8rem}
+.opportunity-preview img{width:100%;aspect-ratio:2.4;object-fit:cover;border-radius:10px;display:block}
+.opportunity-preview figcaption{color:#aebcc6;font-size:.82rem;margin-top:.25rem}
+.opportunity-preview ul{list-style:none;padding:0;margin:.7rem 0 0}
+.opportunity-preview li{border-radius:8px;padding:.65rem .8rem;background:#293743;margin:.4rem 0}.plot{border:1px solid #e8c68e}
+@media(prefers-reduced-motion:no-preference){.plot{animation:dual-awakening 850ms ease-out}
+@keyframes dual-awakening{0%{box-shadow:inset 0 0 0 3px #e4c184;transform:translateY(4px)}100%{box-shadow:none;transform:none}}}
+details{margin:.7rem 0}summary{cursor:pointer;padding:.6rem 0} .dim{color:#ccd4d8}
+</style>
+<main>
+<a href="../../index.html">返回游戏</a>
+<h1>历史候选审核</h1>
+<p class="dim" id="stats"></p>
+<nav id="sections" aria-label="审核类别">
+<button data-tab="history" aria-pressed="true">历史候选</button><button data-tab="opportunities" aria-pressed="false">机会规则</button>
+<button data-tab="stories" aria-pressed="false">觉醒剧情</button><button data-tab="career" aria-pressed="false">职业关联</button>
+<button data-tab="social" aria-pressed="false">社交关联</button></nav>
+<div class="controls" id="historyControls"><label>年份 <select id="year"></select></label>
+<label>范围 <select id="scope"><option value="">全部</option><option value="CN">中国</option><option value="WORLD">国际</option></select></label>
+<label>史料状态 <select id="factState"><option value="">全部</option><option value="candidate">候选</option>
+<option value="source_matched">来源匹配</option><option value="human_reviewed">人工审核</option>
+<option value="display_allowed">允许展示</option></select></label></div>
+<label id="searchLabel" hidden>筛选 ID、名称、标签 <input id="query" type="search" /></label>
+<p aria-live="polite" id="count"></p>
+<div id="events"></div>
+</main>
+<script>
+"use strict";
+const audit = /* AUDIT_DATA */;
+const query = document.getElementById("query");
+const factState = document.getElementById("factState");
+const stateNames = {candidate:"候选",source_matched:"来源匹配 · 待复核",human_reviewed:"人工审核",display_allowed:"允许展示",
+  pending:"待审",review_rejected:"审核未通过",not_applicable:"无行动规则",execution_allowed:"允许执行"};
+const kindNames = {H1:"时代背景",H2:"环境变化",H3:"人生机遇",H4:"重大转折"};
+const count = document.getElementById("count");
+let tab = "history";
+const year = document.getElementById("year"), scope = document.getElementById("scope"), host = document.getElementById("events");
+function put(parent, tag, text) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  parent.appendChild(node);
+  return node;
+}
+for (const value of Object.keys(audit.index).sort()) {
+  const option = put(year, "option", value + "年");
+  option.value = value;
+}
+year.value = "1980";
+const allStates=Object.values(audit.states);
+document.getElementById("stats").textContent = `${Object.keys(audit.events).length} 条历史记录 · ${allStates.filter(x=>x.fact==="source_matched").length} 条来源匹配 · ${allStates.filter(x=>x.fact==="display_allowed").length} 条允许展示 · ${allStates.filter(x=>x.rule==="execution_allowed").length} 条允许执行`;
+function safeLink(parent,title,url) {
+  let parsed;
+  try { parsed = new URL(url); } catch {return;}
+  if (parsed.protocol !== "https:") return;
+  const link = put(parent,"a",title);
+  link.href = parsed.href; link.rel = "noopener noreferrer"; link.target = "_blank";
+}
+function reviewCard(title,id) {
+  const card = put(host,"article","");
+  put(card,"small",id+" · 待审核 · 停用");
+  put(card,"h2",title);
+  return card;
+}
+function renderCatalog() {
+  const source = Object.values(audit[tab]);
+  const search = query.value.trim().toLowerCase();
+  const rows = source.filter(row => JSON.stringify(row).toLowerCase().includes(search) ||
+    (audit.names[row.talent_id] || "").includes(search));
+  count.textContent = `${rows.length} / ${source.length} 条`;
+  for (const row of rows) {
+    const card = reviewCard(row.title || audit.names[row.talent_id],row.id || row.talent_id);
+    if (tab === "opportunities") {
+      const gate = audit.gate_patches[row.id];
+      const gateDetails = put(card,"details","");
+      put(gateDetails,"summary","查看三态门控");
+      const gateList = put(gateDetails,"ul","");
+      for (const name of gate.required_gates) put(gateList,"li",name+" · 待审批及运行时判断");
+      put(gateDetails,"p","地区候选 · "+(gate.region_candidates.join("、") || "无明确地区提示"));
+      put(gateDetails,"p","当地产生机会与结束日期均待核验。");
+      const state=audit.states[row.event_id];
+      put(card,"p","史料 · "+stateNames[state.fact]+"；规则 · "+stateNames[state.rule]);
+      const map = audit.mapping.opportunities[row.id];
+      const event = audit.events[row.event_id];
+      put(card,"p",`${event.year} 年 · ${event.title} · ${event.id} · ${row.importance}`);
+      put(card,"p","资格描述 · "+row.eligibility_review);
+      put(card,"p","现有入口 · "+map.action);
+      put(card,"p","制度检查 · "+(map.facts.join("、") || "待新增制度条目"));
+      put(card,"p","引擎校验 · "+(map.checks.join("、") || "待补")+"。剩余条件 · "+map.missing.join("、"));
+      put(card,"p","事件发生 · "+[event.year,event.month,event.day].filter(value=>value!=null).join("-")+
+        "；政策实施 · 待审；当地可用 · 待审；结束 · "+(row.impact_end ?? "未知"));
+      const previewDetails = put(card,"details","");
+      put(previewDetails,"summary","预览 V3 机会卡");
+      const preview = put(previewDetails,"section","");
+      preview.className="plot opportunity-preview";
+      const illustration = put(preview,"figure","");
+      const picture = put(illustration,"img","");
+      const scenes={education:"campus",employment:"office",housing:"home",family:"home",social:"reunion"};
+      picture.src="../scenes/"+(scenes[row.domain] || "street")+".jpg";
+      picture.alt="";
+      picture.loading="lazy";
+      picture.onerror=()=>illustration.remove();
+      put(illustration,"figcaption","场景示意");
+      put(preview,"small",event.year+"年 · "+(kindNames[row.importance] || "人生机遇")+" · 审核预览");
+      put(preview,"h2",row.title);
+      if (event.historical_fact && event.historical_fact !== row.title) put(preview,"p",event.historical_fact);
+      put(preview,"p","已知资格线索 · "+row.eligibility_review);
+      const talents=row.talent_ids.map(id=>audit.names[id]).filter(Boolean);
+      if(talents.length) put(preview,"p","关联天赋 · "+talents.join("、"));
+      put(preview,"small",state.rule === "execution_allowed" ? "已批准 · 游戏内仍须通过资格校验" : "待审核 · 预览中不可执行");
+      const list = put(preview,"ul","");
+      row.choices.forEach(choice=>put(list,"li",choice.label));
+    } else if (tab === "stories") {
+      put(card,"p",`${row.awakening_ref} · ${row.condition.min_age} 岁起 · ${row.condition.activity_tag} · ${row.condition.successful_distinct_actions} 次不同结算`);
+      const button = put(card,"button","预览觉醒表现");
+      const panel = put(card,"div","");
+      button.type = "button";
+      button.setAttribute("aria-expanded","false");
+      button.onclick = () => {
+        const open = button.getAttribute("aria-expanded") === "true";
+        button.setAttribute("aria-expanded",open ? "false" : "true");
+        panel.replaceChildren();
+        if (open) return;
+        const preview = put(panel,"article","");
+        preview.className="plot";
+        put(preview,"small","V3 觉醒预览");
+        put(preview,"h2",row.title);
+        put(preview,"p",row.body);
+        put(preview,"p","待接行动 · "+row.choices.join("、"));
+      };
+    } else if (tab === "career") {
+      const targets = [...new Set(row.career_tags.flatMap(tag=>audit.mapping.career[tag]))];
+      put(card,"p",`候选标签 ${row.career_tags.join("、")} · 活动 ${row.activity_tag}`);
+      put(card,"p","岗位族映射 · "+(targets.map(key=>({tech:"技术",finance:"财务",sales:"销售",ops:"运营"})[key] || key).join("、") || "待接具体岗位族"));
+      put(card,"p","资格由现有岗位系统核查，映射只用于机会。");
+    } else {
+      put(card,"p","活动 · "+row.activity_tag);
+      put(card,"p","NPC 类型 · "+row.npc_roles.flatMap(role=>audit.mapping.social[role]).join("、"));
+      put(card,"p","需有真实共同活动、当年同地，并且 NPC 明确愿意。");
+    }
+  }
+}
+function render() {
+  host.replaceChildren();
+  document.getElementById("historyControls").hidden = tab !== "history";
+  document.getElementById("searchLabel").hidden = tab === "history";
+  if (tab !== "history") { renderCatalog(); return; }
+  const candidates = (audit.index[year.value] || []).map(id => audit.events[id]).filter(row => row && (!scope.value || row.scope === scope.value) &&
+    (!factState.value || audit.states[row.id].fact === factState.value));
+  const groups = new Map();
+  for (const row of candidates) {
+    const key = audit.aliases[row.id] || row.id;
+    if (!groups.has(key)) groups.set(key,[]);
+    groups.get(key).push(row);
+  }
+  document.getElementById("count").textContent = groups.size ? `${groups.size} 项待核验` : "该年份和范围暂无候选记录。";
+  for (const rows of groups.values()) {
+    const row = rows[0];
+    const card = put(host,"article","");
+    const treatment=audit.design[row.id];
+    const kind=treatment.handling==="neutral_no_rewards" ? "时代背景" : kindNames[treatment.proposed_importance];
+    put(card,"small",`${kind} · ${row.scope === "CN" ? "中国" : "国际"} · 设计初审`);
+    for(const item of rows) {
+      const state=audit.states[item.id];
+      put(card,"p",item.id+" · 史料 "+stateNames[state.fact]+" · 规则 "+stateNames[state.rule]);
+    }
+    put(card,"h2",row.title);
+    put(card,"p",row.historical_fact);
+    put(card,"p",`日期 ${[row.year,row.month,row.day].filter(x=>x!=null).join("-")} · 地区 ${row.region}`).className="dim";
+    const details = put(card,"details","");
+    put(details,"summary","审核字段与来源");
+    put(details,"p",`候选 ID ${rows.map(x=>x.id).join("、")} · ${row.source_note}`);
+    put(details,"p",`影响期 ${row.impact_start ?? "待补"} 至 ${row.impact_end ?? "待补"} · 触发规则 ${row.game_design.rule_ref ?? "待审核"}`);
+    put(details,"p",`候选行动 ${row.game_design.candidate_action} · 资格 ${row.game_design.eligibility}`);
+    for (const entry of rows) {
+      const extra=audit.evidence_v4[entry.id];
+      if (extra) {
+        put(details,"p",`第四批来源里程碑 · ${extra.milestone_date} · ${extra.date_semantics} · ${extra.evidence_summary}`);
+        safeLink(put(details,"p",""),"查看第四批来源",extra.evidence_url);
+      }
+      const neighbors=audit.related_clusters.filter(cluster=>cluster.event_ids.includes(entry.id));
+      for (const cluster of neighbors) {
+        const approval=audit.cluster_reviews[cluster.event_ids.slice().sort().join("|")];
+        const label=approval ? (approval.decision==="shared_claim" ? "共享领取记录" : "已审核为不同事件") : "待审核";
+        put(details,"p","相关主题 · "+cluster.topic+" · "+label);
+        for (const id of cluster.event_ids) {
+          const related = audit.events[id];
+          if (related) put(details,"p",related.id+" · "+related.title);
+        }
+      }
+      const review=audit.states[entry.id];
+      put(details,"p",entry.id+" · 影响范围 "+stateNames[review.region]+" · 政策实施 "+stateNames[review.policy]+
+        " · 结束窗口 "+stateNames[review.window]+" · 执行 "+stateNames[review.rule]);
+      const patch = audit.evidence[entry.id];
+      if (patch) {
+        put(details,"p",`证据补丁 · 待复核 · ${entry.id} · ${entry.year}-${patch.month}-${patch.day} · ${patch.evidence_summary}`);
+        if (patch.date_semantics) put(details,"p","日期语义 · 来源里程碑，原始事件日期保留。");
+        safeLink(put(details,"p",""),"查看逐条证据",patch.evidence_url);
+      }
+    }
+    for (const id of new Set(rows.flatMap(x=>x.source_ids))) {
+      const source = audit.sources[id];
+      if (source) safeLink(put(details,"p",""),source.title+"（研究入口）",source.url);
+    }
+  }
+}
+document.querySelectorAll("[data-tab]").forEach(button => {
+  button.onclick = () => {
+    tab = button.dataset.tab;
+    query.value = "";
+    document.querySelectorAll("[data-tab]").forEach(node => node.setAttribute("aria-pressed",String(node === button)));
+    render();
+  };
+});
+query.addEventListener("input",render);
+year.addEventListener("change",render);
+scope.addEventListener("change",render);
+factState.addEventListener("change",render);
+render();
+</script>
+</html>

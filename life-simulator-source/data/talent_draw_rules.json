@@ -1,0 +1,52 @@
+{
+  "candidate_count": 6,
+  "choose_count": 3,
+  "hidden_count": [
+    1,
+    2
+  ],
+  "challenge_count": [
+    0,
+    2
+  ],
+  "rarity_weights": {
+    "common": 45,
+    "uncommon": 30,
+    "rare": 17,
+    "epic": 7,
+    "legendary": 1
+  },
+  "special_share_within_legendary": 0.5,
+  "rank_growth_bonus": [
+    0.03,
+    0.06,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "rank_opportunity_bonus": [
+    0.05,
+    0.08,
+    0.12,
+    0.18,
+    0.25
+  ],
+  "rank_success_bonus_pp": [
+    1,
+    2,
+    4,
+    6,
+    8
+  ],
+  "caps": {
+    "growth_bonus": 0.25,
+    "opportunity_bonus": 0.35,
+    "success_bonus_pp": 8
+  },
+  "rng": "existing rnd; seed before draw; persist offers; no reroll on reload",
+  "duplicates": "exclude same base_talent_id and id across chosen and hidden",
+  "legacy": "legacy saves retain existing effects; new mode opt-in; no double application",
+  "acquired": "not birth draw; unlock by experience",
+  "hidden": "no effect until awakened",
+  "challenges": "no automatic linkage to positive talents"
+}

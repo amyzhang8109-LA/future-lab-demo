@@ -1,0 +1,76 @@
+﻿id,name,tags,eligibility,cost,success,failure,evidence,handler_ref,enabled,settlement,idempotency,actor
+ACT001,学习基础,"[""study"", ""memory"", ""focus"", ""reading"", ""early_learning""]",适龄且有学习资源,学习时间,实际学习进度,进度不足,学习记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT002,专项解题,"[""math"", ""problem_solving"", ""transfer""]",具备基础知识,练习时间,解题能力成长,未掌握,练习记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT003,阅读探索,"[""reading"", ""general_learning"", ""culture""]",有适龄材料,阅读时间,知识积累,未完成,阅读记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT004,语言练习,"[""language"", ""memory""]",有语言材料或交流对象,练习时间,语言能力成长,未达目标,语言练习,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT005,研究课题,"[""research"", ""experiment""]",有研究资源及指导,研究时间与材料,研究经验及成果,假设未获支持,研究记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT006,全力备考,"[""study"", ""persistence"", ""goal"", ""focus""]",考试资格且可调整工作,学习时间及实际减少收入,备考进度,准备不足,备考记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT007,业余备考,"[""study"", ""habit"", ""planning""]",考试资格且有空余时间,业余时间,备考进度,时间不足,备考记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT008,参加考试,"[""study"", ""math"", ""language""]",报名成功且考试开放,考试时间及合法费用,实际考试成绩,未达录取线,考试结果,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT009,申请入学,"[""study"", ""exploration""]",满足招生资格及窗口,申请时间及费用,录取审核结果,未录取,录取记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT010,完成学业,"[""study"", ""persistence"", ""responsibility""]",在读且满足毕业要求,学期时间及学费,真实学历,延期或未毕业,毕业记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT011,职业技能训练,"[""technology"", ""craft"", ""precision"", ""adult_learning""]",培训资源及适龄,培训时间及费用,技能进度,未达标准,培训记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT012,求职,"[""exploration"", ""adaptation""]",合法就业且岗位存在,求职时间及交通费,面试或录用结果,未录用,求职记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT013,接受岗位,"[""execution"", ""responsibility""]",真实有效录用且同意,工作时间,职业合同与收入规则,合同未成立,入职记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT014,内部转岗,"[""adaptation"", ""transfer"", ""coordination""]",在职且单位有岗位,培训及适应时间,岗位变更,未获批准,转岗记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT015,项目协作,"[""teamwork"", ""coordination"", ""execution""]",存在项目及参与许可,项目时间,项目经验及交付,未达目标,项目记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT016,申请晋升,"[""lead"", ""strategy"", ""decision""]",满足岗位要求且有空缺,准备时间,晋升审核结果,未晋升,岗位记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT017,离职,"[""decision"", ""risk_review""]",在职且符合合同规则,通知期及收入变化,结束原岗位,手续未完成,离职记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT018,质量改进,"[""systems"", ""precision"", ""engineering""]",有实际工作流程及授权,工作时间,质量改进记录,改善未达标,项目记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT019,招聘评估,"[""recruiting"", ""observation""]",有招聘授权及真实候选人,面试时间,候选人评估,未匹配,招聘记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT020,团队管理,"[""lead"", ""organize"", ""responsibility""]",有管理职责及成员,管理时间,团队交付与经验,目标未达,团队记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT021,考察异地,"[""migration"", ""exploration"", ""trend""]",目的地可合法访问,路费与时间,当地岗位及生活信息,未发现合适机会,考察记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT022,迁移试工,"[""migration"", ""adaptation"", ""outdoor""]",迁移合法且真实试工机会,路费住宿及时间,异地试工状态,试工失败,迁移记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT023,正式迁居,"[""migration"", ""planning""]",有居住及迁移条件,搬迁成本,实际居住地变更,迁居未成,居住记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT024,返乡,"[""migration"", ""recovery""]",返乡可行,交通及搬迁费,居住地变更,延期,居住记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT025,市场调查,"[""business"", ""market"", ""trend"", ""observation""]",当地市场可接触,调查时间及费用,需求证据,需求不足,市场记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT026,经营筹备,"[""entrepreneurship"", ""resources"", ""planning""]",经营合法且有预算,筹备时间及实际费用,经营准备进度,筹备不足,筹备记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT027,小批试卖,"[""sales"", ""business"", ""market""]",商品合法且渠道可用,库存及渠道成本,真实销售与利润,滞销,交易记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT028,合伙协商,"[""negotiation"", ""resources"", ""teamwork""]",真实伙伴且双方同意协商,协商时间,合作协议或拒绝,未达成,协议记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT029,启动经营,"[""entrepreneurship"", ""execution""]",筹备完成且许可资金满足,实际启动资金,经营实体及账务,未开业,经营记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT030,经营复盘,"[""accounting"", ""reflection"", ""risk_review""]",有真实经营账目,分析时间,经营问题与改进计划,未找到可行方案,复盘记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT031,经营调整,"[""strategy"", ""decision"", ""systems""]",有经营实体及可行方案,调整费用及时间,经营结构变化,调整未达标,经营记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT032,退出经营,"[""risk_review"", ""recovery""]",有经营实体且清算可行,清算成本,终止经营及实际债务,清算未完,清算记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT033,预算规划,"[""budgeting"", ""planning"", ""living""]",有实际收支记录,规划时间,预算与支出上限,预算不可行,预算记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT034,储蓄,"[""budgeting"", ""planning""]",有可支配资金,减少可用现金,储蓄账户变动,资金不足,账务记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT035,住房申请,"[""planning"", ""risk_review""]",当地住房资格及真实房源,申请费用及时间,申请审核,未获批准,住房记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT036,租住,"[""living"", ""negotiation""]",合法房源及合同,租金押金,租赁关系及账务,未签约,租赁记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT037,家庭筹资,"[""resources"", ""negotiation""]",真实家庭成员同意且有资金,协商时间及真实转账,资金与产权约定,未达成,账务协议,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT038,购房结算,"[""budgeting"", ""risk_review""]",审批合同及资金满足,实际房款及费用,产权资产与债务,交易未成,产权账务,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT039,偿还债务,"[""accounting"", ""budgeting""]",真实债务及可用资金,还款现金,债务余额减少,资金不足,账务记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT040,家庭协商,"[""empathy"", ""listening"", ""negotiation""]",相关成员存在且可互动,协商时间,同意或分歧记录,未达成,关系记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT041,亲属照护,"[""care"", ""loyalty""]",亲属愿意且具备照护能力,照护时间及实际支出,照护安排,安排失败,家庭记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,guardian
+ACT042,托育安排,"[""care"", ""living""]",监护人同意且当地服务可用,服务费用,托育安排,无名额,家庭记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,guardian
+ACT043,调整工作安排,"[""planning"", ""responsibility""]",监护人或本人有合法调整条件,实际工时收入变化,工作照护安排,未获批准,工作记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,guardian
+ACT044,建立联系,"[""meet"", ""rapport"", ""humor""]",真实可接触NPC,互动时间,认识或拒绝,未建立关系,互动记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT045,深度交流,"[""empathy"", ""listening"", ""emotion"", ""observation""]",真实NPC愿意交流,互动时间,信任变化,沟通失败,互动记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT046,引荐合作,"[""introduction"", ""resources""]",真实联系人及双方同意,沟通时间,引荐机会,拒绝,引荐记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT047,组织活动,"[""organize"", ""lead""]",有参与者及场地,组织时间及费用,活动经验与关系,活动取消,活动记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT048,表达观点,"[""debate"", ""storytelling""]",有真实交流场景,准备时间,表达经验及反馈,未获认同,交流记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT049,履行承诺,"[""loyalty"", ""responsibility""]",有真实未完成承诺,承诺所需资源,信任及履约记录,违约,承诺记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT050,同学合作,"[""teamwork"", ""transfer""]",真实同学及合作任务,学习或项目时间,合作成果及关系,合作失败,项目记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT051,缩小合作范围,"[""negotiation"", ""planning""]",真实合作且对方同意,协商时间,任务范围变化,未达成,协议记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT052,兴趣实践,"[""exploration"", ""general_learning"", ""contentment"", ""solitude""]",适龄且有资源,活动时间,兴趣经验,未持续,兴趣记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT053,艺术练习,"[""music"", ""painting"", ""writing"", ""acting"", ""aesthetics"", ""photography"", ""dance"", ""storytelling""]",对应媒介及适龄,练习时间材料,对应艺术技能,未达目标,作品记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT054,手工制作,"[""craft"", ""spatial"", ""design"", ""precision""]",工具材料及安全条件,制作时间材料,作品及技能,制作失败,作品记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT055,技术实验,"[""experiment"", ""invention"", ""engineering"", ""technology""]",安全设施及指导,实验时间材料,技术经验,实验未达目标,实验记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT056,数字技能,"[""digital"", ""technology""]",当地技术设备可用,学习时间费用,数字技能,未掌握,培训记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT057,体育训练,"[""endurance"", ""sprint"", ""coordination"", ""reaction"", ""balance"", ""strength"", ""flexibility"", ""sports"", ""outdoor""]",适龄及安全条件,训练时间,对应运动能力,未完成,训练记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT058,生活习惯实践,"[""habit"", ""living"", ""emotion"", ""contentment"", ""solitude"", ""optimism""]",适龄且可行,日常时间,习惯持续记录,中断,习惯记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT059,烹饪实践,"[""cooking"", ""craft""]",适龄且安全条件,食材时间,烹饪技能,未完成,生活记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT060,居住环境改善,"[""home"", ""aesthetics"", ""living""]",有居住权限及预算,材料时间,实际环境改善,未完成,生活记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT061,指导他人,"[""teaching"", ""empathy""]",有实际学习者及能力,指导时间,教学经验及学习反馈,未达目标,教学记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT062,目标复盘,"[""reflection"", ""goal"", ""planning""]",有真实目标及行动记录,复盘时间,调整目标与计划,无有效改进,复盘记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT063,危机评估,"[""crisis"", ""risk_review""]",存在真实风险,分析时间,风险及应对方案,信息不足,风险记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT064,接受临时降薪,"[""adaptation"", ""risk_review""]",真实合法协商且本人同意,实际收入减少,合同收入变化,未达成,合同记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT065,重新学习,"[""recovery"", ""persistence"", ""late_learning"", ""adult_learning""]",有学习资源,学习时间费用,新技能进度,未达目标,培训记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT066,退休申请,"[""planning"", ""living""]",适用制度及本人资格,办理时间,退休审核及待遇,未获批准,退休记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT067,职责调整,"[""coordination"", ""negotiation""]",单位有安排且双方同意,协商时间,实际职责变化,未达成,工作记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT068,伴侣异地协商,"[""empathy"", ""loyalty"", ""planning""]",真实伴侣及异地机会,协商及实际交通成本,双方同意的期限安排,未达成,关系记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT069,继续现有路径,"[""goal"", ""responsibility""]",现有路径有效,原路径正常成本,延续原状态并记录放弃机会,原路径中断,路径记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT070,短期岗位协作,"[""teamwork"", ""language"", ""adaptation""]",真实岗位及单位授权,协作时间,岗位试行经验,未达目标,项目记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT071,继续线下经营,"[""business"", ""sales""]",真实线下经营实体,正常经营成本,维持经营及账务,经营困难,经营记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT072,等待并复核机会,"[""patience"", ""risk_review""]",机会尚未关闭,等待时间及机会成本,复核资格或机会过期,窗口关闭,机会记录,,False,调用现有权威模块；实际成本与结果由引擎计算；失败不得凭空奖励,life_id+action_instance_id+phase,context_actor
+ACT073,建立伴侣关系,"[""rapport"", ""empathy""]",双方适龄且自愿,互动时间,双方确认关系,拒绝,关系记录,,False,调用现有权威模块,life_id+action_instance_id+phase,context_actor
+ACT074,结婚登记,"[""responsibility"", ""loyalty""]",双方自愿且符合当地制度,办理时间及实际费用,婚姻状态变更,未登记,婚姻记录,,False,调用现有权威模块,life_id+action_instance_id+phase,context_actor
+ACT075,持续照护与教育,"[""care"", ""teaching""]",真实被照护者及适龄资源,照护时间及实际支出,照护和教育记录,安排中断,家庭记录,,False,调用现有权威模块,life_id+action_instance_id+phase,context_actor

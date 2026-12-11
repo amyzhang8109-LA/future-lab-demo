@@ -1,0 +1,773 @@
+[
+  {
+    "id": "PATH-01",
+    "name": "教育升学",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT006",
+          "ACT007"
+        ],
+        "entry_condition": "考试资格且可调整工作",
+        "advance_condition": "对应行动实际成功且达到本阶段目标；记录真实证据",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT008"
+        ],
+        "entry_condition": "报名成功且考试开放",
+        "advance_condition": "实际结算成功且存在证据：考试结果",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT009"
+        ],
+        "entry_condition": "满足招生资格及窗口",
+        "advance_condition": "实际结算成功且存在证据：录取记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT010"
+        ],
+        "entry_condition": "在读且满足毕业要求",
+        "advance_condition": "实际结算成功且存在证据：毕业记录",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT012"
+        ],
+        "entry_condition": "合法就业且岗位存在",
+        "advance_condition": "实际结算成功且存在证据：求职记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "实际录取/毕业/录用",
+    "recovery": "落榜可重考或转技能",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-02",
+    "name": "职业发展",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT012"
+        ],
+        "entry_condition": "合法就业且岗位存在",
+        "advance_condition": "实际结算成功且存在证据：求职记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT013"
+        ],
+        "entry_condition": "真实有效录用且同意",
+        "advance_condition": "实际结算成功且存在证据：入职记录",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT015"
+        ],
+        "entry_condition": "存在项目及参与许可",
+        "advance_condition": "实际结算成功且存在证据：项目记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT016"
+        ],
+        "entry_condition": "满足岗位要求且有空缺",
+        "advance_condition": "实际结算成功且存在证据：岗位记录",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT014"
+        ],
+        "entry_condition": "在职且单位有岗位",
+        "advance_condition": "实际结算成功且存在证据：转岗记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "实际录用/项目交付/岗位批准",
+    "recovery": "求职失败继续求职或培训",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-03",
+    "name": "技能人才",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT011"
+        ],
+        "entry_condition": "培训资源及适龄",
+        "advance_condition": "实际结算成功且存在证据：培训记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT054",
+          "ACT055",
+          "ACT056"
+        ],
+        "entry_condition": "工具材料及安全条件",
+        "advance_condition": "对应行动实际成功且达到本阶段目标；记录真实证据",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT055"
+        ],
+        "entry_condition": "安全设施及指导",
+        "advance_condition": "实际结算成功且存在证据：实验记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT018"
+        ],
+        "entry_condition": "有实际工作流程及授权",
+        "advance_condition": "实际结算成功且存在证据：项目记录",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT012"
+        ],
+        "entry_condition": "合法就业且岗位存在",
+        "advance_condition": "实际结算成功且存在证据：求职记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "技能记录/作品/岗位结果",
+    "recovery": "资源不足暂停或更换技能",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-04",
+    "name": "创业经营",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT025"
+        ],
+        "entry_condition": "当地市场可接触",
+        "advance_condition": "实际结算成功且存在证据：市场记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT026"
+        ],
+        "entry_condition": "经营合法且有预算",
+        "advance_condition": "实际结算成功且存在证据：筹备记录",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT029"
+        ],
+        "entry_condition": "筹备完成且许可资金满足",
+        "advance_condition": "实际结算成功且存在证据：经营记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT027",
+          "ACT071"
+        ],
+        "entry_condition": "商品合法且渠道可用",
+        "advance_condition": "对应行动实际成功且达到本阶段目标；记录真实证据",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT030"
+        ],
+        "entry_condition": "有真实经营账目",
+        "advance_condition": "实际结算成功且存在证据：复盘记录",
+        "next_stage": "S6",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S6",
+        "action_ids": [
+          "ACT031"
+        ],
+        "entry_condition": "有经营实体及可行方案",
+        "advance_condition": "实际结算成功且存在证据：经营记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "需求证据/开业/真实交易/复盘",
+    "recovery": "可退出32并转12",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-05",
+    "name": "异地发展",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT021"
+        ],
+        "entry_condition": "目的地可合法访问",
+        "advance_condition": "实际结算成功且存在证据：考察记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT022"
+        ],
+        "entry_condition": "迁移合法且真实试工机会",
+        "advance_condition": "实际结算成功且存在证据：迁移记录",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT023"
+        ],
+        "entry_condition": "有居住及迁移条件",
+        "advance_condition": "实际结算成功且存在证据：居住记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT012"
+        ],
+        "entry_condition": "合法就业且岗位存在",
+        "advance_condition": "实际结算成功且存在证据：求职记录",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT013"
+        ],
+        "entry_condition": "真实有效录用且同意",
+        "advance_condition": "实际结算成功且存在证据：入职记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "合法迁移/试工/居住及录用",
+    "recovery": "可返乡24",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-06",
+    "name": "家庭婚姻",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT044"
+        ],
+        "entry_condition": "真实可接触NPC",
+        "advance_condition": "认识或拒绝",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT073"
+        ],
+        "entry_condition": "双方适龄且自愿",
+        "advance_condition": "双方确认关系",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT074"
+        ],
+        "entry_condition": "双方自愿且符合当地制度",
+        "advance_condition": "婚姻状态变更",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT040"
+        ],
+        "entry_condition": "相关成员存在且可互动",
+        "advance_condition": "同意或分歧记录",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT049"
+        ],
+        "entry_condition": "有真实未完成承诺",
+        "advance_condition": "信任及履约记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "双方同意/实际互动/履约",
+    "recovery": "拒绝或关系变化时重新评估",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-07",
+    "name": "子女成长",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT040"
+        ],
+        "entry_condition": "相关成员存在且可互动",
+        "advance_condition": "实际结算成功且存在证据：关系记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT041",
+          "ACT042",
+          "ACT043"
+        ],
+        "entry_condition": "亲属愿意且具备照护能力",
+        "advance_condition": "对应行动实际成功且达到本阶段目标；记录真实证据",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT075"
+        ],
+        "entry_condition": "真实被照护者及适龄资源",
+        "advance_condition": "实际持续照护记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "监护人同意/照护安排/真实指导",
+    "recovery": "服务不可用改用合法照护",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-08",
+    "name": "住房资产",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT033"
+        ],
+        "entry_condition": "有实际收支记录",
+        "advance_condition": "实际结算成功且存在证据：预算记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT035"
+        ],
+        "entry_condition": "当地住房资格及真实房源",
+        "advance_condition": "实际结算成功且存在证据：住房记录",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT038"
+        ],
+        "entry_condition": "审批合同及资金满足",
+        "advance_condition": "实际结算成功且存在证据：产权账务",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT039"
+        ],
+        "entry_condition": "真实债务及可用资金",
+        "advance_condition": "实际结算成功且存在证据：账务记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "预算/审批/产权/真实还款",
+    "recovery": "可租住36或暂停",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-09",
+    "name": "职业危机",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT063"
+        ],
+        "entry_condition": "存在真实风险",
+        "advance_condition": "实际结算成功且存在证据：风险记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT064"
+        ],
+        "entry_condition": "真实合法协商且本人同意",
+        "advance_condition": "实际结算成功且存在证据：合同记录",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT065"
+        ],
+        "entry_condition": "有学习资源",
+        "advance_condition": "实际结算成功且存在证据：培训记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT012"
+        ],
+        "entry_condition": "合法就业且岗位存在",
+        "advance_condition": "实际结算成功且存在证据：求职记录",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT013"
+        ],
+        "entry_condition": "真实有效录用且同意",
+        "advance_condition": "实际结算成功且存在证据：入职记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "风险证据/合同变化/培训/录用",
+    "recovery": "可继续原岗位或转行",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-10",
+    "name": "中年转型",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT062"
+        ],
+        "entry_condition": "有真实目标及行动记录",
+        "advance_condition": "实际结算成功且存在证据：复盘记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT065"
+        ],
+        "entry_condition": "有学习资源",
+        "advance_condition": "实际结算成功且存在证据：培训记录",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT021"
+        ],
+        "entry_condition": "目的地可合法访问",
+        "advance_condition": "实际结算成功且存在证据：考察记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT012"
+        ],
+        "entry_condition": "合法就业且岗位存在",
+        "advance_condition": "实际结算成功且存在证据：求职记录",
+        "next_stage": "S5",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S5",
+        "action_ids": [
+          "ACT013"
+        ],
+        "entry_condition": "真实有效录用且同意",
+        "advance_condition": "实际结算成功且存在证据：入职记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "目标复盘/技能/岗位结果",
+    "recovery": "可恢复原路径",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-11",
+    "name": "兴趣成长",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT052"
+        ],
+        "entry_condition": "适龄且有资源",
+        "advance_condition": "实际结算成功且存在证据：兴趣记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT053",
+          "ACT054",
+          "ACT057",
+          "ACT059"
+        ],
+        "entry_condition": "对应媒介及适龄",
+        "advance_condition": "对应行动实际成功且达到本阶段目标；记录真实证据",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT054"
+        ],
+        "entry_condition": "工具材料及安全条件",
+        "advance_condition": "实际结算成功且存在证据：作品记录",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT061"
+        ],
+        "entry_condition": "有实际学习者及能力",
+        "advance_condition": "实际结算成功且存在证据：教学记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "持续活动/作品/真实反馈",
+    "recovery": "可暂停或换兴趣",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  },
+  {
+    "id": "PATH-12",
+    "name": "退休晚年",
+    "stages": [
+      {
+        "id": "S1",
+        "action_ids": [
+          "ACT033"
+        ],
+        "entry_condition": "有实际收支记录",
+        "advance_condition": "实际结算成功且存在证据：预算记录",
+        "next_stage": "S2",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S2",
+        "action_ids": [
+          "ACT066"
+        ],
+        "entry_condition": "适用制度及本人资格",
+        "advance_condition": "实际结算成功且存在证据：退休记录",
+        "next_stage": "S3",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S3",
+        "action_ids": [
+          "ACT052",
+          "ACT057",
+          "ACT058"
+        ],
+        "entry_condition": "适龄且有资源",
+        "advance_condition": "对应行动实际成功且达到本阶段目标；记录真实证据",
+        "next_stage": "S4",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      },
+      {
+        "id": "S4",
+        "action_ids": [
+          "ACT061"
+        ],
+        "entry_condition": "有实际学习者及能力",
+        "advance_condition": "实际结算成功且存在证据：教学记录",
+        "next_stage": "completed",
+        "on_failure": "remain_or_exit",
+        "recheck": true
+      }
+    ],
+    "completion_evidence": "制度审核/兴趣记录/指导反馈",
+    "recovery": "未获退休资格继续合法工作",
+    "enabled": false,
+    "parallel_policy": "共享时间、资金、NPC承诺；冲突时重新判断；不自动推进",
+    "exit_policy": "取消未执行后果，保留已发生账务与经历",
+    "transition_policy": "仅实际结果满足阶段目标才推进；可选阶段可跳过但必须记录原因；拒绝/失败不等于完成；不强制所有阶段"
+  }
+]

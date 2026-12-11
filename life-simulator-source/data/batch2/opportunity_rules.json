@@ -1,0 +1,422 @@
+[
+  {
+    "id": "OP_CN_1977_01",
+    "event_id": "CN_1977_01",
+    "title": "重新备考",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T001",
+      "T011"
+    ],
+    "eligibility_review": "核对当年报考资格及学习资源",
+    "choices": [
+      {
+        "label": "参加备考",
+        "action_ref": null
+      },
+      {
+        "label": "继续工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_1980_01",
+    "event_id": "CN_1980_01",
+    "title": "南下寻找工作",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T099",
+      "T017"
+    ],
+    "eligibility_review": "核对迁移政策、年龄、岗位和路费",
+    "choices": [
+      {
+        "label": "了解招聘",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_1990_01",
+    "event_id": "CN_1990_01",
+    "title": "认识证券市场",
+    "domain": "finance",
+    "activity_tag": "risk_review",
+    "talent_ids": [
+      "T032",
+      "T038"
+    ],
+    "eligibility_review": "核对开户资格、交易地点和可支配资金",
+    "choices": [
+      {
+        "label": "学习规则",
+        "action_ref": null
+      },
+      {
+        "label": "暂不参与",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_1992_01",
+    "event_id": "CN_1992_01",
+    "title": "探索经营机会",
+    "domain": "business",
+    "activity_tag": "business",
+    "talent_ids": [
+      "T031",
+      "T040"
+    ],
+    "eligibility_review": "核对经营资格、资金及当地市场",
+    "choices": [
+      {
+        "label": "调查需求",
+        "action_ref": null
+      },
+      {
+        "label": "继续就业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_1994_01",
+    "event_id": "CN_1994_01",
+    "title": "接触互联网",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T055"
+    ],
+    "eligibility_review": "核对当地接入条件及设备",
+    "choices": [
+      {
+        "label": "学习电脑",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_1998_01",
+    "event_id": "CN_1998_01",
+    "title": "重新规划住房",
+    "domain": "housing",
+    "activity_tag": "budgeting",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "eligibility_review": "核对住房政策、单位及家庭预算",
+    "choices": [
+      {
+        "label": "了解购房条件",
+        "action_ref": null
+      },
+      {
+        "label": "继续租住",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_1999_01",
+    "event_id": "CN_1999_01",
+    "title": "探索升学路径",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T001",
+      "T005"
+    ],
+    "eligibility_review": "核对招生资格及学费",
+    "choices": [
+      {
+        "label": "准备考试",
+        "action_ref": null
+      },
+      {
+        "label": "选择职业教育",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_2001_01",
+    "event_id": "CN_2001_01",
+    "title": "外贸职业探索",
+    "domain": "employment",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T034"
+    ],
+    "eligibility_review": "核对岗位需求和语言能力",
+    "choices": [
+      {
+        "label": "学习外语",
+        "action_ref": null
+      },
+      {
+        "label": "了解企业岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_2003_02",
+    "event_id": "CN_2003_02",
+    "title": "尝试网络经营",
+    "domain": "business",
+    "activity_tag": "market",
+    "talent_ids": [
+      "T031",
+      "T035"
+    ],
+    "eligibility_review": "核对平台可用性、设备及经营资格",
+    "choices": [
+      {
+        "label": "调查市场",
+        "action_ref": null
+      },
+      {
+        "label": "暂缓经营",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_WORLD_2008_01",
+    "event_id": "WORLD_2008_01",
+    "title": "应对经营压力",
+    "domain": "employment",
+    "activity_tag": "risk_review",
+    "talent_ids": [
+      "T016",
+      "T017"
+    ],
+    "eligibility_review": "仅在受影响行业及地区触发",
+    "choices": [
+      {
+        "label": "检查预算",
+        "action_ref": null
+      },
+      {
+        "label": "探索转岗",
+        "action_ref": null
+      }
+    ],
+    "importance": "H4",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_2009_01",
+    "event_id": "CN_2009_01",
+    "title": "学习移动通信",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T057"
+    ],
+    "eligibility_review": "核对当地网络和设备条件",
+    "choices": [
+      {
+        "label": "学习技能",
+        "action_ref": null
+      },
+      {
+        "label": "保持现状",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_2011_01",
+    "event_id": "CN_2011_01",
+    "title": "尝试新的沟通方式",
+    "domain": "social",
+    "activity_tag": "meet",
+    "talent_ids": [
+      "T021",
+      "T028"
+    ],
+    "eligibility_review": "核对设备、网络及年龄",
+    "choices": [
+      {
+        "label": "联系老友",
+        "action_ref": null
+      },
+      {
+        "label": "保持原方式",
+        "action_ref": null
+      }
+    ],
+    "importance": "H2",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_2021_02",
+    "event_id": "CN_2021_02",
+    "title": "重新规划教培职业",
+    "domain": "employment",
+    "activity_tag": "adaptation",
+    "talent_ids": [
+      "T017",
+      "T096"
+    ],
+    "eligibility_review": "核对实际从业范围及政策适用性",
+    "choices": [
+      {
+        "label": "探索转岗",
+        "action_ref": null
+      },
+      {
+        "label": "学习新技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H4",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_WORLD_2022_02",
+    "event_id": "WORLD_2022_02",
+    "title": "探索生成式AI",
+    "domain": "technology",
+    "activity_tag": "digital",
+    "talent_ids": [
+      "T057",
+      "T060"
+    ],
+    "eligibility_review": "核对当地服务可用性与设备",
+    "choices": [
+      {
+        "label": "学习工具",
+        "action_ref": null
+      },
+      {
+        "label": "暂不使用",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  },
+  {
+    "id": "OP_CN_2025_02",
+    "event_id": "CN_2025_02",
+    "title": "探索AI应用",
+    "domain": "technology",
+    "activity_tag": "digital",
+    "talent_ids": [
+      "T051",
+      "T057"
+    ],
+    "eligibility_review": "核对服务可用性及实际技能",
+    "choices": [
+      {
+        "label": "尝试学习",
+        "action_ref": null
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null
+  }
+]

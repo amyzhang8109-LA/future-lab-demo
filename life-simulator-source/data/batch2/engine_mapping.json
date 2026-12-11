@@ -1,0 +1,29 @@
+{
+  "opportunities": {
+    "OP_CN_1977_01":{"facts":["EDU-1977-001"],"action":"s_gaokao / s_work_gaokao1977","checks":["mainland","school_examinee"],"missing":["1977 年社会考生的完整资格与地方招生口径"]},
+    "OP_CN_1980_01":{"facts":["EMP-1958-001"],"action":"annualEvents → migrateTo","checks":["mainland","adult","not_retired","cash"],"missing":["特区目的地及异地就业许可","岗位、路费与户籍审批"]},
+    "OP_CN_1990_01":{"facts":["FIN-1990-001"],"action":"enterStockFlow","checks":["mainland","adult","cash","exchange_city"],"missing":["当地开户资格和当日可交易状态"]},
+    "OP_CN_1992_01":{"facts":["EMP-1992-001"],"action":"下海","checks":["mainland","adult","public_employee","cash"],"missing":["创业项目资格、预算与当地市场"]},
+    "OP_CN_1994_01":{"facts":["TEC-1994-001"],"action":"年度学习","checks":["mainland","school_examinee"],"missing":["科研机构/学校接入范围和设备可用性"]},
+    "OP_CN_1998_01":{"facts":["HOU-1998-001","HOU-1987-001"],"action":"enterHouseFlow","checks":["mainland","adult","urban","cash"],"missing":["家庭预算、单位过渡政策、具体城市购房资格"]},
+    "OP_CN_1999_01":{"facts":["EDU-1999-001"],"action":"gaokaoExpandBonus","checks":["mainland","school_examinee"],"missing":["具体招生条件、职业教育路径和学费"]},
+    "OP_CN_2001_01":{"facts":["EMP-2001-001"],"action":"careerRolesForNature","checks":["mainland","adult","not_retired","career_roles"],"missing":["外贸行业实际招聘与语言资格"]},
+    "OP_CN_2003_02":{"facts":["TEC-1994-001"],"action":"创业","checks":["mainland","adult","cash"],"missing":["当年当地平台和设备可用性、平台经营资格"]},
+    "OP_WORLD_2008_01":{"facts":[],"action":"资产账单 / 转行","checks":["adult","not_retired","has_career"],"missing":["危机专属 FACT_DB 条目及受影响地区、行业名单"]},
+    "OP_CN_2009_01":{"facts":[],"action":"年度学习","checks":["mainland"],"missing":["3G 牌照制度事实、当地运营商覆盖、终端设备"]},
+    "OP_CN_2011_01":{"facts":["TEC-2011-001"],"action":"contactCatchUp","checks":["mainland","has_contact"],"missing":["账号、年龄政策、智能设备与网络"]},
+    "OP_CN_2021_02":{"facts":[],"action":"转行","checks":["mainland","adult","not_retired","has_career"],"missing":["双减政策制度事实及受影响的具体教培业务、人员范围"]},
+    "OP_WORLD_2022_02":{"facts":["TEC-2022-001"],"action":"年度学习","checks":[],"missing":["当地服务、账号及设备的可用性"]},
+    "OP_CN_2025_02":{"facts":["TEC-2022-001"],"action":"年度学习","checks":["mainland"],"missing":["指定服务的本地可用性、设备和技能"]} 
+  },
+  "career": {
+    "education":[],"research":[],"general_work":[],"sales":["sales"],"service":[],
+    "engineering":["tech"],"technology":["tech"],"business":[],"finance":["finance"],
+    "management":[],"operations":["ops"],"sports":[],"coaching":[]
+  },
+  "social": {"peer":["classmate","xueba"],"mentor":["teacher"],"collaborator":["client"]},
+  "aliases": [
+    ["CN_2013_01","WORLD_2013_01"],
+    ["CN_2020_01","WORLD_2020_01"]
+  ]
+}

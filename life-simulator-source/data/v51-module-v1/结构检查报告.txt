@@ -1,0 +1,1 @@
+PASS: 75 actions, 12 paths, 120 talents, 36 choices, 20 history opportunities; unique IDs, references, tags, stage targets, disabled defaults. Structural checks only.

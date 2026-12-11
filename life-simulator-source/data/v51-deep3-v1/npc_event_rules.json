@@ -1,0 +1,278 @@
+[
+  {
+    "id": "NPC_EVT001",
+    "title": "同学迁居",
+    "role": "classmate",
+    "source_evidence": "relocation_completed",
+    "action_id": "ACT044",
+    "gate_description": "联系仍可达",
+    "possible_result": "异地友谊",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT002",
+    "title": "同学升学",
+    "role": "classmate",
+    "source_evidence": "admission_confirmed",
+    "action_id": "ACT050",
+    "gate_description": "双方有共同学习目标",
+    "possible_result": "学习合作",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT003",
+    "title": "导师退休",
+    "role": "mentor",
+    "source_evidence": "retirement_confirmed",
+    "action_id": "ACT044",
+    "gate_description": "导师愿意交接",
+    "possible_result": "传承机会",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT004",
+    "title": "同事离职",
+    "role": "coworker",
+    "source_evidence": "employment_ended",
+    "action_id": "ACT044",
+    "gate_description": "双方仍有联系",
+    "possible_result": "职业信息",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT005",
+    "title": "朋友创业邀约",
+    "role": "friend",
+    "source_evidence": "business_offer_created",
+    "action_id": "ACT028",
+    "gate_description": "邀约有效且双方同意",
+    "possible_result": "合伙协商",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT006",
+    "title": "伙伴经营困难",
+    "role": "partner",
+    "source_evidence": "business_cashflow_shortfall",
+    "action_id": "ACT030",
+    "gate_description": "同一企业仍经营",
+    "possible_result": "经营复盘",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT007",
+    "title": "伴侣异地岗位",
+    "role": "spouse",
+    "source_evidence": "job_offer_received",
+    "action_id": "ACT068",
+    "gate_description": "双方关系有效且岗位未过期",
+    "possible_result": "家庭协商",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT008",
+    "title": "父母照护需求",
+    "role": "parent",
+    "source_evidence": "care_need_recorded",
+    "action_id": "ACT040",
+    "gate_description": "亲属在世且照护需求仍存在",
+    "possible_result": "家庭分工",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT009",
+    "title": "子女升学",
+    "role": "child",
+    "source_evidence": "admission_confirmed",
+    "action_id": "ACT033",
+    "gate_description": "实际教育费用存在",
+    "possible_result": "家庭预算",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT010",
+    "title": "朋友退休",
+    "role": "friend",
+    "source_evidence": "retirement_confirmed",
+    "action_id": "ACT047",
+    "gate_description": "双方愿意参与且资源可用",
+    "possible_result": "共同活动",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT011",
+    "title": "旧同事引荐",
+    "role": "coworker",
+    "source_evidence": "referral_offer_created",
+    "action_id": "ACT046",
+    "gate_description": "真实岗位及引荐意愿",
+    "possible_result": "职业机会",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  },
+  {
+    "id": "NPC_EVT012",
+    "title": "昔日学员回访",
+    "role": "mentee",
+    "source_evidence": "contact_offer_created",
+    "action_id": "ACT045",
+    "gate_description": "曾有真实指导记录且联系可达",
+    "possible_result": "伏笔回响",
+    "required_entity_binding": [
+      "npc_id",
+      "source_event_id",
+      "relationship_id"
+    ],
+    "cancel_if": [
+      "npc_deceased",
+      "source_invalid",
+      "offer_expired",
+      "relationship_ineligible"
+    ],
+    "dedup": "life_id+npc_id+source_event_id+rule_id",
+    "enabled": false,
+    "adapter_status": "unmapped"
+  }
+]

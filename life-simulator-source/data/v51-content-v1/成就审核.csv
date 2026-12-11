@@ -1,0 +1,31 @@
+﻿id,name,action_ids,evidence_condition,min_distinct_evidence,threshold_status,requires_actual_outcome,award_once,score_delta,enabled
+ACH001,持续学习,"['ACT001', 'ACT003', 'ACT004']",不同年度有效学习记录,3,proposed,True,True,,False
+ACH002,解题进步,['ACT002'],实际能力提升记录,3,proposed,True,True,,False
+ACH003,研究探索者,['ACT005'],完成真实研究课题,2,proposed,True,True,,False
+ACH004,改变命运的考试,"['ACT008', 'ACT009']",同一教育路径考试及实际录取,2,proposed,True,True,,False
+ACH005,完成学业,['ACT010'],真实毕业记录,1,proposed,True,True,,False
+ACH006,技能积累者,['ACT011'],不同年度技能训练成果,3,proposed,True,True,,False
+ACH007,职业新起点,"['ACT012', 'ACT013']",同一岗位求职及录用入职,2,proposed,True,True,,False
+ACH008,专业贡献,"['ACT015', 'ACT018']",真实项目成果,3,proposed,True,True,,False
+ACH009,团队担当,['ACT020'],实际团队管理成果,3,proposed,True,True,,False
+ACH010,异乡新生活,"['ACT022', 'ACT023']",真实试工与迁居,2,proposed,True,True,,False
+ACH011,从零开始,"['ACT026', 'ACT029']",同一经营实体筹备及实际开业,2,proposed,True,True,,False
+ACH012,经营改进,"['ACT030', 'ACT031']",同一企业复盘后实际改善,2,proposed,True,True,,False
+ACH013,有序退出,['ACT032'],实际清算且债务依法处理,1,proposed,True,True,,False
+ACH014,量入为出,"['ACT033', 'ACT034']",不同年度预算执行及储蓄,3,proposed,True,True,,False
+ACH015,安居,['ACT038'],实际产权与账务记录,1,proposed,True,True,,False
+ACH016,偿债里程碑,['ACT039'],真实债务余额下降至零,1,proposed,True,True,,False
+ACH017,家庭协作,['ACT040'],双方同意且实际履行,3,proposed,True,True,,False
+ACH018,照护承诺,"['ACT041', 'ACT075']",不同年度真实照护记录,3,proposed,True,True,,False
+ACH019,一生挚友,"['ACT044', 'ACT045', 'ACT049']",同一NPC跨至少十年真实互动,3,proposed,True,True,,False
+ACH020,合作伙伴,"['ACT046', 'ACT050']",实际合作成果,2,proposed,True,True,,False
+ACH021,艺术创作者,['ACT053'],不同真实作品,3,proposed,True,True,,False
+ACH022,手工匠心,['ACT054'],不同真实作品,3,proposed,True,True,,False
+ACH023,技术探索,['ACT055'],不同实验及实际记录,3,proposed,True,True,,False
+ACH024,数字学习者,['ACT056'],实际数字技能提升,3,proposed,True,True,,False
+ACH025,坚持运动,['ACT057'],不同年度适龄训练,3,proposed,True,True,,False
+ACH026,生活经营者,"['ACT058', 'ACT059', 'ACT060']",不同年度生活实践,3,proposed,True,True,,False
+ACH027,经验传承,['ACT061'],真实受指导者及教学记录,3,proposed,True,True,,False
+ACH028,逆境再起,"['ACT063', 'ACT065', 'ACT013']",真实危机后再学习并重新入职,3,proposed,True,True,,False
+ACH029,晚年新篇,"['ACT066', 'ACT052']",退休后持续兴趣实践,2,proposed,True,True,,False
+ACH030,共同生活,"['ACT073', 'ACT074']",双方同意且真实婚姻登记,2,proposed,True,True,,False

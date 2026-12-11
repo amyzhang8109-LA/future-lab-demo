@@ -1,0 +1,77 @@
+{
+  "history": {
+    "WORLD_1995_01": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "WTO 官方周年时间线明确写明 1995 年 1 月 1 日成立。仅展示背景。",
+      "source_url": "https://www.wto.org/english/thewto_e/25y_e/25ytimeline_e.htm",
+      "allow_display": true,
+      "event_date": "1995-01-01"
+    },
+    "CN_1971_01": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "国防部转载编年资料确认联大通过第 2758 号决议日期。仅展示背景。",
+      "source_url": "https://www.mod.gov.cn/gfbw/qwfb/4851535_6.html",
+      "allow_display": true,
+      "event_date": "1971-10-25"
+    },
+    "CN_1978_02": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "新华社大事记记载大会 3 月 18 日至 31 日举行。展示开幕日期。",
+      "source_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "allow_display": true,
+      "event_date": "1978-03-18"
+    },
+    "CN_1986_01": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "新华社大事记记载全国人大 4 月 12 日通过义务教育法。仅展示通过日期，不能据此判断地方实际实施。",
+      "source_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "allow_display": true,
+      "event_date": "1986-04-12"
+    },
+    "CN_1957_01": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "首届中国出口商品交易会于广州举行。",
+      "source_url": "https://www.mod.gov.cn/gfbw/qwfb/4851535_4.html",
+      "allow_display": true,
+      "event_date": "1957-04-25",
+      "display_title": "首届广交会",
+      "display_summary": "首届中国出口商品交易会于广州举行。"
+    },
+    "CN_1983_02": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "中国第一台亿次巨型计算机银河Ⅰ在长沙通过国家鉴定。",
+      "source_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "allow_display": true,
+      "event_date": "1983-12-06",
+      "display_title": "银河Ⅰ通过国家鉴定",
+      "display_summary": "中国第一台亿次巨型计算机银河Ⅰ在长沙通过国家鉴定。"
+    },
+    "CN_1985_01": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "中共中央作出教育体制改革决定，提出有步骤实行九年制义务教育。",
+      "source_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "allow_display": true,
+      "event_date": "1985-05-27",
+      "display_title": "教育体制改革决定发布",
+      "display_summary": "中共中央作出教育体制改革决定，提出有步骤实行九年制义务教育。"
+    },
+    "CN_1986_02": {
+      "reviewer": "Codex 史料复核",
+      "date": "2026-12-09",
+      "basis": "中共中央、国务院转发《高技术研究发展计划纲要》。3月已提出计划，11月日期指纲要转发。",
+      "source_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+      "allow_display": true,
+      "event_date": "1986-11-18",
+      "display_title": "八六三计划纲要转发",
+      "display_summary": "中共中央、国务院转发《高技术研究发展计划纲要》。3月已提出计划，11月日期指纲要转发。"
+    }
+  },
+  "rules": {}
+}

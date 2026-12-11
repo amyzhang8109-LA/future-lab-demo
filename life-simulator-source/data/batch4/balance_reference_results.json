@@ -1,0 +1,22 @@
+{
+  "trials": 100000,
+  "seed": 20261207,
+  "assumption": "六张独立稀有度抽取，选最高三张，假设同一效果通道；非真实天赋池或引擎",
+  "rarity_counts": {
+    "3": 42100,
+    "2": 101972,
+    "0": 269392,
+    "1": 180481,
+    "4": 6055
+  },
+  "cap_hit_rate": {
+    "growth_bonus": 0.52913,
+    "opportunity_bonus": 0.3261,
+    "success_bonus_pp": 0.57317
+  },
+  "caps": {
+    "growth_bonus": 0.25,
+    "opportunity_bonus": 0.35,
+    "success_bonus_pp": 8
+  }
+}

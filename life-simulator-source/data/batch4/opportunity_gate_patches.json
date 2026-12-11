@@ -1,0 +1,4406 @@
+[
+  {
+    "opportunity_id": "OP_CN_1977_01",
+    "event_id": "CN_1977_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对当年报考资格及学习资源",
+    "earliest_year": 1977,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "参加备考",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1980_01",
+    "event_id": "CN_1980_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对迁移政策、年龄、岗位和路费",
+    "earliest_year": 1980,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1990_01",
+    "event_id": "CN_1990_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "financial_service_available",
+      "transaction_or_consultation_eligibility",
+      "funds_if_transaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对开户资格、交易地点和可支配资金",
+    "earliest_year": 1990,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习规则",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂不参与",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1992_01",
+    "event_id": "CN_1992_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对经营资格、资金及当地市场",
+    "earliest_year": 1992,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查需求",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续就业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1994_01",
+    "event_id": "CN_1994_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对当地接入条件及设备",
+    "earliest_year": 1994,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习电脑",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1998_01",
+    "event_id": "CN_1998_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "housing_policy_applicable",
+      "housing_service_available",
+      "budget_if_transaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对住房政策、单位及家庭预算",
+    "earliest_year": 1998,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解购房条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续租住",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1999_01",
+    "event_id": "CN_1999_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对招生资格及学费",
+    "earliest_year": 1999,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "准备考试",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "选择职业教育",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2001_01",
+    "event_id": "CN_2001_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对岗位需求和语言能力",
+    "earliest_year": 2001,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习外语",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "了解企业岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2003_02",
+    "event_id": "CN_2003_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对平台可用性、设备及经营资格",
+    "earliest_year": 2003,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查市场",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂缓经营",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_WORLD_2008_01",
+    "event_id": "WORLD_2008_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "仅在受影响行业及地区触发",
+    "earliest_year": 2008,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "检查预算",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "探索转岗",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2009_01",
+    "event_id": "CN_2009_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对当地网络和设备条件",
+    "earliest_year": 2009,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持现状",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2011_01",
+    "event_id": "CN_2011_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "activity_available",
+      "age_and_participation_eligibility",
+      "npc_consent_if_interaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对设备、网络及年龄",
+    "earliest_year": 2011,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "联系老友",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持原方式",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2021_02",
+    "event_id": "CN_2021_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对实际从业范围及政策适用性",
+    "earliest_year": 2021,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "探索转岗",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "学习新技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_WORLD_2022_02",
+    "event_id": "WORLD_2022_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对当地服务可用性与设备",
+    "earliest_year": 2022,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习工具",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂不使用",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2025_02",
+    "event_id": "CN_2025_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "核对服务可用性及实际技能",
+    "earliest_year": 2025,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "尝试学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1950_03",
+    "event_id": "CN_1950_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "具备当年招生资格的青年",
+    "earliest_year": 1950,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询招生简章",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1951_01",
+    "event_id": "CN_1951_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适用劳动保险的职工",
+    "earliest_year": 1951,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "向单位核实待遇",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保留现有安排",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1952_01",
+    "event_id": "CN_1952_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available",
+      "recruitment_window_open"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "受院系调整影响的学生",
+    "earliest_year": 1952,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询专业去向",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "维持原专业意愿",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1952_03",
+    "event_id": "CN_1952_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [
+      "成渝铁路沿线"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "成渝沿线求职者",
+    "earliest_year": 1952,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询铁路岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1953_03",
+    "event_id": "CN_1953_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "鞍山相关工业求职者",
+    "earliest_year": 1953,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "申请学徒岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "寻找其他工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1956_03",
+    "event_id": "CN_1956_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "长春相关求职者",
+    "earliest_year": 1956,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解工厂招工",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原职业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1956_05",
+    "event_id": "CN_1956_05",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有教学资源的学习者",
+    "earliest_year": 1956,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "参加语言学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "自行练习",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1957_01",
+    "event_id": "CN_1957_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "广州相关单位从业者",
+    "earliest_year": 1957,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "申请业务学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1957_02",
+    "event_id": "CN_1957_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match",
+      "route_operational",
+      "travel_access"
+    ],
+    "region_candidates": [
+      "武汉"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "武汉两岸居民",
+    "earliest_year": 1957,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实交通路线",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "维持原通勤",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1958_04",
+    "event_id": "CN_1958_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合招生条件的青年",
+    "earliest_year": 1958,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解专业招生",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "选择其他学校",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1960_01",
+    "event_id": "CN_1960_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合招工条件的劳动者",
+    "earliest_year": 1960,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询招工信息",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在原单位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1961_02",
+    "event_id": "CN_1961_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "受精简影响的职工",
+    "earliest_year": 1961,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实安置方案",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "寻求家庭支持",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1963_03",
+    "event_id": "CN_1963_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "具备医疗资质且符合选派条件者",
+    "earliest_year": 1963,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解单位选派",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续本地服务",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1965_03",
+    "event_id": "CN_1965_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "北京相关工程从业者",
+    "earliest_year": 1965,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解项目岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1966_02",
+    "event_id": "CN_1966_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "受招生中断影响的青年",
+    "earliest_year": 1966,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "维持自学计划",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "探索当时可行路径",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1968_01",
+    "event_id": "CN_1968_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "实际受政策影响的青年",
+    "earliest_year": 1968,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实安置及生活条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "寻求家庭联系",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1968_02",
+    "event_id": "CN_1968_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match",
+      "route_operational",
+      "travel_access"
+    ],
+    "region_candidates": [
+      "南京"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "南京相关居民",
+    "earliest_year": 1968,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实交通条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "维持原路线",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1970_02",
+    "event_id": "CN_1970_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "成昆沿线适龄求职者",
+    "earliest_year": 1970,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询当地岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续本地工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1973_01",
+    "event_id": "CN_1973_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有农业试验或推广资源者",
+    "earliest_year": 1973,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "参加技术学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "沿用原生产方式",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1974_01",
+    "event_id": "CN_1974_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "陕西相关专业学习者",
+    "earliest_year": 1974,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解文博岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1978_02",
+    "event_id": "CN_1978_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有科研教育背景者",
+    "earliest_year": 1978,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询科研岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续现有工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1978_03",
+    "event_id": "CN_1978_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地允许试点的农户",
+    "earliest_year": 1978,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实承包条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "维持现有生产",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1979_03",
+    "event_id": "CN_1979_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有合资企业岗位的地区求职者",
+    "earliest_year": 1979,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解岗位要求",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1979_04",
+    "event_id": "CN_1979_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合当地招工及迁移条件者",
+    "earliest_year": 1979,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1980_04",
+    "event_id": "CN_1980_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地允许个体经营的成年人",
+    "earliest_year": 1980,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实登记及成本",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续就业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1981_01",
+    "event_id": "CN_1981_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "activity_available",
+      "age_and_participation_eligibility",
+      "npc_consent_if_interaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有训练资源的学生或成人",
+    "earliest_year": 1981,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "报名训练",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "选择其他运动",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1982_02",
+    "event_id": "CN_1982_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适用当地承包政策的农户",
+    "earliest_year": 1982,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实土地及生产安排",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持原计划",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1983_02",
+    "event_id": "CN_1983_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有专业教育资源者",
+    "earliest_year": 1983,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询计算机课程",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1983_03",
+    "event_id": "CN_1983_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合研究生招生资格者",
+    "earliest_year": 1983,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询培养单位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续现有职业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1984_01",
+    "event_id": "CN_1984_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [
+      "天津",
+      "上海",
+      "大连",
+      "秦皇岛",
+      "烟台",
+      "青岛",
+      "连云港",
+      "南通",
+      "宁波",
+      "温州",
+      "福州",
+      "广州",
+      "湛江",
+      "北海"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "开放城市相关求职者",
+    "earliest_year": 1984,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查招聘及住宿",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1985_01",
+    "event_id": "CN_1985_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适龄学生及符合条件的成人",
+    "earliest_year": 1985,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询职业学校",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续普通教育",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1985_03",
+    "event_id": "CN_1985_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有真实技术成果的研发者",
+    "earliest_year": 1985,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询专利申请",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续研发",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1986_01",
+    "event_id": "CN_1986_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适龄儿童及监护人",
+    "earliest_year": 1986,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实当地入学安排",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询其他合法教育路径",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1986_02",
+    "event_id": "CN_1986_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有专业学习或研发资源者",
+    "earliest_year": 1986,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解研究方向",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原专业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1987_01",
+    "event_id": "CN_1987_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "activity_available",
+      "age_and_participation_eligibility",
+      "npc_consent_if_interaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有真实亲属且符合往来条件者",
+    "earliest_year": 1987,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实探亲手续",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持通信",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1987_02",
+    "event_id": "CN_1987_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "广东相关通信从业者",
+    "earliest_year": 1987,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解技术培训",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1987_04",
+    "event_id": "CN_1987_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [
+      "北京"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "北京相关适龄求职者",
+    "earliest_year": 1987,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解门店招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "选择其他服务岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1988_01",
+    "event_id": "CN_1988_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [
+      "海南"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合迁移和招聘条件者",
+    "earliest_year": 1988,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查岗位及生活成本",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1988_02",
+    "event_id": "CN_1988_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "具备技术积累及项目资源者",
+    "earliest_year": 1988,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解项目条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续研发",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1988_03",
+    "event_id": "CN_1988_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [
+      "沪嘉沿线"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "沪嘉沿线相关从业者",
+    "earliest_year": 1988,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解物流岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1990_04",
+    "event_id": "CN_1990_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [
+      "上海浦东"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合当地招聘条件者",
+    "earliest_year": 1990,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询岗位及住房",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在原地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1991_03",
+    "event_id": "CN_1991_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有技术能力且当地有岗位者",
+    "earliest_year": 1991,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询园区招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1992_05",
+    "event_id": "CN_1992_05",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合当年金融从业要求者",
+    "earliest_year": 1992,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解岗位资格",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原行业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1993_02",
+    "event_id": "CN_1993_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "计划经营且符合登记条件者",
+    "earliest_year": 1993,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询公司登记",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持原经营方式",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1994_03",
+    "event_id": "CN_1994_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "具备岗位要求的求职者",
+    "earliest_year": 1994,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询通信招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原行业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1995_01",
+    "event_id": "CN_1995_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适用劳动法的职工",
+    "earliest_year": 1995,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实合同及权益",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询单位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1995_02",
+    "event_id": "CN_1995_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "activity_available",
+      "age_and_participation_eligibility",
+      "npc_consent_if_interaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "实际适用工时制度者",
+    "earliest_year": 1995,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "安排兴趣活动",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "休息陪伴家人",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1996_01",
+    "event_id": "CN_1996_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合当地培训条件者",
+    "earliest_year": 1996,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询职业教育",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续现有学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1996_04",
+    "event_id": "CN_1996_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "京九沿线求职者",
+    "earliest_year": 1996,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实交通及岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1997_02",
+    "event_id": "CN_1997_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "实际受改制影响的职工",
+    "earliest_year": 1997,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实安置及转岗",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续现有岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1997_03",
+    "event_id": "CN_1997_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适用企业职工养老制度者",
+    "earliest_year": 1997,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核对参保记录",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询单位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1998_04",
+    "event_id": "CN_1998_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "具备设备及当地技术岗位者",
+    "earliest_year": 1998,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习网络软件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_1999_05",
+    "event_id": "CN_1999_05",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合当年试点及申请条件的学生",
+    "earliest_year": 1999,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询学校资助",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "寻找其他资助",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2000_01",
+    "event_id": "CN_2000_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "相关地区有真实岗位者",
+    "earliest_year": 2000,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查项目招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2000_02",
+    "event_id": "CN_2000_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有电脑网络资源者",
+    "earliest_year": 2000,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习信息检索",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2002_02",
+    "event_id": "CN_2002_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "financial_service_available",
+      "transaction_or_consultation_eligibility",
+      "funds_if_transaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有当地银行服务的成年人",
+    "earliest_year": 2002,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实支付服务",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续现金支付",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2003_04",
+    "event_id": "CN_2003_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地试点覆盖的农村家庭",
+    "earliest_year": 2003,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实参合条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询当地机构",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2004_02",
+    "event_id": "CN_2004_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "具备相关技能且有岗位者",
+    "earliest_year": 2004,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解国际业务岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2004_03",
+    "event_id": "CN_2004_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有电子交易需求且符合适用条件者",
+    "earliest_year": 2004,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实电子签名规则",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续纸质流程",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2005_03",
+    "event_id": "CN_2005_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "financial_service_available",
+      "transaction_or_consultation_eligibility",
+      "funds_if_transaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有合法交易资格的投资者",
+    "earliest_year": 2005,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实持仓及规则",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂不交易",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2006_01",
+    "event_id": "CN_2006_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "实际适用农业税取消的农户",
+    "earliest_year": 2006,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "重新核算家庭预算",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "维持原支出",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2006_02",
+    "event_id": "CN_2006_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合当地岗位及出行条件者",
+    "earliest_year": 2006,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2006_04",
+    "event_id": "CN_2006_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地政策覆盖的家庭",
+    "earliest_year": 2006,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实学校收费",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询教育部门",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2007_04",
+    "event_id": "CN_2007_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地试点适用居民",
+    "earliest_year": 2007,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实参保条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询当地机构",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2008_01",
+    "event_id": "CN_2008_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "activity_available",
+      "age_and_participation_eligibility",
+      "npc_consent_if_interaction",
+      "recruitment_window_open"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合招募条件且尚在招募期者",
+    "earliest_year": 2008,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询志愿岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "参加社区活动",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2008_04",
+    "event_id": "CN_2008_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match",
+      "route_operational",
+      "travel_access"
+    ],
+    "region_candidates": [
+      "京津沿线"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "京津沿线有通勤需求者",
+    "earliest_year": 2008,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核算交通成本",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "维持原通勤",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2008_06",
+    "event_id": "CN_2008_06",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适用劳动合同法的职工",
+    "earliest_year": 2008,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实合同条款",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询单位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2009_02",
+    "event_id": "CN_2009_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "financial_service_available",
+      "transaction_or_consultation_eligibility",
+      "funds_if_transaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合当年交易资格者",
+    "earliest_year": 2009,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解风险及规则",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂不交易",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2009_03",
+    "event_id": "CN_2009_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地试点适用居民",
+    "earliest_year": 2009,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实参保条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持现有安排",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2009_04",
+    "event_id": "CN_2009_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "示范地区有相关岗位者",
+    "earliest_year": 2009,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解技能培训",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原行业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2010_01",
+    "event_id": "CN_2010_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "activity_available",
+      "age_and_participation_eligibility",
+      "npc_consent_if_interaction",
+      "recruitment_window_open"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合活动招募条件者",
+    "earliest_year": 2010,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询服务岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "参加本地活动",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2011_02",
+    "event_id": "CN_2011_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有当地传承资源者",
+    "earliest_year": 2011,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询学习机会",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原兴趣",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2011_04",
+    "event_id": "CN_2011_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match",
+      "route_operational",
+      "travel_access"
+    ],
+    "region_candidates": [
+      "京沪沿线"
+    ],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "京沪沿线有出行需求者",
+    "earliest_year": 2011,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核算交通成本",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持原安排",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2012_03",
+    "event_id": "CN_2012_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有技术教育资源者",
+    "earliest_year": 2012,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习导航应用",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2013_02",
+    "event_id": "CN_2013_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "上海相关行业经营者",
+    "earliest_year": 2013,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实适用政策",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原业务",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2013_03",
+    "event_id": "CN_2013_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地有网络设备资源者",
+    "earliest_year": 2013,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习应用开发",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2014_01",
+    "event_id": "CN_2014_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "financial_service_available",
+      "transaction_or_consultation_eligibility",
+      "funds_if_transaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合沪港通交易资格者",
+    "earliest_year": 2014,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解准入与风险",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂不参与",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2014_03",
+    "event_id": "CN_2014_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有迁移需求且符合当地条件者",
+    "earliest_year": 2014,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实落户政策",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "维持原户籍",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2015_02",
+    "event_id": "CN_2015_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有真实业务及数字资源者",
+    "earliest_year": 2015,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查数字化需求",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持原流程",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2015_03",
+    "event_id": "CN_2015_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "制造业相关从业者",
+    "earliest_year": 2015,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解技术培训",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2016_03",
+    "event_id": "CN_2016_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有科普或专业教育资源者",
+    "earliest_year": 2016,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "参加科普学习",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原兴趣",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2017_02",
+    "event_id": "CN_2017_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合铁路岗位条件者",
+    "earliest_year": 2017,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询培训招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2017_03",
+    "event_id": "CN_2017_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有合法学习资源者",
+    "earliest_year": 2017,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "学习合规安全知识",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2018_04",
+    "event_id": "CN_2018_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合参展或业务条件者",
+    "earliest_year": 2018,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查采购需求",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持原业务",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2019_01",
+    "event_id": "CN_2019_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "当地有设备及培训资源者",
+    "earliest_year": 2019,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "了解通信技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2019_02",
+    "event_id": "CN_2019_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "financial_service_available",
+      "transaction_or_consultation_eligibility",
+      "funds_if_transaction"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合交易资格者",
+    "earliest_year": 2019,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实风险及准入",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂不参与",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2020_05",
+    "event_id": "CN_2020_05",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有当地岗位且符合迁移条件者",
+    "earliest_year": 2020,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查招聘",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2021_05",
+    "event_id": "CN_2021_05",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "business_or_activity_legal",
+      "market_or_service_available",
+      "required_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "处理个人信息的相关从业者",
+    "earliest_year": 2021,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实合规流程",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "暂停不合规处理",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2022_04",
+    "event_id": "CN_2022_04",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "admission_or_training_eligibility",
+      "education_provider_available",
+      "study_resources_available"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合招生或培训条件者",
+    "earliest_year": 2022,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "咨询职业学校",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续现有职业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2023_02",
+    "event_id": "CN_2023_02",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合航空岗位要求者",
+    "earliest_year": 2023,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "查询招聘及培训",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2023_03",
+    "event_id": "CN_2023_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "technology_locally_available",
+      "equipment_or_learning_resources",
+      "lawful_access"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有合法服务及业务需求者",
+    "earliest_year": 2023,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实应用规范",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原流程",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2024_03",
+    "event_id": "CN_2024_03",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "job_or_relevant_service_available",
+      "employment_or_service_eligibility",
+      "occupation_or_affected_status_match"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "有当地产业岗位者",
+    "earliest_year": 2024,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "调查技能要求",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "继续原职业",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2025_01",
+    "event_id": "CN_2025_01",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "适用渐进式退休制度者",
+    "earliest_year": 2025,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实个人退休条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "咨询社保机构",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  },
+  {
+    "opportunity_id": "OP_CN_2025_05",
+    "event_id": "CN_2025_05",
+    "required_gates": [
+      "historical_fact_approved",
+      "event_occurred",
+      "local_effective_date_known_and_reached",
+      "opportunity_window_confirmed_open",
+      "existing_engine_action_mapped",
+      "existing_engine_eligibility",
+      "actual_region_access",
+      "household_or_person_policy_applicable",
+      "local_service_available",
+      "documented_eligibility"
+    ],
+    "region_candidates": [],
+    "region_candidates_status": "design_hint_not_authoritative",
+    "eligibility_review": "符合实际补贴资格的家庭",
+    "earliest_year": 2025,
+    "local_effective_date": null,
+    "window_end": null,
+    "window_status": "unresolved",
+    "choice_mapping": [
+      {
+        "label": "核实申请条件",
+        "action_ref": null,
+        "mode": "requires_review"
+      },
+      {
+        "label": "保持原预算",
+        "action_ref": null,
+        "mode": "requires_review"
+      }
+    ],
+    "talent_required": false,
+    "unknown_policy": "deny",
+    "settlement": "existing_engine_only",
+    "execution_enabled": false,
+    "once_key": "life_id+opportunity_id"
+  }
+]

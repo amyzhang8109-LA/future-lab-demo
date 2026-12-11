@@ -1,0 +1,1562 @@
+[
+  {
+    "talent_id": "T001",
+    "activity_tag": "study",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T002",
+    "activity_tag": "memory",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T003",
+    "activity_tag": "math",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T004",
+    "activity_tag": "transfer",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T005",
+    "activity_tag": "reading",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T006",
+    "activity_tag": "language",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T007",
+    "activity_tag": "focus",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T008",
+    "activity_tag": "problem_solving",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T009",
+    "activity_tag": "research",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T010",
+    "activity_tag": "general_learning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T011",
+    "activity_tag": "persistence",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T012",
+    "activity_tag": "optimism",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T013",
+    "activity_tag": "crisis",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T014",
+    "activity_tag": "habit",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T015",
+    "activity_tag": "exploration",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T016",
+    "activity_tag": "risk_review",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T017",
+    "activity_tag": "adaptation",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T018",
+    "activity_tag": "patience",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T019",
+    "activity_tag": "goal",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T020",
+    "activity_tag": "reflection",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T021",
+    "activity_tag": "meet",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T022",
+    "activity_tag": "empathy",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T023",
+    "activity_tag": "debate",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T024",
+    "activity_tag": "rapport",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T025",
+    "activity_tag": "observation",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T026",
+    "activity_tag": "loyalty",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T027",
+    "activity_tag": "listening",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T028",
+    "activity_tag": "introduction",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T029",
+    "activity_tag": "humor",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T030",
+    "activity_tag": "organize",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T031",
+    "activity_tag": "business",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T032",
+    "activity_tag": "accounting",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T033",
+    "activity_tag": "budgeting",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T034",
+    "activity_tag": "negotiation",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T035",
+    "activity_tag": "market",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T036",
+    "activity_tag": "resources",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T037",
+    "activity_tag": "planning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T038",
+    "activity_tag": "risk_review",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T039",
+    "activity_tag": "sales",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T040",
+    "activity_tag": "entrepreneurship",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T041",
+    "activity_tag": "lead",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T042",
+    "activity_tag": "execution",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T043",
+    "activity_tag": "responsibility",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T044",
+    "activity_tag": "strategy",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T045",
+    "activity_tag": "coordination",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T046",
+    "activity_tag": "decision",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T047",
+    "activity_tag": "recruiting",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T048",
+    "activity_tag": "planning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T049",
+    "activity_tag": "teamwork",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T050",
+    "activity_tag": "systems",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T051",
+    "activity_tag": "technology",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T052",
+    "activity_tag": "craft",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T053",
+    "activity_tag": "design",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T054",
+    "activity_tag": "spatial",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T055",
+    "activity_tag": "experiment",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T056",
+    "activity_tag": "invention",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T057",
+    "activity_tag": "digital",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T058",
+    "activity_tag": "engineering",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T059",
+    "activity_tag": "precision",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T060",
+    "activity_tag": "transfer",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T061",
+    "activity_tag": "music",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T062",
+    "activity_tag": "painting",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T063",
+    "activity_tag": "writing",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T064",
+    "activity_tag": "acting",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T065",
+    "activity_tag": "aesthetics",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T066",
+    "activity_tag": "photography",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T067",
+    "activity_tag": "storytelling",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T068",
+    "activity_tag": "dance",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T069",
+    "activity_tag": "craft",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T070",
+    "activity_tag": "culture",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T071",
+    "activity_tag": "endurance",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T072",
+    "activity_tag": "sprint",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T073",
+    "activity_tag": "coordination",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T074",
+    "activity_tag": "reaction",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T075",
+    "activity_tag": "balance",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T076",
+    "activity_tag": "strength",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T077",
+    "activity_tag": "flexibility",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T078",
+    "activity_tag": "sports",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T079",
+    "activity_tag": "outdoor",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T080",
+    "activity_tag": "habit",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T081",
+    "activity_tag": "living",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T082",
+    "activity_tag": "cooking",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T083",
+    "activity_tag": "emotion",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T084",
+    "activity_tag": "care",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T085",
+    "activity_tag": "teaching",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T086",
+    "activity_tag": "planning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T087",
+    "activity_tag": "home",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T088",
+    "activity_tag": "loyalty",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T089",
+    "activity_tag": "contentment",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T090",
+    "activity_tag": "solitude",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T091",
+    "activity_tag": "trend",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T092",
+    "activity_tag": "exploration",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T093",
+    "activity_tag": "recovery",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T094",
+    "activity_tag": "late_learning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T095",
+    "activity_tag": "early_learning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T096",
+    "activity_tag": "transfer",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T097",
+    "activity_tag": "recruiting",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T098",
+    "activity_tag": "adult_learning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T099",
+    "activity_tag": "migration",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "T100",
+    "activity_tag": "general_learning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L001",
+    "activity_tag": "study",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L002",
+    "activity_tag": "trend",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L003",
+    "activity_tag": "business",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L004",
+    "activity_tag": "lead",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "collaborator"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L005",
+    "activity_tag": "technology",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L006",
+    "activity_tag": "recovery",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L007",
+    "activity_tag": "late_learning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L008",
+    "activity_tag": "transfer",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L009",
+    "activity_tag": "introduction",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L010",
+    "activity_tag": "craft",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L011",
+    "activity_tag": "research",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L012",
+    "activity_tag": "teaching",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L013",
+    "activity_tag": "music",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L014",
+    "activity_tag": "language",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L015",
+    "activity_tag": "crisis",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L016",
+    "activity_tag": "organize",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L017",
+    "activity_tag": "invention",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L018",
+    "activity_tag": "endurance",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L019",
+    "activity_tag": "storytelling",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  },
+  {
+    "talent_id": "L020",
+    "activity_tag": "adult_learning",
+    "encounter_context": "shared_activity",
+    "npc_roles": [
+      "peer",
+      "mentor"
+    ],
+    "requires_actual_encounter": true,
+    "requires_npc_consent": true,
+    "automatic_trust_bonus": 0,
+    "enabled": false
+  }
+]

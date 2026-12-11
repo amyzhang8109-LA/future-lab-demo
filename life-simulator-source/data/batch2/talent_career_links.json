@@ -1,0 +1,1283 @@
+[
+  {
+    "talent_id": "T001",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "study",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T002",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "memory",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T003",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "math",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T004",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "transfer",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T005",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "reading",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T006",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "language",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T007",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "focus",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T008",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "problem_solving",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T009",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "research",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T010",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "general_learning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T011",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "persistence",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T012",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "optimism",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T013",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "crisis",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T014",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "habit",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T015",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "exploration",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T016",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "risk_review",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T017",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "adaptation",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T018",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "patience",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T019",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "goal",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T020",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "reflection",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T021",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "meet",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T022",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "empathy",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T023",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "debate",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T024",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "rapport",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T025",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "observation",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T026",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "loyalty",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T027",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "listening",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T028",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "introduction",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T029",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "humor",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T030",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "organize",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T031",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "business",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T032",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "accounting",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T033",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "budgeting",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T034",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "negotiation",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T035",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "market",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T036",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "resources",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T037",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "planning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T038",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "risk_review",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T039",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "sales",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T040",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "entrepreneurship",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T041",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "lead",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T042",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "execution",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T043",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "responsibility",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T044",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "strategy",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T045",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "coordination",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T046",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "decision",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T047",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "recruiting",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T048",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "planning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T049",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "teamwork",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T050",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "systems",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T051",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "technology",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T052",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "craft",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T053",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "design",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T054",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "spatial",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T055",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "experiment",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T056",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "invention",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T057",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "digital",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T058",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "engineering",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T059",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "precision",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T060",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "transfer",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T061",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "music",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T062",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "painting",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T063",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "writing",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T064",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "acting",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T065",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "aesthetics",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T066",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "photography",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T067",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "storytelling",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T068",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "dance",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T069",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "craft",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T070",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "culture",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T071",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "endurance",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T072",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "sprint",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T073",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "coordination",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T074",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "reaction",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T075",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "balance",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T076",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "strength",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T077",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "flexibility",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T078",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "sports",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T079",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "outdoor",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T080",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "habit",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T081",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "living",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T082",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "cooking",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T083",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "emotion",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T084",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "care",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T085",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "teaching",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T086",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "planning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T087",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "home",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T088",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "loyalty",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T089",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "contentment",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T090",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "solitude",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T091",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "trend",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T092",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "exploration",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T093",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "recovery",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T094",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "late_learning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T095",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "early_learning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T096",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "transfer",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T097",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "recruiting",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T098",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "adult_learning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T099",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "migration",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "T100",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "general_learning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L001",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "study",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L002",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "trend",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L003",
+    "career_tags": [
+      "business",
+      "finance"
+    ],
+    "activity_tag": "business",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L004",
+    "career_tags": [
+      "management",
+      "operations"
+    ],
+    "activity_tag": "lead",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L005",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "technology",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L006",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "recovery",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L007",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "late_learning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L008",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "transfer",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L009",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "introduction",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L010",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "craft",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L011",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "research",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L012",
+    "career_tags": [
+      "service",
+      "education"
+    ],
+    "activity_tag": "teaching",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L013",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "music",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L014",
+    "career_tags": [
+      "education",
+      "research"
+    ],
+    "activity_tag": "language",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L015",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "crisis",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L016",
+    "career_tags": [
+      "sales",
+      "service"
+    ],
+    "activity_tag": "organize",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L017",
+    "career_tags": [
+      "engineering",
+      "technology"
+    ],
+    "activity_tag": "invention",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L018",
+    "career_tags": [
+      "sports",
+      "coaching"
+    ],
+    "activity_tag": "endurance",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L019",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "storytelling",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  },
+  {
+    "talent_id": "L020",
+    "career_tags": [
+      "general_work"
+    ],
+    "activity_tag": "adult_learning",
+    "effect": "opportunity_weight_only",
+    "requires_existing_qualification": true,
+    "enabled": false
+  }
+]

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+life-sim/
+life-sim.zip
+人生模拟器_单文件版.html

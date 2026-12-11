@@ -1,0 +1,74 @@
+[
+  {
+    "event_id": "CN_1983_02",
+    "milestone_date": "1983-12-06",
+    "evidence_summary": "银河一号通过国家鉴定",
+    "date_semantics": "鉴定",
+    "evidence_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1984_01",
+    "milestone_date": "1984-05-04",
+    "evidence_summary": "决定进一步开放14个沿海港口城市",
+    "date_semantics": "政策决定",
+    "evidence_url": "https://www.nppa.gov.cn/xxfb/tt/202106/t20210628_665643.html",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1986_01",
+    "milestone_date": "1986-04-12",
+    "evidence_summary": "义务教育法获通过",
+    "date_semantics": "法律通过",
+    "evidence_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1986_02",
+    "milestone_date": "1986-11-18",
+    "evidence_summary": "高技术研究发展计划纲要转发",
+    "date_semantics": "纲要转发",
+    "evidence_url": "https://www.xinhuanet.com/politics/2021-06/28/c_1127603399.htm",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1988_01",
+    "milestone_date": "1988",
+    "evidence_summary": "全国人大会议决定海南建省及设经济特区",
+    "date_semantics": "会议决定",
+    "evidence_url": "https://www.xinhuanet.com/2021-06/28/c_1127603399.htm",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1990_04",
+    "milestone_date": "1990-04",
+    "evidence_summary": "中央决定开发浦东",
+    "date_semantics": "政策决定",
+    "evidence_url": "https://paper.people.com.cn/rmrbhwb/page/2018-03/06/10/rmrbhwb2018030610.pdf",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1998_01",
+    "milestone_date": "1998-07-03",
+    "evidence_summary": "国务院提出停止住房实物分配并逐步货币化",
+    "date_semantics": "通知发布",
+    "evidence_url": "https://www.xinhuanet.com/2021-06/28/c_1127603399.htm",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_2025_01",
+    "milestone_date": "2025-01-01",
+    "evidence_summary": "渐进式延迟退休办法开始实施",
+    "date_semantics": "实施",
+    "evidence_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202501/t20250102_3979012.html",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  }
+]

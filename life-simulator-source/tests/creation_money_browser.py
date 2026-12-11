@@ -1,0 +1,42 @@
+from playwright.sync_api import sync_playwright
+
+with sync_playwright() as p:
+    browser=p.chromium.launch(executable_path="/usr/bin/chromium",args=["--no-sandbox"])
+    page=browser.new_page(viewport={"width":390,"height":844})
+    page.set_default_timeout(5000)
+    errors=[]
+    page.on("pageerror",lambda exc:errors.append(str(exc)))
+    page.goto("http://127.0.0.1:3000/dual-v4-fixes/")
+    page.get_by_role("button",name="开启新的人生",exact=True).click()
+    page.locator("#birthYearSelect").select_option("1980")
+    page.locator("#rebirthAgeSelect").select_option("custom")
+    page.locator("#customRebirthAge").fill("1")
+    page.locator("#setup-region").select_option("二线城市")
+    page.get_by_role("button",name="下一步",exact=True).click()
+    page.locator("#setup-family").select_option("中产")
+    page.get_by_role("button",name="下一步",exact=True).click()
+    page.locator("#customGender").fill("同性恋")
+    assert page.locator("#createPortraits button:visible").count() == 12
+    page.locator("#createPortraits button:visible").first.click()
+    page.get_by_text("使用自己的照片",exact=True).click()
+    page.locator("#photoInput").set_input_files("/workspace/work/dual-v4-fixes/avatars/f25.jpg")
+    page.locator("#generatePortrait").click()
+    assert "未连接图片生成" in page.locator("#portraitStatus").inner_text()
+    assert page.locator("#photoPreviewImg").get_attribute("src").startswith("data:image/jpeg")
+    page.get_by_role("button",name="下一步",exact=True).click()
+    page.locator("#creationStart").click()
+    page.get_by_role("button",name="我的人生开始了",exact=True).click()
+    assert page.evaluate('life.age===1 && life.originProfile.gender==="同性恋" && life.cash===0 && !!life.photo')
+    page.evaluate('dispatchParentIllness(life.familyMembers.filter(p=>p.rel==="父亲"))')
+    assert page.get_by_role("button",name="继续这一年",exact=True).is_visible()
+    for text in ["零花钱","放学","帮工"]:
+        assert text not in page.locator("#choices").inner_text()
+    assert page.evaluate('life.cash===0 && life.moneyLog.some(x=>x.label.includes("家庭账户") && x.delta.family<0)')
+    page.get_by_role("button",name="继续这一年",exact=True).click()
+    page.get_by_role("button",name="进入下一年",exact=True).click()
+    assert page.evaluate('life.age===2 && life.cash===0')
+    page.get_by_role("button",name="资产",exact=True).click()
+    page.locator("summary").filter(has_text="收支账单").click()
+    assert page.get_by_text("家人就医 · 家庭账户",exact=False).first.is_visible()
+    assert not errors,errors
+    print("PASS 390px: custom identity, portrait templates, compressed upload, AI fallback, age one medical choice, personal and family cash")

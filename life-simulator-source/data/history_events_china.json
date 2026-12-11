@@ -1,0 +1,3196 @@
+[
+  {
+    "id": "CN_1950_01",
+    "year": 1950,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "土地改革法公布",
+    "historical_fact": "土地改革法公布",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1950_02",
+    "year": 1950,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "新婚姻法实施",
+    "historical_fact": "新婚姻法实施",
+    "category": "family",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用家庭政策",
+      "talent_ids": [
+        "T086",
+        "T084",
+        "T017"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1951_01",
+    "year": 1951,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "劳动保险条例公布",
+    "historical_fact": "劳动保险条例公布",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1952_01",
+    "year": 1952,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "高校院系调整",
+    "historical_fact": "高校院系调整",
+    "category": "education",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当年升学或学习条件",
+      "talent_ids": [
+        "T001",
+        "T003",
+        "T005",
+        "T098"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1953_01",
+    "year": 1953,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "第一个五年计划开始",
+    "historical_fact": "第一个五年计划开始",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1954_01",
+    "year": 1954,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "第一部中华人民共和国宪法通过",
+    "historical_fact": "第一部中华人民共和国宪法通过",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1954_02",
+    "year": 1954,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "长江淮河流域洪灾",
+    "historical_fact": "长江淮河流域洪灾",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_1955_01",
+    "year": 1955,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "粮食计划供应制度推进",
+    "historical_fact": "粮食计划供应制度推进",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1956_01",
+    "year": 1956,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "社会主义改造基本完成",
+    "historical_fact": "社会主义改造基本完成",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1956_02",
+    "year": 1956,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "工资制度改革",
+    "historical_fact": "工资制度改革",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1957_01",
+    "year": 1957,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "首届广交会",
+    "historical_fact": "首届广交会",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1958_01",
+    "year": 1958,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "人民公社化运动",
+    "historical_fact": "人民公社化运动",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1958_02",
+    "year": 1958,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "户口登记条例公布",
+    "historical_fact": "户口登记条例公布",
+    "category": "family",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用家庭政策",
+      "talent_ids": [
+        "T086",
+        "T084",
+        "T017"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1959_01",
+    "year": 1959,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "严重经济困难时期开始",
+    "historical_fact": "严重经济困难时期开始",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1960_01",
+    "year": 1960,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "大庆油田开发",
+    "historical_fact": "大庆油田开发",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1961_01",
+    "year": 1961,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "国民经济调整",
+    "historical_fact": "国民经济调整",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1961_02",
+    "year": 1961,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "城镇职工精简",
+    "historical_fact": "城镇职工精简",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1962_01",
+    "year": 1962,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "农村人民公社基本核算单位调整",
+    "historical_fact": "农村人民公社基本核算单位调整",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1963_01",
+    "year": 1963,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "学雷锋活动广泛开展",
+    "historical_fact": "学雷锋活动广泛开展",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1964_01",
+    "year": 1964,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "首颗原子弹试验成功",
+    "historical_fact": "首颗原子弹试验成功",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1965_01",
+    "year": 1965,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "西藏自治区成立",
+    "historical_fact": "西藏自治区成立",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1966_01",
+    "year": 1966,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "文化大革命开始",
+    "historical_fact": "文化大革命开始",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1966_02",
+    "year": 1966,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "普通高校招生中断",
+    "historical_fact": "普通高校招生中断",
+    "category": "education",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当年升学或学习条件",
+      "talent_ids": [
+        "T001",
+        "T003",
+        "T005",
+        "T098"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1967_01",
+    "year": 1967,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "首颗氢弹试验成功",
+    "historical_fact": "首颗氢弹试验成功",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1968_01",
+    "year": 1968,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "知识青年上山下乡扩大",
+    "historical_fact": "知识青年上山下乡扩大",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1969_01",
+    "year": 1969,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "中苏边境关系紧张",
+    "historical_fact": "中苏边境关系紧张",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1970_01",
+    "year": 1970,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "东方红一号卫星发射",
+    "historical_fact": "东方红一号卫星发射",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1971_01",
+    "year": 1971,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "恢复联合国合法席位",
+    "historical_fact": "恢复联合国合法席位",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_1972_01",
+    "year": 1972,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "中美上海公报发表",
+    "historical_fact": "中美上海公报发表",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1973_01",
+    "year": 1973,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "籼型杂交水稻研究取得突破",
+    "historical_fact": "籼型杂交水稻研究取得突破",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1974_01",
+    "year": 1974,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "秦始皇兵马俑被发现",
+    "historical_fact": "秦始皇兵马俑被发现",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1975_01",
+    "year": 1975,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "全国整顿工作推进",
+    "historical_fact": "全国整顿工作推进",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1976_01",
+    "year": 1976,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "唐山地震",
+    "historical_fact": "唐山地震",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_1976_02",
+    "year": 1976,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "文化大革命结束",
+    "historical_fact": "文化大革命结束",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1977_01",
+    "year": 1977,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "恢复高考",
+    "historical_fact": "恢复高考",
+    "category": "education",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当年升学或学习条件",
+      "talent_ids": [
+        "T001",
+        "T003",
+        "T005",
+        "T098"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1978_01",
+    "year": 1978,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "改革开放开启",
+    "historical_fact": "改革开放开启",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1979_01",
+    "year": 1979,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "中美建交",
+    "historical_fact": "中美建交",
+    "category": "international",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注国际环境及相关行业变化",
+      "talent_ids": [
+        "T006",
+        "T017",
+        "T013"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_1980_01",
+    "year": 1980,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "深圳等经济特区设立",
+    "historical_fact": "深圳等经济特区设立",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1981_01",
+    "year": 1981,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "中国女排首次获得世界杯冠军",
+    "historical_fact": "中国女排首次获得世界杯冠军",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1981_02",
+    "year": 1981,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "城镇就业政策调整",
+    "historical_fact": "城镇就业政策调整",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1982_01",
+    "year": 1982,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "新宪法通过",
+    "historical_fact": "新宪法通过",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1983_01",
+    "year": 1983,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "首届央视春晚",
+    "historical_fact": "首届央视春晚",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1984_01",
+    "year": 1984,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "沿海港口城市进一步开放",
+    "historical_fact": "沿海港口城市进一步开放",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1984_02",
+    "year": 1984,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "洛杉矶奥运会中国获金牌",
+    "historical_fact": "洛杉矶奥运会中国获金牌",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1985_01",
+    "year": 1985,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "教育体制改革决定发布",
+    "historical_fact": "教育体制改革决定发布",
+    "category": "education",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当年升学或学习条件",
+      "talent_ids": [
+        "T001",
+        "T003",
+        "T005",
+        "T098"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1986_01",
+    "year": 1986,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "义务教育法通过",
+    "historical_fact": "义务教育法通过",
+    "category": "education",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当年升学或学习条件",
+      "talent_ids": [
+        "T001",
+        "T003",
+        "T005",
+        "T098"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1987_01",
+    "year": 1987,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "两岸探亲逐步恢复",
+    "historical_fact": "两岸探亲逐步恢复",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1988_01",
+    "year": 1988,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "海南建省并设经济特区",
+    "historical_fact": "海南建省并设经济特区",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1989_01",
+    "year": 1989,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "北京发生政治风波",
+    "historical_fact": "北京发生政治风波",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1990_01",
+    "year": 1990,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "上海证券交易所开业",
+    "historical_fact": "上海证券交易所开业",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1990_02",
+    "year": 1990,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "北京亚运会",
+    "historical_fact": "北京亚运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1991_01",
+    "year": 1991,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "上海浦东开发开放推进",
+    "historical_fact": "上海浦东开发开放推进",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1992_01",
+    "year": 1992,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "南方谈话",
+    "historical_fact": "南方谈话",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1992_02",
+    "year": 1992,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "社会主义市场经济体制改革目标确立",
+    "historical_fact": "社会主义市场经济体制改革目标确立",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1993_01",
+    "year": 1993,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "粮票逐步退出日常生活",
+    "historical_fact": "粮票逐步退出日常生活",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1994_01",
+    "year": 1994,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "全功能接入国际互联网",
+    "historical_fact": "全功能接入国际互联网",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1994_02",
+    "year": 1994,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "分税制改革",
+    "historical_fact": "分税制改革",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1995_01",
+    "year": 1995,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "劳动法实施",
+    "historical_fact": "劳动法实施",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1996_01",
+    "year": 1996,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "职业教育法实施",
+    "historical_fact": "职业教育法实施",
+    "category": "education",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当年升学或学习条件",
+      "talent_ids": [
+        "T001",
+        "T003",
+        "T005",
+        "T098"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1997_01",
+    "year": 1997,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "香港回归",
+    "historical_fact": "香港回归",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1997_02",
+    "year": 1997,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "国企改革深化",
+    "historical_fact": "国企改革深化",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1998_01",
+    "year": 1998,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "城镇住房制度改革深化",
+    "historical_fact": "城镇住房制度改革深化",
+    "category": "housing",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "核实住房资格与家庭预算",
+      "talent_ids": [
+        "T033",
+        "T086",
+        "T016"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1998_02",
+    "year": 1998,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "长江流域洪灾",
+    "historical_fact": "长江流域洪灾",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_1999_01",
+    "year": 1999,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "高校扩招",
+    "historical_fact": "高校扩招",
+    "category": "education",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当年升学或学习条件",
+      "talent_ids": [
+        "T001",
+        "T003",
+        "T005",
+        "T098"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_1999_02",
+    "year": 1999,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "澳门回归",
+    "historical_fact": "澳门回归",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2000_01",
+    "year": 2000,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "西部大开发战略启动",
+    "historical_fact": "西部大开发战略启动",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2001_01",
+    "year": 2001,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "加入世界贸易组织",
+    "historical_fact": "加入世界贸易组织",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2002_01",
+    "year": 2002,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "中国足球队首次参加世界杯决赛圈",
+    "historical_fact": "中国足球队首次参加世界杯决赛圈",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2003_01",
+    "year": 2003,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "SARS疫情",
+    "historical_fact": "SARS疫情",
+    "category": "health",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解公共卫生安排",
+      "talent_ids": [
+        "T080",
+        "T013",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_2003_02",
+    "year": 2003,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "淘宝网成立",
+    "historical_fact": "淘宝网成立",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2004_01",
+    "year": 2004,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "宪法修正案通过",
+    "historical_fact": "宪法修正案通过",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2005_01",
+    "year": 2005,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "人民币汇率形成机制改革",
+    "historical_fact": "人民币汇率形成机制改革",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2006_01",
+    "year": 2006,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "全面取消农业税",
+    "historical_fact": "全面取消农业税",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2007_01",
+    "year": 2007,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "企业所得税法通过",
+    "historical_fact": "企业所得税法通过",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2008_01",
+    "year": 2008,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "北京奥运会",
+    "historical_fact": "北京奥运会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2008_02",
+    "year": 2008,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "汶川地震",
+    "historical_fact": "汶川地震",
+    "category": "disaster",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "关注家人安全及当地恢复安排",
+      "talent_ids": [
+        "T013",
+        "T011",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_2008_03",
+    "year": 2008,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "扩大内需措施出台",
+    "historical_fact": "扩大内需措施出台",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2009_01",
+    "year": 2009,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "发放3G牌照",
+    "historical_fact": "发放3G牌照",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2010_01",
+    "year": 2010,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "上海世博会",
+    "historical_fact": "上海世博会",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2011_01",
+    "year": 2011,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "微信上线",
+    "historical_fact": "微信上线",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2011_02",
+    "year": 2011,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "非物质文化遗产法通过",
+    "historical_fact": "非物质文化遗产法通过",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当地文化体育活动",
+      "talent_ids": [
+        "T061",
+        "T071",
+        "T030",
+        "T070"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2012_01",
+    "year": 2012,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "载人航天首次实现手控交会对接",
+    "historical_fact": "载人航天首次实现手控交会对接",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2013_01",
+    "year": 2013,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "一带一路倡议提出",
+    "historical_fact": "一带一路倡议提出",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2013_02",
+    "year": 2013,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "上海自贸试验区挂牌",
+    "historical_fact": "上海自贸试验区挂牌",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2014_01",
+    "year": 2014,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "沪港通开通",
+    "historical_fact": "沪港通开通",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2015_01",
+    "year": 2015,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "股市大幅波动",
+    "historical_fact": "股市大幅波动",
+    "category": "finance",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解市场规则与风险",
+      "talent_ids": [
+        "T032",
+        "T038",
+        "T016",
+        "T037"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2016_01",
+    "year": 2016,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "全面两孩政策实施",
+    "historical_fact": "全面两孩政策实施",
+    "category": "family",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用家庭政策",
+      "talent_ids": [
+        "T086",
+        "T084",
+        "T017"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2017_01",
+    "year": 2017,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "雄安新区设立",
+    "historical_fact": "雄安新区设立",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2018_01",
+    "year": 2018,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "中美贸易摩擦加剧",
+    "historical_fact": "中美贸易摩擦加剧",
+    "category": "economy",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [
+      "CN_TIMELINE"
+    ],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用地区及行业的就业经营机会",
+      "talent_ids": [
+        "T031",
+        "T017",
+        "T036",
+        "T099"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2019_01",
+    "year": 2019,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "发放5G商用牌照",
+    "historical_fact": "发放5G商用牌照",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2020_01",
+    "year": 2020,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "新冠疫情",
+    "historical_fact": "新冠疫情",
+    "category": "health",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解公共卫生安排",
+      "talent_ids": [
+        "T080",
+        "T013",
+        "T084"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "neutral_no_rewards"
+  },
+  {
+    "id": "CN_2020_02",
+    "year": 2020,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "民法典通过",
+    "historical_fact": "民法典通过",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2021_01",
+    "year": 2021,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "三孩政策",
+    "historical_fact": "三孩政策",
+    "category": "family",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用家庭政策",
+      "talent_ids": [
+        "T086",
+        "T084",
+        "T017"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2021_02",
+    "year": 2021,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "双减政策出台",
+    "historical_fact": "双减政策出台",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2022_01",
+    "year": 2022,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "北京冬奥会",
+    "historical_fact": "北京冬奥会",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2023_01",
+    "year": 2023,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "新冠病毒感染实施乙类乙管",
+    "historical_fact": "新冠病毒感染实施乙类乙管",
+    "category": "society",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解时代背景及个人适用条件",
+      "talent_ids": [
+        "T017",
+        "T020",
+        "T005"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2024_01",
+    "year": 2024,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "渐进式延迟法定退休年龄决定通过",
+    "historical_fact": "渐进式延迟法定退休年龄决定通过",
+    "category": "family",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用家庭政策",
+      "talent_ids": [
+        "T086",
+        "T084",
+        "T017"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2025_01",
+    "year": 2025,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "渐进式延迟退休开始实施",
+    "historical_fact": "渐进式延迟退休开始实施",
+    "category": "family",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解适用家庭政策",
+      "talent_ids": [
+        "T086",
+        "T084",
+        "T017"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  },
+  {
+    "id": "CN_2025_02",
+    "year": 2025,
+    "month": null,
+    "day": null,
+    "date_precision": "year",
+    "scope": "CN",
+    "title": "DeepSeek-R1发布",
+    "historical_fact": "DeepSeek-R1发布",
+    "category": "technology",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "待核验具体影响范围",
+    "verification_status": "candidate",
+    "source_ids": [],
+    "source_note": "检索入口，非逐条证据；需补具体来源及日期",
+    "game_design": {
+      "candidate_action": "了解当时可接触的技术及学习渠道",
+      "talent_ids": [
+        "T051",
+        "T055",
+        "T057",
+        "T060"
+      ],
+      "eligibility": "待映射现有规则",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  }
+]

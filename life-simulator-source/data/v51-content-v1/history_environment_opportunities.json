@@ -1,0 +1,669 @@
+[
+  {
+    "opportunity_id": "OP_CN_1977_01",
+    "history_id": "CN_1977_01",
+    "name": "重新备考",
+    "action_ids": [
+      "ACT006",
+      "ACT007",
+      "ACT008",
+      "ACT009"
+    ],
+    "existing_entry_hint": "s_gaokao / s_work_gaokao1977",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false,
+    "domain": "教育",
+    "local_evidence_required": "当年招生公告与实际报名资格",
+    "known_tradeoff": "工作收入与备考时间",
+    "favorable": "录取竞争",
+    "adverse": "复工或重考",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T001",
+      "T003",
+      "T006",
+      "T007",
+      "T011",
+      "T014",
+      "T015",
+      "T019",
+      "T037",
+      "T048",
+      "T080",
+      "T086",
+      "T092",
+      "L001",
+      "L014"
+    ],
+    "path_candidates": [
+      "PATH-01"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1980_01",
+    "history_id": "CN_1980_01",
+    "name": "南下寻找工作",
+    "action_ids": [
+      "ACT021",
+      "ACT022",
+      "ACT012"
+    ],
+    "existing_entry_hint": "annualEvents → migrateTo",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "就业迁移",
+    "local_evidence_required": "目的地真实招聘及迁移许可",
+    "known_tradeoff": "路费与家庭照护",
+    "favorable": "试工后录用",
+    "adverse": "返乡或本地就业",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T015",
+      "T017",
+      "T079",
+      "T091",
+      "T092",
+      "T099",
+      "L002"
+    ],
+    "path_candidates": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-03",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1992_01",
+    "history_id": "CN_1992_01",
+    "name": "探索经营机会",
+    "action_ids": [
+      "ACT025",
+      "ACT026",
+      "ACT029"
+    ],
+    "existing_entry_hint": "下海",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / business_or_activity_legal / market_or_service_available / required_resources_available",
+    "enabled": false,
+    "domain": "经营",
+    "local_evidence_required": "当地经营许可及真实需求",
+    "known_tradeoff": "筹备资金与原工作",
+    "favorable": "试卖后开业",
+    "adverse": "停止投入",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T025",
+      "T031",
+      "T035",
+      "T036",
+      "T037",
+      "T040",
+      "T042",
+      "T048",
+      "T086",
+      "T091",
+      "L002",
+      "L003"
+    ],
+    "path_candidates": [
+      "PATH-04"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1994_01",
+    "history_id": "CN_1994_01",
+    "name": "接触互联网",
+    "action_ids": [
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false,
+    "domain": "技术",
+    "local_evidence_required": "当地网络设备及接入服务",
+    "known_tradeoff": "设备与学习时间",
+    "favorable": "实际技能应用",
+    "adverse": "继续原技能",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T051",
+      "T057",
+      "L005"
+    ],
+    "path_candidates": [
+      "PATH-03"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1998_01",
+    "history_id": "CN_1998_01",
+    "name": "重新规划住房",
+    "action_ids": [
+      "ACT033",
+      "ACT035",
+      "ACT036"
+    ],
+    "existing_entry_hint": "enterHouseFlow",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / housing_policy_applicable / housing_service_available / budget_if_transaction",
+    "enabled": false,
+    "domain": "住房",
+    "local_evidence_required": "当地住房政策及家庭资格",
+    "known_tradeoff": "首付或租金与现金储备",
+    "favorable": "实际住房取得",
+    "adverse": "继续租住",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T016",
+      "T033",
+      "T034",
+      "T037",
+      "T038",
+      "T048",
+      "T081",
+      "T086"
+    ],
+    "path_candidates": [
+      "PATH-08",
+      "PATH-12"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1999_01",
+    "history_id": "CN_1999_01",
+    "name": "探索升学路径",
+    "action_ids": [
+      "ACT009"
+    ],
+    "existing_entry_hint": "gaokaoExpandBonus",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false,
+    "domain": "教育",
+    "local_evidence_required": "当地招生计划及报名窗口",
+    "known_tradeoff": "学费与学习时间",
+    "favorable": "实际录取",
+    "adverse": "技能教育",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T001",
+      "T015",
+      "T092",
+      "L001"
+    ],
+    "path_candidates": [
+      "PATH-01"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_2001_01",
+    "history_id": "CN_2001_01",
+    "name": "外贸职业探索",
+    "action_ids": [
+      "ACT004",
+      "ACT012",
+      "ACT070"
+    ],
+    "existing_entry_hint": "careerRolesForNature",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "外贸",
+    "local_evidence_required": "实际企业岗位及业务需求",
+    "known_tradeoff": "语言学习与求职时间",
+    "favorable": "录用或项目参与",
+    "adverse": "原职业",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T002",
+      "T006",
+      "T015",
+      "T017",
+      "T049",
+      "T092",
+      "L014"
+    ],
+    "path_candidates": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-03",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_2003_02",
+    "history_id": "CN_2003_02",
+    "name": "尝试网络经营",
+    "action_ids": [
+      "ACT025",
+      "ACT027"
+    ],
+    "existing_entry_hint": "创业",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / business_or_activity_legal / market_or_service_available / required_resources_available",
+    "enabled": false,
+    "domain": "电商",
+    "local_evidence_required": "当地网络物流及交易条件",
+    "known_tradeoff": "试卖资金与时间",
+    "favorable": "实际订单",
+    "adverse": "继续线下经营",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T025",
+      "T031",
+      "T035",
+      "T039",
+      "T091",
+      "L002",
+      "L003"
+    ],
+    "path_candidates": [
+      "PATH-04"
+    ]
+  },
+  {
+    "opportunity_id": "OP_WORLD_2008_01",
+    "history_id": "WORLD_2008_01",
+    "name": "应对经营压力",
+    "action_ids": [
+      "ACT063",
+      "ACT030",
+      "ACT031"
+    ],
+    "existing_entry_hint": "资产账单 / 转行",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "经营危机",
+    "local_evidence_required": "企业订单或现金流实际恶化",
+    "known_tradeoff": "调整成本与收入风险",
+    "favorable": "经营恢复",
+    "adverse": "清算或求职",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T013",
+      "T016",
+      "T020",
+      "T032",
+      "T038",
+      "T044",
+      "T046",
+      "T050",
+      "L015"
+    ],
+    "path_candidates": [
+      "PATH-04",
+      "PATH-09"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_2009_01",
+    "history_id": "CN_2009_01",
+    "name": "学习移动通信",
+    "action_ids": [
+      "ACT011",
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false,
+    "domain": "通信",
+    "local_evidence_required": "当地设备及培训资源",
+    "known_tradeoff": "培训时间与费用",
+    "favorable": "实际技能应用",
+    "adverse": "原岗位",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T051",
+      "T052",
+      "T057",
+      "T059",
+      "T069",
+      "T098",
+      "L005",
+      "L010",
+      "L020"
+    ],
+    "path_candidates": [
+      "PATH-03"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_2021_02",
+    "history_id": "CN_2021_02",
+    "name": "重新规划教培职业",
+    "action_ids": [
+      "ACT065",
+      "ACT012"
+    ],
+    "existing_entry_hint": "转行",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "职业转型",
+    "local_evidence_required": "受政策影响的真实教培岗位",
+    "known_tradeoff": "培训与收入空档",
+    "favorable": "新岗位录用",
+    "adverse": "继续寻找岗位",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T011",
+      "T015",
+      "T017",
+      "T092",
+      "T093",
+      "T094",
+      "T098",
+      "L006",
+      "L007",
+      "L020"
+    ],
+    "path_candidates": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-03",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "opportunity_id": "OP_WORLD_2022_02",
+    "history_id": "WORLD_2022_02",
+    "name": "探索生成式AI",
+    "action_ids": [
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false,
+    "domain": "技术",
+    "local_evidence_required": "当地可用AI服务及职业任务",
+    "known_tradeoff": "学习时间与工具成本",
+    "favorable": "实际任务改善",
+    "adverse": "原工作方式",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T051",
+      "T057",
+      "L005"
+    ],
+    "path_candidates": [
+      "PATH-03"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_2025_02",
+    "history_id": "CN_2025_02",
+    "name": "探索AI应用",
+    "action_ids": [
+      "ACT056"
+    ],
+    "existing_entry_hint": "年度学习",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / technology_locally_available / equipment_or_learning_resources / lawful_access",
+    "enabled": false,
+    "domain": "技术",
+    "local_evidence_required": "当地可用AI工具及真实需求",
+    "known_tradeoff": "学习与试用成本",
+    "favorable": "实际应用成果",
+    "adverse": "保留原流程",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T051",
+      "T057",
+      "L005"
+    ],
+    "path_candidates": [
+      "PATH-03"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1950_03",
+    "history_id": "CN_1950_03",
+    "name": "报考新式高校",
+    "action_ids": [
+      "ACT009"
+    ],
+    "existing_entry_hint": "s_gaokao / lifeActionCheck / interestClassesFor",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false,
+    "domain": "教育",
+    "local_evidence_required": "当年高校招生及资格",
+    "known_tradeoff": "学习时间与费用",
+    "favorable": "录取",
+    "adverse": "继续原学习",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T001",
+      "T015",
+      "T092",
+      "L001"
+    ],
+    "path_candidates": [
+      "PATH-01"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1952_01",
+    "history_id": "CN_1952_01",
+    "name": "调整专业志愿",
+    "action_ids": [
+      "ACT009"
+    ],
+    "existing_entry_hint": "s_gaokao / lifeActionCheck / interestClassesFor",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available / recruitment_window_open",
+    "enabled": false,
+    "domain": "教育",
+    "local_evidence_required": "实际院系调整及招生公告",
+    "known_tradeoff": "专业选择与迁移成本",
+    "favorable": "录取",
+    "adverse": "其他可用专业",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T001",
+      "T015",
+      "T092",
+      "L001"
+    ],
+    "path_candidates": [
+      "PATH-01"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1952_03",
+    "history_id": "CN_1952_03",
+    "name": "铁路沿线就业",
+    "action_ids": [
+      "ACT012"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "铁路",
+    "local_evidence_required": "沿线实际招聘与岗位资格",
+    "known_tradeoff": "迁移及求职成本",
+    "favorable": "录用",
+    "adverse": "本地求职",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T015",
+      "T017",
+      "T092"
+    ],
+    "path_candidates": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-03",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1953_03",
+    "history_id": "CN_1953_03",
+    "name": "工业技术学徒",
+    "action_ids": [
+      "ACT011"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "工业",
+    "local_evidence_required": "实际工厂招收学徒",
+    "known_tradeoff": "培训时间与收入差异",
+    "favorable": "技能积累",
+    "adverse": "其他岗位",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T051",
+      "T052",
+      "T059",
+      "T069",
+      "T098",
+      "L005",
+      "L010",
+      "L020"
+    ],
+    "path_candidates": [
+      "PATH-03"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1956_03",
+    "history_id": "CN_1956_03",
+    "name": "汽车制造学徒",
+    "action_ids": [
+      "ACT011"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "汽车",
+    "local_evidence_required": "实际汽车工厂招工及培训",
+    "known_tradeoff": "培训与迁移成本",
+    "favorable": "技能应用",
+    "adverse": "其他工种",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T051",
+      "T052",
+      "T059",
+      "T069",
+      "T098",
+      "L005",
+      "L010",
+      "L020"
+    ],
+    "path_candidates": [
+      "PATH-03"
+    ]
+  },
+  {
+    "opportunity_id": "OP_CN_1956_05",
+    "history_id": "CN_1956_05",
+    "name": "学习普通话",
+    "action_ids": [
+      "ACT004"
+    ],
+    "existing_entry_hint": "s_gaokao / lifeActionCheck / interestClassesFor",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / admission_or_training_eligibility / education_provider_available / study_resources_available",
+    "enabled": false,
+    "domain": "语言",
+    "local_evidence_required": "当地教学资源与适龄条件",
+    "known_tradeoff": "学习时间",
+    "favorable": "语言能力增长",
+    "adverse": "继续原学习",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T002",
+      "T006",
+      "L014"
+    ],
+    "path_candidates": []
+  },
+  {
+    "opportunity_id": "OP_CN_1957_01",
+    "history_id": "CN_1957_01",
+    "name": "接触外贸业务",
+    "action_ids": [
+      "ACT004",
+      "ACT070"
+    ],
+    "existing_entry_hint": "careerRolesForNature / annualEvents",
+    "gate_requirements": "historical_fact_approved / event_occurred / local_effective_date_known_and_reached / opportunity_window_confirmed_open / existing_engine_action_mapped / existing_engine_eligibility / actual_region_access / job_or_relevant_service_available / employment_or_service_eligibility / occupation_or_affected_status_match",
+    "enabled": false,
+    "domain": "外贸",
+    "local_evidence_required": "实际单位业务及授权",
+    "known_tradeoff": "语言学习与岗位时间",
+    "favorable": "实际项目经验",
+    "adverse": "原岗位",
+    "source_review": "pending_original_source_and_local_dates",
+    "effective_start": null,
+    "effective_end": null,
+    "environment_effect": "仅在实际当地资源或岗位存在时开放候选，不直接改经济参数",
+    "talent_candidates": [
+      "T002",
+      "T006",
+      "T017",
+      "T049",
+      "L014"
+    ],
+    "path_candidates": []
+  }
+]

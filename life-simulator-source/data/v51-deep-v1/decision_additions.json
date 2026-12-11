@@ -1,0 +1,317 @@
+[
+  {
+    "id": "DEC033",
+    "title": "导师即将退休",
+    "context": "在职且真实导师即将退出岗位",
+    "choices": [
+      {
+        "choice_id": "DEC033_1",
+        "action_id": "ACT061",
+        "label": "请求导师安排交接学习",
+        "tradeoff": "投入双方时间",
+        "required_evidence": "教学记录",
+        "talent_candidates": [
+          "T022",
+          "T085",
+          "L012"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC033_2",
+        "action_id": "ACT015",
+        "label": "承担一个独立项目",
+        "tradeoff": "承担项目风险",
+        "required_evidence": "项目记录",
+        "talent_candidates": [
+          "T042",
+          "T045",
+          "T049",
+          "T073"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC033_3",
+        "action_id": "ACT069",
+        "label": "维持当前职责",
+        "tradeoff": "可能失去交接窗口",
+        "required_evidence": "路径记录",
+        "talent_candidates": [
+          "T019",
+          "T043"
+        ],
+        "enabled": false
+      }
+    ],
+    "enabled": false,
+    "gate_status": "requires_engine_adapter",
+    "history_id": null
+  },
+  {
+    "id": "DEC034",
+    "title": "客户要求赊账",
+    "context": "在营企业收到真实赊账请求",
+    "choices": [
+      {
+        "choice_id": "DEC034_1",
+        "action_id": "ACT033",
+        "label": "先核算现金流再谈条件",
+        "tradeoff": "可能失去订单",
+        "required_evidence": "预算记录",
+        "talent_candidates": [
+          "T033",
+          "T037",
+          "T048",
+          "T081",
+          "T086"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC034_2",
+        "action_id": "ACT051",
+        "label": "协商缩小订单范围",
+        "tradeoff": "收入可能减少",
+        "required_evidence": "协议记录",
+        "talent_candidates": [
+          "T034",
+          "T037",
+          "T048",
+          "T086"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC034_3",
+        "action_id": "ACT071",
+        "label": "拒绝赊账维持原经营",
+        "tradeoff": "客户可能另寻供应商",
+        "required_evidence": "经营记录",
+        "talent_candidates": [
+          "T031",
+          "T039",
+          "L003"
+        ],
+        "enabled": false
+      }
+    ],
+    "enabled": false,
+    "gate_status": "requires_engine_adapter",
+    "history_id": null
+  },
+  {
+    "id": "DEC035",
+    "title": "培训与家庭预算冲突",
+    "context": "存在真实培训机会且家庭预算紧张",
+    "choices": [
+      {
+        "choice_id": "DEC035_1",
+        "action_id": "ACT033",
+        "label": "核算培训支出",
+        "tradeoff": "推迟报名",
+        "required_evidence": "预算记录",
+        "talent_candidates": [
+          "T033",
+          "T037",
+          "T048",
+          "T081",
+          "T086"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC035_2",
+        "action_id": "ACT040",
+        "label": "与家庭协商分担",
+        "tradeoff": "可能无法达成",
+        "required_evidence": "关系记录",
+        "talent_candidates": [
+          "T022",
+          "T027",
+          "T034"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC035_3",
+        "action_id": "ACT069",
+        "label": "暂缓培训",
+        "tradeoff": "技能差距可能持续",
+        "required_evidence": "路径记录",
+        "talent_candidates": [
+          "T019",
+          "T043"
+        ],
+        "enabled": false
+      }
+    ],
+    "enabled": false,
+    "gate_status": "requires_engine_adapter",
+    "history_id": null
+  },
+  {
+    "id": "DEC036",
+    "title": "朋友邀请共同完成作品",
+    "context": "真实朋友有作品合作意愿",
+    "choices": [
+      {
+        "choice_id": "DEC036_1",
+        "action_id": "ACT050",
+        "label": "接受共同创作",
+        "tradeoff": "时间与署名需协商",
+        "required_evidence": "项目记录",
+        "talent_candidates": [
+          "T004",
+          "T049",
+          "T060",
+          "T096",
+          "L008"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC036_2",
+        "action_id": "ACT051",
+        "label": "只承担部分任务",
+        "tradeoff": "贡献范围受限",
+        "required_evidence": "协议记录",
+        "talent_candidates": [
+          "T034",
+          "T037",
+          "T048",
+          "T086"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC036_3",
+        "action_id": "ACT053",
+        "label": "独立创作",
+        "tradeoff": "失去合作机会",
+        "required_evidence": "作品记录",
+        "talent_candidates": [
+          "T061",
+          "T062",
+          "T063",
+          "T064",
+          "T065",
+          "T066",
+          "T067",
+          "T068",
+          "L013",
+          "L019"
+        ],
+        "enabled": false
+      }
+    ],
+    "enabled": false,
+    "gate_status": "requires_engine_adapter",
+    "history_id": null
+  },
+  {
+    "id": "DEC037",
+    "title": "返乡后的职业落差",
+    "context": "已返乡且原职业岗位不可用",
+    "choices": [
+      {
+        "choice_id": "DEC037_1",
+        "action_id": "ACT012",
+        "label": "寻找当地岗位",
+        "tradeoff": "收入可能下降",
+        "required_evidence": "求职记录",
+        "talent_candidates": [
+          "T015",
+          "T017",
+          "T092"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC037_2",
+        "action_id": "ACT065",
+        "label": "学习当地所需技能",
+        "tradeoff": "投入时间",
+        "required_evidence": "培训记录",
+        "talent_candidates": [
+          "T011",
+          "T093",
+          "T094",
+          "T098",
+          "L006",
+          "L007",
+          "L020"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC037_3",
+        "action_id": "ACT021",
+        "label": "考察再次外出",
+        "tradeoff": "家庭安排可能受影响",
+        "required_evidence": "考察记录",
+        "talent_candidates": [
+          "T015",
+          "T091",
+          "T092",
+          "T099",
+          "L002"
+        ],
+        "enabled": false
+      }
+    ],
+    "enabled": false,
+    "gate_status": "requires_engine_adapter",
+    "history_id": null
+  },
+  {
+    "id": "DEC038",
+    "title": "照护承诺到期",
+    "context": "已有照护承诺即将到期且需求仍存在",
+    "choices": [
+      {
+        "choice_id": "DEC038_1",
+        "action_id": "ACT049",
+        "label": "继续履行承诺",
+        "tradeoff": "减少个人时间",
+        "required_evidence": "承诺记录",
+        "talent_candidates": [
+          "T026",
+          "T043",
+          "T088"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC038_2",
+        "action_id": "ACT040",
+        "label": "重新协商分工",
+        "tradeoff": "可能产生分歧",
+        "required_evidence": "关系记录",
+        "talent_candidates": [
+          "T022",
+          "T027",
+          "T034"
+        ],
+        "enabled": false
+      },
+      {
+        "choice_id": "DEC038_3",
+        "action_id": "ACT043",
+        "label": "申请调整工作",
+        "tradeoff": "收入或岗位可能变化",
+        "required_evidence": "工作记录",
+        "talent_candidates": [
+          "T037",
+          "T043",
+          "T048",
+          "T086"
+        ],
+        "enabled": false
+      }
+    ],
+    "enabled": false,
+    "gate_status": "requires_engine_adapter",
+    "history_id": null
+  }
+]

@@ -1,0 +1,1 @@
+PASS: 180 historical candidates, 120 talents, 30 challenges, 20 combinations, 120 awakening templates, 616 disabled candidate links; 1950–2025 coverage. Structural checks only.

@@ -1,0 +1,4314 @@
+[
+  {
+    "event_id": "CN_1950_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1950_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1950_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1950_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1950_02",
+    "talent_id": "T086",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1950_02",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1950_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1951_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1951_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1951_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1952_01",
+    "talent_id": "T001",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1952_01",
+    "talent_id": "T003",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1952_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1952_01",
+    "talent_id": "T098",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1953_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1953_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1953_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1954_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1954_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1954_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1954_02",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1954_02",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1954_02",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1955_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1955_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1955_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1956_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1956_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1956_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1956_02",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1956_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1956_02",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1956_02",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1957_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1957_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1957_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1957_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1958_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1958_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1958_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1958_02",
+    "talent_id": "T086",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1958_02",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1958_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1959_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1959_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1959_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1960_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1960_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1960_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1960_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1961_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1961_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1961_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1961_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1961_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1961_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1962_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1962_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1962_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1963_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1963_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1963_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1964_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1964_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1964_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1964_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1965_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1965_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1965_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1966_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1966_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1966_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1966_02",
+    "talent_id": "T001",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1966_02",
+    "talent_id": "T003",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1966_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1966_02",
+    "talent_id": "T098",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1967_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1967_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1967_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1967_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1968_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1968_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1968_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1969_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1969_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1969_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1970_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1970_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1970_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1970_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1971_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1971_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1971_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1972_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1972_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1972_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1973_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1973_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1973_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1974_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1974_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1974_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1974_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1975_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1975_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1975_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1976_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1976_01",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1976_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1976_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1976_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1976_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1977_01",
+    "talent_id": "T001",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1977_01",
+    "talent_id": "T003",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1977_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1977_01",
+    "talent_id": "T098",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1978_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1978_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1978_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1978_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1979_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1979_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1979_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1980_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1980_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1980_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1980_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_02",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_02",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1981_02",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1982_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1982_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1982_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1983_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1983_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1983_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1983_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_02",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_02",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_02",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1984_02",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1985_01",
+    "talent_id": "T001",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1985_01",
+    "talent_id": "T003",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1985_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1985_01",
+    "talent_id": "T098",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1986_01",
+    "talent_id": "T001",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1986_01",
+    "talent_id": "T003",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1986_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1986_01",
+    "talent_id": "T098",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1987_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1987_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1987_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1988_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1988_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1988_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1988_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1989_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1989_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1989_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_02",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_02",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_02",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1990_02",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1991_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1991_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1991_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1991_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1992_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1992_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1992_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1992_02",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1992_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1992_02",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1992_02",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1993_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1993_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1993_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_02",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_02",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1994_02",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1995_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1995_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1995_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1996_01",
+    "talent_id": "T001",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1996_01",
+    "talent_id": "T003",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1996_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1996_01",
+    "talent_id": "T098",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1997_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1997_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1997_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1997_02",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1997_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1997_02",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1997_02",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1998_01",
+    "talent_id": "T033",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1998_01",
+    "talent_id": "T086",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1998_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1998_02",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1998_02",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1998_02",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1999_01",
+    "talent_id": "T001",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1999_01",
+    "talent_id": "T003",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1999_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1999_01",
+    "talent_id": "T098",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1999_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1999_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_1999_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2000_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2000_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2000_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2000_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2001_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2001_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2001_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2001_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2002_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2002_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2002_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2002_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2003_01",
+    "talent_id": "T080",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2003_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2003_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2003_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2003_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2003_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2004_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2004_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2004_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2005_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2005_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2005_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2005_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2006_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2006_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2006_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2006_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2007_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2007_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2007_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2007_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_02",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_02",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_02",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_03",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_03",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2008_03",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2009_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2009_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2009_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2009_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2010_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2010_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2010_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2010_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2011_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2011_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2011_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2011_02",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2011_02",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2011_02",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2011_02",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2012_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2012_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2012_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2012_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2013_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2013_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2013_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2013_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2013_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2013_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2014_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2014_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2014_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2014_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2015_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2015_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2015_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2015_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2016_01",
+    "talent_id": "T086",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2016_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2016_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2017_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2017_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2017_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2018_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2018_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2018_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2018_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2019_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2019_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2019_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2019_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2020_01",
+    "talent_id": "T080",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2020_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2020_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2020_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2020_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2020_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2021_01",
+    "talent_id": "T086",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2021_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2021_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2021_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2021_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2021_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2022_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2022_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2022_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2023_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2023_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2023_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2024_01",
+    "talent_id": "T086",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2024_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2024_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2025_01",
+    "talent_id": "T086",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2025_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2025_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2025_02",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2025_02",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2025_02",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "CN_2025_02",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1950_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1950_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1950_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1951_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1951_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1951_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1952_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1952_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1952_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1953_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1953_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1953_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1954_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1954_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1954_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1955_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1955_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1955_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1956_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1956_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1956_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1957_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1957_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1957_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1957_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1958_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1958_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1958_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1959_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1959_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1959_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1960_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1960_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1960_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1961_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1961_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1961_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1962_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1962_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1962_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1963_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1963_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1963_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1964_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1964_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1964_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1964_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1965_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1965_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1965_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1966_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1966_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1966_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1967_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1967_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1967_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1968_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1968_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1968_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1968_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1969_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1969_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1969_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1970_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1970_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1970_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1971_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1971_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1971_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1971_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1972_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1972_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1972_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1973_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1973_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1973_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1974_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1974_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1974_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1975_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1975_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1975_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1976_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1976_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1976_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1976_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1977_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1977_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1977_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1977_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1978_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1978_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1978_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1979_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1979_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1979_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1980_01",
+    "talent_id": "T080",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1980_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1980_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1981_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1981_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1981_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1981_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1982_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1982_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1982_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1983_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1983_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1983_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1983_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1984_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1984_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1984_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1984_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1985_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1985_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1985_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1986_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1986_01",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1986_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1987_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1987_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1987_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1988_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1988_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1988_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1989_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1989_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1989_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1989_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1990_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1990_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1990_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1991_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1991_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1991_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1991_02",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1991_02",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1991_02",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1991_02",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1992_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1992_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1992_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1993_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1993_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1993_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1994_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1994_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1994_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1994_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1995_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1995_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1995_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1995_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1996_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1996_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1996_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1996_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1997_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1997_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1997_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1997_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1997_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1997_02",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1997_02",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1998_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1998_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1998_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1999_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1999_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1999_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_1999_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2000_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2000_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2000_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2000_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2001_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2001_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2001_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2002_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2002_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2002_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2002_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2003_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2003_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2003_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2003_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2004_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2004_01",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2004_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2005_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2005_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2005_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2006_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2006_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2006_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2007_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2007_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2007_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2007_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2008_01",
+    "talent_id": "T032",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2008_01",
+    "talent_id": "T038",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2008_01",
+    "talent_id": "T016",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2008_01",
+    "talent_id": "T037",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2009_01",
+    "talent_id": "T080",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2009_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2009_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2010_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2010_01",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2010_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2011_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2011_01",
+    "talent_id": "T011",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2011_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2012_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2012_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2012_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2012_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2013_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2013_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2013_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2014_01",
+    "talent_id": "T080",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2014_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2014_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2015_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2015_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2015_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2015_02",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2015_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2015_02",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2016_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2016_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2016_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2016_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2017_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2017_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2017_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2017_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2018_01",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2018_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2018_01",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2018_01",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2019_01",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2019_01",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2019_01",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2019_01",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2020_01",
+    "talent_id": "T080",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2020_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2020_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2020_02",
+    "talent_id": "T031",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2020_02",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2020_02",
+    "talent_id": "T036",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2020_02",
+    "talent_id": "T099",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2021_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2021_01",
+    "talent_id": "T020",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2021_01",
+    "talent_id": "T005",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2022_01",
+    "talent_id": "T006",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2022_01",
+    "talent_id": "T017",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2022_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2022_02",
+    "talent_id": "T051",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2022_02",
+    "talent_id": "T055",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2022_02",
+    "talent_id": "T057",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2022_02",
+    "talent_id": "T060",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2023_01",
+    "talent_id": "T080",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2023_01",
+    "talent_id": "T013",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2023_01",
+    "talent_id": "T084",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2024_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2024_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2024_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2024_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2025_01",
+    "talent_id": "T061",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2025_01",
+    "talent_id": "T071",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2025_01",
+    "talent_id": "T030",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  },
+  {
+    "event_id": "WORLD_2025_01",
+    "talent_id": "T070",
+    "enabled": false,
+    "channel": "opportunity_candidate",
+    "requires_verified_event": true
+  }
+]

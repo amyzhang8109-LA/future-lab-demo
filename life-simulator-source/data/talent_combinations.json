@@ -1,0 +1,222 @@
+[
+  {
+    "id": "COM01",
+    "talent_ids": [
+      "T001",
+      "T003"
+    ],
+    "unlock_tag": "study_math",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM02",
+    "talent_ids": [
+      "T051",
+      "T031"
+    ],
+    "unlock_tag": "technology_business",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM03",
+    "talent_ids": [
+      "T021",
+      "T023"
+    ],
+    "unlock_tag": "meet_debate",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM04",
+    "talent_ids": [
+      "T022",
+      "T085"
+    ],
+    "unlock_tag": "empathy_teaching",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM05",
+    "talent_ids": [
+      "T044",
+      "T041"
+    ],
+    "unlock_tag": "strategy_lead",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM06",
+    "talent_ids": [
+      "T063",
+      "T067"
+    ],
+    "unlock_tag": "writing_storytelling",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM07",
+    "talent_ids": [
+      "T051",
+      "T065"
+    ],
+    "unlock_tag": "technology_aesthetics",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM08",
+    "talent_ids": [
+      "T098",
+      "T017"
+    ],
+    "unlock_tag": "adult_learning_adaptation",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM09",
+    "talent_ids": [
+      "T028",
+      "T036"
+    ],
+    "unlock_tag": "introduction_resources",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM10",
+    "talent_ids": [
+      "T071",
+      "T014"
+    ],
+    "unlock_tag": "endurance_habit",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM11",
+    "talent_ids": [
+      "T006",
+      "T023"
+    ],
+    "unlock_tag": "language_debate",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM12",
+    "talent_ids": [
+      "T052",
+      "T069"
+    ],
+    "unlock_tag": "craft_craft",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM13",
+    "talent_ids": [
+      "T055",
+      "T003"
+    ],
+    "unlock_tag": "experiment_math",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM14",
+    "talent_ids": [
+      "T061",
+      "T064"
+    ],
+    "unlock_tag": "music_acting",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM15",
+    "talent_ids": [
+      "T032",
+      "T038"
+    ],
+    "unlock_tag": "accounting_risk_review",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM16",
+    "talent_ids": [
+      "T027",
+      "T026"
+    ],
+    "unlock_tag": "listening_loyalty",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM17",
+    "talent_ids": [
+      "T045",
+      "T049"
+    ],
+    "unlock_tag": "coordination_teamwork",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM18",
+    "talent_ids": [
+      "T053",
+      "T035"
+    ],
+    "unlock_tag": "design_market",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM19",
+    "talent_ids": [
+      "T094",
+      "T098"
+    ],
+    "unlock_tag": "late_learning_adult_learning",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  },
+  {
+    "id": "COM20",
+    "talent_ids": [
+      "T091",
+      "T099"
+    ],
+    "unlock_tag": "trend_migration",
+    "effect": "candidate_opportunity_only",
+    "requires_both_awakened": true,
+    "extra_numeric_bonus": 0
+  }
+]

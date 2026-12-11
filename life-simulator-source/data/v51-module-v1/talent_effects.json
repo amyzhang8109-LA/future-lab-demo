@@ -1,0 +1,3632 @@
+[
+  {
+    "talent_id": "T001",
+    "name": "聪慧好学",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "study",
+    "stack_group": "study",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT001",
+      "ACT006",
+      "ACT007",
+      "ACT008",
+      "ACT009",
+      "ACT010"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "study",
+    "awakening": {
+      "activity_tag": "study",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01"
+    ]
+  },
+  {
+    "talent_id": "T002",
+    "name": "过目不忘",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "memory",
+    "stack_group": "memory",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT001",
+      "ACT004"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "memory",
+    "awakening": {
+      "activity_tag": "memory",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T003",
+    "name": "逻辑缜密",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "math",
+    "stack_group": "math",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT002",
+      "ACT008"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "math",
+    "awakening": {
+      "activity_tag": "math",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01"
+    ]
+  },
+  {
+    "talent_id": "T004",
+    "name": "举一反三",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "transfer",
+    "stack_group": "transfer",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT002",
+      "ACT014",
+      "ACT050"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "transfer",
+    "awakening": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02"
+    ]
+  },
+  {
+    "talent_id": "T005",
+    "name": "求知若渴",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "reading",
+    "stack_group": "reading",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT001",
+      "ACT003"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "reading",
+    "awakening": {
+      "activity_tag": "reading",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T006",
+    "name": "语言敏锐",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "language",
+    "stack_group": "language",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT004",
+      "ACT008",
+      "ACT070"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "language",
+    "awakening": {
+      "activity_tag": "language",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01"
+    ]
+  },
+  {
+    "talent_id": "T007",
+    "name": "专注入微",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "focus",
+    "stack_group": "focus",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT001",
+      "ACT006"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "focus",
+    "awakening": {
+      "activity_tag": "focus",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01"
+    ]
+  },
+  {
+    "talent_id": "T008",
+    "name": "思维敏捷",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "problem_solving",
+    "stack_group": "problem_solving",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT002"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "problem_solving",
+    "awakening": {
+      "activity_tag": "problem_solving",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T009",
+    "name": "独立思考",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "research",
+    "stack_group": "research",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT005"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "research",
+    "awakening": {
+      "activity_tag": "research",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T010",
+    "name": "博闻广识",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "general_learning",
+    "stack_group": "general_learning",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT003",
+      "ACT052"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "general_learning",
+    "awakening": {
+      "activity_tag": "general_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T011",
+    "name": "坚韧不拔",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "persistence",
+    "stack_group": "persistence",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT006",
+      "ACT010",
+      "ACT065"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "persistence",
+    "awakening": {
+      "activity_tag": "persistence",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T012",
+    "name": "乐观开朗",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "optimism",
+    "stack_group": "optimism",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT058"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "optimism",
+    "awakening": {
+      "activity_tag": "optimism",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T013",
+    "name": "沉着冷静",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "crisis",
+    "stack_group": "crisis",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT063"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "crisis",
+    "awakening": {
+      "activity_tag": "crisis",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-09"
+    ]
+  },
+  {
+    "talent_id": "T014",
+    "name": "高度自律",
+    "kind": "acquired",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "habit",
+    "stack_group": "habit",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT007",
+      "ACT058"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "habit",
+    "awakening": {
+      "activity_tag": "habit",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T015",
+    "name": "勇于尝试",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "exploration",
+    "stack_group": "exploration",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT009",
+      "ACT012",
+      "ACT021",
+      "ACT052"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "exploration",
+    "awakening": {
+      "activity_tag": "exploration",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-03",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T016",
+    "name": "谨慎稳健",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "risk_review",
+    "stack_group": "risk_review",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT017",
+      "ACT030",
+      "ACT032",
+      "ACT035",
+      "ACT038",
+      "ACT063",
+      "ACT064",
+      "ACT072"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "risk_review",
+    "awakening": {
+      "activity_tag": "risk_review",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04",
+      "PATH-08",
+      "PATH-09"
+    ]
+  },
+  {
+    "talent_id": "T017",
+    "name": "适应力强",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "adaptation",
+    "stack_group": "adaptation",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT012",
+      "ACT014",
+      "ACT022",
+      "ACT064",
+      "ACT070"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "adaptation",
+    "awakening": {
+      "activity_tag": "adaptation",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-03",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T018",
+    "name": "耐心十足",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "patience",
+    "stack_group": "patience",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT072"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "patience",
+    "awakening": {
+      "activity_tag": "patience",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T019",
+    "name": "内心坚定",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "goal",
+    "stack_group": "goal",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT006",
+      "ACT062",
+      "ACT069"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "goal",
+    "awakening": {
+      "activity_tag": "goal",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T020",
+    "name": "反思能力强",
+    "kind": "acquired",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "reflection",
+    "stack_group": "reflection",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT030",
+      "ACT062"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "reflection",
+    "awakening": {
+      "activity_tag": "reflection",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T021",
+    "name": "天性外向",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "meet",
+    "stack_group": "meet",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT044"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "meet",
+    "awakening": {
+      "activity_tag": "meet",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06"
+    ]
+  },
+  {
+    "talent_id": "T022",
+    "name": "善解人意",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "empathy",
+    "stack_group": "empathy",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT040",
+      "ACT045",
+      "ACT061",
+      "ACT068",
+      "ACT073"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "empathy",
+    "awakening": {
+      "activity_tag": "empathy",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06",
+      "PATH-07",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T023",
+    "name": "能言善辩",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "debate",
+    "stack_group": "debate",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT048"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "debate",
+    "awakening": {
+      "activity_tag": "debate",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T024",
+    "name": "亲和力强",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "rapport",
+    "stack_group": "rapport",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT044",
+      "ACT073"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "rapport",
+    "awakening": {
+      "activity_tag": "rapport",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06"
+    ]
+  },
+  {
+    "talent_id": "T025",
+    "name": "察言观色",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "observation",
+    "stack_group": "observation",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT019",
+      "ACT025",
+      "ACT045"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "observation",
+    "awakening": {
+      "activity_tag": "observation",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T026",
+    "name": "重情重义",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "loyalty",
+    "stack_group": "loyalty",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT041",
+      "ACT049",
+      "ACT068",
+      "ACT074"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "loyalty",
+    "awakening": {
+      "activity_tag": "loyalty",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06",
+      "PATH-07"
+    ]
+  },
+  {
+    "talent_id": "T027",
+    "name": "善于倾听",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "listening",
+    "stack_group": "listening",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT040",
+      "ACT045"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "listening",
+    "awakening": {
+      "activity_tag": "listening",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06",
+      "PATH-07"
+    ]
+  },
+  {
+    "talent_id": "T028",
+    "name": "社交桥梁",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "introduction",
+    "stack_group": "introduction",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT046"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "introduction",
+    "awakening": {
+      "activity_tag": "introduction",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T029",
+    "name": "幽默风趣",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "humor",
+    "stack_group": "humor",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT044"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "humor",
+    "awakening": {
+      "activity_tag": "humor",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06"
+    ]
+  },
+  {
+    "talent_id": "T030",
+    "name": "组织达人",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "organize",
+    "stack_group": "organize",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT020",
+      "ACT047"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "organize",
+    "awakening": {
+      "activity_tag": "organize",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T031",
+    "name": "商业嗅觉",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "business",
+    "stack_group": "business",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT025",
+      "ACT027",
+      "ACT071"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "business",
+    "awakening": {
+      "activity_tag": "business",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T032",
+    "name": "数字敏感",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "accounting",
+    "stack_group": "accounting",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT030",
+      "ACT039"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "accounting",
+    "awakening": {
+      "activity_tag": "accounting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04",
+      "PATH-08"
+    ]
+  },
+  {
+    "talent_id": "T033",
+    "name": "精打细算",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "budgeting",
+    "stack_group": "budgeting",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT033",
+      "ACT034",
+      "ACT038",
+      "ACT039"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "budgeting",
+    "awakening": {
+      "activity_tag": "budgeting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-08",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T034",
+    "name": "谈判高手",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "negotiation",
+    "stack_group": "negotiation",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT028",
+      "ACT036",
+      "ACT037",
+      "ACT040",
+      "ACT051",
+      "ACT067"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "negotiation",
+    "awakening": {
+      "activity_tag": "negotiation",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06",
+      "PATH-07"
+    ]
+  },
+  {
+    "talent_id": "T035",
+    "name": "市场洞察",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "market",
+    "stack_group": "market",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT025",
+      "ACT027"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "market",
+    "awakening": {
+      "activity_tag": "market",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T036",
+    "name": "资源整合",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "resources",
+    "stack_group": "resources",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT026",
+      "ACT028",
+      "ACT037",
+      "ACT046"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "resources",
+    "awakening": {
+      "activity_tag": "resources",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T037",
+    "name": "长线思维",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "planning",
+    "stack_group": "planning",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT007",
+      "ACT023",
+      "ACT026",
+      "ACT033",
+      "ACT034",
+      "ACT035",
+      "ACT043",
+      "ACT051",
+      "ACT062",
+      "ACT066",
+      "ACT068"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "planning",
+    "awakening": {
+      "activity_tag": "planning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-04",
+      "PATH-05",
+      "PATH-07",
+      "PATH-08",
+      "PATH-10",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T038",
+    "name": "风险敏感",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "risk_review",
+    "stack_group": "risk_review",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT017",
+      "ACT030",
+      "ACT032",
+      "ACT035",
+      "ACT038",
+      "ACT063",
+      "ACT064",
+      "ACT072"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "risk_review",
+    "awakening": {
+      "activity_tag": "risk_review",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04",
+      "PATH-08",
+      "PATH-09"
+    ]
+  },
+  {
+    "talent_id": "T039",
+    "name": "销售潜质",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "sales",
+    "stack_group": "sales",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT027",
+      "ACT071"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "sales",
+    "awakening": {
+      "activity_tag": "sales",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T040",
+    "name": "创业精神",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "entrepreneurship",
+    "stack_group": "entrepreneurship",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT026",
+      "ACT029"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "entrepreneurship",
+    "awakening": {
+      "activity_tag": "entrepreneurship",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T041",
+    "name": "领导潜质",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "lead",
+    "stack_group": "lead",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT016",
+      "ACT020",
+      "ACT047"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "lead",
+    "awakening": {
+      "activity_tag": "lead",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02"
+    ]
+  },
+  {
+    "talent_id": "T042",
+    "name": "执行力强",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "execution",
+    "stack_group": "execution",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT013",
+      "ACT015",
+      "ACT029"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "execution",
+    "awakening": {
+      "activity_tag": "execution",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02",
+      "PATH-04",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T043",
+    "name": "责任心强",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "responsibility",
+    "stack_group": "responsibility",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT010",
+      "ACT013",
+      "ACT020",
+      "ACT043",
+      "ACT049",
+      "ACT069",
+      "ACT074"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "responsibility",
+    "awakening": {
+      "activity_tag": "responsibility",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-05",
+      "PATH-06",
+      "PATH-07",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T044",
+    "name": "战略思维",
+    "kind": "acquired",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "strategy",
+    "stack_group": "strategy",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT016",
+      "ACT031"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "strategy",
+    "awakening": {
+      "activity_tag": "strategy",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02",
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T045",
+    "name": "善于协调",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "coordination",
+    "stack_group": "coordination",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT014",
+      "ACT015",
+      "ACT057",
+      "ACT067"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "coordination",
+    "awakening": {
+      "activity_tag": "coordination",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T046",
+    "name": "决策果断",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "decision",
+    "stack_group": "decision",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT016",
+      "ACT017",
+      "ACT031"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "decision",
+    "awakening": {
+      "activity_tag": "decision",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02",
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T047",
+    "name": "人才识别",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "recruiting",
+    "stack_group": "recruiting",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT019"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "recruiting",
+    "awakening": {
+      "activity_tag": "recruiting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T048",
+    "name": "计划周密",
+    "kind": "acquired",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "planning",
+    "stack_group": "planning",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT007",
+      "ACT023",
+      "ACT026",
+      "ACT033",
+      "ACT034",
+      "ACT035",
+      "ACT043",
+      "ACT051",
+      "ACT062",
+      "ACT066",
+      "ACT068"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "planning",
+    "awakening": {
+      "activity_tag": "planning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-04",
+      "PATH-05",
+      "PATH-07",
+      "PATH-08",
+      "PATH-10",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T049",
+    "name": "团队意识",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "teamwork",
+    "stack_group": "teamwork",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT015",
+      "ACT028",
+      "ACT050",
+      "ACT070"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "teamwork",
+    "awakening": {
+      "activity_tag": "teamwork",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02"
+    ]
+  },
+  {
+    "talent_id": "T050",
+    "name": "系统思维",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "systems",
+    "stack_group": "systems",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT018",
+      "ACT031"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "systems",
+    "awakening": {
+      "activity_tag": "systems",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "T051",
+    "name": "技术天赋",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "technology",
+    "stack_group": "technology",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT055",
+      "ACT056"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "technology",
+    "awakening": {
+      "activity_tag": "technology",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03"
+    ]
+  },
+  {
+    "talent_id": "T052",
+    "name": "动手能力强",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "craft",
+    "stack_group": "craft",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT054",
+      "ACT059"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "craft",
+    "awakening": {
+      "activity_tag": "craft",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T053",
+    "name": "创意无限",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "design",
+    "stack_group": "design",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT054"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "design",
+    "awakening": {
+      "activity_tag": "design",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T054",
+    "name": "空间想象力",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "spatial",
+    "stack_group": "spatial",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT054"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "spatial",
+    "awakening": {
+      "activity_tag": "spatial",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T055",
+    "name": "科学好奇心",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "experiment",
+    "stack_group": "experiment",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT005",
+      "ACT055"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "experiment",
+    "awakening": {
+      "activity_tag": "experiment",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03"
+    ]
+  },
+  {
+    "talent_id": "T056",
+    "name": "发明家潜质",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "invention",
+    "stack_group": "invention",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT055"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "invention",
+    "awakening": {
+      "activity_tag": "invention",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03"
+    ]
+  },
+  {
+    "talent_id": "T057",
+    "name": "数字化思维",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "digital",
+    "stack_group": "digital",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT056"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "digital",
+    "awakening": {
+      "activity_tag": "digital",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03"
+    ]
+  },
+  {
+    "talent_id": "T058",
+    "name": "工程思维",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "engineering",
+    "stack_group": "engineering",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT018",
+      "ACT055"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "engineering",
+    "awakening": {
+      "activity_tag": "engineering",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03"
+    ]
+  },
+  {
+    "talent_id": "T059",
+    "name": "精密操作",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "precision",
+    "stack_group": "precision",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT018",
+      "ACT054"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "precision",
+    "awakening": {
+      "activity_tag": "precision",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T060",
+    "name": "跨界创新",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "transfer",
+    "stack_group": "transfer",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT002",
+      "ACT014",
+      "ACT050"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "transfer",
+    "awakening": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02"
+    ]
+  },
+  {
+    "talent_id": "T061",
+    "name": "音乐天赋",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "music",
+    "stack_group": "music",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "music",
+    "awakening": {
+      "activity_tag": "music",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T062",
+    "name": "绘画天赋",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "painting",
+    "stack_group": "painting",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "painting",
+    "awakening": {
+      "activity_tag": "painting",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T063",
+    "name": "文学才华",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "writing",
+    "stack_group": "writing",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "writing",
+    "awakening": {
+      "activity_tag": "writing",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T064",
+    "name": "表演天赋",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "acting",
+    "stack_group": "acting",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "acting",
+    "awakening": {
+      "activity_tag": "acting",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T065",
+    "name": "审美敏锐",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "aesthetics",
+    "stack_group": "aesthetics",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053",
+      "ACT060"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "aesthetics",
+    "awakening": {
+      "activity_tag": "aesthetics",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T066",
+    "name": "摄影眼光",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "photography",
+    "stack_group": "photography",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "photography",
+    "awakening": {
+      "activity_tag": "photography",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T067",
+    "name": "故事表达",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "storytelling",
+    "stack_group": "storytelling",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT048",
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "storytelling",
+    "awakening": {
+      "activity_tag": "storytelling",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T068",
+    "name": "舞蹈潜质",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "dance",
+    "stack_group": "dance",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "dance",
+    "awakening": {
+      "activity_tag": "dance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T069",
+    "name": "手工匠心",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "craft",
+    "stack_group": "craft",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT054",
+      "ACT059"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "craft",
+    "awakening": {
+      "activity_tag": "craft",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T070",
+    "name": "文化洞察",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "culture",
+    "stack_group": "culture",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT003"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "culture",
+    "awakening": {
+      "activity_tag": "culture",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T071",
+    "name": "耐力出众",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "endurance",
+    "stack_group": "endurance",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "endurance",
+    "awakening": {
+      "activity_tag": "endurance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T072",
+    "name": "爆发力强",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "sprint",
+    "stack_group": "sprint",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "sprint",
+    "awakening": {
+      "activity_tag": "sprint",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T073",
+    "name": "身体协调",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "coordination",
+    "stack_group": "coordination",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT014",
+      "ACT015",
+      "ACT057",
+      "ACT067"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "coordination",
+    "awakening": {
+      "activity_tag": "coordination",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T074",
+    "name": "反应迅速",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "reaction",
+    "stack_group": "reaction",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "reaction",
+    "awakening": {
+      "activity_tag": "reaction",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T075",
+    "name": "平衡感强",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "balance",
+    "stack_group": "balance",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "balance",
+    "awakening": {
+      "activity_tag": "balance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T076",
+    "name": "力量潜质",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "strength",
+    "stack_group": "strength",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "strength",
+    "awakening": {
+      "activity_tag": "strength",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T077",
+    "name": "柔韧性好",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "flexibility",
+    "stack_group": "flexibility",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "flexibility",
+    "awakening": {
+      "activity_tag": "flexibility",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T078",
+    "name": "运动悟性",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "sports",
+    "stack_group": "sports",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "sports",
+    "awakening": {
+      "activity_tag": "sports",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T079",
+    "name": "户外适应",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "outdoor",
+    "stack_group": "outdoor",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT022",
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "outdoor",
+    "awakening": {
+      "activity_tag": "outdoor",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-05",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T080",
+    "name": "健康意识",
+    "kind": "acquired",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "habit",
+    "stack_group": "habit",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT007",
+      "ACT058"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "habit",
+    "awakening": {
+      "activity_tag": "habit",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T081",
+    "name": "善于经营生活",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "living",
+    "stack_group": "living",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT033",
+      "ACT036",
+      "ACT042",
+      "ACT058",
+      "ACT060",
+      "ACT066"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "living",
+    "awakening": {
+      "activity_tag": "living",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-07",
+      "PATH-08",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T082",
+    "name": "烹饪天赋",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "cooking",
+    "stack_group": "cooking",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT059"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "cooking",
+    "awakening": {
+      "activity_tag": "cooking",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "T083",
+    "name": "情绪觉察",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "emotion",
+    "stack_group": "emotion",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT045",
+      "ACT058"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "emotion",
+    "awakening": {
+      "activity_tag": "emotion",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T084",
+    "name": "善于照顾他人",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "care",
+    "stack_group": "care",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT041",
+      "ACT042",
+      "ACT075"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "care",
+    "awakening": {
+      "activity_tag": "care",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-07"
+    ]
+  },
+  {
+    "talent_id": "T085",
+    "name": "教育潜质",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "teaching",
+    "stack_group": "teaching",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT061",
+      "ACT075"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "teaching",
+    "awakening": {
+      "activity_tag": "teaching",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-07",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T086",
+    "name": "生活规划",
+    "kind": "acquired",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "planning",
+    "stack_group": "planning",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT007",
+      "ACT023",
+      "ACT026",
+      "ACT033",
+      "ACT034",
+      "ACT035",
+      "ACT043",
+      "ACT051",
+      "ACT062",
+      "ACT066",
+      "ACT068"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "planning",
+    "awakening": {
+      "activity_tag": "planning",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-04",
+      "PATH-05",
+      "PATH-07",
+      "PATH-08",
+      "PATH-10",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T087",
+    "name": "环境营造",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "home",
+    "stack_group": "home",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT060"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "home",
+    "awakening": {
+      "activity_tag": "home",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T088",
+    "name": "珍惜关系",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "loyalty",
+    "stack_group": "loyalty",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT041",
+      "ACT049",
+      "ACT068",
+      "ACT074"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "loyalty",
+    "awakening": {
+      "activity_tag": "loyalty",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-06",
+      "PATH-07"
+    ]
+  },
+  {
+    "talent_id": "T089",
+    "name": "知足常乐",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "contentment",
+    "stack_group": "contentment",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT052",
+      "ACT058"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "contentment",
+    "awakening": {
+      "activity_tag": "contentment",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T090",
+    "name": "独处自在",
+    "kind": "disposition",
+    "base_talent_id": null,
+    "channel": "growth_multiplier",
+    "scope": "solitude",
+    "stack_group": "solitude",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT052",
+      "ACT058"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "solitude",
+    "awakening": {
+      "activity_tag": "solitude",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T091",
+    "name": "时代敏锐",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "trend",
+    "stack_group": "trend",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT021",
+      "ACT025"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "trend",
+    "awakening": {
+      "activity_tag": "trend",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04",
+      "PATH-05",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T092",
+    "name": "机会捕手",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "exploration",
+    "stack_group": "exploration",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT009",
+      "ACT012",
+      "ACT021",
+      "ACT052"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "exploration",
+    "awakening": {
+      "activity_tag": "exploration",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01",
+      "PATH-02",
+      "PATH-03",
+      "PATH-05",
+      "PATH-09",
+      "PATH-10",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "T093",
+    "name": "逆境成长",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "recovery",
+    "stack_group": "recovery",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT024",
+      "ACT032",
+      "ACT065"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "recovery",
+    "awakening": {
+      "activity_tag": "recovery",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T094",
+    "name": "大器晚成",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "late_learning",
+    "stack_group": "late_learning",
+    "min_age": 40,
+    "max_age": null,
+    "action_ids": [
+      "ACT065"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "late_learning",
+    "awakening": {
+      "activity_tag": "late_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 40
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T095",
+    "name": "少年早慧",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "early_learning",
+    "stack_group": "early_learning",
+    "min_age": 16,
+    "max_age": 17,
+    "action_ids": [
+      "ACT001"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "early_learning",
+    "awakening": {
+      "activity_tag": "early_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T096",
+    "name": "跨界达人",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "transfer",
+    "stack_group": "transfer",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT002",
+      "ACT014",
+      "ACT050"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "transfer",
+    "awakening": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02"
+    ]
+  },
+  {
+    "talent_id": "T097",
+    "name": "伯乐之眼",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "recruiting",
+    "stack_group": "recruiting",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT019"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "recruiting",
+    "awakening": {
+      "activity_tag": "recruiting",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "T098",
+    "name": "终身学习者",
+    "kind": "acquired",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "adult_learning",
+    "stack_group": "adult_learning",
+    "min_age": 18,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT065"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "adult_learning",
+    "awakening": {
+      "activity_tag": "adult_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 18
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T099",
+    "name": "开拓精神",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "migration",
+    "stack_group": "migration",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT021",
+      "ACT022",
+      "ACT023",
+      "ACT024"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "migration",
+    "awakening": {
+      "activity_tag": "migration",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-05",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "T100",
+    "name": "多才多艺",
+    "kind": "aptitude",
+    "base_talent_id": null,
+    "channel": "opportunity_weight",
+    "scope": "general_learning",
+    "stack_group": "general_learning",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT003",
+      "ACT052"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "general_learning",
+    "awakening": {
+      "activity_tag": "general_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "L001",
+    "name": "百年一遇",
+    "kind": "legendary_special",
+    "base_talent_id": "T001",
+    "channel": "growth_multiplier",
+    "scope": "study",
+    "stack_group": "study",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT001",
+      "ACT006",
+      "ACT007",
+      "ACT008",
+      "ACT009",
+      "ACT010"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "study",
+    "awakening": {
+      "activity_tag": "study",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01"
+    ]
+  },
+  {
+    "talent_id": "L002",
+    "name": "时代弄潮儿",
+    "kind": "legendary_special",
+    "base_talent_id": "T091",
+    "channel": "opportunity_weight",
+    "scope": "trend",
+    "stack_group": "trend",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT021",
+      "ACT025"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "trend",
+    "awakening": {
+      "activity_tag": "trend",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04",
+      "PATH-05",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "L003",
+    "name": "商业奇才",
+    "kind": "legendary_special",
+    "base_talent_id": "T031",
+    "channel": "opportunity_weight",
+    "scope": "business",
+    "stack_group": "business",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT025",
+      "ACT027",
+      "ACT071"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "business",
+    "awakening": {
+      "activity_tag": "business",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-04"
+    ]
+  },
+  {
+    "talent_id": "L004",
+    "name": "天生领袖",
+    "kind": "legendary_special",
+    "base_talent_id": "T041",
+    "channel": "growth_multiplier",
+    "scope": "lead",
+    "stack_group": "lead",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT016",
+      "ACT020",
+      "ACT047"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "lead",
+    "awakening": {
+      "activity_tag": "lead",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02"
+    ]
+  },
+  {
+    "talent_id": "L005",
+    "name": "科技先驱",
+    "kind": "legendary_special",
+    "base_talent_id": "T051",
+    "channel": "growth_multiplier",
+    "scope": "technology",
+    "stack_group": "technology",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT055",
+      "ACT056"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "technology",
+    "awakening": {
+      "activity_tag": "technology",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03"
+    ]
+  },
+  {
+    "talent_id": "L006",
+    "name": "绝处逢生",
+    "kind": "legendary_special",
+    "base_talent_id": "T093",
+    "channel": "opportunity_weight",
+    "scope": "recovery",
+    "stack_group": "recovery",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT024",
+      "ACT032",
+      "ACT065"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "recovery",
+    "awakening": {
+      "activity_tag": "recovery",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "L007",
+    "name": "晚年新星",
+    "kind": "legendary_special",
+    "base_talent_id": "T094",
+    "channel": "opportunity_weight",
+    "scope": "late_learning",
+    "stack_group": "late_learning",
+    "min_age": 40,
+    "max_age": null,
+    "action_ids": [
+      "ACT065"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "late_learning",
+    "awakening": {
+      "activity_tag": "late_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 40
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-09",
+      "PATH-10"
+    ]
+  },
+  {
+    "talent_id": "L008",
+    "name": "跨界天才",
+    "kind": "legendary_special",
+    "base_talent_id": "T096",
+    "channel": "opportunity_weight",
+    "scope": "transfer",
+    "stack_group": "transfer",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT002",
+      "ACT014",
+      "ACT050"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "transfer",
+    "awakening": {
+      "activity_tag": "transfer",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-02"
+    ]
+  },
+  {
+    "talent_id": "L009",
+    "name": "贵人缘",
+    "kind": "legendary_special",
+    "base_talent_id": "T028",
+    "channel": "opportunity_weight",
+    "scope": "introduction",
+    "stack_group": "introduction",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT046"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "introduction",
+    "awakening": {
+      "activity_tag": "introduction",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "L010",
+    "name": "传奇匠人",
+    "kind": "legendary_special",
+    "base_talent_id": "T069",
+    "channel": "growth_multiplier",
+    "scope": "craft",
+    "stack_group": "craft",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT054",
+      "ACT059"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "craft",
+    "awakening": {
+      "activity_tag": "craft",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "L011",
+    "name": "学术先锋",
+    "kind": "legendary_special",
+    "base_talent_id": "T009",
+    "channel": "growth_multiplier",
+    "scope": "research",
+    "stack_group": "research",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT005"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "research",
+    "awakening": {
+      "activity_tag": "research",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "L012",
+    "name": "金牌教练",
+    "kind": "legendary_special",
+    "base_talent_id": "T085",
+    "channel": "growth_multiplier",
+    "scope": "teaching",
+    "stack_group": "teaching",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT061",
+      "ACT075"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "teaching",
+    "awakening": {
+      "activity_tag": "teaching",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-07",
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "L013",
+    "name": "艺术灵感",
+    "kind": "legendary_special",
+    "base_talent_id": "T061",
+    "channel": "growth_multiplier",
+    "scope": "music",
+    "stack_group": "music",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "music",
+    "awakening": {
+      "activity_tag": "music",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "L014",
+    "name": "语言奇才",
+    "kind": "legendary_special",
+    "base_talent_id": "T006",
+    "channel": "growth_multiplier",
+    "scope": "language",
+    "stack_group": "language",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT004",
+      "ACT008",
+      "ACT070"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "language",
+    "awakening": {
+      "activity_tag": "language",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-01"
+    ]
+  },
+  {
+    "talent_id": "L015",
+    "name": "危机舵手",
+    "kind": "legendary_special",
+    "base_talent_id": "T013",
+    "channel": "growth_multiplier",
+    "scope": "crisis",
+    "stack_group": "crisis",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT063"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "crisis",
+    "awakening": {
+      "activity_tag": "crisis",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-09"
+    ]
+  },
+  {
+    "talent_id": "L016",
+    "name": "社群发动机",
+    "kind": "legendary_special",
+    "base_talent_id": "T030",
+    "channel": "opportunity_weight",
+    "scope": "organize",
+    "stack_group": "organize",
+    "min_age": 12,
+    "max_age": null,
+    "action_ids": [
+      "ACT020",
+      "ACT047"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "organize",
+    "awakening": {
+      "activity_tag": "organize",
+      "successful_distinct_actions": 3,
+      "min_age": 12
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": []
+  },
+  {
+    "talent_id": "L017",
+    "name": "创新工匠",
+    "kind": "legendary_special",
+    "base_talent_id": "T056",
+    "channel": "growth_multiplier",
+    "scope": "invention",
+    "stack_group": "invention",
+    "min_age": 16,
+    "max_age": null,
+    "action_ids": [
+      "ACT055"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "invention",
+    "awakening": {
+      "activity_tag": "invention",
+      "successful_distinct_actions": 3,
+      "min_age": 16
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03"
+    ]
+  },
+  {
+    "talent_id": "L018",
+    "name": "长跑之星",
+    "kind": "legendary_special",
+    "base_talent_id": "T071",
+    "channel": "growth_multiplier",
+    "scope": "endurance",
+    "stack_group": "endurance",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT057"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "endurance",
+    "awakening": {
+      "activity_tag": "endurance",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11",
+      "PATH-12"
+    ]
+  },
+  {
+    "talent_id": "L019",
+    "name": "叙事大师",
+    "kind": "legendary_special",
+    "base_talent_id": "T067",
+    "channel": "growth_multiplier",
+    "scope": "storytelling",
+    "stack_group": "storytelling",
+    "min_age": 6,
+    "max_age": null,
+    "action_ids": [
+      "ACT048",
+      "ACT053"
+    ],
+    "effect_rule": "rank_growth_bonus applies only to matching skill delta",
+    "subtype_required": "storytelling",
+    "awakening": {
+      "activity_tag": "storytelling",
+      "successful_distinct_actions": 3,
+      "min_age": 6
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-11"
+    ]
+  },
+  {
+    "talent_id": "L020",
+    "name": "终身探索者",
+    "kind": "legendary_special",
+    "base_talent_id": "T098",
+    "channel": "opportunity_weight",
+    "scope": "adult_learning",
+    "stack_group": "adult_learning",
+    "min_age": 18,
+    "max_age": null,
+    "action_ids": [
+      "ACT011",
+      "ACT065"
+    ],
+    "effect_rule": "rank_opportunity_bonus applies only to eligible matching candidate weight",
+    "subtype_required": "adult_learning",
+    "awakening": {
+      "activity_tag": "adult_learning",
+      "successful_distinct_actions": 3,
+      "min_age": 18
+    },
+    "awakening_evidence": "distinct successful action instances with matching subtype; no repeated settlement; acquired traits require experience not birth draw",
+    "downstream": "实际行动证据→路径阶段→后续资格→成就证据；不直接授予成就",
+    "enabled": false,
+    "existing_binding_policy": "保留当前已验证绑定；本记录为候选补充，不叠加",
+    "path_ids": [
+      "PATH-03",
+      "PATH-09",
+      "PATH-10"
+    ]
+  }
+]

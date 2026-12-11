@@ -1,0 +1,30 @@
+[
+  {
+    "id": "WORLD_2026_01",
+    "year": 2026,
+    "month": 6,
+    "day": 11,
+    "date_precision": "day",
+    "scope": "WORLD",
+    "title": "2026年世界杯开幕",
+    "historical_fact": "2026年世界杯于6月11日开始比赛",
+    "category": "culture",
+    "importance": "H1",
+    "impact_start": null,
+    "impact_end": null,
+    "region": "加拿大、墨西哥、美国；其他地区仅背景",
+    "verification_status": "source_matched_pending_review",
+    "source_ids": [
+      "FIFA_2026_RESULTS"
+    ],
+    "source_note": "https://www.fifa.com/en/articles/match-schedule-fixtures-results-teams-stadiums",
+    "game_design": {
+      "candidate_action": "查看赛事背景",
+      "talent_ids": [],
+      "eligibility": "不触发结算",
+      "execution_enabled": false,
+      "rule_ref": null
+    },
+    "sensitive_treatment": "standard"
+  }
+]

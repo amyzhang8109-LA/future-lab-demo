@@ -1,0 +1,806 @@
+{
+  "cases": [
+    {
+      "mode": "completed",
+      "decision": {
+        "decision_id": "DEC011",
+        "choice_id": "DEC011_1",
+        "actor_id": "player",
+        "selected_year": 2002,
+        "selected_age": 12,
+        "context_ref": "school-project",
+        "due_year": 2003,
+        "end_year": 2005,
+        "status": "observed",
+        "commitment": "合作项目",
+        "actual_cost": {
+          "cash": 0,
+          "family_cash": 0,
+          "debt_increase": 0,
+          "daily_study_hours": 2
+        },
+        "linked_npc_ids": [
+          1
+        ],
+        "resolution_id": "DEC011|DEC011_F1",
+        "action_ref": "school-project-full",
+        "trigger": "双方投入与作品完成",
+        "followup_id": "DEC011_F1",
+        "baseline": {
+          "place": "二线城市",
+          "effort": 1
+        },
+        "project_scope": "full",
+        "outcome": "project_completed",
+        "resolved_year": 2003
+      },
+      "receipts": [
+        {
+          "id": "decision:DEC011",
+          "year": 2002,
+          "age": 12,
+          "action_id": "school-decision",
+          "standard_action_id": "ACT050",
+          "decision_id": "DEC011",
+          "choice_id": "DEC011_1",
+          "historical_id": null,
+          "npcs": [
+            1
+          ],
+          "parent_id": null,
+          "before": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 0,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "after": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "talents": [],
+          "cost": {
+            "daily_study_hours": 2,
+            "cash": 0,
+            "family_cash": 0,
+            "debt_increase": 0
+          },
+          "result": "school_choice_recorded",
+          "followup_id": "DEC011_F1",
+          "end_year": 2005,
+          "candidate_rule_id": "CAUSE031"
+        },
+        {
+          "id": "DEC011|DEC011_F1",
+          "parent_id": "decision:DEC011",
+          "decision_id": "DEC011",
+          "candidate_rule_id": "CAUSE031",
+          "year": 2003,
+          "age": 13,
+          "npcs": [
+            1
+          ],
+          "result": "project_completed",
+          "after": {
+            "education": "初中（重点）",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          }
+        }
+      ],
+      "commitments": [
+        {
+          "id": "school:decision:DEC011",
+          "source_id": "decision:DEC011",
+          "npc_id": 1,
+          "kind": "school_project",
+          "player_consent": "accepted",
+          "npc_consent": "offered",
+          "start_year": 2002,
+          "end_year": 2005,
+          "status": "fulfilled",
+          "outcome": "project_completed",
+          "resolved_year": 2003
+        }
+      ],
+      "award": {
+        "id": "ACH020",
+        "evidence_ids": [
+          "DEC011|DEC011_F1"
+        ],
+        "proposed_threshold": 2,
+        "threshold_met": false,
+        "award_enabled": false
+      }
+    },
+    {
+      "mode": "study",
+      "decision": {
+        "decision_id": "DEC011",
+        "choice_id": "DEC011_2",
+        "actor_id": "player",
+        "selected_year": 2002,
+        "selected_age": 12,
+        "context_ref": "school-project",
+        "due_year": 2003,
+        "end_year": 2005,
+        "status": "observed",
+        "commitment": "学习投入",
+        "actual_cost": {
+          "cash": 0,
+          "family_cash": 0,
+          "debt_increase": 0,
+          "daily_study_hours": 8
+        },
+        "linked_npc_ids": [
+          1
+        ],
+        "resolution_id": "DEC011|DEC011_F2",
+        "action_ref": "school-review",
+        "trigger": "实际学习与考试表现",
+        "followup_id": "DEC011_F2",
+        "baseline": {
+          "education": "小学",
+          "school": "",
+          "effort": 4
+        },
+        "outcome": "education_changed",
+        "resolved_year": 2003
+      },
+      "receipts": [
+        {
+          "id": "decision:DEC011",
+          "year": 2002,
+          "age": 12,
+          "action_id": "school-decision",
+          "standard_action_id": "ACT001",
+          "decision_id": "DEC011",
+          "choice_id": "DEC011_2",
+          "historical_id": null,
+          "npcs": [
+            1
+          ],
+          "parent_id": null,
+          "before": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 0,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "after": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 4,
+            "study_hours": 8,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "talents": [],
+          "cost": {
+            "daily_study_hours": 8,
+            "cash": 0,
+            "family_cash": 0,
+            "debt_increase": 0
+          },
+          "result": "school_choice_recorded",
+          "followup_id": "DEC011_F2",
+          "end_year": 2005,
+          "candidate_rule_id": "CAUSE032"
+        },
+        {
+          "id": "DEC011|DEC011_F2",
+          "parent_id": "decision:DEC011",
+          "decision_id": "DEC011",
+          "candidate_rule_id": "CAUSE032",
+          "year": 2003,
+          "age": 13,
+          "npcs": [
+            1
+          ],
+          "result": "education_changed",
+          "after": {
+            "education": "初中（重点）",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 4,
+            "study_hours": 8,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          }
+        }
+      ],
+      "commitments": [],
+      "award": {
+        "id": "ACH020",
+        "evidence_ids": [],
+        "proposed_threshold": 2,
+        "threshold_met": false,
+        "award_enabled": false
+      }
+    },
+    {
+      "mode": "limited",
+      "decision": {
+        "decision_id": "DEC011",
+        "choice_id": "DEC011_3",
+        "actor_id": "player",
+        "selected_year": 2002,
+        "selected_age": 12,
+        "context_ref": "school-project",
+        "due_year": 2003,
+        "end_year": 2005,
+        "status": "observed",
+        "commitment": "有限合作",
+        "actual_cost": {
+          "cash": 0,
+          "family_cash": 0,
+          "debt_increase": 0,
+          "daily_study_hours": 4
+        },
+        "linked_npc_ids": [
+          1
+        ],
+        "resolution_id": "DEC011|DEC011_F3",
+        "action_ref": "school-project-limited",
+        "trigger": "同学同意与时间预算",
+        "followup_id": "DEC011_F3",
+        "baseline": {
+          "place": "二线城市",
+          "effort": 2
+        },
+        "project_scope": "limited",
+        "outcome": "project_completed",
+        "resolved_year": 2003
+      },
+      "receipts": [
+        {
+          "id": "decision:DEC011",
+          "year": 2002,
+          "age": 12,
+          "action_id": "school-decision",
+          "standard_action_id": "ACT051",
+          "decision_id": "DEC011",
+          "choice_id": "DEC011_3",
+          "historical_id": null,
+          "npcs": [
+            1
+          ],
+          "parent_id": null,
+          "before": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 0,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "after": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 2,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "talents": [],
+          "cost": {
+            "daily_study_hours": 4,
+            "cash": 0,
+            "family_cash": 0,
+            "debt_increase": 0
+          },
+          "result": "school_choice_recorded",
+          "followup_id": "DEC011_F3",
+          "end_year": 2005,
+          "candidate_rule_id": "CAUSE033"
+        },
+        {
+          "id": "DEC011|DEC011_F3",
+          "parent_id": "decision:DEC011",
+          "decision_id": "DEC011",
+          "candidate_rule_id": "CAUSE033",
+          "year": 2003,
+          "age": 13,
+          "npcs": [
+            1
+          ],
+          "result": "project_completed",
+          "after": {
+            "education": "初中（重点）",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 2,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          }
+        }
+      ],
+      "commitments": [
+        {
+          "id": "school:decision:DEC011",
+          "source_id": "decision:DEC011",
+          "npc_id": 1,
+          "kind": "school_project",
+          "player_consent": "accepted",
+          "npc_consent": "offered",
+          "start_year": 2002,
+          "end_year": 2005,
+          "status": "fulfilled",
+          "outcome": "project_completed",
+          "resolved_year": 2003
+        }
+      ],
+      "award": {
+        "id": "ACH020",
+        "evidence_ids": [],
+        "proposed_threshold": 2,
+        "threshold_met": false,
+        "award_enabled": false
+      }
+    },
+    {
+      "mode": "withdrawal",
+      "decision": {
+        "decision_id": "DEC011",
+        "choice_id": "DEC011_1",
+        "actor_id": "player",
+        "selected_year": 2002,
+        "selected_age": 12,
+        "context_ref": "school-project",
+        "due_year": 2003,
+        "end_year": 2005,
+        "status": "cancelled",
+        "commitment": "合作项目",
+        "actual_cost": {
+          "cash": 0,
+          "family_cash": 0,
+          "debt_increase": 0,
+          "daily_study_hours": 2
+        },
+        "linked_npc_ids": [
+          1
+        ],
+        "resolution_id": "DEC011|DEC011_F1",
+        "action_ref": "school-project-full",
+        "trigger": "双方投入与作品完成",
+        "followup_id": "DEC011_F1",
+        "baseline": {
+          "place": "二线城市",
+          "effort": 1
+        },
+        "project_scope": "full",
+        "outcome": "project_partner_withdrew",
+        "resolved_year": 2003
+      },
+      "receipts": [
+        {
+          "id": "decision:DEC011",
+          "year": 2002,
+          "age": 12,
+          "action_id": "school-decision",
+          "standard_action_id": "ACT050",
+          "decision_id": "DEC011",
+          "choice_id": "DEC011_1",
+          "historical_id": null,
+          "npcs": [
+            1
+          ],
+          "parent_id": null,
+          "before": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 0,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "after": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "talents": [],
+          "cost": {
+            "daily_study_hours": 2,
+            "cash": 0,
+            "family_cash": 0,
+            "debt_increase": 0
+          },
+          "result": "school_choice_recorded",
+          "followup_id": "DEC011_F1",
+          "end_year": 2005,
+          "candidate_rule_id": "CAUSE031"
+        },
+        {
+          "id": "DEC011|DEC011_F1",
+          "parent_id": "decision:DEC011",
+          "decision_id": "DEC011",
+          "candidate_rule_id": "CAUSE031",
+          "year": 2003,
+          "age": 13,
+          "npcs": [
+            1
+          ],
+          "result": "project_partner_withdrew",
+          "after": {
+            "education": "初中（重点）",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          }
+        }
+      ],
+      "commitments": [
+        {
+          "id": "school:decision:DEC011",
+          "source_id": "decision:DEC011",
+          "npc_id": 1,
+          "kind": "school_project",
+          "player_consent": "accepted",
+          "npc_consent": "offered",
+          "start_year": 2002,
+          "end_year": 2005,
+          "status": "cancelled",
+          "outcome": "project_partner_withdrew",
+          "resolved_year": 2003
+        }
+      ],
+      "award": {
+        "id": "ACH020",
+        "evidence_ids": [],
+        "proposed_threshold": 2,
+        "threshold_met": false,
+        "award_enabled": false
+      }
+    },
+    {
+      "mode": "invalid",
+      "decision": {
+        "decision_id": "DEC011",
+        "choice_id": "DEC011_1",
+        "actor_id": "player",
+        "selected_year": 2002,
+        "selected_age": 12,
+        "context_ref": "school-project",
+        "due_year": 2003,
+        "end_year": 2005,
+        "status": "cancelled",
+        "commitment": "合作项目",
+        "actual_cost": {
+          "cash": 0,
+          "family_cash": 0,
+          "debt_increase": 0,
+          "daily_study_hours": 2
+        },
+        "linked_npc_ids": [
+          1
+        ],
+        "resolution_id": "DEC011|DEC011_F1",
+        "action_ref": "school-project-full",
+        "trigger": "双方投入与作品完成",
+        "followup_id": "DEC011_F1",
+        "baseline": {
+          "place": "二线城市",
+          "effort": 1
+        },
+        "project_scope": "full",
+        "outcome": "counterparty_unavailable",
+        "resolved_year": 2003
+      },
+      "receipts": [
+        {
+          "id": "decision:DEC011",
+          "year": 2002,
+          "age": 12,
+          "action_id": "school-decision",
+          "standard_action_id": "ACT050",
+          "decision_id": "DEC011",
+          "choice_id": "DEC011_1",
+          "historical_id": null,
+          "npcs": [
+            1
+          ],
+          "parent_id": null,
+          "before": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 0,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "after": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "talents": [],
+          "cost": {
+            "daily_study_hours": 2,
+            "cash": 0,
+            "family_cash": 0,
+            "debt_increase": 0
+          },
+          "result": "school_choice_recorded",
+          "followup_id": "DEC011_F1",
+          "end_year": 2005,
+          "candidate_rule_id": "CAUSE031"
+        },
+        {
+          "id": "DEC011|DEC011_F1",
+          "parent_id": "decision:DEC011",
+          "decision_id": "DEC011",
+          "candidate_rule_id": "CAUSE031",
+          "year": 2003,
+          "age": 13,
+          "npcs": [
+            1
+          ],
+          "result": "counterparty_unavailable",
+          "after": {
+            "education": "初中（重点）",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          }
+        }
+      ],
+      "commitments": [
+        {
+          "id": "school:decision:DEC011",
+          "source_id": "decision:DEC011",
+          "npc_id": 1,
+          "kind": "school_project",
+          "player_consent": "accepted",
+          "npc_consent": "offered",
+          "start_year": 2002,
+          "end_year": 2005,
+          "status": "cancelled",
+          "outcome": "counterparty_unavailable",
+          "resolved_year": 2003
+        }
+      ],
+      "award": {
+        "id": "ACH020",
+        "evidence_ids": [],
+        "proposed_threshold": 2,
+        "threshold_met": false,
+        "award_enabled": false
+      }
+    },
+    {
+      "mode": "expired",
+      "decision": {
+        "decision_id": "DEC011",
+        "choice_id": "DEC011_1",
+        "actor_id": "player",
+        "selected_year": 2002,
+        "selected_age": 12,
+        "context_ref": "school-project",
+        "due_year": 2003,
+        "end_year": 2005,
+        "status": "expired",
+        "commitment": "合作项目",
+        "actual_cost": {
+          "cash": 0,
+          "family_cash": 0,
+          "debt_increase": 0,
+          "daily_study_hours": 2
+        },
+        "linked_npc_ids": [
+          1
+        ],
+        "resolution_id": "DEC011|DEC011_F1",
+        "action_ref": "school-project-full",
+        "trigger": "双方投入与作品完成",
+        "followup_id": "DEC011_F1",
+        "baseline": {
+          "place": "二线城市",
+          "effort": 1
+        },
+        "project_scope": "full",
+        "outcome": "no_confirmed_result",
+        "resolved_year": 2005
+      },
+      "receipts": [
+        {
+          "id": "decision:DEC011",
+          "year": 2002,
+          "age": 12,
+          "action_id": "school-decision",
+          "standard_action_id": "ACT050",
+          "decision_id": "DEC011",
+          "choice_id": "DEC011_1",
+          "historical_id": null,
+          "npcs": [
+            1
+          ],
+          "parent_id": null,
+          "before": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 0,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "after": {
+            "education": "小学",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          },
+          "talents": [],
+          "cost": {
+            "daily_study_hours": 2,
+            "cash": 0,
+            "family_cash": 0,
+            "debt_increase": 0
+          },
+          "result": "school_choice_recorded",
+          "followup_id": "DEC011_F1",
+          "end_year": 2005,
+          "candidate_rule_id": "CAUSE031"
+        },
+        {
+          "id": "DEC011|DEC011_F1",
+          "parent_id": "decision:DEC011",
+          "decision_id": "DEC011",
+          "candidate_rule_id": "CAUSE031",
+          "year": 2005,
+          "age": 15,
+          "npcs": [
+            1
+          ],
+          "result": "no_confirmed_result",
+          "after": {
+            "education": "初中（重点）",
+            "school": "",
+            "job": "",
+            "cash": 0,
+            "study_effort": 1,
+            "place": "二线城市",
+            "assets": 0,
+            "debt": 0
+          }
+        }
+      ],
+      "commitments": [
+        {
+          "id": "school:decision:DEC011",
+          "source_id": "decision:DEC011",
+          "npc_id": 1,
+          "kind": "school_project",
+          "player_consent": "accepted",
+          "npc_consent": "offered",
+          "start_year": 2002,
+          "end_year": 2005,
+          "status": "expired",
+          "outcome": "no_confirmed_result",
+          "resolved_year": 2005
+        }
+      ],
+      "award": {
+        "id": "ACH020",
+        "evidence_ids": [],
+        "proposed_threshold": 2,
+        "threshold_met": false,
+        "award_enabled": false
+      }
+    },
+    {
+      "mode": "skip",
+      "decision": {
+        "decision_id": "DEC011",
+        "choice_id": null,
+        "actor_id": "player",
+        "selected_year": 2002,
+        "selected_age": 12,
+        "context_ref": "school-project",
+        "due_year": null,
+        "end_year": null,
+        "status": "missed",
+        "commitment": null,
+        "actual_cost": null,
+        "linked_npc_ids": [
+          1
+        ],
+        "resolution_id": "DEC011|choice"
+      },
+      "receipts": [],
+      "commitments": [],
+      "award": {
+        "id": "ACH020",
+        "evidence_ids": [],
+        "proposed_threshold": 2,
+        "threshold_met": false,
+        "award_enabled": false
+      }
+    }
+  ],
+  "education": {
+    "id": "ACH001",
+    "evidence_ids": [
+      "study:2002"
+    ],
+    "proposed_threshold": 3,
+    "threshold_met": false,
+    "award_enabled": false
+  },
+  "sports": {
+    "id": "ACH025",
+    "evidence_ids": [
+      "course:basketball:2002"
+    ],
+    "proposed_threshold": 3,
+    "threshold_met": false,
+    "award_enabled": false
+  },
+  "history": {
+    "id": "OP_CN_1977_01",
+    "history_id": "CN_1977_01",
+    "fact_display_approved": false,
+    "social_impact": "unreviewed",
+    "execution_approved": false,
+    "gates": null,
+    "available": false
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "event_ids": [
+      "CN_1984_02",
+      "WORLD_1984_01"
+    ],
+    "topic": "奥运会",
+    "decision": "review_related_not_merge",
+    "suppress_duplicate_reward": true
+  },
+  {
+    "event_ids": [
+      "CN_2020_01",
+      "WORLD_2020_01"
+    ],
+    "topic": "新冠",
+    "decision": "review_related_not_merge",
+    "suppress_duplicate_reward": true
+  },
+  {
+    "event_ids": [
+      "CN_2020_01",
+      "WORLD_2020_04"
+    ],
+    "topic": "新冠",
+    "decision": "review_related_not_merge",
+    "suppress_duplicate_reward": true
+  },
+  {
+    "event_ids": [
+      "CN_2023_01",
+      "WORLD_2023_01"
+    ],
+    "topic": "新冠",
+    "decision": "review_related_not_merge",
+    "suppress_duplicate_reward": true
+  }
+]

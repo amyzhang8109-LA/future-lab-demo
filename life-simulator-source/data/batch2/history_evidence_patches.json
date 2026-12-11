@@ -1,0 +1,52 @@
+[
+  {
+    "event_id": "CN_1957_01",
+    "month": 4,
+    "day": 25,
+    "date_precision": "day",
+    "evidence_url": "https://www.mod.gov.cn/gfbw/qwfb/4851535_4.html",
+    "evidence_summary": "首届广交会广州举行",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1961_02",
+    "month": 4,
+    "day": 9,
+    "date_precision": "day",
+    "evidence_url": "https://www.mod.gov.cn/gfbw/qwfb/4851535_5.html",
+    "evidence_summary": "转发精简职工相关报告；并非全部精简发生当日",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1962_01",
+    "month": 2,
+    "day": 13,
+    "date_precision": "day",
+    "evidence_url": "https://www.mod.gov.cn/gfbw/qwfb/4851535_5.html",
+    "evidence_summary": "发布调整基本核算单位指示",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "CN_1971_01",
+    "month": 10,
+    "day": 25,
+    "date_precision": "day",
+    "evidence_url": "https://www.mod.gov.cn/gfbw/qwfb/4851535_6.html",
+    "evidence_summary": "联合国大会通过2758号决议",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  },
+  {
+    "event_id": "WORLD_1995_01",
+    "month": 1,
+    "day": 1,
+    "date_precision": "day",
+    "evidence_url": "https://www.wto.org/english/thewto_e/25y_e/25ytimeline_e.htm",
+    "evidence_summary": "WTO成立",
+    "verification_status": "source_matched_pending_review",
+    "execution_enabled": false
+  }
+]

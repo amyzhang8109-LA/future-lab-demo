@@ -1,0 +1,851 @@
+[
+  {
+    "branch": 0,
+    "after": 1,
+    "year": 2003,
+    "education": "初中（重点）",
+    "school": "",
+    "industry": "",
+    "job": "",
+    "wealth": 0,
+    "cash": 0,
+    "study": 12,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 16,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 71,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 61,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 53,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "pending",
+    "causal_entries": 1
+  },
+  {
+    "branch": 0,
+    "after": 3,
+    "year": 2005,
+    "education": "初中（重点）",
+    "school": "",
+    "industry": "",
+    "job": "",
+    "wealth": -23294,
+    "cash": 0,
+    "study": 18,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 18,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 48,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 73,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 63,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 47,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 5
+  },
+  {
+    "branch": 0,
+    "after": 5,
+    "year": 2007,
+    "education": "初中（重点）",
+    "school": "普通高中",
+    "industry": "",
+    "job": "",
+    "wealth": -15594,
+    "cash": 8404,
+    "study": 24,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 20,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 71,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 61,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 47,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 9,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 10,
+        "bond": 56,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 7
+  },
+  {
+    "branch": 0,
+    "after": 10,
+    "year": 2012,
+    "education": "本科",
+    "school": "985",
+    "industry": "",
+    "job": "",
+    "wealth": -42216,
+    "cash": 0,
+    "study": 30,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 44,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 69,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 59,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 45,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 9,
+        "bond": 48,
+        "alive": true
+      },
+      {
+        "id": 10,
+        "bond": 58,
+        "alive": true
+      },
+      {
+        "id": 11,
+        "bond": 64,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 10
+  },
+  {
+    "branch": 1,
+    "after": 1,
+    "year": 2003,
+    "education": "初中（重点）",
+    "school": "",
+    "industry": "",
+    "job": "",
+    "wealth": 0,
+    "cash": 0,
+    "study": 12,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 16,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 71,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 61,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 53,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 3
+  },
+  {
+    "branch": 1,
+    "after": 3,
+    "year": 2005,
+    "education": "初中（重点）",
+    "school": "",
+    "industry": "",
+    "job": "",
+    "wealth": -23294,
+    "cash": 0,
+    "study": 16,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 18,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 48,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 73,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 63,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 47,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 6
+  },
+  {
+    "branch": 1,
+    "after": 5,
+    "year": 2007,
+    "education": "初中（重点）",
+    "school": "普通高中",
+    "industry": "",
+    "job": "",
+    "wealth": -15594,
+    "cash": 8404,
+    "study": 20,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 20,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 71,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 61,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 47,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 9,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 10,
+        "bond": 56,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 8
+  },
+  {
+    "branch": 1,
+    "after": 10,
+    "year": 2012,
+    "education": "本科",
+    "school": "985",
+    "industry": "",
+    "job": "",
+    "wealth": -42216,
+    "cash": 0,
+    "study": 24,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 44,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 69,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 59,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 45,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 9,
+        "bond": 48,
+        "alive": true
+      },
+      {
+        "id": 10,
+        "bond": 58,
+        "alive": true
+      },
+      {
+        "id": 11,
+        "bond": 64,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 11
+  },
+  {
+    "branch": 2,
+    "after": 1,
+    "year": 2003,
+    "education": "初中（普通）",
+    "school": "",
+    "industry": "",
+    "job": "",
+    "wealth": 0,
+    "cash": 0,
+    "study": 10,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 16,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 71,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 61,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 53,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 3
+  },
+  {
+    "branch": 2,
+    "after": 3,
+    "year": 2005,
+    "education": "初中（普通）",
+    "school": "",
+    "industry": "",
+    "job": "",
+    "wealth": -23294,
+    "cash": 0,
+    "study": 12,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 18,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 48,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 73,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 63,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 55,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 47,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 6
+  },
+  {
+    "branch": 2,
+    "after": 5,
+    "year": 2007,
+    "education": "初中（普通）",
+    "school": "普通高中",
+    "industry": "",
+    "job": "",
+    "wealth": -15594,
+    "cash": 8404,
+    "study": 14,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 20,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 71,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 61,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 53,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 47,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 9,
+        "bond": 46,
+        "alive": true
+      },
+      {
+        "id": 10,
+        "bond": 56,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 8
+  },
+  {
+    "branch": 2,
+    "after": 10,
+    "year": 2012,
+    "education": "本科",
+    "school": "985",
+    "industry": "",
+    "job": "",
+    "wealth": -42216,
+    "cash": 0,
+    "study": 16,
+    "married": false,
+    "children": 0,
+    "network": [
+      {
+        "id": "peer-fixture",
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 1,
+        "bond": 44,
+        "alive": true
+      },
+      {
+        "id": 2,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 3,
+        "bond": 69,
+        "alive": true
+      },
+      {
+        "id": 4,
+        "bond": 59,
+        "alive": true
+      },
+      {
+        "id": 5,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 6,
+        "bond": 51,
+        "alive": true
+      },
+      {
+        "id": 7,
+        "bond": 45,
+        "alive": true
+      },
+      {
+        "id": 8,
+        "bond": 22,
+        "alive": true
+      },
+      {
+        "id": 9,
+        "bond": 48,
+        "alive": true
+      },
+      {
+        "id": 10,
+        "bond": 58,
+        "alive": true
+      },
+      {
+        "id": 11,
+        "bond": 64,
+        "alive": true
+      }
+    ],
+    "opportunities": [
+      null,
+      null
+    ],
+    "status": "observed",
+    "causal_entries": 11
+  }
+]

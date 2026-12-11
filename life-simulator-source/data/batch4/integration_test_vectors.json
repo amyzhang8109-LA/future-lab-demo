@@ -1,0 +1,77 @@
+[
+  {
+    "id": "V4-01",
+    "scenario": "事实未审核",
+    "expected": "deny"
+  },
+  {
+    "id": "V4-02",
+    "scenario": "当地生效日期未知",
+    "expected": "deny"
+  },
+  {
+    "id": "V4-03",
+    "scenario": "事件尚未发生",
+    "expected": "deny"
+  },
+  {
+    "id": "V4-04",
+    "scenario": "招募已结束",
+    "expected": "deny"
+  },
+  {
+    "id": "V4-05",
+    "scenario": "地区不可达",
+    "expected": "deny"
+  },
+  {
+    "id": "V4-06",
+    "scenario": "有传奇天赋但无资格",
+    "expected": "deny"
+  },
+  {
+    "id": "V4-07",
+    "scenario": "无天赋但全部资格满足",
+    "expected": "eligible"
+  },
+  {
+    "id": "V4-08",
+    "scenario": "同一人生重复结算",
+    "expected": "no_second_reward"
+  },
+  {
+    "id": "V4-09",
+    "scenario": "隐藏天赋未觉醒",
+    "expected": "zero_bonus"
+  },
+  {
+    "id": "V4-10",
+    "scenario": "旧存档使用旧天赋",
+    "expected": "no_new_bonus"
+  },
+  {
+    "id": "V4-11",
+    "scenario": "同组多项加成",
+    "expected": "cap_and_deduplicate"
+  },
+  {
+    "id": "V4-12",
+    "scenario": "NPC拒绝互动",
+    "expected": "no_relationship_change"
+  },
+  {
+    "id": "V4-13",
+    "scenario": "未来年份无历史证据",
+    "expected": "simulation_only"
+  },
+  {
+    "id": "V4-14",
+    "scenario": "退出后重新加载",
+    "expected": "same_offers"
+  },
+  {
+    "id": "V4-15",
+    "scenario": "所有条件通过但未映射行动",
+    "expected": "deny"
+  }
+]

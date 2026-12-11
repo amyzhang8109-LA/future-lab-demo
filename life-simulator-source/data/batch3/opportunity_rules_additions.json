@@ -1,0 +1,3386 @@
+[
+  {
+    "id": "OP_CN_1950_03",
+    "event_id": "CN_1950_03",
+    "title": "报考新式高校",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T001",
+      "T005"
+    ],
+    "eligibility_review": "具备当年招生资格的青年",
+    "choices": [
+      {
+        "label": "查询招生简章",
+        "action_ref": null
+      },
+      {
+        "label": "继续原学习",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1950,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1951_01",
+    "event_id": "CN_1951_01",
+    "title": "了解劳动保障",
+    "domain": "employment",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T043",
+      "T086"
+    ],
+    "eligibility_review": "适用劳动保险的职工",
+    "choices": [
+      {
+        "label": "向单位核实待遇",
+        "action_ref": null
+      },
+      {
+        "label": "保留现有安排",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1951,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1952_01",
+    "event_id": "CN_1952_01",
+    "title": "调整专业志愿",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T003",
+      "T009"
+    ],
+    "eligibility_review": "受院系调整影响的学生",
+    "choices": [
+      {
+        "label": "咨询专业去向",
+        "action_ref": null
+      },
+      {
+        "label": "维持原专业意愿",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1952,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1952_03",
+    "event_id": "CN_1952_03",
+    "title": "铁路沿线就业",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T052",
+      "T017"
+    ],
+    "eligibility_review": "成渝沿线求职者",
+    "choices": [
+      {
+        "label": "查询铁路岗位",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1952,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1953_03",
+    "event_id": "CN_1953_03",
+    "title": "工业技术学徒",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T052",
+      "T058"
+    ],
+    "eligibility_review": "鞍山相关工业求职者",
+    "choices": [
+      {
+        "label": "申请学徒岗位",
+        "action_ref": null
+      },
+      {
+        "label": "寻找其他工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1953,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1956_03",
+    "event_id": "CN_1956_03",
+    "title": "汽车制造学徒",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T052",
+      "T059"
+    ],
+    "eligibility_review": "长春相关求职者",
+    "choices": [
+      {
+        "label": "了解工厂招工",
+        "action_ref": null
+      },
+      {
+        "label": "继续原职业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1956,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1956_05",
+    "event_id": "CN_1956_05",
+    "title": "学习普通话",
+    "domain": "education",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T023"
+    ],
+    "eligibility_review": "有教学资源的学习者",
+    "choices": [
+      {
+        "label": "参加语言学习",
+        "action_ref": null
+      },
+      {
+        "label": "自行练习",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1956,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1957_01",
+    "event_id": "CN_1957_01",
+    "title": "接触外贸业务",
+    "domain": "employment",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T034"
+    ],
+    "eligibility_review": "广州相关单位从业者",
+    "choices": [
+      {
+        "label": "申请业务学习",
+        "action_ref": null
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1957,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1957_02",
+    "event_id": "CN_1957_02",
+    "title": "跨江通勤规划",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T086"
+    ],
+    "eligibility_review": "武汉两岸居民",
+    "choices": [
+      {
+        "label": "核实交通路线",
+        "action_ref": null
+      },
+      {
+        "label": "维持原通勤",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1957,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1958_04",
+    "event_id": "CN_1958_04",
+    "title": "理工科求学",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T003",
+      "T055"
+    ],
+    "eligibility_review": "符合招生条件的青年",
+    "choices": [
+      {
+        "label": "了解专业招生",
+        "action_ref": null
+      },
+      {
+        "label": "选择其他学校",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1958,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1960_01",
+    "event_id": "CN_1960_01",
+    "title": "油田技术岗位",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T052",
+      "T058"
+    ],
+    "eligibility_review": "符合招工条件的劳动者",
+    "choices": [
+      {
+        "label": "查询招工信息",
+        "action_ref": null
+      },
+      {
+        "label": "留在原单位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1960,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1961_02",
+    "event_id": "CN_1961_02",
+    "title": "应对职工精简",
+    "domain": "employment",
+    "activity_tag": "adaptation",
+    "talent_ids": [
+      "T011",
+      "T017"
+    ],
+    "eligibility_review": "受精简影响的职工",
+    "choices": [
+      {
+        "label": "核实安置方案",
+        "action_ref": null
+      },
+      {
+        "label": "寻求家庭支持",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1961,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1963_03",
+    "event_id": "CN_1963_03",
+    "title": "医疗援外职业探索",
+    "domain": "employment",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T043"
+    ],
+    "eligibility_review": "具备医疗资质且符合选派条件者",
+    "choices": [
+      {
+        "label": "了解单位选派",
+        "action_ref": null
+      },
+      {
+        "label": "继续本地服务",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1963,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1965_03",
+    "event_id": "CN_1965_03",
+    "title": "地铁工程岗位",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T052",
+      "T058"
+    ],
+    "eligibility_review": "北京相关工程从业者",
+    "choices": [
+      {
+        "label": "了解项目岗位",
+        "action_ref": null
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1965,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1966_02",
+    "event_id": "CN_1966_02",
+    "title": "调整求学计划",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T011",
+      "T018"
+    ],
+    "eligibility_review": "受招生中断影响的青年",
+    "choices": [
+      {
+        "label": "维持自学计划",
+        "action_ref": null
+      },
+      {
+        "label": "探索当时可行路径",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1966,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1968_01",
+    "event_id": "CN_1968_01",
+    "title": "适应异地生活",
+    "domain": "employment",
+    "activity_tag": "adaptation",
+    "talent_ids": [
+      "T011",
+      "T017"
+    ],
+    "eligibility_review": "实际受政策影响的青年",
+    "choices": [
+      {
+        "label": "核实安置及生活条件",
+        "action_ref": null
+      },
+      {
+        "label": "寻求家庭联系",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1968,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1968_02",
+    "event_id": "CN_1968_02",
+    "title": "跨江出行规划",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T086"
+    ],
+    "eligibility_review": "南京相关居民",
+    "choices": [
+      {
+        "label": "核实交通条件",
+        "action_ref": null
+      },
+      {
+        "label": "维持原路线",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1968,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1970_02",
+    "event_id": "CN_1970_02",
+    "title": "铁路沿线职业探索",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T052",
+      "T099"
+    ],
+    "eligibility_review": "成昆沿线适龄求职者",
+    "choices": [
+      {
+        "label": "查询当地岗位",
+        "action_ref": null
+      },
+      {
+        "label": "继续本地工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1970,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1973_01",
+    "event_id": "CN_1973_01",
+    "title": "农业技术学习",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T055",
+      "T059"
+    ],
+    "eligibility_review": "有农业试验或推广资源者",
+    "choices": [
+      {
+        "label": "参加技术学习",
+        "action_ref": null
+      },
+      {
+        "label": "沿用原生产方式",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1973,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1974_01",
+    "event_id": "CN_1974_01",
+    "title": "文博职业探索",
+    "domain": "employment",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T055",
+      "T070"
+    ],
+    "eligibility_review": "陕西相关专业学习者",
+    "choices": [
+      {
+        "label": "了解文博岗位",
+        "action_ref": null
+      },
+      {
+        "label": "继续原学习",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1974,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1978_02",
+    "event_id": "CN_1978_02",
+    "title": "科研职业重启",
+    "domain": "employment",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T003",
+      "T055"
+    ],
+    "eligibility_review": "有科研教育背景者",
+    "choices": [
+      {
+        "label": "咨询科研岗位",
+        "action_ref": null
+      },
+      {
+        "label": "继续现有工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1978,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1978_03",
+    "event_id": "CN_1978_03",
+    "title": "家庭农业经营探索",
+    "domain": "business",
+    "activity_tag": "business",
+    "talent_ids": [
+      "T033",
+      "T037"
+    ],
+    "eligibility_review": "当地允许试点的农户",
+    "choices": [
+      {
+        "label": "核实承包条件",
+        "action_ref": null
+      },
+      {
+        "label": "维持现有生产",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1978,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1979_03",
+    "event_id": "CN_1979_03",
+    "title": "合资企业职业探索",
+    "domain": "employment",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T045"
+    ],
+    "eligibility_review": "有合资企业岗位的地区求职者",
+    "choices": [
+      {
+        "label": "了解岗位要求",
+        "action_ref": null
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1979,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1979_04",
+    "event_id": "CN_1979_04",
+    "title": "蛇口工业区就业",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T099"
+    ],
+    "eligibility_review": "符合当地招工及迁移条件者",
+    "choices": [
+      {
+        "label": "查询招聘",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1979,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1980_04",
+    "event_id": "CN_1980_04",
+    "title": "个体经营探索",
+    "domain": "business",
+    "activity_tag": "market",
+    "talent_ids": [
+      "T031",
+      "T039"
+    ],
+    "eligibility_review": "当地允许个体经营的成年人",
+    "choices": [
+      {
+        "label": "核实登记及成本",
+        "action_ref": null
+      },
+      {
+        "label": "继续就业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1980,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1981_01",
+    "event_id": "CN_1981_01",
+    "title": "参加排球训练",
+    "domain": "social",
+    "activity_tag": "sport",
+    "talent_ids": [
+      "T073",
+      "T078"
+    ],
+    "eligibility_review": "有训练资源的学生或成人",
+    "choices": [
+      {
+        "label": "报名训练",
+        "action_ref": null
+      },
+      {
+        "label": "选择其他运动",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1981,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1982_02",
+    "event_id": "CN_1982_02",
+    "title": "家庭农业规划",
+    "domain": "business",
+    "activity_tag": "budgeting",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "eligibility_review": "适用当地承包政策的农户",
+    "choices": [
+      {
+        "label": "核实土地及生产安排",
+        "action_ref": null
+      },
+      {
+        "label": "保持原计划",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1982,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1983_02",
+    "event_id": "CN_1983_02",
+    "title": "计算技术学习",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T003",
+      "T051"
+    ],
+    "eligibility_review": "有专业教育资源者",
+    "choices": [
+      {
+        "label": "咨询计算机课程",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1983,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1983_03",
+    "event_id": "CN_1983_03",
+    "title": "博士深造探索",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T007",
+      "T055"
+    ],
+    "eligibility_review": "符合研究生招生资格者",
+    "choices": [
+      {
+        "label": "咨询培养单位",
+        "action_ref": null
+      },
+      {
+        "label": "继续现有职业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1983,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1984_01",
+    "event_id": "CN_1984_01",
+    "title": "沿海城市就业",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T006"
+    ],
+    "eligibility_review": "开放城市相关求职者",
+    "choices": [
+      {
+        "label": "调查招聘及住宿",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1984,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1985_01",
+    "event_id": "CN_1985_01",
+    "title": "职业教育选择",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T052",
+      "T098"
+    ],
+    "eligibility_review": "适龄学生及符合条件的成人",
+    "choices": [
+      {
+        "label": "查询职业学校",
+        "action_ref": null
+      },
+      {
+        "label": "继续普通教育",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1985,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1985_03",
+    "event_id": "CN_1985_03",
+    "title": "技术成果保护",
+    "domain": "business",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T053",
+      "T056"
+    ],
+    "eligibility_review": "有真实技术成果的研发者",
+    "choices": [
+      {
+        "label": "咨询专利申请",
+        "action_ref": null
+      },
+      {
+        "label": "继续研发",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1985,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1986_01",
+    "event_id": "CN_1986_01",
+    "title": "基础教育规划",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T001",
+      "T005"
+    ],
+    "eligibility_review": "适龄儿童及监护人",
+    "choices": [
+      {
+        "label": "核实当地入学安排",
+        "action_ref": null
+      },
+      {
+        "label": "咨询其他合法教育路径",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1986,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1986_02",
+    "event_id": "CN_1986_02",
+    "title": "高技术研发学习",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T055"
+    ],
+    "eligibility_review": "有专业学习或研发资源者",
+    "choices": [
+      {
+        "label": "了解研究方向",
+        "action_ref": null
+      },
+      {
+        "label": "继续原专业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1986,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1987_01",
+    "event_id": "CN_1987_01",
+    "title": "两岸亲属联系",
+    "domain": "social",
+    "activity_tag": "meet",
+    "talent_ids": [
+      "T022",
+      "T088"
+    ],
+    "eligibility_review": "有真实亲属且符合往来条件者",
+    "choices": [
+      {
+        "label": "核实探亲手续",
+        "action_ref": null
+      },
+      {
+        "label": "保持通信",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1987,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1987_02",
+    "event_id": "CN_1987_02",
+    "title": "移动通信职业探索",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T058"
+    ],
+    "eligibility_review": "广东相关通信从业者",
+    "choices": [
+      {
+        "label": "了解技术培训",
+        "action_ref": null
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1987,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1987_04",
+    "event_id": "CN_1987_04",
+    "title": "餐饮服务职业探索",
+    "domain": "employment",
+    "activity_tag": "market",
+    "talent_ids": [
+      "T024",
+      "T082"
+    ],
+    "eligibility_review": "北京相关适龄求职者",
+    "choices": [
+      {
+        "label": "了解门店招聘",
+        "action_ref": null
+      },
+      {
+        "label": "选择其他服务岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1987,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1988_01",
+    "event_id": "CN_1988_01",
+    "title": "海南就业探索",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T099"
+    ],
+    "eligibility_review": "符合迁移和招聘条件者",
+    "choices": [
+      {
+        "label": "调查岗位及生活成本",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1988,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1988_02",
+    "event_id": "CN_1988_02",
+    "title": "高新技术项目探索",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T053",
+      "T056"
+    ],
+    "eligibility_review": "具备技术积累及项目资源者",
+    "choices": [
+      {
+        "label": "了解项目条件",
+        "action_ref": null
+      },
+      {
+        "label": "继续研发",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1988,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1988_03",
+    "event_id": "CN_1988_03",
+    "title": "公路物流职业探索",
+    "domain": "employment",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T048",
+      "T052"
+    ],
+    "eligibility_review": "沪嘉沿线相关从业者",
+    "choices": [
+      {
+        "label": "了解物流岗位",
+        "action_ref": null
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1988,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1990_04",
+    "event_id": "CN_1990_04",
+    "title": "浦东就业探索",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T099"
+    ],
+    "eligibility_review": "符合当地招聘条件者",
+    "choices": [
+      {
+        "label": "查询岗位及住房",
+        "action_ref": null
+      },
+      {
+        "label": "留在原地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1990,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1991_03",
+    "event_id": "CN_1991_03",
+    "title": "高新区技术岗位",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T060"
+    ],
+    "eligibility_review": "有技术能力且当地有岗位者",
+    "choices": [
+      {
+        "label": "查询园区招聘",
+        "action_ref": null
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1991,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1992_05",
+    "event_id": "CN_1992_05",
+    "title": "证券行业职业探索",
+    "domain": "employment",
+    "activity_tag": "risk_review",
+    "talent_ids": [
+      "T032",
+      "T038"
+    ],
+    "eligibility_review": "符合当年金融从业要求者",
+    "choices": [
+      {
+        "label": "了解岗位资格",
+        "action_ref": null
+      },
+      {
+        "label": "继续原行业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1992,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1993_02",
+    "event_id": "CN_1993_02",
+    "title": "企业组织形式学习",
+    "domain": "business",
+    "activity_tag": "business",
+    "talent_ids": [
+      "T040",
+      "T050"
+    ],
+    "eligibility_review": "计划经营且符合登记条件者",
+    "choices": [
+      {
+        "label": "咨询公司登记",
+        "action_ref": null
+      },
+      {
+        "label": "保持原经营方式",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1993,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1994_03",
+    "event_id": "CN_1994_03",
+    "title": "通信行业就业",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T058"
+    ],
+    "eligibility_review": "具备岗位要求的求职者",
+    "choices": [
+      {
+        "label": "查询通信招聘",
+        "action_ref": null
+      },
+      {
+        "label": "继续原行业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1994,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1995_01",
+    "event_id": "CN_1995_01",
+    "title": "核实劳动合同",
+    "domain": "employment",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T043",
+      "T048"
+    ],
+    "eligibility_review": "适用劳动法的职工",
+    "choices": [
+      {
+        "label": "核实合同及权益",
+        "action_ref": null
+      },
+      {
+        "label": "咨询单位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1995,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1995_02",
+    "event_id": "CN_1995_02",
+    "title": "周末兴趣活动",
+    "domain": "social",
+    "activity_tag": "meet",
+    "talent_ids": [
+      "T021",
+      "T090"
+    ],
+    "eligibility_review": "实际适用工时制度者",
+    "choices": [
+      {
+        "label": "安排兴趣活动",
+        "action_ref": null
+      },
+      {
+        "label": "休息陪伴家人",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1995,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1996_01",
+    "event_id": "CN_1996_01",
+    "title": "职业技能培训",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T052",
+      "T098"
+    ],
+    "eligibility_review": "符合当地培训条件者",
+    "choices": [
+      {
+        "label": "查询职业教育",
+        "action_ref": null
+      },
+      {
+        "label": "继续现有学习",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1996,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1996_04",
+    "event_id": "CN_1996_04",
+    "title": "铁路沿线求职",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T099"
+    ],
+    "eligibility_review": "京九沿线求职者",
+    "choices": [
+      {
+        "label": "核实交通及岗位",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1996,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1997_02",
+    "event_id": "CN_1997_02",
+    "title": "国企职业调整",
+    "domain": "employment",
+    "activity_tag": "adaptation",
+    "talent_ids": [
+      "T011",
+      "T096"
+    ],
+    "eligibility_review": "实际受改制影响的职工",
+    "choices": [
+      {
+        "label": "核实安置及转岗",
+        "action_ref": null
+      },
+      {
+        "label": "继续现有岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1997,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1997_03",
+    "event_id": "CN_1997_03",
+    "title": "养老权益核对",
+    "domain": "family",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "eligibility_review": "适用企业职工养老制度者",
+    "choices": [
+      {
+        "label": "核对参保记录",
+        "action_ref": null
+      },
+      {
+        "label": "咨询单位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1997,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1998_04",
+    "event_id": "CN_1998_04",
+    "title": "网络社交产品职业探索",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T053"
+    ],
+    "eligibility_review": "具备设备及当地技术岗位者",
+    "choices": [
+      {
+        "label": "学习网络软件",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1998,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_1999_05",
+    "event_id": "CN_1999_05",
+    "title": "助学贷款咨询",
+    "domain": "education",
+    "activity_tag": "budgeting",
+    "talent_ids": [
+      "T001",
+      "T033"
+    ],
+    "eligibility_review": "符合当年试点及申请条件的学生",
+    "choices": [
+      {
+        "label": "咨询学校资助",
+        "action_ref": null
+      },
+      {
+        "label": "寻找其他资助",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 1999,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2000_01",
+    "event_id": "CN_2000_01",
+    "title": "西部项目就业",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T058"
+    ],
+    "eligibility_review": "相关地区有真实岗位者",
+    "choices": [
+      {
+        "label": "调查项目招聘",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2000,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2000_02",
+    "event_id": "CN_2000_02",
+    "title": "搜索技术学习",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T003",
+      "T051"
+    ],
+    "eligibility_review": "有电脑网络资源者",
+    "choices": [
+      {
+        "label": "学习信息检索",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2000,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2002_02",
+    "event_id": "CN_2002_02",
+    "title": "银行卡服务学习",
+    "domain": "finance",
+    "activity_tag": "budgeting",
+    "talent_ids": [
+      "T032",
+      "T033"
+    ],
+    "eligibility_review": "有当地银行服务的成年人",
+    "choices": [
+      {
+        "label": "核实支付服务",
+        "action_ref": null
+      },
+      {
+        "label": "继续现金支付",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2002,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2003_04",
+    "event_id": "CN_2003_04",
+    "title": "农村医疗保障咨询",
+    "domain": "family",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T084",
+      "T086"
+    ],
+    "eligibility_review": "当地试点覆盖的农村家庭",
+    "choices": [
+      {
+        "label": "核实参合条件",
+        "action_ref": null
+      },
+      {
+        "label": "咨询当地机构",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2003,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2004_02",
+    "event_id": "CN_2004_02",
+    "title": "国际IT职业探索",
+    "domain": "employment",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T051"
+    ],
+    "eligibility_review": "具备相关技能且有岗位者",
+    "choices": [
+      {
+        "label": "了解国际业务岗位",
+        "action_ref": null
+      },
+      {
+        "label": "继续原工作",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2004,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2004_03",
+    "event_id": "CN_2004_03",
+    "title": "电子合同业务学习",
+    "domain": "business",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T048"
+    ],
+    "eligibility_review": "有电子交易需求且符合适用条件者",
+    "choices": [
+      {
+        "label": "核实电子签名规则",
+        "action_ref": null
+      },
+      {
+        "label": "继续纸质流程",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2004,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2005_03",
+    "event_id": "CN_2005_03",
+    "title": "证券制度学习",
+    "domain": "finance",
+    "activity_tag": "risk_review",
+    "talent_ids": [
+      "T032",
+      "T038"
+    ],
+    "eligibility_review": "有合法交易资格的投资者",
+    "choices": [
+      {
+        "label": "核实持仓及规则",
+        "action_ref": null
+      },
+      {
+        "label": "暂不交易",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2005,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2006_01",
+    "event_id": "CN_2006_01",
+    "title": "农村家庭预算调整",
+    "domain": "family",
+    "activity_tag": "budgeting",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "eligibility_review": "实际适用农业税取消的农户",
+    "choices": [
+      {
+        "label": "重新核算家庭预算",
+        "action_ref": null
+      },
+      {
+        "label": "维持原支出",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2006,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2006_02",
+    "event_id": "CN_2006_02",
+    "title": "青藏铁路沿线就业",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T099"
+    ],
+    "eligibility_review": "符合当地岗位及出行条件者",
+    "choices": [
+      {
+        "label": "调查招聘",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2006,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2006_04",
+    "event_id": "CN_2006_04",
+    "title": "农村子女教育规划",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T085",
+      "T086"
+    ],
+    "eligibility_review": "当地政策覆盖的家庭",
+    "choices": [
+      {
+        "label": "核实学校收费",
+        "action_ref": null
+      },
+      {
+        "label": "咨询教育部门",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2006,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2007_04",
+    "event_id": "CN_2007_04",
+    "title": "居民医保咨询",
+    "domain": "family",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T084",
+      "T086"
+    ],
+    "eligibility_review": "当地试点适用居民",
+    "choices": [
+      {
+        "label": "核实参保条件",
+        "action_ref": null
+      },
+      {
+        "label": "咨询当地机构",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2007,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2008_01",
+    "event_id": "CN_2008_01",
+    "title": "奥运志愿服务探索",
+    "domain": "social",
+    "activity_tag": "meet",
+    "talent_ids": [
+      "T030",
+      "T024"
+    ],
+    "eligibility_review": "符合招募条件且尚在招募期者",
+    "choices": [
+      {
+        "label": "查询志愿岗位",
+        "action_ref": null
+      },
+      {
+        "label": "参加社区活动",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2008,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2008_04",
+    "event_id": "CN_2008_04",
+    "title": "城际通勤选择",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T086"
+    ],
+    "eligibility_review": "京津沿线有通勤需求者",
+    "choices": [
+      {
+        "label": "核算交通成本",
+        "action_ref": null
+      },
+      {
+        "label": "维持原通勤",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2008,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2008_06",
+    "event_id": "CN_2008_06",
+    "title": "劳动合同权益核对",
+    "domain": "employment",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T043",
+      "T048"
+    ],
+    "eligibility_review": "适用劳动合同法的职工",
+    "choices": [
+      {
+        "label": "核实合同条款",
+        "action_ref": null
+      },
+      {
+        "label": "咨询单位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2008,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2009_02",
+    "event_id": "CN_2009_02",
+    "title": "创业板规则学习",
+    "domain": "finance",
+    "activity_tag": "risk_review",
+    "talent_ids": [
+      "T032",
+      "T038"
+    ],
+    "eligibility_review": "符合当年交易资格者",
+    "choices": [
+      {
+        "label": "了解风险及规则",
+        "action_ref": null
+      },
+      {
+        "label": "暂不交易",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2009,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2009_03",
+    "event_id": "CN_2009_03",
+    "title": "农村养老咨询",
+    "domain": "family",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "eligibility_review": "当地试点适用居民",
+    "choices": [
+      {
+        "label": "核实参保条件",
+        "action_ref": null
+      },
+      {
+        "label": "保持现有安排",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2009,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2009_04",
+    "event_id": "CN_2009_04",
+    "title": "新能源技术职业探索",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T058"
+    ],
+    "eligibility_review": "示范地区有相关岗位者",
+    "choices": [
+      {
+        "label": "了解技能培训",
+        "action_ref": null
+      },
+      {
+        "label": "继续原行业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2009,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2010_01",
+    "event_id": "CN_2010_01",
+    "title": "世博服务活动",
+    "domain": "social",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T030"
+    ],
+    "eligibility_review": "符合活动招募条件者",
+    "choices": [
+      {
+        "label": "查询服务岗位",
+        "action_ref": null
+      },
+      {
+        "label": "参加本地活动",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2010,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2011_02",
+    "event_id": "CN_2011_02",
+    "title": "传统技艺学习",
+    "domain": "education",
+    "activity_tag": "craft",
+    "talent_ids": [
+      "T069",
+      "T070"
+    ],
+    "eligibility_review": "有当地传承资源者",
+    "choices": [
+      {
+        "label": "咨询学习机会",
+        "action_ref": null
+      },
+      {
+        "label": "继续原兴趣",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2011,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2011_04",
+    "event_id": "CN_2011_04",
+    "title": "高铁通勤规划",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T086"
+    ],
+    "eligibility_review": "京沪沿线有出行需求者",
+    "choices": [
+      {
+        "label": "核算交通成本",
+        "action_ref": null
+      },
+      {
+        "label": "保持原安排",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2011,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2012_03",
+    "event_id": "CN_2012_03",
+    "title": "导航技术学习",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T054"
+    ],
+    "eligibility_review": "有技术教育资源者",
+    "choices": [
+      {
+        "label": "学习导航应用",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2012,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2013_02",
+    "event_id": "CN_2013_02",
+    "title": "自贸区业务探索",
+    "domain": "business",
+    "activity_tag": "market",
+    "talent_ids": [
+      "T034",
+      "T036"
+    ],
+    "eligibility_review": "上海相关行业经营者",
+    "choices": [
+      {
+        "label": "核实适用政策",
+        "action_ref": null
+      },
+      {
+        "label": "继续原业务",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2013,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2013_03",
+    "event_id": "CN_2013_03",
+    "title": "移动应用学习",
+    "domain": "technology",
+    "activity_tag": "digital",
+    "talent_ids": [
+      "T051",
+      "T057"
+    ],
+    "eligibility_review": "当地有网络设备资源者",
+    "choices": [
+      {
+        "label": "学习应用开发",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2013,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2014_01",
+    "event_id": "CN_2014_01",
+    "title": "跨市场投资规则学习",
+    "domain": "finance",
+    "activity_tag": "risk_review",
+    "talent_ids": [
+      "T032",
+      "T038"
+    ],
+    "eligibility_review": "符合沪港通交易资格者",
+    "choices": [
+      {
+        "label": "了解准入与风险",
+        "action_ref": null
+      },
+      {
+        "label": "暂不参与",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2014,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2014_03",
+    "event_id": "CN_2014_03",
+    "title": "户籍迁移咨询",
+    "domain": "family",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T086"
+    ],
+    "eligibility_review": "有迁移需求且符合当地条件者",
+    "choices": [
+      {
+        "label": "核实落户政策",
+        "action_ref": null
+      },
+      {
+        "label": "维持原户籍",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2014,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2015_02",
+    "event_id": "CN_2015_02",
+    "title": "数字化业务探索",
+    "domain": "business",
+    "activity_tag": "digital",
+    "talent_ids": [
+      "T035",
+      "T057"
+    ],
+    "eligibility_review": "有真实业务及数字资源者",
+    "choices": [
+      {
+        "label": "调查数字化需求",
+        "action_ref": null
+      },
+      {
+        "label": "保持原流程",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2015,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2015_03",
+    "event_id": "CN_2015_03",
+    "title": "制造技能升级",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T052",
+      "T058"
+    ],
+    "eligibility_review": "制造业相关从业者",
+    "choices": [
+      {
+        "label": "了解技术培训",
+        "action_ref": null
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2015,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2016_03",
+    "event_id": "CN_2016_03",
+    "title": "天文科学学习",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T005",
+      "T055"
+    ],
+    "eligibility_review": "有科普或专业教育资源者",
+    "choices": [
+      {
+        "label": "参加科普学习",
+        "action_ref": null
+      },
+      {
+        "label": "继续原兴趣",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2016,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2017_02",
+    "event_id": "CN_2017_02",
+    "title": "铁路技术职业探索",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T052",
+      "T058"
+    ],
+    "eligibility_review": "符合铁路岗位条件者",
+    "choices": [
+      {
+        "label": "查询培训招聘",
+        "action_ref": null
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2017,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2017_03",
+    "event_id": "CN_2017_03",
+    "title": "网络安全技能学习",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T003",
+      "T051"
+    ],
+    "eligibility_review": "有合法学习资源者",
+    "choices": [
+      {
+        "label": "学习合规安全知识",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2017,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2018_04",
+    "event_id": "CN_2018_04",
+    "title": "进口贸易业务探索",
+    "domain": "business",
+    "activity_tag": "language",
+    "talent_ids": [
+      "T006",
+      "T034"
+    ],
+    "eligibility_review": "符合参展或业务条件者",
+    "choices": [
+      {
+        "label": "调查采购需求",
+        "action_ref": null
+      },
+      {
+        "label": "保持原业务",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2018,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2019_01",
+    "event_id": "CN_2019_01",
+    "title": "5G技能学习",
+    "domain": "technology",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T057"
+    ],
+    "eligibility_review": "当地有设备及培训资源者",
+    "choices": [
+      {
+        "label": "了解通信技能",
+        "action_ref": null
+      },
+      {
+        "label": "继续原技能",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2019,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2019_02",
+    "event_id": "CN_2019_02",
+    "title": "科创板规则学习",
+    "domain": "finance",
+    "activity_tag": "risk_review",
+    "talent_ids": [
+      "T032",
+      "T038"
+    ],
+    "eligibility_review": "符合交易资格者",
+    "choices": [
+      {
+        "label": "核实风险及准入",
+        "action_ref": null
+      },
+      {
+        "label": "暂不参与",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2019,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2020_05",
+    "event_id": "CN_2020_05",
+    "title": "海南自贸港职业探索",
+    "domain": "employment",
+    "activity_tag": "migration",
+    "talent_ids": [
+      "T017",
+      "T099"
+    ],
+    "eligibility_review": "有当地岗位且符合迁移条件者",
+    "choices": [
+      {
+        "label": "调查招聘",
+        "action_ref": null
+      },
+      {
+        "label": "留在本地",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2020,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2021_05",
+    "event_id": "CN_2021_05",
+    "title": "个人信息合规学习",
+    "domain": "business",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T043",
+      "T048"
+    ],
+    "eligibility_review": "处理个人信息的相关从业者",
+    "choices": [
+      {
+        "label": "核实合规流程",
+        "action_ref": null
+      },
+      {
+        "label": "暂停不合规处理",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2021,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2022_04",
+    "event_id": "CN_2022_04",
+    "title": "职业教育再学习",
+    "domain": "education",
+    "activity_tag": "study",
+    "talent_ids": [
+      "T052",
+      "T098"
+    ],
+    "eligibility_review": "符合招生或培训条件者",
+    "choices": [
+      {
+        "label": "咨询职业学校",
+        "action_ref": null
+      },
+      {
+        "label": "继续现有职业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2022,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2023_02",
+    "event_id": "CN_2023_02",
+    "title": "民航职业探索",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T052",
+      "T058"
+    ],
+    "eligibility_review": "符合航空岗位要求者",
+    "choices": [
+      {
+        "label": "查询招聘及培训",
+        "action_ref": null
+      },
+      {
+        "label": "继续原岗位",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2023,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2023_03",
+    "event_id": "CN_2023_03",
+    "title": "生成式AI合规应用",
+    "domain": "technology",
+    "activity_tag": "digital",
+    "talent_ids": [
+      "T057",
+      "T043"
+    ],
+    "eligibility_review": "有合法服务及业务需求者",
+    "choices": [
+      {
+        "label": "核实应用规范",
+        "action_ref": null
+      },
+      {
+        "label": "继续原流程",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2023,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2024_03",
+    "event_id": "CN_2024_03",
+    "title": "新能源职业探索",
+    "domain": "employment",
+    "activity_tag": "technology",
+    "talent_ids": [
+      "T051",
+      "T058"
+    ],
+    "eligibility_review": "有当地产业岗位者",
+    "choices": [
+      {
+        "label": "调查技能要求",
+        "action_ref": null
+      },
+      {
+        "label": "继续原职业",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2024,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2025_01",
+    "event_id": "CN_2025_01",
+    "title": "退休时间规划",
+    "domain": "family",
+    "activity_tag": "planning",
+    "talent_ids": [
+      "T033",
+      "T086"
+    ],
+    "eligibility_review": "适用渐进式退休制度者",
+    "choices": [
+      {
+        "label": "核实个人退休条件",
+        "action_ref": null
+      },
+      {
+        "label": "咨询社保机构",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2025,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  },
+  {
+    "id": "OP_CN_2025_05",
+    "event_id": "CN_2025_05",
+    "title": "育儿补贴咨询",
+    "domain": "family",
+    "activity_tag": "budgeting",
+    "talent_ids": [
+      "T084",
+      "T086"
+    ],
+    "eligibility_review": "符合实际补贴资格的家庭",
+    "choices": [
+      {
+        "label": "核实申请条件",
+        "action_ref": null
+      },
+      {
+        "label": "保持原预算",
+        "action_ref": null
+      }
+    ],
+    "importance": "H3",
+    "execution_enabled": false,
+    "requires_verified_event": true,
+    "requires_engine_mapping": true,
+    "once_key": "life_id+opportunity_id",
+    "numeric_effect": null,
+    "impact_start": 2025,
+    "impact_end": null,
+    "impact_end_status": "requires_review",
+    "region_gate": "actual_local_availability",
+    "eligibility_gate": "FACT_DB_and_existing_action_rules",
+    "unknown_gate_policy": "deny",
+    "outcome_policy": "existing_engine_only",
+    "timing_note": "不得早于事件及当地实际实施时间；招募类需核实窗口"
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "rule_id": "DEEP_CAUSE058",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE058",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE058",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE058",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE059",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE059",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE059",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE059",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE060",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE060",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE060",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE060",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE061",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE061",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE061",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE061",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE062",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE062",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE062",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE062",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE063",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE063",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE063",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE063",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE067",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE067",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE067",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE067",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE068",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE068",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE068",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE068",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE069",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE069",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE069",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE069",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE070",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE070",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE070",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE070",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE071",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE071",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE071",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE071",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE072",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE072",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE072",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE072",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE076",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE076",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE076",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE076",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE077",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE077",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE077",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE077",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE078",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE078",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE078",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE078",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE079",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE079",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE079",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE079",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE080",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE080",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE080",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE080",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  },
+  {
+    "rule_id": "DEEP_CAUSE081",
+    "case": "valid",
+    "expected": "允许候选，不自动结算"
+  },
+  {
+    "rule_id": "DEEP_CAUSE081",
+    "case": "missing_source_evidence",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE081",
+    "case": "expired_or_entity_invalid",
+    "expected": "拒绝"
+  },
+  {
+    "rule_id": "DEEP_CAUSE081",
+    "case": "duplicate",
+    "expected": "拒绝重复执行"
+  }
+]

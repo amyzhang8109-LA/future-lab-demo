@@ -1,0 +1,180 @@
+{
+  "trials": 100000,
+  "decay": 0.5,
+  "counts": {
+    "drawn": {
+      "common": 269027,
+      "uncommon": 180965,
+      "rare": 102268,
+      "epic": 41795,
+      "legendary": 5945
+    },
+    "chosen": {
+      "rare": 98041,
+      "uncommon": 121453,
+      "epic": 41731,
+      "common": 32830,
+      "legendary": 5945
+    },
+    "special": 2969,
+    "uniqueOffers": 100000,
+    "hiddenCards": 149932,
+    "hiddenLeak": 0,
+    "awakenedCount": 1491,
+    "awakenedRepeated": 0,
+    "eligibleCombos": 5
+  },
+  "metrics": {
+    "study": {
+      "original": 3634.209999999101,
+      "experiment": 3488.1249999992574,
+      "originalHits": 832,
+      "experimentHits": 100,
+      "positive": 38238,
+      "legendaryCases": 852,
+      "legendaryMarginal": 163.4599999999995,
+      "legendaryMaxMarginal": 0.25
+    },
+    "math": {
+      "original": 1420.4399999996997,
+      "experiment": 1405.6449999997078,
+      "originalHits": 73,
+      "experimentHits": 11,
+      "positive": 16412,
+      "legendaryCases": 176,
+      "legendaryMarginal": 34.52999999999996,
+      "legendaryMaxMarginal": 0.2
+    },
+    "reading": {
+      "original": 716.6799999999596,
+      "experiment": 716.6799999999596,
+      "originalHits": 0,
+      "experimentHits": 0,
+      "positive": 8552,
+      "legendaryCases": 74,
+      "legendaryMarginal": 14.79999999999998,
+      "legendaryMaxMarginal": 0.2
+    },
+    "meet": {
+      "original": 5484.219999998477,
+      "experiment": 5178.812499998168,
+      "originalHits": 371,
+      "experimentHits": 5,
+      "positive": 44177,
+      "legendaryCases": 1014,
+      "legendaryMarginal": 246.6299999999994,
+      "legendaryMaxMarginal": 0.35
+    },
+    "contact": {
+      "original": 1414.0599999997069,
+      "experiment": 1399.6749999997155,
+      "originalHits": 68,
+      "experimentHits": 9,
+      "positive": 16417,
+      "legendaryCases": 156,
+      "legendaryMarginal": 30.729999999999926,
+      "legendaryMaxMarginal": 0.25
+    },
+    "painting": {
+      "original": 699.15999999996,
+      "experiment": 699.15999999996,
+      "originalHits": 0,
+      "experimentHits": 0,
+      "positive": 8339,
+      "legendaryCases": 70,
+      "legendaryMarginal": 13.999999999999982,
+      "legendaryMaxMarginal": 0.2
+    },
+    "sports": {
+      "original": 1510.5799999997002,
+      "experiment": 1495.9749999997073,
+      "originalHits": 93,
+      "experimentHits": 18,
+      "positive": 16809,
+      "legendaryCases": 634,
+      "legendaryMarginal": 125.67000000000118,
+      "legendaryMaxMarginal": 0.25
+    },
+    "language": {
+      "original": 779.5799999999482,
+      "experiment": 779.5799999999482,
+      "originalHits": 0,
+      "experimentHits": 0,
+      "positive": 8730,
+      "legendaryCases": 466,
+      "legendaryMarginal": 93.20000000000078,
+      "legendaryMaxMarginal": 0.2
+    },
+    "music": {
+      "original": 799.9899999999452,
+      "experiment": 799.9899999999452,
+      "originalHits": 0,
+      "experimentHits": 0,
+      "positive": 8932,
+      "legendaryCases": 475,
+      "legendaryMarginal": 95.00000000000081,
+      "legendaryMaxMarginal": 0.2
+    },
+    "dance": {
+      "original": 2143.899999999431,
+      "experiment": 2094.737499999459,
+      "originalHits": 225,
+      "experimentHits": 15,
+      "positive": 24013,
+      "legendaryCases": 257,
+      "legendaryMarginal": 50.370000000000154,
+      "legendaryMaxMarginal": 0.2
+    },
+    "coding": {
+      "original": 1507.1399999996886,
+      "experiment": 1491.5599999996984,
+      "originalHits": 88,
+      "experimentHits": 19,
+      "positive": 16955,
+      "legendaryCases": 610,
+      "legendaryMarginal": 121.04000000000114,
+      "legendaryMaxMarginal": 0.25
+    },
+    "robotics": {
+      "original": 3014.7699999992465,
+      "experiment": 2921.1174999993304,
+      "originalHits": 546,
+      "experimentHits": 109,
+      "positive": 31836,
+      "legendaryCases": 1178,
+      "legendaryMarginal": 228.6199999999962,
+      "legendaryMaxMarginal": 0.25
+    },
+    "calligraphy": {
+      "original": 2139.7599999994272,
+      "experiment": 2094.9324999994496,
+      "originalHits": 207,
+      "experimentHits": 13,
+      "positive": 24083,
+      "legendaryCases": 238,
+      "legendaryMarginal": 46.720000000000105,
+      "legendaryMaxMarginal": 0.2
+    },
+    "basketball": {
+      "original": 1432.4799999996987,
+      "experiment": 1415.8049999997065,
+      "originalHits": 76,
+      "experimentHits": 7,
+      "positive": 16527,
+      "legendaryCases": 160,
+      "legendaryMarginal": 31.559999999999928,
+      "legendaryMaxMarginal": 0.2
+    },
+    "martial": {
+      "original": 1430.529999999697,
+      "experiment": 1414.4799999997074,
+      "originalHits": 85,
+      "experimentHits": 5,
+      "positive": 16518,
+      "legendaryCases": 175,
+      "legendaryMarginal": 34.59999999999996,
+      "legendaryMaxMarginal": 0.2
+    }
+  },
+  "progressionProbeSize": 1000
+}

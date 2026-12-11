@@ -1,0 +1,1 @@
+PASS 527-row ledger, independent scope approvals, explicit N/A and exhaustive native mappings

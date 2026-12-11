@@ -1,0 +1,331 @@
+[
+  {
+    "chain": "B",
+    "branch": 0,
+    "seed": 54,
+    "immediate": {
+      "selection": "请两个月假，拼一把",
+      "age": 24,
+      "education": "本科",
+      "employment": "国营工",
+      "cash": 1500
+    },
+    "years": [
+      {
+        "elapsed": 1,
+        "year": 1978,
+        "education": "本科",
+        "job": "",
+        "salary": 0,
+        "assets": 1500,
+        "debt": 0,
+        "cash": 1500,
+        "married": false,
+        "npcs": 0
+      },
+      {
+        "elapsed": 3,
+        "year": 1980,
+        "education": "本科",
+        "job": "",
+        "salary": 0,
+        "assets": 700,
+        "debt": 0,
+        "cash": 700,
+        "household": 1440,
+        "married": false,
+        "npcs": 11
+      },
+      {
+        "elapsed": 5,
+        "year": 1982,
+        "education": "本科",
+        "job": "",
+        "salary": 0,
+        "assets": -100,
+        "debt": 100,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 12
+      },
+      {
+        "elapsed": 10,
+        "year": 1987,
+        "education": "本科",
+        "job": "",
+        "salary": 0,
+        "assets": -2798,
+        "debt": 2798,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 13
+      }
+    ]
+  },
+  {
+    "chain": "B",
+    "branch": 1,
+    "seed": 54,
+    "immediate": {
+      "selection": "不考了。家里离不开人，书也丢了太久",
+      "age": 23,
+      "education": "高中",
+      "employment": "国营工",
+      "cash": 1500
+    },
+    "years": [
+      {
+        "elapsed": 1,
+        "year": 1978,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 900,
+        "assets": 2000,
+        "debt": 0,
+        "cash": 2000,
+        "household": 1440,
+        "married": false,
+        "npcs": 10
+      },
+      {
+        "elapsed": 3,
+        "year": 1980,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 1694,
+        "assets": 4588,
+        "debt": 0,
+        "cash": 4588,
+        "household": 1440,
+        "married": false,
+        "npcs": 10
+      },
+      {
+        "elapsed": 5,
+        "year": 1982,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 1694,
+        "assets": 7176,
+        "debt": 0,
+        "cash": 7176,
+        "household": 1440,
+        "married": false,
+        "npcs": 11
+      },
+      {
+        "elapsed": 10,
+        "year": 1987,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 3141,
+        "assets": 15916,
+        "debt": 0,
+        "cash": 15916,
+        "household": 1440,
+        "married": false,
+        "npcs": 12
+      }
+    ]
+  },
+  {
+    "chain": "C",
+    "branch": 0,
+    "seed": 54,
+    "immediate": {
+      "selection": "主动报名下岗，拿买断工龄的钱，自己出去闯",
+      "age": 43,
+      "education": "高中",
+      "employment": "下岗",
+      "cash": 18300
+    },
+    "years": [
+      {
+        "elapsed": 1,
+        "year": 1999,
+        "education": "高中",
+        "job": "",
+        "salary": 0,
+        "assets": 15176,
+        "debt": 0,
+        "cash": 15176,
+        "household": 1440,
+        "married": false,
+        "npcs": 13
+      },
+      {
+        "elapsed": 3,
+        "year": 2001,
+        "education": "高中",
+        "job": "",
+        "salary": 0,
+        "assets": 5932,
+        "debt": 0,
+        "cash": 5932,
+        "household": 1440,
+        "married": false,
+        "npcs": 13
+      },
+      {
+        "elapsed": 5,
+        "year": 2003,
+        "education": "高中",
+        "job": "",
+        "salary": 0,
+        "assets": -6311,
+        "debt": 6311,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 13
+      },
+      {
+        "elapsed": 10,
+        "year": 2008,
+        "education": "高中",
+        "job": "",
+        "salary": 0,
+        "assets": -56786,
+        "debt": 56786,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 13
+      }
+    ]
+  },
+  {
+    "chain": "C",
+    "branch": 1,
+    "seed": 54,
+    "immediate": {
+      "selection": "想办法留下来，哪怕是看大门、守仓库",
+      "age": 43,
+      "education": "高中",
+      "employment": "留守",
+      "cash": 1500
+    },
+    "years": [
+      {
+        "elapsed": 1,
+        "year": 1999,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 495,
+        "assets": 589,
+        "debt": 0,
+        "cash": 589,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      },
+      {
+        "elapsed": 3,
+        "year": 2001,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 970,
+        "assets": -2111,
+        "debt": 2111,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      },
+      {
+        "elapsed": 5,
+        "year": 2003,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 970,
+        "assets": -5770,
+        "debt": 5770,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      },
+      {
+        "elapsed": 10,
+        "year": 2008,
+        "education": "高中",
+        "job": "工厂工人",
+        "salary": 1930,
+        "assets": -20787,
+        "debt": 20787,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      }
+    ]
+  },
+  {
+    "chain": "C",
+    "branch": 2,
+    "seed": 54,
+    "immediate": {
+      "selection": "办内退，不到五十就回家",
+      "age": 43,
+      "education": "高中",
+      "employment": "国营工",
+      "cash": 1500
+    },
+    "years": [
+      {
+        "elapsed": 1,
+        "year": 1999,
+        "education": "高中",
+        "job": "内退",
+        "salary": 360,
+        "assets": 454,
+        "debt": 0,
+        "cash": 454,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      },
+      {
+        "elapsed": 3,
+        "year": 2001,
+        "education": "高中",
+        "job": "内退",
+        "salary": 705,
+        "assets": -2650,
+        "debt": 2650,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      },
+      {
+        "elapsed": 5,
+        "year": 2003,
+        "education": "高中",
+        "job": "内退",
+        "salary": 705,
+        "assets": -6859,
+        "debt": 6859,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      },
+      {
+        "elapsed": 10,
+        "year": 2008,
+        "education": "高中",
+        "job": "内退",
+        "salary": 1403,
+        "assets": -24124,
+        "debt": 24124,
+        "cash": 0,
+        "household": 1440,
+        "married": false,
+        "npcs": 14
+      }
+    ]
+  }
+]

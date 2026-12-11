@@ -1,0 +1,322 @@
+﻿类型,旧ID或函数,定位,原交互,原标签,迁移目标
+展示容器,chapterSettings,life.html:1734,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1735,按 ID 绑定／容器,关闭设置,命令按钮或表单
+操作入口,chapterSound,life.html:1736,sfxToggle(); syncChapterSettings(),,命令按钮或表单
+操作入口,button,life.html:1737,v3Toggle(),,命令按钮或表单
+操作入口,educationToggle,life.html:1738,v52Toggle(),,命令按钮或表单
+操作入口,causalToggle,life.html:1739,v51Toggle(),,命令按钮或表单
+操作入口,button,life.html:1740,deepOpenInvitations(),,命令按钮或表单
+操作入口,button,life.html:1741,v51OpenLedger(),,命令按钮或表单
+操作入口,decisionToggle,life.html:1742,decisionToggle(),,命令按钮或表单
+操作入口,button,life.html:1743,decisionReview(),,命令按钮或表单
+操作入口,button,life.html:1744,openChapterHighlights(),,命令按钮或表单
+操作入口,button,life.html:1745,triggerImportSave(),,命令按钮或表单
+操作入口,chapterExport,life.html:1746,exportSave(),,命令按钮或表单
+展示容器,majorDecision,life.html:1748,按 ID 绑定／容器,重大人生决策,只读视图
+展示容器,majorDecisionBody,life.html:1748,按 ID 绑定／容器,,只读视图
+展示容器,deepNpcDialog,life.html:1749,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1750,按 ID 绑定／容器,,命令按钮或表单
+展示容器,deepNpcTitle,life.html:1751,按 ID 绑定／容器,,只读视图
+展示容器,deepNpcBody,life.html:1751,按 ID 绑定／容器,,只读视图
+展示容器,causalLedger,life.html:1753,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1754,按 ID 绑定／容器,,命令按钮或表单
+展示容器,causalLedgerTitle,life.html:1755,按 ID 绑定／容器,,只读视图
+展示容器,causalLedgerBody,life.html:1755,按 ID 绑定／容器,,只读视图
+展示容器,decisionAudit,life.html:1757,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1758,按 ID 绑定／容器,,命令按钮或表单
+展示容器,decisionAuditTitle,life.html:1759,按 ID 绑定／容器,,只读视图
+展示容器,decisionAuditBody,life.html:1760,按 ID 绑定／容器,,只读视图
+展示容器,chapterHighlightDemo,life.html:1762,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1763,按 ID 绑定／容器,,命令按钮或表单
+展示容器,chapterHighlightTabs,life.html:1765,按 ID 绑定／容器,,只读视图
+展示容器,chapterHighlightSample,life.html:1765,按 ID 绑定／容器,,只读视图
+操作入口,chapterHighlightReplay,life.html:1766,按 ID 绑定／容器,,命令按钮或表单
+页面,page-start,life.html:1768,按 ID 绑定／容器,,独立只读页面
+展示容器,chapterHome,life.html:1769,按 ID 绑定／容器,,只读视图
+操作入口,chapterNew,life.html:1774,startChapterCreation(),,命令按钮或表单
+展示容器,continueBox,life.html:1775,按 ID 绑定／容器,,只读视图
+操作入口,continueBtn,life.html:1776,按 ID 绑定／容器,,命令按钮或表单
+展示容器,continuePreview,life.html:1776,按 ID 绑定／容器,,只读视图
+操作入口,abandonBtn,life.html:1777,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1780,showLifeArchive(),,命令按钮或表单
+操作入口,button,life.html:1781,openChapterSettings(),,命令按钮或表单
+展示容器,createBox,life.html:1786,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1786,showChapterHome(),,命令按钮或表单
+展示容器,chapterSteps,life.html:1786,按 ID 绑定／容器,创建进度,只读视图
+操作入口,button,life.html:1786,showCreationStep(0),,命令按钮或表单
+操作入口,button,life.html:1786,showCreationStep(1),,命令按钮或表单
+操作入口,button,life.html:1786,showCreationStep(2),,命令按钮或表单
+操作入口,button,life.html:1786,showCreationStep(3),,命令按钮或表单
+展示容器,chapterStep0,life.html:1786,按 ID 绑定／容器,,只读视图
+展示容器,originTitle,life.html:1787,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1788,selectChapterEra(1950),,命令按钮或表单
+操作入口,button,life.html:1788,selectChapterEra(1970),,命令按钮或表单
+操作入口,button,life.html:1788,selectChapterEra(1980),,命令按钮或表单
+操作入口,button,life.html:1788,selectChapterEra(1990),,命令按钮或表单
+操作入口,birthYearSelect,life.html:1791,按 ID 绑定／容器,,命令按钮或表单
+操作入口,rebirthAgeSelect,life.html:1794,按 ID 绑定／容器,,命令按钮或表单
+展示容器,customAgeRow,life.html:1795,按 ID 绑定／容器,,只读视图
+操作入口,customRebirthAge,life.html:1795,按 ID 绑定／容器,,命令按钮或表单
+展示容器,birthYearHint,life.html:1798,按 ID 绑定／容器,,只读视图
+操作入口,setup-region,life.html:1799,按 ID 绑定／容器,,命令按钮或表单
+操作入口,customCity,life.html:1799,按 ID 绑定／容器,,命令按钮或表单
+操作入口,customCountry,life.html:1799,按 ID 绑定／容器,,命令按钮或表单
+展示容器,chapterStep1,life.html:1799,按 ID 绑定／容器,,只读视图
+展示容器,backgroundTitle,life.html:1800,按 ID 绑定／容器,,只读视图
+操作入口,setup-family,life.html:1801,按 ID 绑定／容器,,命令按钮或表单
+操作入口,customFamily,life.html:1801,按 ID 绑定／容器,,命令按钮或表单
+操作入口,fmAuto,life.html:1810,setFamilyMode('auto'),,命令按钮或表单
+展示容器,fmRadioAuto,life.html:1811,按 ID 绑定／容器,,只读视图
+操作入口,fmManual,life.html:1815,setFamilyMode('manual'),,命令按钮或表单
+展示容器,fmRadioManual,life.html:1816,按 ID 绑定／容器,,只读视图
+展示容器,familyManualForm,life.html:1823,按 ID 绑定／容器,,只读视图
+操作入口,fmMyName,life.html:1828,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1828,"startVoice('fmMyName',this)",,命令按钮或表单
+操作入口,fmMyAge,life.html:1832,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1832,"startVoice('fmMyAge',this)",,命令按钮或表单
+操作入口,fmFatherName,life.html:1838,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1838,"startVoice('fmFatherName',this)",,命令按钮或表单
+操作入口,fmFatherJob,life.html:1842,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1842,"startVoice('fmFatherJob',this)",,命令按钮或表单
+操作入口,fmFatherAge,life.html:1846,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1846,"startVoice('fmFatherAge',this)",,命令按钮或表单
+操作入口,fmMotherName,life.html:1852,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1852,"startVoice('fmMotherName',this)",,命令按钮或表单
+操作入口,fmMotherJob,life.html:1856,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1856,"startVoice('fmMotherJob',this)",,命令按钮或表单
+操作入口,fmMotherAge,life.html:1860,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1860,"startVoice('fmMotherAge',this)",,命令按钮或表单
+展示容器,chips-sibling,life.html:1865,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1866,"pickSibling('none',this)",,命令按钮或表单
+操作入口,button,life.html:1867,"pickSibling('has',this)",,命令按钮或表单
+展示容器,siblingForm,life.html:1870,按 ID 绑定／容器,,只读视图
+操作入口,fmSib1Rel,life.html:1875,按 ID 绑定／容器,,命令按钮或表单
+操作入口,fmSib1Name,life.html:1885,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1885,"startVoice('fmSib1Name',this)",,命令按钮或表单
+操作入口,fmSib1Age,life.html:1889,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1889,"startVoice('fmSib1Age',this)",,命令按钮或表单
+操作入口,fmSib2Rel,life.html:1895,按 ID 绑定／容器,,命令按钮或表单
+操作入口,fmSib2Name,life.html:1905,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1905,"startVoice('fmSib2Name',this)",,命令按钮或表单
+操作入口,fmSib2Age,life.html:1909,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1909,"startVoice('fmSib2Age',this)",,命令按钮或表单
+操作入口,fmSib3Rel,life.html:1915,按 ID 绑定／容器,,命令按钮或表单
+操作入口,fmSib3Name,life.html:1925,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1925,"startVoice('fmSib3Name',this)",,命令按钮或表单
+操作入口,fmSib3Age,life.html:1929,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1929,"startVoice('fmSib3Age',this)",,命令按钮或表单
+展示容器,chapterStep2,life.html:1935,按 ID 绑定／容器,,只读视图
+展示容器,identityTitle,life.html:1936,按 ID 绑定／容器,,只读视图
+展示容器,chips-gender,life.html:1937,按 ID 绑定／容器,性别,只读视图
+操作入口,button,life.html:1938,"pick('gender','女',this)",,命令按钮或表单
+操作入口,button,life.html:1939,"pick('gender','男',this)",,命令按钮或表单
+操作入口,customGender,life.html:1941,按 ID 绑定／容器,,命令按钮或表单
+展示容器,portraitHint,life.html:1942,按 ID 绑定／容器,,只读视图
+展示容器,createPortraits,life.html:1943,按 ID 绑定／容器,系统头像,只读视图
+操作入口,button,life.html:1944,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1945,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1946,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1947,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1948,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1949,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1950,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1951,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1952,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1953,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1954,pickAiHead(this),,命令按钮或表单
+操作入口,button,life.html:1955,pickAiHead(this),,命令按钮或表单
+展示容器,photoUpload,life.html:1959,按 ID 绑定／容器,,只读视图
+操作入口,photoInput,life.html:1963,按 ID 绑定／容器,,命令按钮或表单
+展示容器,photoPreview,life.html:1965,按 ID 绑定／容器,,只读视图
+展示容器,photoPreviewImg,life.html:1966,按 ID 绑定／容器,,只读视图
+展示容器,photoAgeLabel,life.html:1969,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:1972,document.getElementById('photoInput').click(),,命令按钮或表单
+操作入口,button,life.html:1973,removePhoto(),,命令按钮或表单
+操作入口,generatePortrait,life.html:1977,generateCreationPortrait(this),,命令按钮或表单
+展示容器,portraitStatus,life.html:1978,按 ID 绑定／容器,,只读视图
+展示容器,chapterStep3,life.html:1980,按 ID 绑定／容器,,只读视图
+操作入口,setup-wishTag,life.html:1982,按 ID 绑定／容器,,命令按钮或表单
+展示容器,wishHint,life.html:1984,按 ID 绑定／容器,,只读视图
+展示容器,dualSetup,life.html:1985,按 ID 绑定／容器,,只读视图
+展示容器,birthTalentHeading,life.html:1986,按 ID 绑定／容器,,只读视图
+展示容器,dualCount,life.html:1987,按 ID 绑定／容器,,只读视图
+展示容器,dualOffers,life.html:1988,按 ID 绑定／容器,,只读视图
+操作入口,backstory,life.html:1993,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:1994,"startVoice('backstory', this)",,命令按钮或表单
+操作入口,span,life.html:1998,toggleSeedBox(),,命令按钮或表单
+展示容器,seedBox,life.html:1999,按 ID 绑定／容器,,只读视图
+操作入口,seedInput,life.html:2000,按 ID 绑定／容器,,命令按钮或表单
+操作入口,button,life.html:2001,applySeedFromInput(),,命令按钮或表单
+操作入口,button,life.html:2002,document.getElementById('seedInput').value='';seedRandom(0);document.getElementById('seedHint').textContent='';document.getElementById('seedHint').style.color='';,,命令按钮或表单
+展示容器,seedHint,life.html:2004,按 ID 绑定／容器,,只读视图
+展示容器,wizardHint,life.html:2006,按 ID 绑定／容器,,只读视图
+操作入口,wizardPrev,life.html:2007,showCreationStep(creationStep-1),,命令按钮或表单
+操作入口,wizardNext,life.html:2008,showCreationStep(creationStep+1),,命令按钮或表单
+操作入口,creationStart,life.html:2009,confirmStart(),,命令按钮或表单
+展示容器,startHint,life.html:2010,按 ID 绑定／容器,,只读视图
+页面,page-birth,life.html:2013,按 ID 绑定／容器,,独立只读页面
+展示容器,birthScene,life.html:2015,按 ID 绑定／容器,,只读视图
+操作入口,birthSkip,life.html:2016,skipBirthAnimation(),,命令按钮或表单
+展示容器,birthPlace,life.html:2019,按 ID 绑定／容器,,只读视图
+展示容器,birthTitle,life.html:2020,按 ID 绑定／容器,,只读视图
+展示容器,birthText,life.html:2021,按 ID 绑定／容器,,只读视图
+展示容器,birthLead,life.html:2022,按 ID 绑定／容器,,只读视图
+展示容器,birthFamily,life.html:2024,按 ID 绑定／容器,,只读视图
+展示容器,birthTalent,life.html:2025,按 ID 绑定／容器,,只读视图
+展示容器,birthWish,life.html:2026,按 ID 绑定／容器,,只读视图
+操作入口,birthContinue,life.html:2028,startRevealedLife(),,命令按钮或表单
+页面,page-life,life.html:2032,按 ID 绑定／容器,,独立只读页面
+展示容器,stageBar,life.html:2033,按 ID 绑定／容器,,只读视图
+展示容器,avatarLife,life.html:2035,按 ID 绑定／容器,,只读视图
+展示容器,avatarLifeImg,life.html:2036,按 ID 绑定／容器,,只读视图
+展示容器,ageTag,life.html:2038,按 ID 绑定／容器,,只读视图
+展示容器,circleBadge,life.html:2038,按 ID 绑定／容器,,只读视图
+展示容器,lifeTimeline,life.html:2039,按 ID 绑定／容器,,只读视图
+展示容器,historyBtnWrap,life.html:2042,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:2043,toggleHistory(),,命令按钮或表单
+展示容器,historyCount,life.html:2043,按 ID 绑定／容器,,只读视图
+展示容器,historyPanel,life.html:2045,按 ID 绑定／容器,,只读视图
+展示容器,familyBar,life.html:2046,按 ID 绑定／容器,,只读视图
+展示容器,assetBar,life.html:2047,按 ID 绑定／容器,,只读视图
+展示容器,salaryRow,life.html:2048,按 ID 绑定／容器,,只读视图
+操作入口,salaryBtn,life.html:2049,settleOnlineSalary(),,命令按钮或表单
+展示容器,salaryHint,life.html:2050,按 ID 绑定／容器,,只读视图
+展示容器,narrative,life.html:2052,按 ID 绑定／容器,,只读视图
+展示容器,choices,life.html:2053,按 ID 绑定／容器,,只读视图
+展示容器,timeSkip,life.html:2054,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:2058,requestSkipYears(1),,命令按钮或表单
+操作入口,button,life.html:2059,requestSkipYears(3),,命令按钮或表单
+操作入口,button,life.html:2060,requestSkipYears(5),,命令按钮或表单
+操作入口,pointsHelp,life.html:2066,togglePointsHelp(),,命令按钮或表单
+操作入口,div,life.html:2067,event.stopPropagation(),,命令按钮或表单
+展示容器,pointsBookBody,life.html:2069,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:2070,togglePointsHelp(),,命令按钮或表单
+页面,page-minigame,life.html:2075,按 ID 绑定／容器,,独立只读页面
+展示容器,mgBadge,life.html:2077,按 ID 绑定／容器,,只读视图
+展示容器,mgTitle,life.html:2078,按 ID 绑定／容器,,只读视图
+展示容器,mgDesc,life.html:2079,按 ID 绑定／容器,,只读视图
+展示容器,mgScore,life.html:2082,按 ID 绑定／容器,,只读视图
+展示容器,mgTimer,life.html:2083,按 ID 绑定／容器,,只读视图
+展示容器,mgCombo,life.html:2084,按 ID 绑定／容器,,只读视图
+展示容器,mgTensionFill,life.html:2086,按 ID 绑定／容器,,只读视图
+展示容器,mgTensionLabel,life.html:2087,按 ID 绑定／容器,,只读视图
+展示容器,mgCanvasWrap,life.html:2088,按 ID 绑定／容器,,只读视图
+展示容器,mgHint,life.html:2089,按 ID 绑定／容器,,只读视图
+展示容器,mgResult,life.html:2090,按 ID 绑定／容器,,只读视图
+页面,page-end,life.html:2093,按 ID 绑定／容器,,独立只读页面
+展示容器,endHighlights,life.html:2095,按 ID 绑定／容器,,只读视图
+展示容器,chapterEndAlbum,life.html:2096,按 ID 绑定／容器,,只读视图
+操作入口,chapterEndCompare,life.html:2097,openChapterEndCompare(),,命令按钮或表单
+展示容器,endFilm,life.html:2098,按 ID 绑定／容器,,只读视图
+展示容器,endScoreCard,life.html:2099,按 ID 绑定／容器,,只读视图
+展示容器,endTitle,life.html:2101,按 ID 绑定／容器,,只读视图
+展示容器,endSummary,life.html:2102,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:2104,reset(),,命令按钮或表单
+操作入口,archiveBtn,life.html:2105,showLifeArchive(),,命令按钮或表单
+页面,page-archive,life.html:2109,按 ID 绑定／容器,,独立只读页面
+操作入口,button,life.html:2113,returnFromLifeArchive(),,命令按钮或表单
+展示容器,archiveBest,life.html:2114,按 ID 绑定／容器,,只读视图
+展示容器,chapterCompare,life.html:2115,按 ID 绑定／容器,,只读视图
+展示容器,archiveList,life.html:2116,按 ID 绑定／容器,,只读视图
+操作入口,div,life.html:2117,toggleScoreHelp(),,命令按钮或表单
+展示容器,scoreHelp,life.html:2118,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:2127,reset(),,命令按钮或表单
+页面,page-archive-detail,life.html:2131,按 ID 绑定／容器,,独立只读页面
+展示容器,archiveScoreCard,life.html:2133,按 ID 绑定／容器,,只读视图
+展示容器,archiveMemoryAlbum,life.html:2136,按 ID 绑定／容器,,只读视图
+展示容器,archiveDetailSummary,life.html:2137,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:2139,showLifeArchive(),,命令按钮或表单
+操作入口,button,life.html:2140,reset(),,命令按钮或表单
+展示容器,networkOverlay,life.html:2147,按 ID 绑定／容器,,只读视图
+展示容器,networkSub,life.html:2151,按 ID 绑定／容器,,只读视图
+操作入口,button,life.html:2152,openCirclePanel(),,命令按钮或表单
+操作入口,button,life.html:2153,openCustomContact(),,命令按钮或表单
+操作入口,button,life.html:2154,closeNetwork(),,命令按钮或表单
+展示容器,networkGraph,life.html:2157,按 ID 绑定／容器,,只读视图
+展示容器,networkSide,life.html:2158,按 ID 绑定／容器,,只读视图
+展示容器,fxLayer,life.html:2166,按 ID 绑定／容器,,只读视图
+操作入口,sfxBtn,life.html:2168,sfxToggle(),音效开关,命令按钮或表单
+动态入口或组件,dualRenderSetup,life.html:2567,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,dualHistoryChoices,life.html:2761,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,decisionOpen,life.html:3130,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v51OpenLedger,life.html:3331,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,deepOpenInvitations,life.html:3540,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v52EnrollmentChoices,life.html:3666,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderHistory,life.html:4092,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showBirthReveal,life.html:4316,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showWorldMode,life.html:5145,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showSeedBook,life.html:5816,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showLlmStatus,life.html:5854,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderFamilyBar,life.html:6659,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,narrateOpening,life.html:6899,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderAssetBar,life.html:7419,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderAssetDetail,life.html:7521,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderCircleBadge,life.html:7726,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderAvatarByAge,life.html:8353,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderLifeTimeline,life.html:8387,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,studyHourChoices,life.html:9327,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,hobbyChoicesFor,life.html:9408,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showFriendDraw,life.html:9869,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showFriendSpecify,life.html:9950,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openCirclePanel,life.html:10370,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openNetwork,life.html:11140,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openUpdateFromPanel,life.html:11247,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openCustomContact,life.html:11277,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderNetworkGraph,life.html:11357,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderNetworkSide,life.html:11463,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showSaveMoneyDraw,life.html:12063,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showSaveMoneySpecify,life.html:12131,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showInterestSignup,life.html:12632,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,isCrossroadsChoice,life.html:15727,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,energyOfChoice,life.html:16101,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,shownYear,life.html:16154,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showLotteryDraw,life.html:16948,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showLotteryWallet,life.html:16986,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderLotteryWallet,life.html:17018,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openCustomStock,life.html:17332,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showLifeActions,life.html:18136,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openPointsBook,life.html:18516,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openLifeline,life.html:18745,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderStageBar,life.html:19933,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,closeChoices,life.html:20065,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,runChoiceItem,life.html:20086,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showChoices,life.html:20233,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showMultiChoices,life.html:20334,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,mgShow,life.html:20653,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,mgInterviewShow,life.html:20924,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showAnnualChoices,life.html:21188,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,_showAnnualChoices,life.html:21197,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderChapterComparison,life.html:25823,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showLifeArchive,life.html:25864,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderChapterFilm,life.html:25985,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showContinueBox,life.html:26200,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showChapterHome,life.html:26211,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openChapterSettings,life.html:26257,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showCreateBox,life.html:26262,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showCreationStep,life.html:26283,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3OnChoices,life.html:27017,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3OnMultiChoices,life.html:27056,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3RenderCards,life.html:27415,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,renderChapterContext,life.html:27504,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,chapterRenderHighlight,life.html:27619,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openChapterHighlights,life.html:27660,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,show,life.html:27671,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,openChapterEndCompare,life.html:27722,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,showChapterOutcome,life.html:27763,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3RenderLive,life.html:27788,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3RenderHeader,life.html:27823,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3RenderSide,life.html:27884,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3RenderAll,life.html:27977,见直接调用索引,,弹层／选择卡由同一命令分发
+动态入口或组件,v3OpenDrawer,life.html:28500,见直接调用索引,,弹层／选择卡由同一命令分发
+设计原型,首页,3.0设计文件.zip/index.html,原型页面切换,首页,仅作布局参照；绑定只读状态及已授权命令
+设计原型,创建,3.0设计文件.zip/index.html,原型页面切换,创建,仅作布局参照；绑定只读状态及已授权命令
+设计原型,出生,3.0设计文件.zip/index.html,原型页面切换,出生,仅作布局参照；绑定只读状态及已授权命令
+设计原型,人生,3.0设计文件.zip/index.html,原型页面切换,人生,仅作布局参照；绑定只读状态及已授权命令
+设计原型,自由行动,3.0设计文件.zip/index.html,原型页面切换,自由行动,仅作布局参照；绑定只读状态及已授权命令
+设计原型,高光,3.0设计文件.zip/index.html,原型页面切换,高光,仅作布局参照；绑定只读状态及已授权命令
+设计原型,社交,3.0设计文件.zip/index.html,原型页面切换,社交,仅作布局参照；绑定只读状态及已授权命令
+设计原型,资产,3.0设计文件.zip/index.html,原型页面切换,资产,仅作布局参照；绑定只读状态及已授权命令
+设计原型,成长,3.0设计文件.zip/index.html,原型页面切换,成长,仅作布局参照；绑定只读状态及已授权命令
+设计原型,年度,3.0设计文件.zip/index.html,原型页面切换,年度,仅作布局参照；绑定只读状态及已授权命令
+设计原型,回忆,3.0设计文件.zip/index.html,原型页面切换,回忆,仅作布局参照；绑定只读状态及已授权命令
+设计原型,结局,3.0设计文件.zip/index.html,原型页面切换,结局,仅作布局参照；绑定只读状态及已授权命令

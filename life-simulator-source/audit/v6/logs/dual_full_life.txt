@@ -1,0 +1,24 @@
+1955 {
+  steps: 236,
+  ended: true,
+  age: 80,
+  archive: 1,
+  active: 3,
+  npcTalents: 22
+}
+1980 {
+  steps: 273,
+  ended: true,
+  age: 86,
+  archive: 1,
+  active: 3,
+  npcTalents: 26
+}
+2005 {
+  steps: 271,
+  ended: true,
+  age: 83,
+  archive: 1,
+  active: 3,
+  npcTalents: 26
+}

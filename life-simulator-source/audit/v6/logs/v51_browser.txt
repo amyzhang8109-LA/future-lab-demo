@@ -1,0 +1,2 @@
+PASS 390px: opt-in, six cards, annual study, reload, causal ledger
+PASS 1440px: opt-in, six cards, annual study, reload, causal ledger

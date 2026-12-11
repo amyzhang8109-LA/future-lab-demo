@@ -1,0 +1,1 @@
+0 python tests/rectification_browser.py --base http://127.0.0.1:3287/ --screenshots /tmp/v6current-rect

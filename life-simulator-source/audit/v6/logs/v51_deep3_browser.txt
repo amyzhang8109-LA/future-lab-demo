@@ -1,0 +1,2 @@
+PASS Chromium 390px causal parent, actual choice, NPC and verified outcome
+PASS Chromium 1440px causal parent, actual choice, NPC and verified outcome

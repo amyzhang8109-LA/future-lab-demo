@@ -1,0 +1,11 @@
+PASS dual core {
+  ranks: {
+    common: 10835,
+    epic: 1682,
+    uncommon: 7165,
+    rare: 4078,
+    legendary: 240
+  },
+  special: 120,
+  total: 24000
+}

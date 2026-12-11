@@ -1,0 +1,2 @@
+PASS 390px NPC invitation shown, declined and persisted
+PASS 1440px NPC invitation shown, declined and persisted

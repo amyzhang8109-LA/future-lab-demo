@@ -1,0 +1,58 @@
+0 node tests/calib_score.js
+0 node tests/dbg_late.js
+0 node tests/dbg_reset.js
+1 node tests/dual_batch2_parity.js
+124 node tests/dual_batch4_balance.js
+0 node tests/dual_full_life.js
+0 node tests/e2e.js
+0 node tests/fix_accept.js
+0 node tests/fix_action.js
+0 node tests/fix_avatar_stage.js
+0 node tests/fix_biz.js
+0 node tests/fix_career.js
+0 node tests/fix_creation_money.js
+0 node tests/fix_crypto.js
+0 node tests/fix_dual_batch2.js
+0 node tests/fix_dual_batch3.js
+0 node tests/fix_dual_batch4.js
+0 node tests/fix_dual_core.js
+0 node tests/fix_fact.js
+0 node tests/fix_fx.js
+0 node tests/fix_guard.js
+0 node tests/fix_late_time.js
+0 node tests/fix_lifeline.js
+0 node tests/fix_llm_cache.js
+0 node tests/fix_llm_validate.js
+0 node tests/fix_matrix.js
+0 node tests/fix_network.js
+0 node tests/fix_points.js
+0 node tests/fix_rectification.js
+0 node tests/fix_rng.js
+0 node tests/fix_save.js
+0 node tests/fix_score2.js
+0 node tests/fix_seed.js
+0 node tests/fix_social.js
+0 node tests/fix_stage.js
+0 node tests/fix_v3_ui.js
+0 node tests/fix_xss.js
+0 node tests/full.js
+0 node tests/proxy_security.js
+0 node tests/rectification_bindings.js
+0 node tests/rectification_seed_baseline.js
+0 node tests/smoke.js
+0 node tests/v51_causal.js
+0 node tests/v51_content.js
+0 node tests/v51_data_cycle.js
+0 node tests/v51_dec011_parallel.js
+0 node tests/v51_deep3_vectors.js
+0 node tests/v51_deep_vectors.js
+0 node tests/v51_legacy_comparison.js
+0 node tests/v52_path_a.js
+0 node tests/v5_decisions.js
+0 node tests/v5_reviewed_talent.js
+0 node tests/v5_school_project.js
+0 python tests/v51_browser.py http://localhost:3286/life.html audit/v6/logs
+0 python tests/v51_deep3_browser.py http://localhost:3286/life.html audit/v6/logs
+0 python tests/v51_deep_browser.py http://localhost:3286/life.html audit/v6/logs
+0 python tests/v52_path_a_browser.py http://localhost:3286/life.html audit/v6/logs
+1 node tests/dual_batch2_parity.js tests/baseline-v3.fixture

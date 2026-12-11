@@ -1,0 +1,1057 @@
+﻿分类,定位,函数或资产,职责,理由与迁移风险
+D,life.html:2205,dualCoursePractice,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2223,dualHash,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2229,dualRandom,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2237,dualRoot,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2239,dualMapped,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2246,dualRarity,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2253,dualCards,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2269,dualImplemented,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2273,dualDraftFor,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2278,dualPlan,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2298,dualFromLife,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2306,dualActive,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2310,dualEligible,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2314,dualBonusGroups,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2332,dualBonus,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2338,dualExperimentalBonus,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2347,dualPenalty,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2358,dualReport,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2370,dualSettle,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2381,reached,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2416,dualGrowth,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2437,dualStudyAction,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2443,dualCourseAction,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2450,dualFriendWeight,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2456,dualCombo,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2465,dualNpcTalent,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2476,dualNpcAdvance,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2489,dualSaveDraft,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2493,dualLoadDraft,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2516,dualPickSeed,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2528,dualDraw,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2533,dualToggleSelection,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2542,dualCardElement,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2567,dualRenderSetup,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2588,dualReady,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2592,dualCommit,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2598,dualPaintGrowth,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2622,dualBatchCareerRoles,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2632,dualBatchCareerWeight,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2643,dualBatchSocialCandidate,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2655,dualBatchOpportunityReview,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2687,dualBatchAwakeningStory,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2692,dualHistoryIso,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2698,dualHistoryResource,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2717,dualHistoryEligibility,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2743,dualHistoryWeight,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2756,dualHistoryClock,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2761,dualHistoryChoices,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2768,dualHistoryClaim,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2789,dualHistoryPaint,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2839,dualGateValue,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2843,dualOpportunityGates,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2902,schoolProjectPeer,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2913,schoolProjectAction,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2985,decisionEnabled,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2989,decisionToggle,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2994,decisionLedger,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:2998,decisionHistoryAllowed,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3006,decisionCandidate,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3025,decisionOffers,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3033,decisionCommit,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3081,decisionSettleDue,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3099,decisionElement,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3105,decisionReview,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3130,decisionOpen,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3140,finish,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3220,v51StandardAction,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3228,v51RecordCoursePath,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3244,v51ReconcileCoursePaths,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3258,v51Preference,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3262,v51Toggle,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3267,v51Ledger,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3271,v51Snapshot,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3276,v51Apply,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3309,v51Execute,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3321,v51Followup,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3331,v51OpenLedger,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3372,contentCauseFor,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3380,contentEnvironmentStatus,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3393,contentAchievementEvidence,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3427,deepState,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3435,deepNpcSnapshot,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3441,deepNpcTier,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3445,deepNpcWantsBusiness,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3451,deepNpcAnnual,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3490,deepSchoolCommitment,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3498,deepSchoolOutcome,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3507,deepRuleReview,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3522,deepDeclineInvitation,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3540,deepOpenInvitations,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3568,deep3NpcSource,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3576,deep3RuleReview,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3597,deep3Echo,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3619,deep3AchievementEvidence,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3636,v52Preference,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3639,v52Toggle,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3644,v52Education,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3648,v52Step,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3653,v52Admission,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3666,v52EnrollmentChoices,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3669,leave,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3696,v52FinishEducation,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+D,life.html:3705,v52JobApplication,内嵌 runtime 副本,由 sync_dual.py 同步；手工迁移两份会产生行为分叉
+B,life.html:3711,v52JobStarted,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3805,$,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3812,startVoice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3869,stopVoiceUI,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3878,syncCreationPortraits,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3896,pickAiHead,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3902,refreshBirthHint,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3910,pickBirthYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3921,yearToEra,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3932,initBirthYearSelect,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3942,pickTargetAge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3949,setCustomRebirthAge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3963,compressCreationPhoto,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3982,handlePhotoUpload,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:3994,fail,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4006,setCreationPhoto,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4021,generateCreationPortrait,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4049,removePhoto,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4062,recordHistory,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4081,toggleHistory,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:4092,renderHistory,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:4119,pick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4135,pickWish,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4150,setFamilyMode,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4163,pickSibling,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4176,onFamilyFieldChange,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4179,collectManualFamily,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4230,checkStartReady,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4239,readOriginField,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4244,confirmStart,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4316,showBirthReveal,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:4344,skipBirthAnimation,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4349,startRevealedLife,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4356,enterRevealedLife,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4375,initEducationForAge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4385,stageFlowForAge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4611,factIndex,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4618,factById,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4623,factActive,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4632,factsAt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4645,factYearsOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4654,factLine,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4662,validateFactDB,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4816,probIndex,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4823,probEntry,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4826,probValue,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4834,probRoll,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4839,probAudit,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4876,probSummary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4898,eraOfYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4907,eraNameOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4928,worldModeOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4934,worldModeName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4940,isHistoricalYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:4941,isSimulatedYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5081,buildFutureWorld,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5089,mix,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5104,ensureFutureWorld,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5112,resetFutureWorld,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5118,futureEventsFor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5139,futureCaveat,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5145,showWorldMode,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:5462,ensureSeeds,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5466,seedSeq,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5470,seedById,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5475,seedWho,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5479,seedKindName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5482,plantSeed,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5533,seedCondMet,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5565,settleSeeds,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5596,seedRipe,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5606,seedEvents,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5618,seedBundleOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5639,applySeedEffects,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5655,applySeedPick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5757,maybeAutoSeeds,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5782,seedBookHTML,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5816,showSeedBook,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:5829,closeSeedBook,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5835,llmStatusHTML,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5854,showLlmStatus,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:5869,probeLlm,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5893,buildLifeLedger,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:5977,pickMarkHighlights,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6002,seedRetrospective,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6035,avgWageOfYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6059,loanChannelsForYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6103,debtAmount,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6109,totalDebt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6118,borrowMoneyFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6136,borrowPickAmount,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6174,cashForFamilyAt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6187,initStartLine,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6335,jobsForYearAndFamily,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6424,wageInflationFactor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6449,jobMonthlySalary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6469,generateFamily,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6519,generateRandomFamily,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6597,eraKeyOfYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6598,randMotherJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6621,randName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6626,nameWith,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6632,playerSurname,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6640,otherSurname,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6649,isSibling,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6653,isAdultElderSibling,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6657,randOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6659,renderFamilyBar,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:6684,advanceFamily,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6694,ageFamily,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6739,ageSpouse,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6771,childAgeOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6778,livingParents,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6784,householdTransferOptions,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6800,transferHousehold,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+C,life.html:6822,familyEconomyEvent,跨域业务编排,拆分先固定原调用次序、回调及随机抽取顺序
+B,life.html:6899,narrateOpening,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:6939,fmtMoney,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6949,fmtPx,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6954,fmtMoneyExact,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6967,stockMarketValue,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6988,btcPriceOfYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:6999,cryptoBtc,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7000,cryptoValue,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7001,btcChannelNote,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7009,enterCryptoFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7041,btcBuyFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7060,btcBuy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7084,btcSellAll,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7105,liquidateCrypto,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7114,propertyValue,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7123,propertyDebt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7129,totalAssets,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7148,sfxInitPref,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7165,sfxToggle,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:7178,sfxAudio,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7193,sfxTone,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7210,sfxNoise,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7232,sfxCoin,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7242,sfxLoss,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7249,sfxCelebrate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7258,sfxBad,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7271,fxReducedMotion,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7281,fxRand,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7287,fxQuiet,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7290,fxBumpCash,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7301,fxMoneyFloat,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7316,fxConfetti,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7342,fxShake,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7360,fxCelebrate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7377,fxCashWatch,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7419,renderAssetBar,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:7521,renderAssetDetail,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:7638,repayDebtFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7671,repayPartialDebt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7686,toggleAssetDetail,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:7702,calcCircle,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7714,updateCircle,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7726,renderCircleBadge,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:7735,narrateCircleChange,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7746,circleLevel,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7799,randomOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7809,todayStr,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7828,toast,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7840,buildSavePayload,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7861,saveGame,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7891,exportSave,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7924,triggerImportSave,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7931,bindImportSave,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:7968,migrateSave,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8019,todayKey,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8030,getMonthlyIncome,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8062,parentsAnnualIncome,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8075,parentsFundCap,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8076,ensureParentsFund,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8083,drawFromParents,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8091,settleOnlineSalary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8174,updateSalaryHint,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8212,startSalaryTimer,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8220,loadGame,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8232,clearSave,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8237,daysBetween,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8246,advanceByRealDays,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8267,requestSkipYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8283,skipYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8341,safeImgSrc,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8353,renderAvatarByAge,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:8376,ageStage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8387,renderLifeTimeline,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:8402,grainActive,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8408,grainQuotaOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8416,grainUseOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8421,grainBlackPrice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8430,settleGrainYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8457,fmtGrain,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8462,livingCost,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8485,mortgagePayment,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8492,advanceStocks,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8521,settleDelisted,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8543,advanceProperty,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8555,sellPropertyAt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8567,houseGrowthRate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:8578,triggerEraEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9082,genericEventsForYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9133,genericEventForYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9151,eraCap,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9161,genCooldown,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9171,familyVoice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9182,isRuralRegion,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9183,bgRankOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9186,eduRankOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9197,pickNetworkMate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9209,regionTierOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9210,regionNameOfTier,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9213,cityToRegion,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9223,moveResidence,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9248,settleResidenceFromJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9255,isMinor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9259,studyHourOptions,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9327,studyHourChoices,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9341,mk,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9358,currentStudyStage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9366,paceNeedsReset,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9372,choreOptions,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9408,hobbyChoicesFor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9471,eraFlavorEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9500,schoolEvents,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9602,selfEvents,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9834,friendPoolForAge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9839,rollFriend,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9853,friendName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9861,startFriendFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9869,showFriendDraw,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:9914,doFriendDraw,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:9950,showFriendSpecify,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:9986,finishFriendFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10196,stageWordAt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10205,originFor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10232,baseBondOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10245,circleOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10258,circleStats,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10291,circleLiftOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10299,helpSuccessRate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10308,circleIntroState,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10338,doCircleIntro,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10370,openCirclePanel,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:10401,retireIfOld,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10413,initContactNow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10466,addContact,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10539,npcSeedOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10545,npcPlanOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10551,seedNpcProfile,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10582,refreshKnowledge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10596,knowledgeYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10601,rememberTogether,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10609,linkTies,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10624,formTies,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10639,findContactById,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10645,evolveTiesYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10693,meetAgainThroughTie,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10720,npcGoalStep,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10763,contactCatchUp,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10789,netSchooling,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10814,netInternetPossible,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10821,netEmployed,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10826,netClientFacing,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10837,netNeedsLawyer,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10842,netChildInSchool,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:10850,evolveNetwork,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11067,rollContactPath,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11100,driftContact,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11140,openNetwork,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:11150,closeNetwork,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11158,guessArchetype,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11177,dueContactUpdates,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11190,applyContactUpdate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11215,askContactUpdate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11247,openUpdateFromPanel,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:11258,promptContactUpdatesIfDue,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11277,openCustomContact,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:11291,field,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11357,renderNetworkGraph,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:11463,renderNetworkSide,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:11571,contactHelpOptions,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11617,useContactHelp,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11744,doScamDeal,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11805,doDirtyDeal,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11859,settleBacklash,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11884,fireBacklash,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:11961,settleTalentCareer,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12010,saveMoneyAmounts,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12049,savePaidFee,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12055,startSaveMoneyFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12063,showSaveMoneyDraw,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:12099,doSaveMoneyDraw,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12131,showSaveMoneySpecify,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:12154,finishSaveMoneyFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12185,startHobbyFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12243,finishHobbyFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12249,settleHobbyArc,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12281,improveEvents,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12442,interestClassesFor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12461,interestAnnualCost,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12547,talentOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12587,policyBonus,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12613,assignBirthPolicy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12622,policySummary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12632,showInterestSignup,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:12681,interestPayOption,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12693,settleInterestPayment,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12705,applyInterestPay,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12723,interestCertOption,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12746,applyInterestCert,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12779,familyEvents,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12852,parentsWithFixedJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12859,hasFarmerParent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12868,dispatchFamilyEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12959,llmQuotaLeft,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:12973,describeClosure,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13165,buildEventContext,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13187,eventMatches,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13249,seedRandom,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13273,randomSeedOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13274,rngSnapshot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13275,rngRestore,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13282,rnd,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13293,seedFromUrl,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13300,toggleSeedBox,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:13307,applySeedFromInput,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13319,currentSeedText,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13358,llmFamilyEventFallback,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13369,maybePrefetchLlm,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13398,ruleSnapshot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13408,ruleViolations,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13419,ruleRestore,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13430,ruleGuard,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13454,wrapLlmEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13506,llmNewLifeId,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13511,llmCurrentLifeId,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13519,llmResetWorld,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13538,llmTakeCachedEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13598,llmKnownNames,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13614,llmQuotedNames,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13625,llmLooksLikeName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13633,llmAnachronisms,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13651,validateLlmEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13705,ledgerBrief,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13726,llmBusy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13737,requestLlmEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13850,pickGenericEvent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13887,pickHouseholdDecider,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:13902,dispatchParentIllness,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14001,dispatchParentUnemployed,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14107,dispatchFarmerHarvestRisk,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14147,dispatchParentCareerChange,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14180,familyCrisisResponse,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14244,dispatchParentGambling,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14286,dispatchParentAbroad,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14308,dispatchParentDivorce,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14341,dispatchFamilyBuyHouse,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14435,dispatchFamilyBankrupt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14464,dispatchSiblingUnemployed,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14491,dispatchGrandparentDeath,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14513,dispatchSiblingMarriage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14555,dispatchSiblingChild,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14589,dispatchRelativeBorrow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14633,dispatchUnitHousing,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14659,dispatchFamilyPlanningFine,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14689,dispatchFlood1998,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14723,dispatchSars2003,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14753,dispatchCovid,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14785,branchRoll,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14795,lotteryJackpot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14806,dispatchLotteryParent,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14823,resolveLottery,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14862,dispatchLotterySelf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14882,dispatchParentPromotion,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14910,dispatchParentNewJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14946,dispatchRuralRecruit,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:14994,dispatchReformSea,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15038,dispatchSpeculation,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15097,dispatchShenzhen,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15133,dispatchHkMacao,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15170,dispatchStudyAbroadChance,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15208,dispatchEmigrate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15240,dispatchOverseasJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15276,dispatchDemolition,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15330,familyRaiseMoney,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15376,payMedicalBill,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15412,ensureDeck,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15421,deckOk,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15429,deckMark,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15438,deckShuffle,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15449,siblingList,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15456,stayCityCheck,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15474,advanceRusticYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15485,startRustic,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15497,startRusticArc,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15505,rusticArcOver,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15515,s_rustic_year,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15528,advanceRusticPlayYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15536,finishRusticArc,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15695,childhoodEventsFor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15727,isCrossroadsChoice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+C,life.html:15734,annualEvents,跨域业务编排,拆分先固定原调用次序、回调及随机抽取顺序
+B,life.html:15743,add,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:15869,genKeyOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16101,energyOfChoice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16129,pickWeighted,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16141,pickByWeight,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16154,shownYear,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:16158,sortByFresh,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16173,takeBundle,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16192,nativeTurning,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16307,accidentChance,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16319,accidentFits,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16330,maybeAccident,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16368,dieFromAccident,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16381,recordsDeathNarration,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16388,pickFamilyActor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16396,narrateWealthFeeling,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16505,yearOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16520,setStageAge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16535,yearlyContactTypes,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16543,takeYearlyContact,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16554,crossroadsMarketAllowed,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16562,crossroadsActionText,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16567,doFreeActionText,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16637,doFreeAction,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16646,classifyAction,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16678,entryAgeOfYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16686,doSchoolApply,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16721,parseLotteryInput,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16745,enterLotteryFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16771,lotteryPickNumbers,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16799,lotteryRandomPick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16811,lotteryManualPick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16831,lotteryConfirmBuy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16859,checkLotteryDraw,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16873,drawLottery,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16912,forceLotteryDraw,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:16948,showLotteryDraw,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:16986,showLotteryWallet,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:17018,renderLotteryWallet,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:17057,stocksVisibleIn,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17066,pickStocksForYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17103,ensureMarket,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17111,stockPriceOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17244,normStockName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17250,findArchiveStock,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17265,archivePriceAt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17282,guessStock,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17296,stockMoodText,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17304,customStockPrice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17311,quotePrice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17318,rememberCustomStock,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17332,openCustomStock,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:17355,resolveCustomStock,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17420,enterStockFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17494,stockSnapshot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17505,marketState,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17511,askStockAmount,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17558,executeBuy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17579,executeSell,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17611,executeSellOne,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17645,sellStockQuick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17663,enterHouseFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17675,housePrice,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17692,askHouseSize,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17715,executeBuyHouse,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17746,eduRankName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17758,lifeActionMaxAge,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17765,lifeActionDb,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17817,lifeActionTitle,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17823,lifeActionCheck,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17906,lifeActionPlans,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17930,lifeActionSignup,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17975,lifeActionChance,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:17989,lifeActionExam,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18046,lifeActionHired,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18063,lifeActionGraduate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18084,advanceLifeActions,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18095,advanceOneAction,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18136,showLifeActions,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:18154,startLifeActionFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18205,grantPoints,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18254,achievementById,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18256,checkAchievements,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18289,grantYearPoints,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18306,healthRankOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18355,yearGoalSnapshot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18365,pickYearGoals,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18390,settleYearGoals,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18428,buildPointsBookHTML,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18516,openPointsBook,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:18535,lifelineOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18536,lifelineLeft,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18537,lifelineHasPhone,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18540,lifelineWho,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18545,lifelineWhoLine,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18562,lifelineCrises,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18687,lifelineGiveJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18706,lifelineAdmit,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18745,openLifeline,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:18771,lifelineBuy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18791,lifelineSetWho,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18799,lifelinePanel,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18826,lifelineUse,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18895,bizCycleOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18918,bizSizeCapital,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18922,bizNameOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18928,bizIndOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18939,bizValuation,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18949,bizOverallValuation,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18954,bizSyncValue,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:18963,bizStartFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19014,careerTrackIsStudy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19020,bizChooseSize,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19038,bizChooseModel,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19051,bizConfirm,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19067,bizCreate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19122,bizNeedsMeeting,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19129,bizYearReport,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19147,bizYearMeeting,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19155,bNeedsMeetingGuard,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19157,bizOptions,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19164,pick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19296,bizTickYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19444,bizLoanCap,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19451,bizLoan,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19463,bizFlushCash,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19472,bizCanRaise,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19481,bizRaise,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19496,bizIpoCheck,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19514,bizIpoVote,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19558,bizBankrupt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19593,fundTypeOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19597,fundValue,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19602,enterFundFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19628,fundBuyFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19667,fundListView,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19684,fundRedeemFlow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19699,advanceFunds,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19723,stockBuyFee,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19724,stockSellFee,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19726,simulateFreeAction,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19848,originPrompt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19853,llmExpandEndpoint,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19860,aiExpand,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19879,done,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19933,renderStageBar,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:19959,resetNarrateFold,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19967,foldOldNarrative,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:19995,toggleNarrateFold,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:20017,pickText,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20021,narrate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20041,togglePointsHelp,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:20059,rememberScreen,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20065,closeChoices,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20076,buildCancelBtn,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+C,life.html:20086,runChoiceItem,跨域业务编排,拆分先固定原调用次序、回调及随机抽取顺序
+B,life.html:20104,buildActionRow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20188,syncActionButton,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20233,showChoices,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:20319,continueQuietYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20334,showMultiChoices,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:20346,energyOfIdx,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20347,refreshHint,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20360,flashHint,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20533,nextStage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20567,s_year,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20598,advanceQueuedYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20609,doAdvanceStage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20653,mgShow,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:20701,mgUpdateTimer,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20711,mgEnd,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20733,mgGradeText,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20740,mgAddScore,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20747,mgInitMatch3,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20768,mgMatch3Would,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20773,mgMatch3Draw,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20789,mgRR,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20790,mgMatch3Click,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20803,mgMatch3Swap,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20811,mgMatch3Find,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20817,mgMatch3Resolve,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20837,mgInitMinesweeper,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20851,mgMineCount,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20852,mgMineDraw,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20867,mgMineClick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20888,mgReveal,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20895,mgMineFlag,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20915,mgInitInterview,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20924,mgInterviewShow,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:20965,skipToStage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20984,syncSalaryToYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:20998,syncPensionToYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+C,life.html:21009,enterStage,跨域业务编排,拆分先固定原调用次序、回调及随机抽取顺序
+B,life.html:21042,s_childhood,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21065,s_childhood_year,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21081,advanceChildhoodYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21094,parentName,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21102,s_primary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21118,parentJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21124,s_xiaoshengchu,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21156,s_school_year,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21175,applyAnnualStudy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21188,showAnnualChoices,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:21197,_showAnnualChoices,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:21502,runSpecialFlows,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21541,advanceSchoolYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+C,life.html:21587,settleOneYear,跨域业务编排,拆分先固定原调用次序、回调及随机抽取顺序
+C,life.html:21649,advanceYearCore,跨域业务编排,拆分先固定原调用次序、回调及随机抽取顺序
+B,life.html:21696,settleInterests,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21730,settleReceivables,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21755,s_zhongkao,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21764,mgResolveZhongkao,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21831,skipStages,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21837,s_gaokao,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21861,gaokaoSuspended,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:21914,gaokaoExpandBonus,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+C,life.html:21921,mgResolveGaokao,跨域业务编排,拆分先固定原调用次序、回调及随机抽取顺序
+B,life.html:22000,mgGaokaoBoost,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22009,s_university,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22030,studyCost,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22042,s_abroad_country,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22086,s_abroad_paid,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22092,s_abroad_major,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22104,s_abroad_work,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22126,s_abroad_settle,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22158,s_domestic_path,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22216,careerRoleOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22220,careerRolesForYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22232,careerRolesForNature,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22237,careerNatureForYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22249,careerEntrySalary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22253,careerLevelTitle,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22258,careerTitleOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22263,careerSalaryNow,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22275,careerStart,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22298,careerInsureOneYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22309,careerMoveTo,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22329,s_career,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22366,s_career_path,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22437,s_career_pickNature,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22450,s_career_pickRole,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22474,mgResolveJob,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22512,mgResolveCivil,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22542,s_career_selfEmployed,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22561,s_career_partner,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22581,s_career_after,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22590,s_career_assign80s,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22635,s_career_1970s,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22720,s_career_interview,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22729,mgResolveCareer,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22769,mgCareerBoost,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22781,scaleSalary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22787,buildOffers,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22852,s_work,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22871,careerRunYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22880,careerNeedsTick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22888,careerShouldSeekWork,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22897,careerTickYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22946,careerUnemployedTick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22982,careerLayoffChance,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:22996,careerPromoteChance,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23007,careerDemoteChance,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23018,careerPromoteScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23043,careerPoachScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23086,careerLayoffScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23131,careerJoblessScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23170,careerDemoteScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23214,s_work_1970s,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23257,s_work_gaokao1977,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23288,s_work_promote,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23312,s_work_jobhop,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23346,s_work_startup,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23368,s_work_switch,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23379,s_marriage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23397,s_marriage_met,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23424,s_marriage_house_danwei,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23460,danweiAssignHouse,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23487,s_marriage_house,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23511,makeSpouse,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23537,s_marriage_compromise,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23573,settleDivorce,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23600,s_child,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23613,s_child_cost,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23635,s_midlife_1990,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23673,s_midlife_1990_fangai,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23710,s_midlife_1990_layoff,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23752,s_midlife,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23791,s_midlife_review,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23816,s_midlife_end,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23827,s_midlife_child,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23871,s_midlife_nokid,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23885,s_midlife_body,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23910,s_midlife_wish,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23954,s_midlife_final,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:23993,sellAllStocksAtMarket,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24009,settleNegativeCash,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24048,serviceDebtOnce,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24064,latePassYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24102,lateWorkYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24120,s_late_life,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24173,s_late_retire,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24255,s_late_retire_tail,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24319,s_late_role,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24362,lateRehireScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24390,lateStartupScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24407,lateStartupRun,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24449,s_late_grandchild,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24533,s_late_illness,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24646,s_late_wish,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24719,s_late_legacy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24795,s_late_end,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24852,s_late_death,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24905,wishTagOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24910,wishKeyFromAmbition,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24916,fulfilRankOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24923,socialRankOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24932,fmtMoneyUnit,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24938,fmtWageYears,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24958,expectLifeAtYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24971,lateVisitorStats,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:24999,scoreSnapshot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25076,calcLifeScore,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25182,deltaTxt,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25658,scoreCardHTML,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25730,scoreRankOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25741,toggleScoreHelp,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:25748,archiveCurrentLife,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25815,loadArchive,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25823,renderChapterComparison,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:25844,compare,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25864,showLifeArchive,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:25915,viewArchiveDetail,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25975,escapeHtml,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:25985,renderChapterFilm,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:25996,paint,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:26018,navFocus,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26030,endLife,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26143,reset,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26200,showContinueBox,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:26211,showChapterHome,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:26219,returnFromLifeArchive,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26225,startChapterCreation,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26229,protectChapterSave,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26249,syncChapterSettings,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26257,openChapterSettings,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:26262,showCreateBox,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:26270,selectChapterEra,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26275,syncChapterEra,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26283,showCreationStep,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:26312,totalAssetsFrom,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26321,resetFormState,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26351,resetFamilyForm,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26374,resumeGame,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26572,v3El,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26578,v3HasLife,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26581,v3CurYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26588,v3Money,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26596,v3ReadCrypto,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26604,v3Snapshot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26651,v3Diff,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26731,v3MetaOf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26756,v3EventId,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26762,v3Emit,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26832,v3BeginDelta,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26836,v3TakeDelta,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26849,v3ClassifyByState,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26890,v3LifeKey,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26896,v3EnsureLife,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26919,v3OnNarrate,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26935,v3FlushBuf,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:26961,v3OnHistory,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27017,v3OnChoices,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27056,v3OnMultiChoices,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27081,v3OnYearTick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27098,v3Move,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27103,v3Unmove,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27133,v3SceneKey,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27141,v3AppendScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27160,v3BuildShell,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27248,v3BuildDrawer,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27278,v3CatClass,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27280,v3Kicker,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27291,v3ChangesEl,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27305,v3EventTone,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27320,v3CardEl,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27415,v3RenderCards,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27446,v3ScrollStage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27460,v3BindScroll,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27480,v3SyncJump,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27492,v3JumpLatest,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27504,renderChapterContext,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27535,syncStageSave,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27541,paintStageRails,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27599,chapterHighlightFor,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27619,chapterRenderHighlight,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27639,finish,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27649,tick,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27660,openChapterHighlights,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27671,show,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27690,chapterMemorySelections,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27704,chapterMemoryCards,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27722,openChapterEndCompare,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27728,chapterEndSummary,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27757,chapterSnapshot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27763,showChapterOutcome,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27788,v3RenderLive,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27823,v3RenderHeader,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27884,v3RenderSide,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27890,v3PaintUpdates,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27977,v3RenderAll,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:27985,v3PanelEl,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27987,v3ClearStage,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:27997,v3Go,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28049,v3Sec,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28054,v3Kv,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28062,contactPortrait,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28078,v3PaintSocial,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:28092,paint,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:28125,socialPersonCard,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28168,captureMoney,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28173,recordMoney,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28183,recordAssetYear,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28197,savedAssetPoints,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28206,drawAssetChart,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28214,xy,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28232,assetPanelAction,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28238,v3PaintAsset,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:28325,v3PaintGrow,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:28404,v3PaintMemory,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:28479,v3BuildNav,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28500,v3OpenDrawer,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:28573,v3CloseDrawer,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28582,v3SyncBodyClass,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28594,v3Enable,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28611,v3Disable,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28631,v3Toggle,交互及展示,提取只读视图模型，保留原动作和焦点路径
+B,life.html:28635,v3UpdateModeBtn,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28643,v3HistoryScene,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28648,v3BackfillFromHistory,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,life.html:28666,v3Boot,原生规则或辅助函数,保留调用者契约，迁移前用直接调用与写入索引核实副作用
+B,batch2-runtime.js:2,dualBatchCareerRoles,职业权重与社交机会,调用前保留原资格检查
+B,batch2-runtime.js:12,dualBatchCareerWeight,职业权重与社交机会,调用前保留原资格检查
+B,batch2-runtime.js:23,dualBatchSocialCandidate,职业权重与社交机会,调用前保留原资格检查
+B,batch2-runtime.js:35,dualBatchOpportunityReview,职业权重与社交机会,调用前保留原资格检查
+B,batch2-runtime.js:67,dualBatchAwakeningStory,职业权重与社交机会,调用前保留原资格检查
+B,batch3-runtime.js:2,dualHistoryIso,史实与年份门控,拆开可展示与可执行状态
+B,batch3-runtime.js:8,dualHistoryResource,史实与年份门控,拆开可展示与可执行状态
+B,batch3-runtime.js:27,dualHistoryEligibility,史实与年份门控,拆开可展示与可执行状态
+B,batch3-runtime.js:53,dualHistoryWeight,史实与年份门控,拆开可展示与可执行状态
+B,batch3-runtime.js:66,dualHistoryClock,史实与年份门控,拆开可展示与可执行状态
+B,batch3-runtime.js:71,dualHistoryChoices,史实与年份门控,拆开可展示与可执行状态
+B,batch3-runtime.js:78,dualHistoryClaim,史实与年份门控,拆开可展示与可执行状态
+B,batch3-runtime.js:99,dualHistoryPaint,史实与年份门控,拆开可展示与可执行状态
+A,batch4-runtime.js:4,dualGateValue,三态门控,固定未知值及不适用的审批语义
+A,batch4-runtime.js:8,dualOpportunityGates,三态门控,固定未知值及不适用的审批语义
+B,causal-runtime.js:61,v51StandardAction,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:69,v51RecordCoursePath,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:85,v51ReconcileCoursePaths,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:99,v51Preference,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:103,v51Toggle,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:108,v51Ledger,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:112,v51Snapshot,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:117,v51Apply,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:150,v51Execute,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:162,v51Followup,行动回执与路径,需保留来源行动实例和事务边界
+B,causal-runtime.js:172,v51OpenLedger,行动回执与路径,需保留来源行动实例和事务边界
+B,content-runtime.js:3,contentCauseFor,成就及环境候选,保留证据引用，阈值待确认
+B,content-runtime.js:11,contentEnvironmentStatus,成就及环境候选,保留证据引用，阈值待确认
+B,content-runtime.js:24,contentAchievementEvidence,成就及环境候选,保留证据引用，阈值待确认
+C,decision-runtime.js:2,schoolProjectPeer,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:13,schoolProjectAction,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:85,decisionEnabled,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:89,decisionToggle,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:94,decisionLedger,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:98,decisionHistoryAllowed,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:106,decisionCandidate,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:125,decisionOffers,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:133,decisionCommit,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:181,decisionSettleDue,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:199,decisionElement,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:205,decisionReview,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:230,decisionOpen,重大决策,把选择、到期检查与提交回执分开
+C,decision-runtime.js:240,finish,重大决策,把选择、到期检查与提交回执分开
+C,deep-runtime.js:6,deepState,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:14,deepNpcSnapshot,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:20,deepNpcTier,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:24,deepNpcWantsBusiness,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:30,deepNpcAnnual,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:69,deepSchoolCommitment,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:77,deepSchoolOutcome,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:86,deepRuleReview,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:101,deepDeclineInvitation,NPC与承诺,原生人脉与独立快照双份状态易漂移
+C,deep-runtime.js:119,deepOpenInvitations,NPC与承诺,原生人脉与独立快照双份状态易漂移
+B,deep3-runtime.js:6,deep3NpcSource,来源复核及回响,候选不可自动执行
+B,deep3-runtime.js:14,deep3RuleReview,来源复核及回响,候选不可自动执行
+B,deep3-runtime.js:35,deep3Echo,来源复核及回响,候选不可自动执行
+B,deep3-runtime.js:57,deep3AchievementEvidence,来源复核及回响,候选不可自动执行
+B,dual-runtime.js:32,dualCoursePractice,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:50,dualHash,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:56,dualRandom,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:64,dualRoot,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:66,dualMapped,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:73,dualRarity,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:80,dualCards,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:96,dualImplemented,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:100,dualDraftFor,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:105,dualPlan,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:125,dualFromLife,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:133,dualActive,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:137,dualEligible,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:141,dualBonusGroups,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:159,dualBonus,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:165,dualExperimentalBonus,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:174,dualPenalty,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:185,dualReport,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:197,dualSettle,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:208,reached,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:243,dualGrowth,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:264,dualStudyAction,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:270,dualCourseAction,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:277,dualFriendWeight,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:283,dualCombo,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:292,dualNpcTalent,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:303,dualNpcAdvance,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:316,dualSaveDraft,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:320,dualLoadDraft,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:343,dualPickSeed,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:355,dualDraw,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:360,dualToggleSelection,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:369,dualCardElement,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:394,dualRenderSetup,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:415,dualReady,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:419,dualCommit,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,dual-runtime.js:425,dualPaintGrowth,天赋与抽取,注入随机源、人物和状态持久层；快照保护已觉醒和叠加上限
+B,path-a-runtime.js:2,v52Preference,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:5,v52Toggle,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:10,v52Education,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:14,v52Step,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:19,v52Admission,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:32,v52EnrollmentChoices,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:35,leave,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:62,v52FinishEducation,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:71,v52JobApplication,现代学历路径,保留录取与授予学历的时点
+B,path-a-runtime.js:77,v52JobStarted,现代学历路径,保留录取与授予学历的时点
+A,tests/legacy-1955-v3-save.json,旧存档样例,迁移回归,只读保留原始序列化字段
+A,data/batch3/approvals.json,史实审批源,证据白名单,保持事实与行动两种许可独立
+E,待建立,跨域事务提交与幂等日志,跨账户与行动,单一原子提交尚无全域实现
+E,待建立,只读 UI 订阅接口,UI,原组件可调用全局业务函数

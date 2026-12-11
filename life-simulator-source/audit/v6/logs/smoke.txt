@@ -1,0 +1,2 @@
+步数 192 年龄 82 阶段 晚年
+职业 {"nature":"体制内","role":"civil","level":4,"years":35,"companyYears":36,"insured":true,"insuredYears":36,"city":"二线城市","company":"","history":[]}

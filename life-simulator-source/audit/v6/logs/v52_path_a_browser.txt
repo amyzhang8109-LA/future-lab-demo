@@ -1,0 +1,2 @@
+PASS 390px: actual exam timer, admission without early credential, enroll, reload
+PASS 1440px: actual exam timer, admission without early credential, enroll, reload

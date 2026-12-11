@@ -1,0 +1,10 @@
+0 python tests/dual_batch4_approvals.py
+0 python tests/dual_browser.py
+0 python tests/creation_money_browser.py
+0 python tests/dual_batch2_browser.py
+0 python tests/v5_browser.py --screenshots /tmp/v6oldshotsv5_browser
+0 python tests/dual_batch3_browser.py
+0 python tests/dual_batch3_approvals.py
+0 python tests/ui_archive_browser.py
+0 python tests/dual_batch4_browser.py
+1 python tests/rectification_browser.py --screenshots /tmp/v6oldshotsrectification_browser

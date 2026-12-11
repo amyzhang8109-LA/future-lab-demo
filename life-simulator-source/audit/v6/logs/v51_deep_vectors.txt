@@ -1,0 +1,691 @@
+{
+  "rows": [
+    {
+      "rule": "DEEP_CAUSE058",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE058",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE058",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE058",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE059",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE059",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE059",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE059",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE060",
+      "case": "valid",
+      "verdict": "candidate",
+      "status": "passed",
+      "scope": "真实邀约与拒绝收据"
+    },
+    {
+      "rule": "DEEP_CAUSE060",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "真实邀约与拒绝收据"
+    },
+    {
+      "rule": "DEEP_CAUSE060",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "真实邀约与拒绝收据"
+    },
+    {
+      "rule": "DEEP_CAUSE060",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "真实邀约与拒绝收据"
+    },
+    {
+      "rule": "DEEP_CAUSE061",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE061",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE061",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE061",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE062",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE062",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE062",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE062",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE063",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE063",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE063",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE063",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE067",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE067",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE067",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE067",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE068",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE068",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE068",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE068",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE069",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE069",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE069",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE069",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE070",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE070",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE070",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE070",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE071",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE071",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE071",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE071",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE072",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE072",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE072",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE072",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE076",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE076",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE076",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE076",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE077",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE077",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE077",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE077",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE078",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE078",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE078",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE078",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE079",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE079",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE079",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE079",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE080",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE080",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE080",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE080",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE081",
+      "case": "valid",
+      "verdict": "handler_unmapped",
+      "status": "blocked",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE081",
+      "case": "missing_source_evidence",
+      "verdict": "missing_source_evidence",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE081",
+      "case": "expired_or_entity_invalid",
+      "verdict": "expired_or_entity_invalid",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    },
+    {
+      "rule": "DEEP_CAUSE081",
+      "case": "duplicate",
+      "verdict": "duplicate",
+      "status": "passed",
+      "scope": "共用门控测试输入"
+    }
+  ],
+  "npc": {
+    "version": 1,
+    "people": {
+      "1": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 36,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "高中/大专",
+          "job": "公司职员",
+          "place": "二线城市",
+          "goal": "创业",
+          "relationship": "朋友"
+        },
+        "tier": "important"
+      },
+      "2": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 34,
+          "alive": false,
+          "married": false,
+          "children": 0,
+          "education": "高中/大专",
+          "job": "个体户/自由职业",
+          "place": "二线城市",
+          "goal": "创业",
+          "relationship": "朋友"
+        },
+        "tier": "important"
+      },
+      "3": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 31,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "高中",
+          "job": "工人/服务",
+          "place": "二线城市",
+          "goal": "生活",
+          "relationship": "邻居"
+        },
+        "tier": "important"
+      },
+      "4": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 34,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "高中/大专",
+          "job": "公司职员",
+          "place": "北京",
+          "goal": "家庭",
+          "relationship": "发小"
+        },
+        "tier": "important"
+      },
+      "5": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 42,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "初中/高中",
+          "job": "个体经营",
+          "place": "二线城市",
+          "goal": "家庭",
+          "relationship": "亲戚"
+        },
+        "tier": "important"
+      },
+      "6": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 31,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "高中",
+          "job": "本地工作",
+          "place": "二线城市",
+          "goal": "生活",
+          "relationship": "邻居"
+        },
+        "tier": "important"
+      },
+      "7": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 32,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "不定",
+          "job": "普通上班族",
+          "place": "广州",
+          "goal": "生活",
+          "relationship": "网友"
+        },
+        "tier": "important"
+      },
+      "8": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 40,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "本科以上",
+          "job": "主治医师",
+          "place": "海外",
+          "goal": "家庭",
+          "relationship": "医生"
+        },
+        "tier": "important"
+      },
+      "9": {
+        "events": [],
+        "year": 2003,
+        "state": {
+          "age": 47,
+          "alive": true,
+          "married": false,
+          "children": 0,
+          "education": "不定",
+          "job": "普通商务",
+          "place": "二线城市",
+          "goal": "求学",
+          "relationship": "朋友介绍"
+        },
+        "tier": "important"
+      }
+    },
+    "invitations": [
+      {
+        "id": "business:1:2002",
+        "npc_id": 1,
+        "year": 2002,
+        "end_year": 2003,
+        "place": "二线城市",
+        "type": "business_interest",
+        "status": "declined",
+        "reason": "npc_business_goal",
+        "player_consent": "declined",
+        "npc_consent": "invited",
+        "resolved_year": 2002
+      }
+    ],
+    "commitments": []
+  },
+  "receipt": {
+    "id": "decline:business:1:2002",
+    "year": 2002,
+    "age": 32,
+    "invitation_id": "business:1:2002",
+    "npcs": [
+      1
+    ],
+    "standard_action_id": "ACT069",
+    "choice_id": "DEC020_3",
+    "decision_id": "DEC020",
+    "result": "invitation_declined",
+    "cost": {
+      "cash": 0
+    },
+    "candidate_rule_id": "DEEP_CAUSE060",
+    "review": "candidate"
+  }
+}

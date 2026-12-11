@@ -1,0 +1,2 @@
+PASS Chromium 390px: 12 draft rows, settings, QA-only modal, persisted choice and reload
+PASS Chromium 1440px: 12 draft rows, settings, QA-only modal, persisted choice and reload

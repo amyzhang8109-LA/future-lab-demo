@@ -23,7 +23,7 @@ path_a = {
     "ACT013": ("v52JobStarted","原生结算已产生实际工作和收入","由原结算处理","薪资和岗位由原引擎结算；记录关联申请","入职登记"),
 }
 with (root / "acceptance/v52/action-inventory.csv").open("w",newline="",encoding="utf-8-sig") as out:
-    writer=csv.writer(out)
+    writer=csv.writer(out,lineterminator="\n")
     writer.writerow(("行动ID","名称","已定义","执行函数","主体","资格","成本与耗时","成功处理","失败处理",
                      "实际字段","天赋入口","经济入口","账本","后续","防重复键","实现","测试","启用"))
     for row in rows:

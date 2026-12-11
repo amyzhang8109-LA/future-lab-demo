@@ -1,0 +1,865 @@
+{
+  "rows": [
+    {
+      "rule": "NPC_EVT001",
+      "case": "valid",
+      "result": "candidate_only",
+      "status": "passed",
+      "scope": "native NPC relocation"
+    },
+    {
+      "rule": "NPC_EVT001",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "native NPC relocation"
+    },
+    {
+      "rule": "NPC_EVT001",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "native NPC relocation"
+    },
+    {
+      "rule": "NPC_EVT001",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "native NPC relocation"
+    },
+    {
+      "rule": "NPC_EVT002",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT002",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT002",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT002",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT003",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT003",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT003",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT003",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT004",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT004",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT004",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT004",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT005",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT005",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT005",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT005",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT006",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT006",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT006",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT006",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT007",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT007",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT007",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT007",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT008",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT008",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT008",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT008",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT009",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT009",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT009",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT009",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT010",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT010",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT010",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT010",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT011",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT011",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT011",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT011",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT012",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT012",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT012",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "NPC_EVT012",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE097",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE097",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE097",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE097",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE098",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE098",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE098",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE098",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE099",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE099",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE099",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE099",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE100",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE100",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE100",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE100",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE101",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE101",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE101",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE101",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE102",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE102",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE102",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE102",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE103",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE103",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE103",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE103",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE104",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE104",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE104",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE104",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE105",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE105",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE105",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE105",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE106",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE106",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE106",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE106",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE107",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE107",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE107",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE107",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE108",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE108",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE108",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE108",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE109",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE109",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE109",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE109",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE110",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE110",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE110",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE110",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE111",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE111",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE111",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE111",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE112",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE112",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE112",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE112",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE113",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE113",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE113",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE113",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE114",
+      "case": "valid",
+      "result": "handler_unmapped",
+      "status": "blocked",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE114",
+      "case": "missing_evidence",
+      "result": "missing_evidence",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE114",
+      "case": "expired_or_invalid_entity",
+      "result": "expired_or_invalid_entity",
+      "status": "passed",
+      "scope": "shared gate"
+    },
+    {
+      "rule": "CAUSE114",
+      "case": "duplicate",
+      "result": "duplicate",
+      "status": "passed",
+      "scope": "shared gate"
+    }
+  ],
+  "source": {
+    "id": "npc:1:2002:relocation",
+    "kind": "relocation_completed",
+    "npc_id": 1,
+    "relationship_id": "network:1",
+    "year": 2002,
+    "from": "二线城市",
+    "to": "省城"
+  },
+  "achievement": {
+    "id": "ACH035",
+    "evidence_ids": [
+      "course:english:2002"
+    ],
+    "threshold_met": false,
+    "proposed_threshold": 3,
+    "award_enabled": false,
+    "possible_overlap": [
+      "ACH001"
+    ]
+  }
+}

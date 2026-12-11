@@ -1,0 +1,2 @@
+步数 174 年龄 81 阶段 晚年
+职业 {"nature":"体制内","role":"civil","level":2,"years":36,"companyYears":19,"insured":true,"insuredYears":36,"city":"","company":"","history":[{"year":2020,"from":"副科长","to":"副科长","why":"被挖"}]}

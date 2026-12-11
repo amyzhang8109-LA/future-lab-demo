@@ -1735,6 +1735,7 @@ font:inherit;min-height:86px;overflow-wrap:anywhere}
         <form method="dialog"><h2>游戏设置</h2><button class="chapter-link" aria-label="关闭设置">关闭</button></form>
         <button type="button" onclick="sfxToggle(); syncChapterSettings()" id="chapterSound">音效</button>
         <button type="button" onclick="v3Toggle()">切换经典文字模式</button>
+        <button type="button" id="educationToggle" onclick="v52Toggle()">V5.2 学历闭环</button>
         <button type="button" id="causalToggle" onclick="v51Toggle()">V5.1 因果账本</button>
         <button type="button" onclick="deepOpenInvitations()">人物邀约</button>
         <button type="button" onclick="v51OpenLedger()">查看人生因果账本</button>
@@ -3631,6 +3632,88 @@ function deep3AchievementEvidence(id,entries){
     proposed_threshold:row.min_distinct_evidence,award_enabled:false,
     possible_overlap:V51_DEEP3_V1.overlap[id]};
 }
+/* V5.2 optional education path. Native examination and recruitment set the results. */
+function v52Preference(){
+  try{return localStorage.getItem("life-education-v52")==="on";}catch(error){return false;}
+}
+function v52Toggle(){
+  try{localStorage.setItem("life-education-v52",v52Preference()?"off":"on");}
+  catch(error){toast("设置暂时无法保存。","warn");}
+  syncChapterSettings();
+}
+function v52Education(){
+  var path=life && life.educationV52;
+  return path && path.version===1 && Array.isArray(path.steps) ? path : null;
+}
+function v52Step(action,details){
+  var path=v52Education();
+  if(!path || path.steps.some(function(step){return step.action_id===action;})) return;
+  path.steps.push({action_id:action,year:yearOf(life.age),age:life.age,details:details});
+}
+function v52Admission(school,score,previous){
+  var path=v52Education();
+  if(!path || path.status!=="ready") return false;
+  path.status="admitted";
+  path.school=school;
+  path.credential=school==="专科" ? "专科" : "本科";
+  path.prior_credential=previous;
+  path.prior_school=life.school;
+  v52Step("ACT008",{score:score});
+  v52Step("ACT009",{school:school,highest_completed:previous});
+  life.school=school;
+  return true;
+}
+function v52EnrollmentChoices(){
+  var path=v52Education();
+  if(!path || !["admitted","paused"].includes(path.status)) return;
+  function leave(status){
+    if(!["admitted","paused"].includes(path.status)) return;
+    path.status=status;
+    life.school=path.prior_school || "";
+    var index=life.stages.indexOf("大学",life.stageIdx+1);
+    if(index>=0) life.stages.splice(index,1);
+    saveGame(true);
+    nextStage();
+  }
+  showChoices([
+    {text:"接受录取，入学修读",fn:function(){
+      if(!["admitted","paused"].includes(path.status)) return;
+      path.status="enrolled";
+      path.enrolled_age=life.age;
+      path.finish_age=life.age+(path.credential==="专科" ? 3 : 4);
+      // Set the target before nextStage, which settles these exact years through the native year queue.
+      setStageAge(path.finish_age);
+      nextStage();
+      saveGame(true);
+    }},
+    {text:"放弃录取，进入原有择业流程",fn:function(){leave("withdrawn");}},
+    ...(path.status==="admitted" ? [{text:"暂缓决定，保留当前进度",fn:function(){
+      if(path.status!=="admitted") return;
+      path.status="paused";saveGame(true);v52EnrollmentChoices();
+    }}] : [])
+  ]);
+}
+function v52FinishEducation(){
+  var path=v52Education();
+  if(!path || path.status!=="enrolled" || life.age<path.finish_age || life.yearQueue>0) return false;
+  path.status="graduated";
+  life.education=path.credential;
+  v52Step("ACT010",{school:path.school,credential:path.credential});
+  recordHistory("教育","完成学业 · "+path.credential,path.school);
+  return true;
+}
+function v52JobApplication(nature,role){
+  var path=v52Education();
+  if(!path || !["graduated","withdrawn"].includes(path.status)) return;
+  path.application={nature:nature,role:role,year:curYear,credential:life.education};
+  v52Step("ACT012",path.application);
+}
+function v52JobStarted(career){
+  var path=v52Education();
+  if(!path || !path.application || !career || path.application.nature!==career.nature ||
+     path.application.role!==career.role || !life.job || !(life.salaryYear>0)) return;
+  v52Step("ACT013",{job:life.job,salary:life.salaryYear,credential_used:path.application.credential});
+}
 /* DECISION_V1_END */
 // ============ 状态 ============
 var life = {
@@ -4178,6 +4261,7 @@ function confirmStart(){
   // 注入 life
   if(decisionEnabled()) life.majorDecisionsEnabled=true;
   if(v51Preference()) life.causalV51={version:1,entries:[]};
+  if(v52Preference()) life.educationV52={version:1,status:"ready",steps:[]};
   life.familyBg=build.family; life.era=build.era; life.birthYear=parseInt(build.birthYear,10); life.region=build.region;
   life.gender=build.gender || ""; life.looks=build.looks; life.trait=build.trait;
   life.originProfile = {
@@ -21751,6 +21835,9 @@ function skipStages(names){
 }
 
 function s_gaokao(){
+  var path=v52Education();
+  if(path && ["admitted","paused"].includes(path.status)){v52EnrollmentChoices();return;}
+  if(path && path.status==="withdrawn"){nextStage();return;}
   // 从当前年龄推进到高考（18岁）
   if(life.age < 18){
     narrate("你从 "+life.age+" 岁一路读到了 18 岁，迎来了高考。","event");
@@ -21842,6 +21929,15 @@ function mgResolveGaokao(score){
   else if(final >= 350) school = "211";
   else if(final >= 150) school = "普通本科";
   else school = "专科";
+  var prior=life.education;
+  var cert=talentOf(2);
+  // Certified specialist routes keep their original options and settlement.
+  if(!(cert && ["art","music","sport"].includes(cert.tree)) && v52Admission(school,score,prior)){
+    narrate("你收到了「"+school+"」的录取通知。毕业后才会取得对应学历。","important");
+    recordHistory("高考","收到录取 · "+school,"当前已完成学历："+prior);
+    v52EnrollmentChoices();
+    return;
+  }
   life.school = school;
   // 学历要跟着走：小升初时只写到"初中（重点）"，考上大学就该改成本科/专科
   life.education = (school === "专科") ? "专科" : "本科";
@@ -21911,6 +22007,7 @@ function mgGaokaoBoost(){
 
 // ================= 大学阶段（深化：留学双线）=================
 function s_university(){
+  v52FinishEducation();
   narrate("四年过去，你站在毕业的门口。");
   narrate("大学四年，是你人生第一个重要的十字路口。");
   narrate("大三那年，一个机会摆在面前：系里有几个出国交换、留学的名额。");
@@ -22362,6 +22459,7 @@ function s_career_pickRole(nature){
       narrate("你选了"+r.name+"这一路。","event");
       life._pendingNature = nature.key;
       life._pendingRole = r.key;
+      v52JobApplication(nature.key,r.key);
       narrate("简历递上去了。接下来是笔试和面试——能谈到什么位置，看这一场。","important");
       mgShow("求职", "interview", function(score){ mgResolveJob(score); });
     }};
@@ -22389,6 +22487,7 @@ function mgResolveJob(score){
   if(eduRank >= 4) level = Math.min(2, level + 1);
 
   careerStart({nature:natureKey, role:roleKey, level:level, insured:true, city:life.city});
+  v52JobStarted(life.career);
   // 外地岗位：人跟着工作走
   var reg = life.region;
   settleResidenceFromJob({city: life.city || reg, industry: nature.name, job: careerLevelTitle(life.career)});
@@ -26150,6 +26249,7 @@ function protectChapterSave(){
 function syncChapterSettings(){
   $("chapterSound").textContent = SFX.on ? "音效：开启" : "音效：关闭";
   $("chapterExport").disabled = !loadGame();
+  $("educationToggle").textContent="V5.2 学历闭环（新开局）："+(v52Preference()?"开启":"关闭");
   $("causalToggle").textContent = "V5.1 因果账本（新开局）："+(v51Preference()?"开启":"关闭");
   $("decisionToggle").textContent = "V5 决策原型（新开局）："+(decisionEnabled()?"开启":"关闭");
 }

@@ -62,6 +62,7 @@ def sync():
                       + (ROOT / "content-runtime.js").read_text(encoding="utf-8")
                       + (ROOT / "deep-runtime.js").read_text(encoding="utf-8")
                       + (ROOT / "deep3-runtime.js").read_text(encoding="utf-8")
+                      + (ROOT / "path-a-runtime.js").read_text(encoding="utf-8")
                       + "/* DECISION_V1_END */")
     text, count = re.subn(r"/\* DUAL_CORE_BEGIN \*/.*?/\* DUAL_CORE_END \*/", lambda _: block,
                           source.read_text(encoding="utf-8"), flags=re.S)

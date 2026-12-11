@@ -1,0 +1,6 @@
+{
+  full: { hours: 2, outcome: 'project_completed', memories: 1 },
+  study: { hours: 8, outcome: 'education_changed', memories: 0 },
+  limited: { hours: 4, outcome: 'project_completed', memories: 1 },
+  inactive: { hours: 2, outcome: undefined, memories: 0 }
+}

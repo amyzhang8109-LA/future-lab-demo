@@ -1,0 +1,192 @@
+{
+  "studyAndTransfer": [
+    {
+      "id": "study:2002",
+      "year": 2002,
+      "age": 12,
+      "action_id": "study-annual",
+      "standard_action_id": "ACT001",
+      "decision_id": null,
+      "choice_id": null,
+      "historical_id": null,
+      "npcs": [],
+      "parent_id": null,
+      "before": {
+        "education": "小学",
+        "school": "",
+        "job": "",
+        "cash": 0,
+        "study_effort": 0,
+        "place": "二线城市",
+        "assets": 0,
+        "debt": 0
+      },
+      "after": {
+        "education": "小学",
+        "school": "",
+        "job": "",
+        "cash": 0,
+        "study_effort": 4.12,
+        "study_hours": 8,
+        "place": "二线城市",
+        "assets": 0,
+        "debt": 0
+      },
+      "talents": [
+        {
+          "action": "study",
+          "channel": "学习成长",
+          "cards": [
+            {
+              "id": "T001",
+              "amount": 0.03
+            }
+          ],
+          "base": 4,
+          "bonus": 0.03,
+          "penalty": 0,
+          "result": 4.12
+        }
+      ],
+      "cost": {
+        "daily_study_hours": 8,
+        "cash": 0,
+        "family_cash": 0,
+        "debt_increase": 0
+      },
+      "result": "study_recorded",
+      "followup_id": null,
+      "end_year": null
+    },
+    {
+      "id": "family:2020:out",
+      "year": 2020,
+      "age": 30,
+      "action_id": "family-transfer",
+      "standard_action_id": null,
+      "decision_id": null,
+      "choice_id": null,
+      "historical_id": null,
+      "npcs": [],
+      "parent_id": null,
+      "before": {
+        "education": "小学",
+        "school": "",
+        "job": "",
+        "cash": 1000000,
+        "family_cash": 5904,
+        "study_effort": 4.12,
+        "study_hours": 8,
+        "place": "二线城市",
+        "assets": 1000000,
+        "debt": 0
+      },
+      "after": {
+        "education": "小学",
+        "school": "",
+        "job": "",
+        "cash": 999026,
+        "family_cash": 6878,
+        "study_effort": 4.12,
+        "study_hours": 8,
+        "place": "二线城市",
+        "assets": 999026,
+        "debt": 0
+      },
+      "talents": [],
+      "cost": {
+        "requested_transfer": 974,
+        "cash": 974,
+        "family_cash": -974,
+        "debt_increase": 0
+      },
+      "result": "transfer_recorded",
+      "followup_id": null,
+      "end_year": null
+    }
+  ],
+  "decision": [
+    {
+      "id": "decision:DEC011",
+      "year": 2002,
+      "age": 12,
+      "action_id": "school-decision",
+      "standard_action_id": "ACT050",
+      "decision_id": "DEC011",
+      "choice_id": "DEC011_1",
+      "historical_id": null,
+      "npcs": [
+        1
+      ],
+      "parent_id": null,
+      "before": {
+        "education": "小学",
+        "school": "",
+        "job": "",
+        "cash": 0,
+        "study_effort": 0,
+        "place": "二线城市",
+        "assets": 0,
+        "debt": 0
+      },
+      "after": {
+        "education": "小学",
+        "school": "",
+        "job": "",
+        "cash": 0,
+        "study_effort": 1.03,
+        "place": "二线城市",
+        "assets": 0,
+        "debt": 0
+      },
+      "talents": [
+        {
+          "action": "study",
+          "channel": "学习成长",
+          "cards": [
+            {
+              "id": "T001",
+              "amount": 0.03
+            }
+          ],
+          "base": 1,
+          "bonus": 0.03,
+          "penalty": 0,
+          "result": 1.03
+        }
+      ],
+      "cost": {
+        "daily_study_hours": 2,
+        "cash": 0,
+        "family_cash": 0,
+        "debt_increase": 0
+      },
+      "result": "school_choice_recorded",
+      "followup_id": "DEC011_F1",
+      "end_year": 2005,
+      "candidate_rule_id": "CAUSE031"
+    },
+    {
+      "id": "DEC011|DEC011_F1",
+      "parent_id": "decision:DEC011",
+      "decision_id": "DEC011",
+      "candidate_rule_id": "CAUSE031",
+      "year": 2003,
+      "age": 13,
+      "npcs": [
+        1
+      ],
+      "result": "project_completed",
+      "after": {
+        "education": "初中（重点）",
+        "school": "",
+        "job": "",
+        "cash": 0,
+        "study_effort": 1.03,
+        "place": "二线城市",
+        "assets": 0,
+        "debt": 0
+      }
+    }
+  ]
+}

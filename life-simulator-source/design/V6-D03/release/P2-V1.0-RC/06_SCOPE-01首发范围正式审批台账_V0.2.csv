@@ -1,0 +1,4 @@
+decisionId,decisionDate,approvalStatus,approvedScope,notApproved,implementationStatus,source
+"SCOPE-01","2026-12-12","APPROVED_PRODUCT_SCOPE_ONLY","P2-MUST:七步创建/童年/教育或非升学/职业与工资/NPC/年度8步/D05真实UI/存档与回忆;P2-LITE:核心NPC少量自主/基础健康/简化校园与职业;POST_P2:复杂经营与清算/医学模型/完整未来/全部22视图等","12项P2-C01~12细则;P2-PAR01~10参数;D04/D06 Schema;1977历史机会开关;代码与Codex任务;正式发布","NOT_IMPLEMENTED","用户本轮明确批准SCOPE-01"
+"PARAM-01","2026-12-12","PROPOSED","10组游戏化参数待独立审核","具体成绩/席位/年龄资格/学制/工资/时间/NPC权重与概率","NOT_IMPLEMENTED","P2模拟参数与审批缺口_V0.1.md"
+"SCHEMA-01","2026-12-12","SCHEMA_PROPOSAL_ONLY","D04/D06最小差异与可信处理器/迁移需独立审核","正式schema/validate变更;数据库写入;1977机会启用;Codex任务","NOT_IMPLEMENTED","03_D04-D06最小Schema差异审查_V0.1.md"

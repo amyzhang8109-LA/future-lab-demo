@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>TECH-006 IndexedDB 实验</title>
+<h1>FICTIONAL-QA-ONLY</h1><button id="run">提交一次测试课程</button><pre id="status"></pre>
+<script type="module">
+import * as lab from './store.js';
+await navigator.serviceWorker.register('./sw.js');
+await navigator.serviceWorker.ready;
+await lab.initialize();
+window.lab=lab;
+async function render(){const s=await lab.inspect();statusBox.textContent=JSON.stringify(s.snapshot.meta,null,2);}
+const statusBox=document.querySelector('#status');
+document.querySelector('#run').onclick=async()=>{try{const s=await lab.inspect();await lab.commit({id:crypto.randomUUID(),instance:crypto.randomUUID(),revision:s.revision});await render();}catch(e){statusBox.textContent=e.message;}};
+await render();
+</script></html>

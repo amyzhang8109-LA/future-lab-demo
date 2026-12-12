@@ -1,0 +1,15 @@
+BR-01 PASS 真实多表提交与D04-A校验
+BR-02 PASS 同命令重放与内容冲突
+BR-03 PASS 换命令重放业务实例
+BR-04 PASS 真实双标签竞争
+BR-05 PASS 模拟故障，真实事务回滚
+BR-06 PASS 真实关闭带未提交写入的页面并新开
+quota probe {'ok': {'id': 'receipt-pending', 'commandId': 'pending', 'actionInstanceId': 'pending', 'actionId': 'ACT058', 'actorId': 'p', 'targetId': None, 'expectedRevision': 2, 'stage': 'completed', 'time': 23, 'cost': 1, 'eligibility': 'met', 'sourceHandler': 'fixture.ACT058', 'parentId': 'receipt-raceA'}} {'usage': 25284461, 'quota': 1024, 'overrideActive': True, 'usageBreakdown': [{'storageType': 'file_systems', 'usage': 0}, {'storageType': 'indexeddb', 'usage': 25272320}, {'storageType': 'cache_storage', 'usage': 11632}, {'storageType': 'service_workers', 'usage': 509}]}
+Traceback (most recent call last):
+  File "/workspace/work/v52/repo/life-simulator-source/prototypes/tech006/verify.py", line 126, in <module>
+    report=run(pw,url)
+           ^^^^^^^^^^^
+  File "/workspace/work/v52/repo/life-simulator-source/prototypes/tech006/verify.py", line 81, in run
+    assert actual==now,'failed to roll back quota transaction'
+           ^^^^^^^^^^^
+AssertionError: failed to roll back quota transaction

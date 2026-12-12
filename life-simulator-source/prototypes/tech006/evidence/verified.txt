@@ -1,0 +1,30 @@
+BR-01 PASS 真实多表提交与D04-A校验
+BR-02 PASS 同命令重放与内容冲突
+BR-03 PASS 换命令重放业务实例
+BR-04 PASS 真实双标签竞争
+BR-05 PASS 模拟故障，真实事务回滚
+BR-06 PASS 真实关闭带未提交写入的页面并新开
+BR-08 PASS 真实浏览器离线新开、重放、写入、刷新
+BR-09 PASS 旧档只读预览、原文备份、指针切换失败后重开
+BR-10 PASS 真实 upgrade blocked 事件、旧标签关闭后升级
+BR-07 NOT_VERIFIED CDP限制源配额后真实写入24MiB
+BR-01 PASS 真实多表提交与D04-A校验
+BR-02 PASS 同命令重放与内容冲突
+BR-03 PASS 换命令重放业务实例
+BR-04 PASS 真实双标签竞争
+BR-05 PASS 模拟故障，真实事务回滚
+BR-06 PASS 真实关闭带未提交写入的页面并新开
+BR-08 PASS 真实浏览器离线新开、重放、写入、刷新
+BR-09 PASS 旧档只读预览、原文备份、指针切换失败后重开
+BR-10 PASS 真实 upgrade blocked 事件、旧标签关闭后升级
+BR-07 NOT_VERIFIED CDP限制源配额后真实写入24MiB
+BR-01 PASS 真实多表提交与D04-A校验
+BR-02 PASS 同命令重放与内容冲突
+BR-03 PASS 换命令重放业务实例
+BR-04 PASS 真实双标签竞争
+BR-05 PASS 模拟故障，真实事务回滚
+BR-06 PASS 真实关闭带未提交写入的页面并新开
+BR-08 PASS 真实浏览器离线新开、重放、写入、刷新
+BR-09 PASS 旧档只读预览、原文备份、指针切换失败后重开
+BR-10 PASS 真实 upgrade blocked 事件、旧标签关闭后升级
+BR-07 NOT_VERIFIED CDP限制源配额后真实写入24MiB

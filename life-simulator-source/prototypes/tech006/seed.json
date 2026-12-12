@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "lifeId": "life1",
+    "schemaVersion": "6.0-draft1",
+    "rulesVersion": "qa1",
+    "mode": "FICTIONAL-QA-ONLY",
+    "revision": 0,
+    "clockCursor": 20,
+    "rngState": 54,
+    "featureFlags": []
+  },
+  "persons": [
+    {
+      "id": "p",
+      "birthYear": 1980,
+      "locality": "fixture",
+      "identity": "fictional",
+      "alive": true,
+      "health": null,
+      "skills": []
+    },
+    {
+      "id": "n",
+      "birthYear": 1980,
+      "locality": "fixture",
+      "identity": "fictional",
+      "alive": true,
+      "health": null,
+      "skills": []
+    }
+  ],
+  "households": [
+    {
+      "id": "h",
+      "members": [
+        "p",
+        "n"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "co",
+      "ownerId": "p"
+    }
+  ],
+  "relations": [
+    {
+      "id": "edge",
+      "actorId": "p",
+      "otherId": "n",
+      "kind": "peer",
+      "consent": "unknown"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc",
+      "personId": "n",
+      "nextTick": 22,
+      "goal": "learn"
+    }
+  ],
+  "promises": [],
+  "practices": [],
+  "education": [],
+  "contracts": [],
+  "accounts": [
+    {
+      "id": "personal",
+      "ownerId": "p",
+      "ownerType": "person",
+      "opening": 100,
+      "closing": 100
+    },
+    {
+      "id": "family",
+      "ownerId": "h",
+      "ownerType": "household",
+      "opening": 100,
+      "closing": 100
+    },
+    {
+      "id": "company",
+      "ownerId": "co",
+      "ownerType": "company",
+      "opening": 100,
+      "closing": 100
+    }
+  ],
+  "journal": [],
+  "instruments": [],
+  "growth": [],
+  "receipts": [],
+  "evidence": [],
+  "history": [
+    {
+      "id": "campus",
+      "locality": "fictional",
+      "precision": "unknown",
+      "localEffective": null,
+      "source": null,
+      "approval": "candidate",
+      "enabled": false
+    }
+  ],
+  "causal": [],
+  "memoir": [],
+  "outbox": [],
+  "migration": []
+}

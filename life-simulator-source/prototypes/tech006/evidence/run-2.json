@@ -1,0 +1,5980 @@
+{
+ "chromium": "156.0.8078.79",
+ "origin": "http://127.0.0.1:41785/",
+ "mode": "FICTIONAL-QA-ONLY",
+ "cases": [
+  {
+   "id": "BR-01",
+   "status": "PASS",
+   "method": "真实多表提交与D04-A校验",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 0,
+      "clockCursor": 20,
+      "rngState": 54,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 100
+      }
+     ],
+     "journal": [],
+     "instruments": [],
+     "growth": [],
+     "receipts": [],
+     "evidence": [],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [],
+     "migration": []
+    },
+    "receipts": [],
+    "postings": [],
+    "evidence": [],
+    "rng": 54,
+    "revision": 0,
+    "commands": [],
+    "instances": [],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 1,
+      "clockCursor": 21,
+      "rngState": 1103788573,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 99
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 101
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 1,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 1103788573,
+    "revision": 1,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     }
+    ],
+    "instances": [
+     "receipt-first"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "observation": {
+    "ok": {
+     "id": "receipt-first",
+     "commandId": "first",
+     "actionInstanceId": "course1",
+     "actionId": "ACT058",
+     "actorId": "p",
+     "targetId": null,
+     "expectedRevision": 0,
+     "stage": "completed",
+     "time": 21,
+     "cost": 1,
+     "eligibility": "met",
+     "sourceHandler": "fixture.ACT058",
+     "parentId": null
+    }
+   }
+  },
+  {
+   "id": "BR-02",
+   "status": "PASS",
+   "method": "同命令重放与内容冲突",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 1,
+      "clockCursor": 21,
+      "rngState": 1103788573,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 99
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 101
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 1,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 1103788573,
+    "revision": 1,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     }
+    ],
+    "instances": [
+     "receipt-first"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 1,
+      "clockCursor": 21,
+      "rngState": 1103788573,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 99
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 101
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 1,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 1103788573,
+    "revision": 1,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     }
+    ],
+    "instances": [
+     "receipt-first"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "observation": [
+    {
+     "ok": {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     }
+    },
+    {
+     "error": "Error",
+     "detail": "command conflict"
+    }
+   ]
+  },
+  {
+   "id": "BR-03",
+   "status": "PASS",
+   "method": "换命令重放业务实例",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 1,
+      "clockCursor": 21,
+      "rngState": 1103788573,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 99
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 101
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 1,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 1103788573,
+    "revision": 1,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     }
+    ],
+    "instances": [
+     "receipt-first"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 1,
+      "clockCursor": 21,
+      "rngState": 1103788573,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 99
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 101
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 1,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 1103788573,
+    "revision": 1,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     }
+    ],
+    "instances": [
+     "receipt-first"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "observation": {
+    "error": "Error",
+    "detail": "business duplicate"
+   }
+  },
+  {
+   "id": "BR-04",
+   "status": "PASS",
+   "method": "真实双标签竞争",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 1,
+      "clockCursor": 21,
+      "rngState": 1103788573,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 99
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 101
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 1,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 1103788573,
+    "revision": 1,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     }
+    ],
+    "instances": [
+     "receipt-first"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 2,
+      "clockCursor": 22,
+      "rngState": 758363352,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 98
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 102
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 2,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 758363352,
+    "revision": 2,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "observation": [
+    {
+     "ok": {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    },
+    {
+     "error": "Error",
+     "detail": "revision conflict"
+    }
+   ]
+  },
+  {
+   "id": "BR-05",
+   "status": "PASS",
+   "method": "模拟故障，真实事务回滚",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 2,
+      "clockCursor": 22,
+      "rngState": 758363352,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 98
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 102
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 2,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 758363352,
+    "revision": 2,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 2,
+      "clockCursor": 22,
+      "rngState": 758363352,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 98
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 102
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 2,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 758363352,
+    "revision": 2,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "observation": {
+    "error": "Error",
+    "detail": "injected abort"
+   }
+  },
+  {
+   "id": "BR-06",
+   "status": "PASS",
+   "method": "真实关闭带未提交写入的页面并新开",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 2,
+      "clockCursor": 22,
+      "rngState": 758363352,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 98
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 102
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 2,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 758363352,
+    "revision": 2,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 2,
+      "clockCursor": 22,
+      "rngState": 758363352,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 98
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 102
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 2,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 758363352,
+    "revision": 2,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "observation": "写后读已完成；注入保活请求以稳定定位关页时机"
+  },
+  {
+   "id": "BR-08",
+   "status": "PASS",
+   "method": "真实浏览器离线新开、重放、写入、刷新",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 2,
+      "clockCursor": 22,
+      "rngState": 758363352,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 98
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 102
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 2,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 758363352,
+    "revision": 2,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 3,
+      "clockCursor": 23,
+      "rngState": 3409261143,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      },
+      {
+       "id": "practice-pending",
+       "actorId": "p",
+       "start": 22,
+       "end": 23
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 97
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 103
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-pending",
+       "receiptId": "receipt-pending",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 3,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA",
+        "evidence-pending"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      },
+      {
+       "id": "receipt-pending",
+       "commandId": "pending",
+       "actionInstanceId": "pending",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 2,
+       "stage": "completed",
+       "time": 23,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-raceA"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-pending",
+       "receiptId": "receipt-pending",
+       "activityId": "practice-pending",
+       "subtype": "completed_health_practice",
+       "start": 22,
+       "end": 23,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA",
+      "receipt-pending"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-pending",
+      "commandId": "pending",
+      "actionInstanceId": "pending",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 2,
+      "stage": "completed",
+      "time": 23,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-raceA"
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-pending",
+      "receiptId": "receipt-pending",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-pending",
+      "receiptId": "receipt-pending",
+      "activityId": "practice-pending",
+      "subtype": "completed_health_practice",
+      "start": 22,
+      "end": 23,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 3409261143,
+    "revision": 3,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "pending",
+      "revision": 2,
+      "receipt": "receipt-pending"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-pending",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "observation": {
+    "ok": {
+     "id": "receipt-pending",
+     "commandId": "pending",
+     "actionInstanceId": "pending",
+     "actionId": "ACT058",
+     "actorId": "p",
+     "targetId": null,
+     "expectedRevision": 2,
+     "stage": "completed",
+     "time": 23,
+     "cost": 1,
+     "eligibility": "met",
+     "sourceHandler": "fixture.ACT058",
+     "parentId": "receipt-raceA"
+    }
+   }
+  },
+  {
+   "id": "BR-09",
+   "status": "PASS",
+   "method": "旧档只读预览、原文备份、指针切换失败后重开",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 3,
+      "clockCursor": 23,
+      "rngState": 3409261143,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      },
+      {
+       "id": "practice-pending",
+       "actorId": "p",
+       "start": 22,
+       "end": 23
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 97
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 103
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-pending",
+       "receiptId": "receipt-pending",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 3,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA",
+        "evidence-pending"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      },
+      {
+       "id": "receipt-pending",
+       "commandId": "pending",
+       "actionInstanceId": "pending",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 2,
+       "stage": "completed",
+       "time": 23,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-raceA"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-pending",
+       "receiptId": "receipt-pending",
+       "activityId": "practice-pending",
+       "subtype": "completed_health_practice",
+       "start": 22,
+       "end": 23,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA",
+      "receipt-pending"
+     ],
+     "migration": []
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-pending",
+      "commandId": "pending",
+      "actionInstanceId": "pending",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 2,
+      "stage": "completed",
+      "time": 23,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-raceA"
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-pending",
+      "receiptId": "receipt-pending",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-pending",
+      "receiptId": "receipt-pending",
+      "activityId": "practice-pending",
+      "subtype": "completed_health_practice",
+      "start": 22,
+      "end": 23,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 3409261143,
+    "revision": 3,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "pending",
+      "revision": 2,
+      "receipt": "receipt-pending"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-pending",
+     "receipt-raceA"
+    ],
+    "backups": [],
+    "pointer": null
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 3,
+      "clockCursor": 23,
+      "rngState": 3409261143,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      },
+      {
+       "id": "practice-pending",
+       "actorId": "p",
+       "start": 22,
+       "end": 23
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 97
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 103
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-pending",
+       "receiptId": "receipt-pending",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 3,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA",
+        "evidence-pending"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      },
+      {
+       "id": "receipt-pending",
+       "commandId": "pending",
+       "actionInstanceId": "pending",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 2,
+       "stage": "completed",
+       "time": 23,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-raceA"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-pending",
+       "receiptId": "receipt-pending",
+       "activityId": "practice-pending",
+       "subtype": "completed_health_practice",
+       "start": 22,
+       "end": 23,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA",
+      "receipt-pending"
+     ],
+     "migration": [
+      {
+       "id": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalRef": "backups/07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalSHA256": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "oldVersion": 3,
+       "legacyCredential": "夹具原学历"
+      }
+     ]
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-pending",
+      "commandId": "pending",
+      "actionInstanceId": "pending",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 2,
+      "stage": "completed",
+      "time": 23,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-raceA"
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-pending",
+      "receiptId": "receipt-pending",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-pending",
+      "receiptId": "receipt-pending",
+      "activityId": "practice-pending",
+      "subtype": "completed_health_practice",
+      "start": 22,
+      "end": 23,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 3409261143,
+    "revision": 3,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "pending",
+      "revision": 2,
+      "receipt": "receipt-pending"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-pending",
+     "receipt-raceA"
+    ],
+    "backups": [
+     "{\"version\": 3, \"mode\": \"FICTIONAL-QA-ONLY\", \"life\": {\"education\": \"夹具原学历\", \"cash\": 516}}"
+    ],
+    "pointer": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c"
+   },
+   "observation": {
+    "preview": {
+     "hash": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+     "credential": "夹具原学历"
+    },
+    "fault": "injected migration failure"
+   }
+  },
+  {
+   "id": "BR-10",
+   "status": "PASS",
+   "method": "真实 upgrade blocked 事件、旧标签关闭后升级",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 3,
+      "clockCursor": 23,
+      "rngState": 3409261143,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      },
+      {
+       "id": "practice-pending",
+       "actorId": "p",
+       "start": 22,
+       "end": 23
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 97
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 103
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-pending",
+       "receiptId": "receipt-pending",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 3,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA",
+        "evidence-pending"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      },
+      {
+       "id": "receipt-pending",
+       "commandId": "pending",
+       "actionInstanceId": "pending",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 2,
+       "stage": "completed",
+       "time": 23,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-raceA"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-pending",
+       "receiptId": "receipt-pending",
+       "activityId": "practice-pending",
+       "subtype": "completed_health_practice",
+       "start": 22,
+       "end": 23,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA",
+      "receipt-pending"
+     ],
+     "migration": [
+      {
+       "id": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalRef": "backups/07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalSHA256": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "oldVersion": 3,
+       "legacyCredential": "夹具原学历"
+      }
+     ]
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-pending",
+      "commandId": "pending",
+      "actionInstanceId": "pending",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 2,
+      "stage": "completed",
+      "time": 23,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-raceA"
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-pending",
+      "receiptId": "receipt-pending",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-pending",
+      "receiptId": "receipt-pending",
+      "activityId": "practice-pending",
+      "subtype": "completed_health_practice",
+      "start": 22,
+      "end": 23,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 3409261143,
+    "revision": 3,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "pending",
+      "revision": 2,
+      "receipt": "receipt-pending"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-pending",
+     "receipt-raceA"
+    ],
+    "backups": [
+     "{\"version\": 3, \"mode\": \"FICTIONAL-QA-ONLY\", \"life\": {\"education\": \"夹具原学历\", \"cash\": 516}}"
+    ],
+    "pointer": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c"
+   },
+   "after": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 3,
+      "clockCursor": 23,
+      "rngState": 3409261143,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      },
+      {
+       "id": "practice-pending",
+       "actorId": "p",
+       "start": 22,
+       "end": 23
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 97
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 103
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-pending",
+       "receiptId": "receipt-pending",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 3,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA",
+        "evidence-pending"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      },
+      {
+       "id": "receipt-pending",
+       "commandId": "pending",
+       "actionInstanceId": "pending",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 2,
+       "stage": "completed",
+       "time": 23,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-raceA"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-pending",
+       "receiptId": "receipt-pending",
+       "activityId": "practice-pending",
+       "subtype": "completed_health_practice",
+       "start": 22,
+       "end": 23,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA",
+      "receipt-pending"
+     ],
+     "migration": [
+      {
+       "id": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalRef": "backups/07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalSHA256": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "oldVersion": 3,
+       "legacyCredential": "夹具原学历"
+      }
+     ]
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-pending",
+      "commandId": "pending",
+      "actionInstanceId": "pending",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 2,
+      "stage": "completed",
+      "time": 23,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-raceA"
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-pending",
+      "receiptId": "receipt-pending",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-pending",
+      "receiptId": "receipt-pending",
+      "activityId": "practice-pending",
+      "subtype": "completed_health_practice",
+      "start": 22,
+      "end": 23,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 3409261143,
+    "revision": 3,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "pending",
+      "revision": 2,
+      "receipt": "receipt-pending"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-pending",
+     "receipt-raceA"
+    ],
+    "backups": [
+     "{\"version\": 3, \"mode\": \"FICTIONAL-QA-ONLY\", \"life\": {\"education\": \"夹具原学历\", \"cash\": 516}}"
+    ],
+    "pointer": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c"
+   },
+   "observation": "blocked -> old tab closed -> version 2 -> data verified"
+  },
+  {
+   "id": "BR-07",
+   "status": "NOT_VERIFIED",
+   "method": "CDP限制源配额后真实写入24MiB",
+   "before": {
+    "snapshot": {
+     "meta": {
+      "lifeId": "life1",
+      "schemaVersion": "6.0-draft1",
+      "rulesVersion": "qa1",
+      "mode": "FICTIONAL-QA-ONLY",
+      "revision": 4,
+      "clockCursor": 24,
+      "rngState": 2863672266,
+      "featureFlags": []
+     },
+     "persons": [
+      {
+       "id": "p",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      },
+      {
+       "id": "n",
+       "birthYear": 1980,
+       "locality": "fixture",
+       "identity": "fictional",
+       "alive": true,
+       "health": null,
+       "skills": []
+      }
+     ],
+     "households": [
+      {
+       "id": "h",
+       "members": [
+        "p",
+        "n"
+       ]
+      }
+     ],
+     "companies": [
+      {
+       "id": "co",
+       "ownerId": "p"
+      }
+     ],
+     "relations": [
+      {
+       "id": "edge",
+       "actorId": "p",
+       "otherId": "n",
+       "kind": "peer",
+       "consent": "unknown"
+      }
+     ],
+     "npcs": [
+      {
+       "id": "npc",
+       "personId": "n",
+       "nextTick": 22,
+       "goal": "learn"
+      }
+     ],
+     "promises": [],
+     "practices": [
+      {
+       "id": "practice-first",
+       "actorId": "p",
+       "start": 20,
+       "end": 21
+      },
+      {
+       "id": "practice-raceA",
+       "actorId": "p",
+       "start": 21,
+       "end": 22
+      },
+      {
+       "id": "practice-pending",
+       "actorId": "p",
+       "start": 22,
+       "end": 23
+      },
+      {
+       "id": "practice-quota",
+       "actorId": "p",
+       "start": 23,
+       "end": 24
+      }
+     ],
+     "education": [],
+     "contracts": [],
+     "accounts": [
+      {
+       "id": "personal",
+       "ownerId": "p",
+       "ownerType": "person",
+       "opening": 100,
+       "closing": 96
+      },
+      {
+       "id": "family",
+       "ownerId": "h",
+       "ownerType": "household",
+       "opening": 100,
+       "closing": 100
+      },
+      {
+       "id": "company",
+       "ownerId": "co",
+       "ownerType": "company",
+       "opening": 100,
+       "closing": 104
+      }
+     ],
+     "journal": [
+      {
+       "id": "fee-first",
+       "receiptId": "receipt-first",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-raceA",
+       "receiptId": "receipt-raceA",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-pending",
+       "receiptId": "receipt-pending",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      },
+      {
+       "id": "fee-quota",
+       "receiptId": "receipt-quota",
+       "source": "personal",
+       "target": "company",
+       "amount": 1,
+       "kind": "tuition",
+       "instrumentId": null
+      }
+     ],
+     "instruments": [],
+     "growth": [
+      {
+       "id": "course-progress",
+       "actorId": "p",
+       "ruleId": "T080",
+       "kind": "acquired",
+       "effective": false,
+       "awakened": false,
+       "progress": 4,
+       "legacy": false,
+       "evidenceIds": [
+        "evidence-first",
+        "evidence-raceA",
+        "evidence-pending",
+        "evidence-quota"
+       ]
+      }
+     ],
+     "receipts": [
+      {
+       "id": "receipt-first",
+       "commandId": "first",
+       "actionInstanceId": "course1",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 0,
+       "stage": "completed",
+       "time": 21,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": null
+      },
+      {
+       "id": "receipt-raceA",
+       "commandId": "raceA",
+       "actionInstanceId": "raceA",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 1,
+       "stage": "completed",
+       "time": 22,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-first"
+      },
+      {
+       "id": "receipt-pending",
+       "commandId": "pending",
+       "actionInstanceId": "pending",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 2,
+       "stage": "completed",
+       "time": 23,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-raceA"
+      },
+      {
+       "id": "receipt-quota",
+       "commandId": "quota",
+       "actionInstanceId": "quota",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 3,
+       "stage": "completed",
+       "time": 24,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-pending"
+      }
+     ],
+     "evidence": [
+      {
+       "id": "evidence-first",
+       "receiptId": "receipt-first",
+       "activityId": "practice-first",
+       "subtype": "completed_health_practice",
+       "start": 20,
+       "end": 21,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-raceA",
+       "receiptId": "receipt-raceA",
+       "activityId": "practice-raceA",
+       "subtype": "completed_health_practice",
+       "start": 21,
+       "end": 22,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-pending",
+       "receiptId": "receipt-pending",
+       "activityId": "practice-pending",
+       "subtype": "completed_health_practice",
+       "start": 22,
+       "end": 23,
+       "ruleVersion": "qa1"
+      },
+      {
+       "id": "evidence-quota",
+       "receiptId": "receipt-quota",
+       "activityId": "practice-quota",
+       "subtype": "completed_health_practice",
+       "start": 23,
+       "end": 24,
+       "ruleVersion": "qa1"
+      }
+     ],
+     "history": [
+      {
+       "id": "campus",
+       "locality": "fictional",
+       "precision": "unknown",
+       "localEffective": null,
+       "source": null,
+       "approval": "candidate",
+       "enabled": false
+      }
+     ],
+     "causal": [],
+     "memoir": [],
+     "outbox": [
+      "receipt-first",
+      "receipt-raceA",
+      "receipt-pending",
+      "receipt-quota"
+     ],
+     "migration": [
+      {
+       "id": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalRef": "backups/07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "originalSHA256": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c",
+       "oldVersion": 3,
+       "legacyCredential": "夹具原学历"
+      }
+     ]
+    },
+    "receipts": [
+     {
+      "id": "receipt-first",
+      "commandId": "first",
+      "actionInstanceId": "course1",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "completed",
+      "time": 21,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": null
+     },
+     {
+      "id": "receipt-pending",
+      "commandId": "pending",
+      "actionInstanceId": "pending",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 2,
+      "stage": "completed",
+      "time": 23,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-raceA"
+     },
+     {
+      "id": "receipt-quota",
+      "commandId": "quota",
+      "actionInstanceId": "quota",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 3,
+      "stage": "completed",
+      "time": 24,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-pending"
+     },
+     {
+      "id": "receipt-raceA",
+      "commandId": "raceA",
+      "actionInstanceId": "raceA",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "completed",
+      "time": 22,
+      "cost": 1,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "receipt-first"
+     }
+    ],
+    "postings": [
+     {
+      "id": "fee-first",
+      "receiptId": "receipt-first",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-pending",
+      "receiptId": "receipt-pending",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-quota",
+      "receiptId": "receipt-quota",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     },
+     {
+      "id": "fee-raceA",
+      "receiptId": "receipt-raceA",
+      "source": "personal",
+      "target": "company",
+      "amount": 1,
+      "kind": "tuition",
+      "instrumentId": null
+     }
+    ],
+    "evidence": [
+     {
+      "id": "evidence-first",
+      "receiptId": "receipt-first",
+      "activityId": "practice-first",
+      "subtype": "completed_health_practice",
+      "start": 20,
+      "end": 21,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-pending",
+      "receiptId": "receipt-pending",
+      "activityId": "practice-pending",
+      "subtype": "completed_health_practice",
+      "start": 22,
+      "end": 23,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-quota",
+      "receiptId": "receipt-quota",
+      "activityId": "practice-quota",
+      "subtype": "completed_health_practice",
+      "start": 23,
+      "end": 24,
+      "ruleVersion": "qa1"
+     },
+     {
+      "id": "evidence-raceA",
+      "receiptId": "receipt-raceA",
+      "activityId": "practice-raceA",
+      "subtype": "completed_health_practice",
+      "start": 21,
+      "end": 22,
+      "ruleVersion": "qa1"
+     }
+    ],
+    "rng": 2863672266,
+    "revision": 4,
+    "commands": [
+     {
+      "instance": "course1",
+      "revision": 0,
+      "receipt": "receipt-first"
+     },
+     {
+      "instance": "pending",
+      "revision": 2,
+      "receipt": "receipt-pending"
+     },
+     {
+      "instance": "quota",
+      "revision": 3,
+      "receipt": "receipt-quota"
+     },
+     {
+      "instance": "raceA",
+      "revision": 1,
+      "receipt": "receipt-raceA"
+     }
+    ],
+    "instances": [
+     "receipt-first",
+     "receipt-pending",
+     "receipt-quota",
+     "receipt-raceA"
+    ],
+    "backups": [
+     "{\"version\": 3, \"mode\": \"FICTIONAL-QA-ONLY\", \"life\": {\"education\": \"夹具原学历\", \"cash\": 516}}",
+     {
+      "probeBytes": 25165824
+     }
+    ],
+    "pointer": "07a35a5c4130dde0d558579b215bf50f2aa1c2c9d2a453132c2745bf2702d17c"
+   },
+   "after": {
+    "revision": 5,
+    "rng": 1603119265,
+    "backupCount": 3
+   },
+   "observation": [
+    {
+     "response": {
+      "ok": {
+       "id": "receipt-quota",
+       "commandId": "quota",
+       "actionInstanceId": "quota",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 3,
+       "stage": "completed",
+       "time": 24,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-pending"
+      }
+     },
+     "usage": {
+      "usage": 25270211,
+      "quota": 1024,
+      "overrideActive": true,
+      "usageBreakdown": [
+       {
+        "storageType": "file_systems",
+        "usage": 0
+       },
+       {
+        "storageType": "indexeddb",
+        "usage": 25256902
+       },
+       {
+        "storageType": "cache_storage",
+        "usage": 12800
+       },
+       {
+        "storageType": "service_workers",
+        "usage": 509
+       }
+      ]
+     }
+    },
+    {
+     "response": {
+      "ok": {
+       "id": "receipt-quota2",
+       "commandId": "quota2",
+       "actionInstanceId": "quota2",
+       "actionId": "ACT058",
+       "actorId": "p",
+       "targetId": null,
+       "expectedRevision": 4,
+       "stage": "completed",
+       "time": 25,
+       "cost": 1,
+       "eligibility": "met",
+       "sourceHandler": "fixture.ACT058",
+       "parentId": "receipt-quota"
+      }
+     },
+     "usage": {
+      "usage": 50448787,
+      "quota": 1024,
+      "overrideActive": true,
+      "usageBreakdown": [
+       {
+        "storageType": "file_systems",
+        "usage": 0
+       },
+       {
+        "storageType": "indexeddb",
+        "usage": 50435478
+       },
+       {
+        "storageType": "cache_storage",
+        "usage": 12800
+       },
+       {
+        "storageType": "service_workers",
+        "usage": 509
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+decisionId,title,approvedProductStructure,unapprovedDetails,productApproval,detailApproval,paramApproval,schemaApproval,tests,engineStatus,approvalDate
+"GATE-S01","统一机会契约","教育/岗位共用机会门槛，真实学籍与就业独立兑现","状态枚举;D04字段;handler;数据库;运行开关","APPROVED_PRODUCT_STRUCTURE","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"GATE-S02","挑战前锁定条件","资格/名额/分数和公开排序及候补规则事前锁定，无赛后暗箱淘汰","具体分数;实际席位;排行算法;学制;学校及职位参数","APPROVED_PRODUCT_STRUCTURE","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"GATE-S03","条件性机会与兑现分离","考试和面试只兑现公开承诺，接受/入学/毕业与到岗/发薪各自结算，失败可转路","具体合同;学制;岗位及工资;报考资格和程序细节","APPROVED_PRODUCT_STRUCTURE","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"GATE-S04","可信回执和幂等","NPC授权、时间与资金由可信处理器写入；同一实例跨年不可重付或重奖；AI不改可信状态","回执格式;D06数据结构;算法;迁移;测试和实施","APPROVED_PRODUCT_STRUCTURE","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"

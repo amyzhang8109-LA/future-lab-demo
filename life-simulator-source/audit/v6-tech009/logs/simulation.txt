@@ -1,0 +1,3 @@
+scenarioA_relaxed 10/10 scenarios; replay identical; {'EDU-NORMAL': 6, 'EDU-COMP': 4, 'JOB-NORMAL': 7, 'JOB-SKILL': 5} feasible ['工作+照护', '工作+照护+短实践']
+scenarioB_baseline 10/10 scenarios; replay identical; {'EDU-NORMAL': 5, 'EDU-COMP': 3, 'JOB-NORMAL': 6, 'JOB-SKILL': 4} feasible ['工作+照护']
+scenarioC_stressed 10/10 scenarios; replay identical; {'EDU-NORMAL': 4, 'EDU-COMP': 2, 'JOB-NORMAL': 5, 'JOB-SKILL': 3} feasible []

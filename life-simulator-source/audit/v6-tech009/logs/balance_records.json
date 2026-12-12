@@ -1,0 +1,327 @@
+{
+  "scenarioA_relaxed": {
+    "cases": [
+      {
+        "scenario": "01 有效名额达线",
+        "score": 50,
+        "capacity": 3,
+        "decision": "conditional_offer"
+      },
+      {
+        "scenario": "02 无名额",
+        "score": 100,
+        "capacity": 0,
+        "decision": "no_offer"
+      },
+      {
+        "scenario": "03 未达线",
+        "score": 49,
+        "options": [
+          "重新准备",
+          "申请符合资格的岗位"
+        ]
+      },
+      {
+        "scenario": "04 非升学申请岗位",
+        "offer": "conditional_offer",
+        "credential": null
+      },
+      {
+        "scenario": "05 面试过线未报到",
+        "job": null,
+        "cash": 15,
+        "due": 0
+      },
+      {
+        "scenario": "06 履约未付款",
+        "due": 22,
+        "cash": 15
+      },
+      {
+        "scenario": "07 拒绝资助",
+        "consent": "NO",
+        "family": 70,
+        "cash": 15
+      },
+      {
+        "scenario": "08 时间冲突",
+        "cost": {
+          "工作+学习+照护": 17,
+          "工作+照护": 10,
+          "工作+照护+短实践": 12
+        },
+        "budget": 12,
+        "feasible": [
+          "工作+照护",
+          "工作+照护+短实践"
+        ]
+      },
+      {
+        "scenario": "09 跨年重放",
+        "after": {
+          "year": 1,
+          "family": 70,
+          "person": 27,
+          "employer": 88,
+          "arrears": 10,
+          "payments": [
+            "first-period"
+          ],
+          "job": "reported",
+          "credential": null
+        }
+      },
+      {
+        "scenario": "10 同起点分支",
+        "school": {
+          "year": 3,
+          "family": 70,
+          "person": 15,
+          "employer": 100,
+          "arrears": 0,
+          "payments": [],
+          "job": null,
+          "credential": null
+        },
+        "worker": {
+          "year": 1,
+          "family": 70,
+          "person": 27,
+          "employer": 88,
+          "arrears": 10,
+          "payments": [
+            "first-period"
+          ],
+          "job": "reported",
+          "credential": null
+        }
+      }
+    ],
+    "denominator": 11,
+    "threshold_hits": {
+      "EDU-NORMAL": 6,
+      "EDU-COMP": 4,
+      "JOB-NORMAL": 7,
+      "JOB-SKILL": 5
+    },
+    "feasible": [
+      "工作+照护",
+      "工作+照护+短实践"
+    ],
+    "wage_minus_living": 12
+  },
+  "scenarioB_baseline": {
+    "cases": [
+      {
+        "scenario": "01 有效名额达线",
+        "score": 60,
+        "capacity": 2,
+        "decision": "conditional_offer"
+      },
+      {
+        "scenario": "02 无名额",
+        "score": 100,
+        "capacity": 0,
+        "decision": "no_offer"
+      },
+      {
+        "scenario": "03 未达线",
+        "score": 59,
+        "options": [
+          "重新准备",
+          "申请符合资格的岗位"
+        ]
+      },
+      {
+        "scenario": "04 非升学申请岗位",
+        "offer": "conditional_offer",
+        "credential": null
+      },
+      {
+        "scenario": "05 面试过线未报到",
+        "job": null,
+        "cash": 10,
+        "due": 0
+      },
+      {
+        "scenario": "06 履约未付款",
+        "due": 20,
+        "cash": 10
+      },
+      {
+        "scenario": "07 拒绝资助",
+        "consent": "NO",
+        "family": 60,
+        "cash": 10
+      },
+      {
+        "scenario": "08 时间冲突",
+        "cost": {
+          "工作+学习+照护": 20,
+          "工作+照护": 12,
+          "工作+照护+短实践": 14
+        },
+        "budget": 12,
+        "feasible": [
+          "工作+照护"
+        ]
+      },
+      {
+        "scenario": "09 跨年重放",
+        "after": {
+          "year": 1,
+          "family": 60,
+          "person": 22,
+          "employer": 88,
+          "arrears": 8,
+          "payments": [
+            "first-period"
+          ],
+          "job": "reported",
+          "credential": null
+        }
+      },
+      {
+        "scenario": "10 同起点分支",
+        "school": {
+          "year": 4,
+          "family": 60,
+          "person": 10,
+          "employer": 100,
+          "arrears": 0,
+          "payments": [],
+          "job": null,
+          "credential": null
+        },
+        "worker": {
+          "year": 1,
+          "family": 60,
+          "person": 22,
+          "employer": 88,
+          "arrears": 8,
+          "payments": [
+            "first-period"
+          ],
+          "job": "reported",
+          "credential": null
+        }
+      }
+    ],
+    "denominator": 11,
+    "threshold_hits": {
+      "EDU-NORMAL": 5,
+      "EDU-COMP": 3,
+      "JOB-NORMAL": 6,
+      "JOB-SKILL": 4
+    },
+    "feasible": [
+      "工作+照护"
+    ],
+    "wage_minus_living": 8
+  },
+  "scenarioC_stressed": {
+    "cases": [
+      {
+        "scenario": "01 有效名额达线",
+        "score": 70,
+        "capacity": 1,
+        "decision": "conditional_offer"
+      },
+      {
+        "scenario": "02 无名额",
+        "score": 100,
+        "capacity": 0,
+        "decision": "no_offer"
+      },
+      {
+        "scenario": "03 未达线",
+        "score": 69,
+        "options": [
+          "重新准备",
+          "申请符合资格的岗位"
+        ]
+      },
+      {
+        "scenario": "04 非升学申请岗位",
+        "offer": "conditional_offer",
+        "credential": null
+      },
+      {
+        "scenario": "05 面试过线未报到",
+        "job": null,
+        "cash": 5,
+        "due": 0
+      },
+      {
+        "scenario": "06 履约未付款",
+        "due": 18,
+        "cash": 5
+      },
+      {
+        "scenario": "07 拒绝资助",
+        "consent": "NO",
+        "family": 50,
+        "cash": 5
+      },
+      {
+        "scenario": "08 时间冲突",
+        "cost": {
+          "工作+学习+照护": 23,
+          "工作+照护": 14,
+          "工作+照护+短实践": 17
+        },
+        "budget": 12,
+        "feasible": []
+      },
+      {
+        "scenario": "09 跨年重放",
+        "after": {
+          "year": 1,
+          "family": 50,
+          "person": 17,
+          "employer": 88,
+          "arrears": 6,
+          "payments": [
+            "first-period"
+          ],
+          "job": "reported",
+          "credential": null
+        }
+      },
+      {
+        "scenario": "10 同起点分支",
+        "school": {
+          "year": 5,
+          "family": 50,
+          "person": 5,
+          "employer": 100,
+          "arrears": 0,
+          "payments": [],
+          "job": null,
+          "credential": null
+        },
+        "worker": {
+          "year": 1,
+          "family": 50,
+          "person": 17,
+          "employer": 88,
+          "arrears": 6,
+          "payments": [
+            "first-period"
+          ],
+          "job": "reported",
+          "credential": null
+        }
+      }
+    ],
+    "denominator": 11,
+    "threshold_hits": {
+      "EDU-NORMAL": 4,
+      "EDU-COMP": 2,
+      "JOB-NORMAL": 5,
+      "JOB-SKILL": 3
+    },
+    "feasible": [],
+    "wage_minus_living": 4
+  }
+}

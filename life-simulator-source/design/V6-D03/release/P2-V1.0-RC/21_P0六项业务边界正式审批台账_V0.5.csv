@@ -1,0 +1,7 @@
+decisionId,name,approvedBusinessBoundary,notApprovedDetails,approvalScope,detailApproval,paramApproval,schemaApproval,tests,implementationStatus,decisionDate
+"P0-EL01","年龄、地域及1977资格","已知出生时间精度/地区/身份与已审规则决定资格；未知不能默认合格，其他人生路线保留","当地报名窗口;年龄计算基准;例外资格;1977正式开关","APPROVED_PRODUCT_BUSINESS_BOUNDARY","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"P0-EL02","学校发行、名额和公开承诺","事前明确学校机会发行者、名额、有效期与录取/公开排名/候补承诺，不能暗中二次淘汰","学校席位数量;分数线;排名算法;重考规则","APPROVED_PRODUCT_BUSINESS_BOUNDARY","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"P0-EL03","报到、毕业与非升学就业","录取/报到/在读/学程完成/毕业/求职分开，不升学仍可合法培训求职","学制;费用;课程;真实招生细节","APPROVED_PRODUCT_BUSINESS_BOUNDARY","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"P0-JB01","岗位资格及真实录用","时代地区相容岗位与真实空缺/发行主体；挑战结果、接受和到岗各自结算","岗位名单;人数;资格阈值;工资额","APPROVED_PRODUCT_BUSINESS_BOUNDARY","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"P0-ECO01","实际工作、应付与实付工资","真实履约后形成应付，付款后才记个人现金；欠薪保留，账户分离且幂等","付款周期;工资档位;时代价格;家庭期初现金","APPROVED_PRODUCT_BUSINESS_BOUNDARY","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"
+"P0-NP01","NPC授权和时间互斥","NPC用途明确且自主同意；时间共享，计划不等于履约，既成事实不可重置","NPC权重及概率;同意金额期限;时间单位与活动时长","APPROVED_PRODUCT_BUSINESS_BOUNDARY","PROPOSED","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","NOT_IMPLEMENTED","2026-12-12"

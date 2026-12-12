@@ -1,0 +1,15 @@
+caseId,scenario,expected,authority,existingDesignRef,newSchemaStatus,productStatus,testStatus
+GATE-Q01,1977正式机会未启用,不可发正式录取入学或毕业,world/history,EDU-G01;INT-Q02,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q02,出生年份可知但具体生日未知,不能假定满足报名年龄截止日,person/world,A-Q01;ED-PAR01,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q03,挑战前无法核验学校席位,不得在通关后创造席位,opportunity,EDU-G13,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q04,公开规则承诺达线并有有效空位,按事先条件兑现承诺且不增加秘密二次抽签,opportunity/education,EDU-G02,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q05,公开竞争排名和候补机制,名额排序在事前明确且回执可重放,opportunity,EDU-G02;EDU-G13,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q06,考试通过但未接受入学,无在读学历或自动就业,education,EDU-G05,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q07,在读未完成学制,无毕业学历及自动岗位收入,education/time,EDU-G06,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q08,没有大学学历但符合时代岗位资格,仍可以正常找到岗位机会,world/career,EDU-G03;J-Q01,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q09,岗位面试过线但未接受或未到岗,不增加工资合同实付现金,career/economy,J-Q01;J-Q02,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q10,有实际工作且工资应付未付款,保留债权和合同事实但不增加现金,economy,J-Q08,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q11,家人不同意资助报考,不能直接使用家人账户资金,npc/economy,EDU-G10;D-Q01,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q12,同业务挑战与工资跨年重放,不重复扣费耗时或发奖且RNG结果可复现,D04/coordinator,EDU-G08;J-Q13,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q13,数字逻辑与其他挑战模式分数未公平校准,不得转成同一资格的正式比较结果,challenge,EDU-G15,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN
+GATE-Q14,准备或计划但未真实完成健康实践,不得触发T080健康意识成长,growth/health,B-X04;D-Q09,SCHEMA_PROPOSAL_ONLY,PROPOSED,NOT_RUN

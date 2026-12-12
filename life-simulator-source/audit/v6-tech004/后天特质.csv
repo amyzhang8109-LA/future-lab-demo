@@ -1,0 +1,8 @@
+﻿ID,名称,出生资格,隐藏资格,成长证据标签,不同成功行动数,最低年龄,现有可记录子类型
+T014,高度自律,False,True,habit,3,12,study
+T020,反思能力强,False,True,reflection,3,12,缺失
+T044,战略思维,False,True,strategy,3,16,缺失
+T048,计划周密,False,True,planning,3,16,缺失
+T080,健康意识,False,True,habit,3,6,study
+T086,生活规划,False,True,planning,3,12,缺失
+T098,终身学习者,False,True,adult_learning,3,18,缺失

@@ -1,0 +1,9 @@
+decisionId,workPackage,playContracts,decisionScope,unapprovedDetails,principleApproval,detailApproval,schemaApproval,testStatus,decisionDate
+"D-R01","WR11","PLAY-D01;PLAY-D02;PLAY-D03","长期关系、双方独立意愿和真实共同经历；拒绝有效","关系变化数值;婚姻条件;照护费用;NPC同意协议","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"
+"D-R02","WR12","PLAY-D04;PLAY-D05","核心重要普通NPC分层自主决策；机会仍需资格授权","NPC行为算法;权重;调度频率;信息可见范围","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"
+"D-R03","WR13","PLAY-D06;PLAY-D07","年度倾向、可信健康实践、有来源风险；不隐藏无理由死亡","健康和寿命概率;医学事件;分值;T080处理器","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"
+"D-R04","WR14","PLAY-D08;PLAY-D09","GDD年度8步、统一时间及委托自主同意、冲突可调整未执行计划","时间单位;任务时长;冲突算法;自动执行阈值","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"
+"F-P01","WR15","PLAY-EF01","历史锚点与未来模拟明确区分，模拟不冒充现实预测","未来开放年份;模拟参数;正式枚举;运行开关","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"
+"F-P02","WR15","PLAY-EF02","未来伏笔基于真实行动、NPC发展及条件；安静年份可推进","事件调度概率;预测窗口;长期触发权重","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"
+"F-P03","WR16","PLAY-EF03","保留原8评分维度、旧成就积分权重；多维展示非财富胜负","任何新评分公式或阈值;评分修改或数据迁移","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"
+"F-P04","WR16","PLAY-EF04;PLAY-EF05","回忆与平行人生有真实本分支回执，跨分支不转移资产经历","相册生成频率;隐私可见范围;随机源分叉算法;继承细则","APPROVED_PRODUCT_STRUCTURE","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_RUN","2026-12-12"

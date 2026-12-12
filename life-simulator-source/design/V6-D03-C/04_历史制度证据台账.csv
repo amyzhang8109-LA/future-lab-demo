@@ -1,0 +1,8 @@
+factId,事件日期,法规或资料,资料来源,范围及限定,状态,仍需核查
+H-CN-1981-INDIV,1981,城镇非农业个体经济若干政策性规定,https://zjdy.zjdafw.gov.cn/zjzb/ZJZB-1982-03-15.pdf,城镇非农业个体经济政策不等同私营企业许可,RESEARCHED_NOT_APPROVED,正文发布日期和地方实施及个人经营资格
+H-CN-1986-LABOR,1986-10-01,国营企业劳动制度改革四规定,https://www.beijing.gov.cn/zhengce/zfwj/zfwj/szfwj/201905/t20190523_71326.html,国家制度及北京市实施存在具体过渡分类不自动改变全部原固定工,RESEARCHED_NOT_APPROVED,山东当地执行/身份新招旧工差异
+H-CN-1987-SELFEMP,1987-08-05,城乡个体工商户管理暂行条例,https://www.beijing.gov.cn/zhengce/zfwj/zfwj/szfwj/201905/t20190523_71282.html,全国发布与地方实施及经营登记条件需要区分,RESEARCHED_NOT_APPROVED,山东当地实施日及资格和具体许可
+H-CN-1988-PRIVATE,1988-07-01,中华人民共和国私营企业暂行条例,https://policy.mofcom.gov.cn/claw/clawContent.shtml?id=9318,1988年私营企业制度不能追溯替代1981个体政策,RESEARCHED_NOT_APPROVED,地区登记实施日期与税费细则
+H-CN-1992-ENTERPRISE,1992-07-23,全民所有制工业企业转换经营机制条例,https://xzfg.moj.gov.cn/front/law/detail?LawID=1368,适用全民所有制工业企业不适用所有市场主体,RESEARCHED_NOT_APPROVED,行业/企业权属具体适用
+H-CN-1995-LABOR,1995-01-01,中华人民共和国劳动法,https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201912/t20191219_1309776.html,劳动法生效日期明确但适用对象与后修订条款需版本化,RESEARCHED_NOT_APPROVED,年代适用旧版本及具体合同争议
+H-CN-1977-EXAM,1977,1977恢复高考相关地方政策,life-simulator-source/audit/v6-tech005/README.md,兖州报名窗口/年龄基准/学制/分配仍缺,DISABLED_PENDING_EVIDENCE,不得启用OP_CN_1977_01

@@ -1,0 +1,8 @@
+﻿id,name,old_config_hidden,runtime_effective_hidden,V6_target_birth,V6_target_innate_hidden,existing_activity_tag,required_evidence,semantic_risk,enabled,旧处理,实验子类型,阈值
+T014,高度自律,true（TECH004观察：原始配置）,false（TECH004观察：运行代码排除acquired）,false,false,habit,实际行为子类型＋主体＋完成回执＋时间／资源＋去重键,学习计划≠已履行自律,false,年度学习,completed_self_commitment,3
+T020,反思能力强,true（TECH004观察：原始配置）,false（TECH004观察：运行代码排除acquired）,false,false,reflection,实际行为子类型＋主体＋完成回执＋时间／资源＋去重键,相关子类型缺失，保持关闭,false,无,缺少独立完成回执,3
+T044,战略思维,true（TECH004观察：原始配置）,false（TECH004观察：运行代码排除acquired）,false,false,strategy,实际行为子类型＋主体＋完成回执＋时间／资源＋去重键,相关子类型缺失，保持关闭,false,无,缺少独立完成回执,3
+T048,计划周密,true（TECH004观察：原始配置）,false（TECH004观察：运行代码排除acquired）,false,false,planning,实际行为子类型＋主体＋完成回执＋时间／资源＋去重键,相关子类型缺失，保持关闭,false,无,缺少独立完成回执,3
+T080,健康意识,true（TECH004观察：原始配置）,false（TECH004观察：运行代码排除acquired）,false,false,habit,实际行为子类型＋主体＋完成回执＋时间／资源＋去重键,学习≠健康实践,false,年度学习,completed_health_practice,3
+T086,生活规划,true（TECH004观察：原始配置）,false（TECH004观察：运行代码排除acquired）,false,false,planning,实际行为子类型＋主体＋完成回执＋时间／资源＋去重键,相关子类型缺失，保持关闭,false,无,缺少独立完成回执,3
+T098,终身学习者,true（TECH004观察：原始配置）,false（TECH004观察：运行代码排除acquired）,false,false,adult_learning,实际行为子类型＋主体＋完成回执＋时间／资源＋去重键,相关子类型缺失，保持关闭,false,无,缺少独立完成回执,3

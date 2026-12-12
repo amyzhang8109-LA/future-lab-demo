@@ -1,0 +1,1065 @@
+{
+ "1": {
+  "revision": 7,
+  "year": 2001,
+  "person": {
+   "id": "fixture-student",
+   "birth": 1983
+  },
+  "phase": "withdrawn",
+  "credential": "高中",
+  "job": "普通岗",
+  "yearsStudied": 0,
+  "rng": 1103788573,
+  "accounts": {
+   "personal": 270,
+   "family": 900,
+   "school": 10,
+   "employer": 99820
+  },
+  "ledger": [
+   {
+    "command": "0",
+    "year": 2000,
+    "source": "personal",
+    "target": "school",
+    "amount": 10
+   },
+   {
+    "command": "6",
+    "year": 2001,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   }
+  ],
+  "approval": {
+   "id": "FICTIONAL-QA-ONLY",
+   "eligible": true,
+   "closes": 2000
+  },
+  "examScore": 73,
+  "receipts": [
+   {
+    "sourceReceipt": null,
+    "id": "0",
+    "action": "register",
+    "baseRevision": 0,
+    "revision": 1,
+    "priorReceipt": null,
+    "year": 2000,
+    "before": "ready",
+    "phase": "registered",
+    "credential": "高中",
+    "job": null,
+    "postings": [
+     {
+      "command": "0",
+      "year": 2000,
+      "source": "personal",
+      "target": "school",
+      "amount": 10
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "0",
+    "id": "1",
+    "action": "exam",
+    "baseRevision": 1,
+    "revision": 2,
+    "priorReceipt": "0",
+    "year": 2000,
+    "before": "registered",
+    "phase": "passed",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "2",
+    "action": "shortlist",
+    "baseRevision": 2,
+    "revision": 3,
+    "priorReceipt": "1",
+    "year": 2000,
+    "before": "passed",
+    "phase": "shortlisted",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "1",
+    "id": "3",
+    "action": "offer",
+    "baseRevision": 3,
+    "revision": 4,
+    "priorReceipt": "2",
+    "year": 2000,
+    "before": "shortlisted",
+    "phase": "offered",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "4",
+    "action": "exit",
+    "baseRevision": 4,
+    "revision": 5,
+    "priorReceipt": "3",
+    "year": 2000,
+    "before": "offered",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "4",
+    "id": "5",
+    "action": "hire",
+    "baseRevision": 5,
+    "revision": 6,
+    "priorReceipt": "4",
+    "year": 2000,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": []
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "6",
+    "action": "advance",
+    "baseRevision": 6,
+    "revision": 7,
+    "priorReceipt": "5",
+    "year": 2001,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "6",
+      "year": 2001,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "revision": 9,
+  "year": 2003,
+  "person": {
+   "id": "fixture-student",
+   "birth": 1983
+  },
+  "phase": "withdrawn",
+  "credential": "高中",
+  "job": "普通岗",
+  "yearsStudied": 0,
+  "rng": 1103788573,
+  "accounts": {
+   "personal": 630,
+   "family": 900,
+   "school": 10,
+   "employer": 99460
+  },
+  "ledger": [
+   {
+    "command": "0",
+    "year": 2000,
+    "source": "personal",
+    "target": "school",
+    "amount": 10
+   },
+   {
+    "command": "6",
+    "year": 2001,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "7",
+    "year": 2002,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "8",
+    "year": 2003,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   }
+  ],
+  "approval": {
+   "id": "FICTIONAL-QA-ONLY",
+   "eligible": true,
+   "closes": 2000
+  },
+  "examScore": 73,
+  "receipts": [
+   {
+    "sourceReceipt": null,
+    "id": "0",
+    "action": "register",
+    "baseRevision": 0,
+    "revision": 1,
+    "priorReceipt": null,
+    "year": 2000,
+    "before": "ready",
+    "phase": "registered",
+    "credential": "高中",
+    "job": null,
+    "postings": [
+     {
+      "command": "0",
+      "year": 2000,
+      "source": "personal",
+      "target": "school",
+      "amount": 10
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "0",
+    "id": "1",
+    "action": "exam",
+    "baseRevision": 1,
+    "revision": 2,
+    "priorReceipt": "0",
+    "year": 2000,
+    "before": "registered",
+    "phase": "passed",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "2",
+    "action": "shortlist",
+    "baseRevision": 2,
+    "revision": 3,
+    "priorReceipt": "1",
+    "year": 2000,
+    "before": "passed",
+    "phase": "shortlisted",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "1",
+    "id": "3",
+    "action": "offer",
+    "baseRevision": 3,
+    "revision": 4,
+    "priorReceipt": "2",
+    "year": 2000,
+    "before": "shortlisted",
+    "phase": "offered",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "4",
+    "action": "exit",
+    "baseRevision": 4,
+    "revision": 5,
+    "priorReceipt": "3",
+    "year": 2000,
+    "before": "offered",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "4",
+    "id": "5",
+    "action": "hire",
+    "baseRevision": 5,
+    "revision": 6,
+    "priorReceipt": "4",
+    "year": 2000,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": []
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "6",
+    "action": "advance",
+    "baseRevision": 6,
+    "revision": 7,
+    "priorReceipt": "5",
+    "year": 2001,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "6",
+      "year": 2001,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "7",
+    "action": "advance",
+    "baseRevision": 7,
+    "revision": 8,
+    "priorReceipt": "6",
+    "year": 2002,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "7",
+      "year": 2002,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "8",
+    "action": "advance",
+    "baseRevision": 8,
+    "revision": 9,
+    "priorReceipt": "7",
+    "year": 2003,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "8",
+      "year": 2003,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   }
+  ]
+ },
+ "5": {
+  "revision": 11,
+  "year": 2005,
+  "person": {
+   "id": "fixture-student",
+   "birth": 1983
+  },
+  "phase": "withdrawn",
+  "credential": "高中",
+  "job": "普通岗",
+  "yearsStudied": 0,
+  "rng": 1103788573,
+  "accounts": {
+   "personal": 990,
+   "family": 900,
+   "school": 10,
+   "employer": 99100
+  },
+  "ledger": [
+   {
+    "command": "0",
+    "year": 2000,
+    "source": "personal",
+    "target": "school",
+    "amount": 10
+   },
+   {
+    "command": "6",
+    "year": 2001,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "7",
+    "year": 2002,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "8",
+    "year": 2003,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "9",
+    "year": 2004,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "10",
+    "year": 2005,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   }
+  ],
+  "approval": {
+   "id": "FICTIONAL-QA-ONLY",
+   "eligible": true,
+   "closes": 2000
+  },
+  "examScore": 73,
+  "receipts": [
+   {
+    "sourceReceipt": null,
+    "id": "0",
+    "action": "register",
+    "baseRevision": 0,
+    "revision": 1,
+    "priorReceipt": null,
+    "year": 2000,
+    "before": "ready",
+    "phase": "registered",
+    "credential": "高中",
+    "job": null,
+    "postings": [
+     {
+      "command": "0",
+      "year": 2000,
+      "source": "personal",
+      "target": "school",
+      "amount": 10
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "0",
+    "id": "1",
+    "action": "exam",
+    "baseRevision": 1,
+    "revision": 2,
+    "priorReceipt": "0",
+    "year": 2000,
+    "before": "registered",
+    "phase": "passed",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "2",
+    "action": "shortlist",
+    "baseRevision": 2,
+    "revision": 3,
+    "priorReceipt": "1",
+    "year": 2000,
+    "before": "passed",
+    "phase": "shortlisted",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "1",
+    "id": "3",
+    "action": "offer",
+    "baseRevision": 3,
+    "revision": 4,
+    "priorReceipt": "2",
+    "year": 2000,
+    "before": "shortlisted",
+    "phase": "offered",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "4",
+    "action": "exit",
+    "baseRevision": 4,
+    "revision": 5,
+    "priorReceipt": "3",
+    "year": 2000,
+    "before": "offered",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "4",
+    "id": "5",
+    "action": "hire",
+    "baseRevision": 5,
+    "revision": 6,
+    "priorReceipt": "4",
+    "year": 2000,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": []
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "6",
+    "action": "advance",
+    "baseRevision": 6,
+    "revision": 7,
+    "priorReceipt": "5",
+    "year": 2001,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "6",
+      "year": 2001,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "7",
+    "action": "advance",
+    "baseRevision": 7,
+    "revision": 8,
+    "priorReceipt": "6",
+    "year": 2002,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "7",
+      "year": 2002,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "8",
+    "action": "advance",
+    "baseRevision": 8,
+    "revision": 9,
+    "priorReceipt": "7",
+    "year": 2003,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "8",
+      "year": 2003,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "9",
+    "action": "advance",
+    "baseRevision": 9,
+    "revision": 10,
+    "priorReceipt": "8",
+    "year": 2004,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "9",
+      "year": 2004,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "10",
+    "action": "advance",
+    "baseRevision": 10,
+    "revision": 11,
+    "priorReceipt": "9",
+    "year": 2005,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "10",
+      "year": 2005,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   }
+  ]
+ },
+ "10": {
+  "revision": 16,
+  "year": 2010,
+  "person": {
+   "id": "fixture-student",
+   "birth": 1983
+  },
+  "phase": "withdrawn",
+  "credential": "高中",
+  "job": "普通岗",
+  "yearsStudied": 0,
+  "rng": 1103788573,
+  "accounts": {
+   "personal": 1890,
+   "family": 900,
+   "school": 10,
+   "employer": 98200
+  },
+  "ledger": [
+   {
+    "command": "0",
+    "year": 2000,
+    "source": "personal",
+    "target": "school",
+    "amount": 10
+   },
+   {
+    "command": "6",
+    "year": 2001,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "7",
+    "year": 2002,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "8",
+    "year": 2003,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "9",
+    "year": 2004,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "10",
+    "year": 2005,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "11",
+    "year": 2006,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "12",
+    "year": 2007,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "13",
+    "year": 2008,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "14",
+    "year": 2009,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   },
+   {
+    "command": "15",
+    "year": 2010,
+    "source": "employer",
+    "target": "personal",
+    "amount": 180
+   }
+  ],
+  "approval": {
+   "id": "FICTIONAL-QA-ONLY",
+   "eligible": true,
+   "closes": 2000
+  },
+  "examScore": 73,
+  "receipts": [
+   {
+    "sourceReceipt": null,
+    "id": "0",
+    "action": "register",
+    "baseRevision": 0,
+    "revision": 1,
+    "priorReceipt": null,
+    "year": 2000,
+    "before": "ready",
+    "phase": "registered",
+    "credential": "高中",
+    "job": null,
+    "postings": [
+     {
+      "command": "0",
+      "year": 2000,
+      "source": "personal",
+      "target": "school",
+      "amount": 10
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "0",
+    "id": "1",
+    "action": "exam",
+    "baseRevision": 1,
+    "revision": 2,
+    "priorReceipt": "0",
+    "year": 2000,
+    "before": "registered",
+    "phase": "passed",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "2",
+    "action": "shortlist",
+    "baseRevision": 2,
+    "revision": 3,
+    "priorReceipt": "1",
+    "year": 2000,
+    "before": "passed",
+    "phase": "shortlisted",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "1",
+    "id": "3",
+    "action": "offer",
+    "baseRevision": 3,
+    "revision": 4,
+    "priorReceipt": "2",
+    "year": 2000,
+    "before": "shortlisted",
+    "phase": "offered",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": null,
+    "id": "4",
+    "action": "exit",
+    "baseRevision": 4,
+    "revision": 5,
+    "priorReceipt": "3",
+    "year": 2000,
+    "before": "offered",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": null,
+    "postings": []
+   },
+   {
+    "sourceReceipt": "4",
+    "id": "5",
+    "action": "hire",
+    "baseRevision": 5,
+    "revision": 6,
+    "priorReceipt": "4",
+    "year": 2000,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": []
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "6",
+    "action": "advance",
+    "baseRevision": 6,
+    "revision": 7,
+    "priorReceipt": "5",
+    "year": 2001,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "6",
+      "year": 2001,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "7",
+    "action": "advance",
+    "baseRevision": 7,
+    "revision": 8,
+    "priorReceipt": "6",
+    "year": 2002,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "7",
+      "year": 2002,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "8",
+    "action": "advance",
+    "baseRevision": 8,
+    "revision": 9,
+    "priorReceipt": "7",
+    "year": 2003,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "8",
+      "year": 2003,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "9",
+    "action": "advance",
+    "baseRevision": 9,
+    "revision": 10,
+    "priorReceipt": "8",
+    "year": 2004,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "9",
+      "year": 2004,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "10",
+    "action": "advance",
+    "baseRevision": 10,
+    "revision": 11,
+    "priorReceipt": "9",
+    "year": 2005,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "10",
+      "year": 2005,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "11",
+    "action": "advance",
+    "baseRevision": 11,
+    "revision": 12,
+    "priorReceipt": "10",
+    "year": 2006,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "11",
+      "year": 2006,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "12",
+    "action": "advance",
+    "baseRevision": 12,
+    "revision": 13,
+    "priorReceipt": "11",
+    "year": 2007,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "12",
+      "year": 2007,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "13",
+    "action": "advance",
+    "baseRevision": 13,
+    "revision": 14,
+    "priorReceipt": "12",
+    "year": 2008,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "13",
+      "year": 2008,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "14",
+    "action": "advance",
+    "baseRevision": 14,
+    "revision": 15,
+    "priorReceipt": "13",
+    "year": 2009,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "14",
+      "year": 2009,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   },
+   {
+    "sourceReceipt": "5",
+    "id": "15",
+    "action": "advance",
+    "baseRevision": 15,
+    "revision": 16,
+    "priorReceipt": "14",
+    "year": 2010,
+    "before": "withdrawn",
+    "phase": "withdrawn",
+    "credential": "高中",
+    "job": "普通岗",
+    "postings": [
+     {
+      "command": "15",
+      "year": 2010,
+      "source": "employer",
+      "target": "personal",
+      "amount": 180
+     }
+    ]
+   }
+  ]
+ }
+}

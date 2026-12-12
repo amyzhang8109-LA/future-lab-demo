@@ -1,0 +1,20 @@
+test_01_employment (test_lab.Verification.test_01_employment) ... ok
+test_02_no_salary_without_job (test_lab.Verification.test_02_no_salary_without_job) ... ok
+test_03_no_passive_skill (test_lab.Verification.test_03_no_passive_skill) ... ok
+test_04_work_once (test_lab.Verification.test_04_work_once) ... ok
+test_05_unpaid_and_partial_salary (test_lab.Verification.test_05_unpaid_and_partial_salary) ... ok
+test_06_transfer_history (test_lab.Verification.test_06_transfer_history) ... ok
+test_07_permit (test_lab.Verification.test_07_permit) ... ok
+test_08_partner_refuses (test_lab.Verification.test_08_partner_refuses) ... ok
+test_09_funding_conserved (test_lab.Verification.test_09_funding_conserved) ... ok
+test_10_profit_vs_cash (test_lab.Verification.test_10_profit_vs_cash) ... ok
+test_11_replay (test_lab.Verification.test_11_replay) ... ok
+test_12_atomic_rollback (test_lab.Verification.test_12_atomic_rollback) ... ok
+test_13_partner_accepts (test_lab.Verification.test_13_partner_accepts) ... ok
+test_14_liquidation (test_lab.Verification.test_14_liquidation) ... ok
+test_15_parallel (test_lab.Verification.test_15_parallel) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.554s
+
+OK

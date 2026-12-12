@@ -1,0 +1,51 @@
+ruleId,approval,source,qualifier_or_rule,D04_field,candidateAction,legacyAction,handler,receipt,testId,isolatedStatus,blocker
+CAREER-001,PROPOSED,正文+05,"地区/年月/产业/政策/岗位供给共同决定职业机会：`jobOpportunity{yearRange,regionId,industryId,employerId,roleId,policyRef,status}`。",history.approval,discover_job,ACT012,无,无实际回执,-,BLOCKED,缺岗位供给及单位空缺实例
+CAREER-002,PROPOSED,正文+05,`eligible/unknown/ineligible`资格仅允许进入申请，不产生就业；学历采用earnedCredential，skills/experience来自实际完成回执。,education.credential,apply_job,ACT012,无,无实际回执,-,BLOCKED,缺三态资格评估及历史适用区间
+CAREER-003,PROPOSED,正文+05,`discovered→applied_or_referred→reviewed→offered→accepted→reported→active`是**候选状态机**；因时代存在安置、介绍、招工、考试等分支，不要求每条历史路径经历所有节点，跳过必须有制度映射。,contracts.startReceipt,job_offer_and_accept,ACT012/ACT013,lab.apply: apply offer accept report,receipts.body / apply offer accept report,01,局部夹具覆盖,缺介绍与安置等时代分支及审批者
+CAREER-004,PROPOSED,正文+05,"每一次雇佣/任职单独保存`employmentId,employerId,roleId,entryReceiptId,start,end,status`，不能覆写旧履历。",contracts.startReceipt,begin_employment,ACT013,lab.apply: report transfer,receipts.body / report transfer,01/06,局部夹具覆盖,缺岗位及结束回执字段
+CAREER-005,PROPOSED,正文+05,薪酬约定`payObligation`→计算应付`payable`→支付行为`settled`；只有到账日记账改变个人现金。欠薪留作债权和雇主应付，不是现收。,contracts.amountDue,accrue_and_pay,ACT013,lab.apply: accrue pay,receipts.body / accrue pay,05,局部夹具覆盖,缺工资周期及薪酬约定版本
+CAREER-006,PROPOSED,正文+05,"实际工作实践记录`workTask{actor,jobId,subtype,effort,completionReceipt,result}`；只任职或推进年份不给技能。",evidence.subtype,complete_work_task,ACT015,lab.apply: work,receipts.body / work,03/04,局部夹具覆盖,缺工时与任务质量
+CAREER-007,PROPOSED,正文补录,工作表现来源任务交付、工作质量、可靠性、协作、风险记录，岗位特定权重需日后测试，不直接等于天赋倍率。,evidence.receiptId,待定义子动作,ACT015,无,无实际回执,-,BLOCKED,缺岗位表现维度及权重
+CAREER-008,PROPOSED,正文+05,`promotionRequested→evaluated→approved/rejected→effected`；须符合岗位编制/资格/组织决策；晋升申请不自动授职级或能力。,contracts.kind,request_promotion,ACT016,无,无实际回执,-,BLOCKED,缺编制与组织晋升审批
+CAREER-009,PROPOSED,正文+05,转岗保留旧关系的结束/变更回执并创建新岗位关系；新旧工资约定明确生效时点；跨机构调动或岗位调整分别建模。,contracts.startReceipt,transfer_role,ACT014,lab.apply: transfer,receipts.body / transfer,06,局部夹具覆盖,只验证同单位转岗，缺跨单位交接
+CAREER-010,PROPOSED,正文+05,`resigned/contractEnded/dismissed/redundant/laidOff/retired/deceased`等原因区分历史可用词汇和后果；不一概自动获得救济。,contracts.kind,terminate_employment,ACT067,无,无实际回执,-,BLOCKED,缺离职原因及年代对应待遇
+CAREER-011,PROPOSED,正文补录,可再培训、再就业、自营、停工、转行；零学历的真实实践职业路线必须可成立。,persons.skills,待定义子动作,ACT065/ACT012,无,无实际回执,-,BLOCKED,缺职业危机再就业路径
+CAREER-012,PROPOSED,正文补录,退休与返聘/家庭劳动/社区贡献分离，法定资格依时代及身份判断，不自动退役或结清一切账户。,history.localEffective,待定义子动作,ACT066,无,无实际回执,-,BLOCKED,缺退休身份及返聘资格
+CAREER-013,PROPOSED,正文补录,一个任务可能消耗时间、健康精力、家庭陪伴/关系机会成本；不能同一时间全职学习、全职工作、全职创业。,practices.start,待定义子动作,ACT015,lab.apply: work,receipts.body / work,04,局部夹具覆盖,仅工作班次互斥，缺跨系统日程
+CAREER-014,PROPOSED,正文补录,雇主/NPC独立决策有预算、岗位空缺、业务需求、政策和关系边界；不得由玩家按钮生成必然录用。,npcs.goal,待定义子动作,ACT019,lab.apply: offer,receipts.body / offer,01,局部夹具覆盖,仅雇主预算，缺需求和招聘审批模型
+CAREER-015,PROPOSED,正文补录,因果记录必须包含机会来源、申请审批、任职、任务、晋升/退出、薪资应付/实付及NPC影响，各节点独立可查。,causal.sourceReceiptId,待定义子动作,ACT012/ACT013,lab.apply: report work accrue pay transfer,receipts.body / report work accrue pay transfer,15,局部夹具覆盖,缺发现、离职及外部NPC影响链
+CAREER-016,PROPOSED,正文补录,已录用但未到岗、已到岗但无实际工作任务、已工作但未付款，必须是合法且不同的状态。,contracts.paid,待定义子动作,ACT013,lab.apply: accept report work accrue pay,receipts.body / accept report work accrue pay,01/03/05,局部夹具覆盖,缺跨岗位合同有效日期
+CAREER-017,PROPOSED,正文补录,支持岗位仍稳定但企业欠薪、企业停业、经营变更等真实事件及后续追索处理，具体法律待遇按时代证据门控。,contracts.amountDue,待定义子动作,ACT064,lab.apply: accrue pay,receipts.body / accrue pay,05/15,局部夹具覆盖,欠薪保留，缺停业追索
+CAREER-018,PROPOSED,正文补录,无论高学历/普通学历/技能传承/农业经营，各路径均可长期成长；评价不直接改原8项权重。,growth.evidenceIds,待定义子动作,ACT065,无,无实际回执,-,BLOCKED,缺农业及传承长期对照
+BIZ-001,PROPOSED,正文+05,"创业机会有`region,year,industry,policy,marketDemand`；未知准入不能开启经营权限。",history.enabled,discover_business,ACT025/ACT029,lab.apply: form open,receipts.body / form open,07/10,局部夹具覆盖,仅测试许可，缺市场地区来源
+BIZ-002,PROPOSED,正文补录,区分合法的个体、合作、私营等不同历史形式；1988年私营企业制度不能追溯等于1981个体政策。,history.localEffective,待定义子动作,ACT026,无,无实际回执,-,BLOCKED,缺法定经营形态及版本
+BIZ-003,PROPOSED,正文+05,"每企业独立`businessId,legalForm,owners,permits,state,location,openedAt`。",companies.ownerId,form_business,ACT026/ACT029,lab.apply: form open,receipts.body / form open,10,局部夹具覆盖,缺多所有人许可和地点
+BIZ-004,PROPOSED,正文+05,现金与实物出资分别记权属、估值、原来源、到账；投资资金不足不得凭空成功。,journal.source,contribute_capital,ACT037/ACT029,lab.apply: loan invest,receipts.body / loan invest,09,局部夹具覆盖,缺实物出资及估值
+BIZ-005,PROPOSED,正文补录,店铺、设备、雇员、货源、技能、供应及运输需要实际来源与成本、合法时间。,instruments.ownerId,待定义子动作,ACT026,lab.apply: buy,receipts.body / buy,10,局部夹具覆盖,只验证库存采购，缺店铺人力运输
+BIZ-006,PROPOSED,正文+05,订单、履约、交付、收入确认、应收及实际收款分开，不能点击“经营”就生出现金。,contracts.paid,fulfill_order,ACT027,lab.apply: order deliver collect,receipts.body / order deliver collect,10/14,局部夹具覆盖,缺订单、交付及应收实体
+BIZ-007,PROPOSED,正文+05,企业收入/毛利/期间利润/经营现金流/现金余额分别计算；期末须可重建。,journal.amount,close_business_period,ACT030,lab.apply: deliver fee collect,receipts.body / deliver fee collect,10,局部夹具覆盖,缺期间成本及利润表结构
+BIZ-008,PROPOSED,正文+05,合伙人、雇员、客户、供应商为独立NPC，具有意愿、合同、利益、能力与合作/退出决策。不能强制NPC接受投资或借款。,relations.consent,enter_partnership,ACT028,lab.apply: partner order,receipts.body / partner order,08/13,局部夹具覆盖,仅合伙意愿与客户订单，缺员工供应商合同
+BIZ-009,PROPOSED,正文补录,企业负债、私人债务、担保、合同责任按法律形式明确归属；不默认个人替企业清偿或天然免除责任。,instruments.ownerId,待定义子动作,ACT039,lab.apply: loan close,receipts.body / loan close,14,局部夹具覆盖,仅家庭债权保留，缺企业担保责任
+BIZ-010,PROPOSED,正文补录,行业供给/需求、时代物价与经济冲击影响机会但不得用未核准数字冒充真实数据。,history.source,待定义子动作,ACT025,无,无实际回执,-,BLOCKED,缺市场供需及历史价格证据
+BIZ-011,PROPOSED,正文补录,扩张需要追加设备/员工/供应链/资金/治理成本，失败时保留实际结果和历史。,companies.ownerId,待定义子动作,ACT031,无,无实际回执,-,BLOCKED,缺扩张及失败后的资源处置
+BIZ-012,PROPOSED,正文+05,转让/退出/破产/清算必须逐项处理库存、应收、应付、员工、贷款及剩余财产，保留债务与关系后果。,instruments.closing,close_business,ACT032,lab.apply: suspend collect close,receipts.body / suspend collect close,14,局部夹具覆盖,只验证单一业主清算，缺多人分配和破产处理
+BIZ-013,PROPOSED,正文补录,交易须有双边主体与订单/履约回执，交易价格及数量有依据；不允许纯粹随机掉落收入。,journal.receiptId,待定义子动作,ACT027,lab.apply: order deliver collect,receipts.body / order deliver collect,10,局部夹具覆盖,固定数量及价格，无经核准市场报价
+BIZ-014,PROPOSED,正文补录,企业雇佣与职业模块同一合同体系，企业工资支出与员工工资收入必须同事务对应记账。,contracts.companyId,待定义子动作,ACT019,lab.apply: accrue pay,receipts.body / accrue pay,05,局部夹具覆盖,工资双方同账，缺玩家企业雇佣
+BIZ-015,PROPOSED,正文补录,出资分配/分红需独立决策与资金可用性；公司账户余额不能直接成为人物财富。,companies.ownerId,待定义子动作,ACT032,lab.apply: close,receipts.body / close,14,局部夹具覆盖,仅清算余额，缺权益分配决议及分红
+BIZ-016,PROPOSED,正文补录,玩家可以选择小店长期经营、专业合伙或不创业；规模不是唯一成就。,causal.sourceReceiptId,待定义子动作,ACT069/ACT071,lab.apply: advance,receipts.body / advance,15,局部夹具覆盖,缺持续经营多目标成就证据
+ECO-001,PROPOSED,正文+05,账户以ownerId、accountId、currency、openingBalance、status定权属；共享财产需要法律/家庭规则单独说明。,accounts.ownerId,open_account,ACT033,lab.apply: loan invest,receipts.body / loan invest,09,局部夹具覆盖,账户为固定主体，缺币种及共享产权
+ECO-002,PROPOSED,正文+05,"每笔交易`journalId,sourceAccount,targetAccount,amount,currency,contractOrCause,actionReceipt,time`，不得凭点击改现金；多交易对手时需平衡分录/清算账户。",journal.target,transfer_cash,ACT037,lab.apply: loan invest pay collect,receipts.body / loan invest pay collect,05/09/15,局部夹具覆盖,仅双边结算，缺多边清算账户
+ECO-003,PROPOSED,正文+05,工资合同义务、到期应付、拖欠、部分实付、最终清偿分层；未付款不写现金到账。,contracts.paid,payroll_settle,ACT013,lab.apply: accrue pay,receipts.body / accrue pay,05,局部夹具覆盖,缺付款周期与工资欠款追索
+ECO-004,PROPOSED,正文补录,营业收入≠实收，成本与费用区分；现金流、净资产、利润分别派生。,accounts.closing,待定义子动作,ACT030,lab.apply: deliver fee collect,receipts.body / deliver fee collect,10,局部夹具覆盖,缺统一资产负债表
+ECO-005,PROPOSED,正文+05,按家庭人数、年龄、地区、年代、供给和实际责任核算生活消耗；不一定全部是现金支出，实物/单位保障/配给/资源消耗也须记录。,households.members,settle_cost,ACT033,无,无实际回执,-,BLOCKED,缺家庭消费和实物配给责任依据
+ECO-006,PROPOSED,正文+05,借贷包含债权人、债务人、借款本金、利率/约定、生效、结算周期、实际还款；本金偿还与利息成本分列。,instruments.kind,repay_loan,ACT037/ACT039,lab.apply: loan,receipts.body / loan,09/14,局部夹具覆盖,只有借款，缺期限、还本付息
+ECO-007,PROPOSED,正文补录,资产购入/持有/折旧或损耗/转让与所有权转移独立；现金与资产价值不能重复算财富。,instruments.ownerId,待定义子动作,ACT038,无,无实际回执,-,BLOCKED,缺资产持有、损耗与产权转移
+ECO-008,PROPOSED,正文+05,"时代工资、租住、食物、教育、能源、医疗、交通等价格须`region,validFrom,validTo,source,unit,priceType,confidence`；未证实只允许虚构夹具。",history.source,lookup_price,ACT033,无,无实际回执,-,BLOCKED,缺地区价格资料与单位
+ECO-009,PROPOSED,正文补录,名义工资变化不直接等于购买力变化；可在相同口径可靠价格指数取得后计算实际值。,history.precision,待定义子动作,ACT033,无,无实际回执,-,BLOCKED,缺可比价格指数
+ECO-010,PROPOSED,正文补录,家庭教育或创业支持是明确付款、赠与、可追索借款或实物支持，不能把父母全部资产复制给玩家。,accounts.ownerType,待定义子动作,ACT037,lab.apply: loan invest,receipts.body / loan invest,09,局部夹具覆盖,仅可追索家庭借款，缺赠与或实物
+ECO-011,PROPOSED,正文补录,投资/经营损失追溯资产及合同，债务承担随权属与担保；不简单把企业负债扣到玩家身上。,instruments.ownerId,待定义子动作,ACT032,lab.apply: close,receipts.body / close,14,局部夹具覆盖,缺风险担保和企业损失归属
+ECO-012,PROPOSED,正文+05,账务结算按实际期间并幂等；时钟推进无有效交易事件不得自动加钱或扣钱。周期费用可由授权的实际义务生成一次支付/资源消耗回执。,receipts.actionInstanceId,settle_period,ACT030,lab.apply: accrue fee advance,receipts.body / accrue fee advance,04/11/15,局部夹具覆盖,缺多期间授权费用策略
+ECO-013,PROPOSED,正文+05,snapshot、journal、obligation、RNG、receipt、evidence、revision在一个业务事务原子落盘；失败全回滚。,meta.revision,commit_action,共用,lab.execute,receipts.body / execute,11/12,局部夹具覆盖,仅SQLite，未验证浏览器存储
+ECO-014,PROPOSED,正文+05,玩家可查看收入、消费、储蓄、债务、资产变动来源；回忆只引用真实因果。,journal.receiptId,explain_balance,ACT030,lab.execute,receipts.body / execute,15,局部夹具覆盖,可从回执重建余额，缺玩家查询界面
+ECO-015,PROPOSED,正文补录,长期应收应付、坏账、欠薪及破产需要独立结算状态，不能无原因自动消失。,contracts.amountDue,待定义子动作,ACT039,lab.apply: accrue collect,receipts.body / accrue collect,05/10/14,局部夹具覆盖,缺坏账及破产处理
+ECO-016,PROPOSED,正文补录,历史工资或物价使用采样口径，统计平均数不得当作人人薪酬；制度性实物福利也不能全部按市场价格处理。,history.source,待定义子动作,ACT033,无,无实际回执,-,BLOCKED,缺地区工资样本及福利计价口径

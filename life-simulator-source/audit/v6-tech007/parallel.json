@@ -1,0 +1,2568 @@
+{
+  "work": {
+    "initial": {
+      "mode": "FICTIONAL-QA-ONLY",
+      "year": 0,
+      "revision": 0,
+      "rng": 54,
+      "cash": {
+        "person": 300,
+        "family": 1200,
+        "firm": 0,
+        "employer": 20000,
+        "supplier": 0,
+        "client": 20000,
+        "partner": 100
+      },
+      "journal": [],
+      "history": [],
+      "application": "none",
+      "skills": 0,
+      "tasks": [],
+      "payroll": {},
+      "permit": true,
+      "familyConsent": true,
+      "familyLoan": 0,
+      "capital": {},
+      "firm": "absent",
+      "stock": 0,
+      "orders": {},
+      "sales": 0,
+      "cogs": 0,
+      "expense": 0,
+      "partnerships": [],
+      "people": {
+        "partner": {
+          "alive": true,
+          "goal": "trade",
+          "available": 60,
+          "minimumReserve": 30
+        },
+        "client": {
+          "alive": true,
+          "demand": 1
+        }
+      },
+      "events": []
+    },
+    "checkpoints": {
+      "1": {
+        "cash": {
+          "person": 340,
+          "family": 1200,
+          "firm": 0,
+          "employer": 19960,
+          "supplier": 0,
+          "client": 20000,
+          "partner": 100
+        },
+        "familyLoan": 0,
+        "firm": "absent",
+        "history": [
+          {
+            "id": "4-report",
+            "role": "worker",
+            "employer": "employer",
+            "start": 0,
+            "end": null,
+            "endReceipt": null,
+            "rate": 100
+          }
+        ],
+        "skills": 1,
+        "payroll": {
+          "6-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 40,
+            "source": "7-accrue"
+          }
+        },
+        "sales": 0,
+        "cogs": 0,
+        "expense": 0,
+        "orders": {},
+        "revision": 8,
+        "rng": 482305694,
+        "lastReceipt": "8-pay"
+      },
+      "3": {
+        "cash": {
+          "person": 590,
+          "family": 1200,
+          "firm": 0,
+          "employer": 19710,
+          "supplier": 0,
+          "client": 20000,
+          "partner": 100
+        },
+        "familyLoan": 0,
+        "firm": "absent",
+        "history": [
+          {
+            "id": "4-report",
+            "role": "worker",
+            "employer": "employer",
+            "start": 0,
+            "end": 2,
+            "endReceipt": "13-transfer",
+            "rate": 100
+          },
+          {
+            "id": "13-transfer",
+            "role": "lead",
+            "employer": "employer",
+            "start": 2,
+            "end": null,
+            "endReceipt": null,
+            "rate": 150
+          }
+        ],
+        "skills": 3,
+        "payroll": {
+          "6-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 40,
+            "source": "7-accrue"
+          },
+          "10-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 100,
+            "source": "11-accrue"
+          },
+          "15-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "16-accrue"
+          }
+        },
+        "sales": 0,
+        "cogs": 0,
+        "expense": 0,
+        "orders": {},
+        "revision": 17,
+        "rng": 4200737197,
+        "lastReceipt": "17-pay"
+      },
+      "5": {
+        "cash": {
+          "person": 890,
+          "family": 1200,
+          "firm": 0,
+          "employer": 19410,
+          "supplier": 0,
+          "client": 20000,
+          "partner": 100
+        },
+        "familyLoan": 0,
+        "firm": "absent",
+        "history": [
+          {
+            "id": "4-report",
+            "role": "worker",
+            "employer": "employer",
+            "start": 0,
+            "end": 2,
+            "endReceipt": "13-transfer",
+            "rate": 100
+          },
+          {
+            "id": "13-transfer",
+            "role": "lead",
+            "employer": "employer",
+            "start": 2,
+            "end": null,
+            "endReceipt": null,
+            "rate": 150
+          }
+        ],
+        "skills": 5,
+        "payroll": {
+          "6-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 40,
+            "source": "7-accrue"
+          },
+          "10-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 100,
+            "source": "11-accrue"
+          },
+          "15-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "16-accrue"
+          },
+          "19-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "20-accrue"
+          },
+          "23-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "24-accrue"
+          }
+        },
+        "sales": 0,
+        "cogs": 0,
+        "expense": 0,
+        "orders": {},
+        "revision": 25,
+        "rng": 1511374581,
+        "lastReceipt": "25-pay"
+      },
+      "10": {
+        "cash": {
+          "person": 1640,
+          "family": 1200,
+          "firm": 0,
+          "employer": 18660,
+          "supplier": 0,
+          "client": 20000,
+          "partner": 100
+        },
+        "familyLoan": 0,
+        "firm": "absent",
+        "history": [
+          {
+            "id": "4-report",
+            "role": "worker",
+            "employer": "employer",
+            "start": 0,
+            "end": 2,
+            "endReceipt": "13-transfer",
+            "rate": 100
+          },
+          {
+            "id": "13-transfer",
+            "role": "lead",
+            "employer": "employer",
+            "start": 2,
+            "end": null,
+            "endReceipt": null,
+            "rate": 150
+          }
+        ],
+        "skills": 10,
+        "payroll": {
+          "6-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 40,
+            "source": "7-accrue"
+          },
+          "10-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 100,
+            "source": "11-accrue"
+          },
+          "15-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "16-accrue"
+          },
+          "19-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "20-accrue"
+          },
+          "23-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "24-accrue"
+          },
+          "27-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "28-accrue"
+          },
+          "31-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "32-accrue"
+          },
+          "35-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "36-accrue"
+          },
+          "39-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "40-accrue"
+          },
+          "43-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "44-accrue"
+          }
+        },
+        "sales": 0,
+        "cogs": 0,
+        "expense": 0,
+        "orders": {},
+        "revision": 45,
+        "rng": 2983126409,
+        "lastReceipt": "45-pay"
+      },
+      "20": {
+        "cash": {
+          "person": 3140,
+          "family": 1200,
+          "firm": 0,
+          "employer": 17160,
+          "supplier": 0,
+          "client": 20000,
+          "partner": 100
+        },
+        "familyLoan": 0,
+        "firm": "absent",
+        "history": [
+          {
+            "id": "4-report",
+            "role": "worker",
+            "employer": "employer",
+            "start": 0,
+            "end": 2,
+            "endReceipt": "13-transfer",
+            "rate": 100
+          },
+          {
+            "id": "13-transfer",
+            "role": "lead",
+            "employer": "employer",
+            "start": 2,
+            "end": null,
+            "endReceipt": null,
+            "rate": 150
+          }
+        ],
+        "skills": 20,
+        "payroll": {
+          "6-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 40,
+            "source": "7-accrue"
+          },
+          "10-work": {
+            "job": "4-report",
+            "due": 100,
+            "paid": 100,
+            "source": "11-accrue"
+          },
+          "15-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "16-accrue"
+          },
+          "19-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "20-accrue"
+          },
+          "23-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "24-accrue"
+          },
+          "27-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "28-accrue"
+          },
+          "31-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "32-accrue"
+          },
+          "35-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "36-accrue"
+          },
+          "39-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "40-accrue"
+          },
+          "43-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "44-accrue"
+          },
+          "47-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "48-accrue"
+          },
+          "51-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "52-accrue"
+          },
+          "55-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "56-accrue"
+          },
+          "59-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "60-accrue"
+          },
+          "63-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "64-accrue"
+          },
+          "67-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "68-accrue"
+          },
+          "71-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "72-accrue"
+          },
+          "75-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "76-accrue"
+          },
+          "79-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "80-accrue"
+          },
+          "83-work": {
+            "job": "13-transfer",
+            "due": 150,
+            "paid": 150,
+            "source": "84-accrue"
+          }
+        },
+        "sales": 0,
+        "cogs": 0,
+        "expense": 0,
+        "orders": {},
+        "revision": 85,
+        "rng": 338326385,
+        "lastReceipt": "85-pay"
+      }
+    },
+    "events": [
+      {
+        "id": "1-apply",
+        "action": "apply",
+        "year": 0,
+        "revision": 1,
+        "params": {},
+        "parent": null,
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "2-offer",
+        "action": "offer",
+        "year": 0,
+        "revision": 2,
+        "params": {},
+        "parent": "1-apply",
+        "sources": [
+          "1-apply"
+        ],
+        "postings": []
+      },
+      {
+        "id": "3-accept",
+        "action": "accept",
+        "year": 0,
+        "revision": 3,
+        "params": {},
+        "parent": "2-offer",
+        "sources": [
+          "2-offer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "4-report",
+        "action": "report",
+        "year": 0,
+        "revision": 4,
+        "params": {},
+        "parent": "3-accept",
+        "sources": [
+          "3-accept"
+        ],
+        "postings": []
+      },
+      {
+        "id": "5-advance",
+        "action": "advance",
+        "year": 1,
+        "revision": 5,
+        "params": {},
+        "parent": "4-report",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "6-work",
+        "action": "work",
+        "year": 1,
+        "revision": 6,
+        "params": {},
+        "parent": "5-advance",
+        "sources": [
+          "4-report"
+        ],
+        "postings": []
+      },
+      {
+        "id": "7-accrue",
+        "action": "accrue",
+        "year": 1,
+        "revision": 7,
+        "params": {},
+        "parent": "6-work",
+        "sources": [
+          "4-report",
+          "6-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "8-pay",
+        "action": "pay",
+        "year": 1,
+        "revision": 8,
+        "params": {
+          "task": "6-work",
+          "amount": 40
+        },
+        "parent": "7-accrue",
+        "sources": [
+          "7-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "8-pay",
+            "year": 1,
+            "source": "employer",
+            "target": "person",
+            "amount": 40,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "9-advance",
+        "action": "advance",
+        "year": 2,
+        "revision": 9,
+        "params": {},
+        "parent": "8-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "10-work",
+        "action": "work",
+        "year": 2,
+        "revision": 10,
+        "params": {},
+        "parent": "9-advance",
+        "sources": [
+          "4-report"
+        ],
+        "postings": []
+      },
+      {
+        "id": "11-accrue",
+        "action": "accrue",
+        "year": 2,
+        "revision": 11,
+        "params": {},
+        "parent": "10-work",
+        "sources": [
+          "4-report",
+          "10-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "12-pay",
+        "action": "pay",
+        "year": 2,
+        "revision": 12,
+        "params": {
+          "task": "10-work",
+          "amount": 100
+        },
+        "parent": "11-accrue",
+        "sources": [
+          "11-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "12-pay",
+            "year": 2,
+            "source": "employer",
+            "target": "person",
+            "amount": 100,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "13-transfer",
+        "action": "transfer",
+        "year": 2,
+        "revision": 13,
+        "params": {},
+        "parent": "12-pay",
+        "sources": [
+          "6-work",
+          "10-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "14-advance",
+        "action": "advance",
+        "year": 3,
+        "revision": 14,
+        "params": {},
+        "parent": "13-transfer",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "15-work",
+        "action": "work",
+        "year": 3,
+        "revision": 15,
+        "params": {},
+        "parent": "14-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "16-accrue",
+        "action": "accrue",
+        "year": 3,
+        "revision": 16,
+        "params": {},
+        "parent": "15-work",
+        "sources": [
+          "13-transfer",
+          "15-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "17-pay",
+        "action": "pay",
+        "year": 3,
+        "revision": 17,
+        "params": {
+          "task": "15-work",
+          "amount": 150
+        },
+        "parent": "16-accrue",
+        "sources": [
+          "16-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "17-pay",
+            "year": 3,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "18-advance",
+        "action": "advance",
+        "year": 4,
+        "revision": 18,
+        "params": {},
+        "parent": "17-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "19-work",
+        "action": "work",
+        "year": 4,
+        "revision": 19,
+        "params": {},
+        "parent": "18-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "20-accrue",
+        "action": "accrue",
+        "year": 4,
+        "revision": 20,
+        "params": {},
+        "parent": "19-work",
+        "sources": [
+          "13-transfer",
+          "19-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "21-pay",
+        "action": "pay",
+        "year": 4,
+        "revision": 21,
+        "params": {
+          "task": "19-work",
+          "amount": 150
+        },
+        "parent": "20-accrue",
+        "sources": [
+          "20-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "21-pay",
+            "year": 4,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "22-advance",
+        "action": "advance",
+        "year": 5,
+        "revision": 22,
+        "params": {},
+        "parent": "21-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "23-work",
+        "action": "work",
+        "year": 5,
+        "revision": 23,
+        "params": {},
+        "parent": "22-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "24-accrue",
+        "action": "accrue",
+        "year": 5,
+        "revision": 24,
+        "params": {},
+        "parent": "23-work",
+        "sources": [
+          "13-transfer",
+          "23-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "25-pay",
+        "action": "pay",
+        "year": 5,
+        "revision": 25,
+        "params": {
+          "task": "23-work",
+          "amount": 150
+        },
+        "parent": "24-accrue",
+        "sources": [
+          "24-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "25-pay",
+            "year": 5,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "26-advance",
+        "action": "advance",
+        "year": 6,
+        "revision": 26,
+        "params": {},
+        "parent": "25-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "27-work",
+        "action": "work",
+        "year": 6,
+        "revision": 27,
+        "params": {},
+        "parent": "26-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "28-accrue",
+        "action": "accrue",
+        "year": 6,
+        "revision": 28,
+        "params": {},
+        "parent": "27-work",
+        "sources": [
+          "13-transfer",
+          "27-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "29-pay",
+        "action": "pay",
+        "year": 6,
+        "revision": 29,
+        "params": {
+          "task": "27-work",
+          "amount": 150
+        },
+        "parent": "28-accrue",
+        "sources": [
+          "28-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "29-pay",
+            "year": 6,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "30-advance",
+        "action": "advance",
+        "year": 7,
+        "revision": 30,
+        "params": {},
+        "parent": "29-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "31-work",
+        "action": "work",
+        "year": 7,
+        "revision": 31,
+        "params": {},
+        "parent": "30-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "32-accrue",
+        "action": "accrue",
+        "year": 7,
+        "revision": 32,
+        "params": {},
+        "parent": "31-work",
+        "sources": [
+          "13-transfer",
+          "31-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "33-pay",
+        "action": "pay",
+        "year": 7,
+        "revision": 33,
+        "params": {
+          "task": "31-work",
+          "amount": 150
+        },
+        "parent": "32-accrue",
+        "sources": [
+          "32-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "33-pay",
+            "year": 7,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "34-advance",
+        "action": "advance",
+        "year": 8,
+        "revision": 34,
+        "params": {},
+        "parent": "33-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "35-work",
+        "action": "work",
+        "year": 8,
+        "revision": 35,
+        "params": {},
+        "parent": "34-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "36-accrue",
+        "action": "accrue",
+        "year": 8,
+        "revision": 36,
+        "params": {},
+        "parent": "35-work",
+        "sources": [
+          "13-transfer",
+          "35-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "37-pay",
+        "action": "pay",
+        "year": 8,
+        "revision": 37,
+        "params": {
+          "task": "35-work",
+          "amount": 150
+        },
+        "parent": "36-accrue",
+        "sources": [
+          "36-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "37-pay",
+            "year": 8,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "38-advance",
+        "action": "advance",
+        "year": 9,
+        "revision": 38,
+        "params": {},
+        "parent": "37-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "39-work",
+        "action": "work",
+        "year": 9,
+        "revision": 39,
+        "params": {},
+        "parent": "38-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "40-accrue",
+        "action": "accrue",
+        "year": 9,
+        "revision": 40,
+        "params": {},
+        "parent": "39-work",
+        "sources": [
+          "13-transfer",
+          "39-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "41-pay",
+        "action": "pay",
+        "year": 9,
+        "revision": 41,
+        "params": {
+          "task": "39-work",
+          "amount": 150
+        },
+        "parent": "40-accrue",
+        "sources": [
+          "40-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "41-pay",
+            "year": 9,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "42-advance",
+        "action": "advance",
+        "year": 10,
+        "revision": 42,
+        "params": {},
+        "parent": "41-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "43-work",
+        "action": "work",
+        "year": 10,
+        "revision": 43,
+        "params": {},
+        "parent": "42-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "44-accrue",
+        "action": "accrue",
+        "year": 10,
+        "revision": 44,
+        "params": {},
+        "parent": "43-work",
+        "sources": [
+          "13-transfer",
+          "43-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "45-pay",
+        "action": "pay",
+        "year": 10,
+        "revision": 45,
+        "params": {
+          "task": "43-work",
+          "amount": 150
+        },
+        "parent": "44-accrue",
+        "sources": [
+          "44-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "45-pay",
+            "year": 10,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "46-advance",
+        "action": "advance",
+        "year": 11,
+        "revision": 46,
+        "params": {},
+        "parent": "45-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "47-work",
+        "action": "work",
+        "year": 11,
+        "revision": 47,
+        "params": {},
+        "parent": "46-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "48-accrue",
+        "action": "accrue",
+        "year": 11,
+        "revision": 48,
+        "params": {},
+        "parent": "47-work",
+        "sources": [
+          "13-transfer",
+          "47-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "49-pay",
+        "action": "pay",
+        "year": 11,
+        "revision": 49,
+        "params": {
+          "task": "47-work",
+          "amount": 150
+        },
+        "parent": "48-accrue",
+        "sources": [
+          "48-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "49-pay",
+            "year": 11,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "50-advance",
+        "action": "advance",
+        "year": 12,
+        "revision": 50,
+        "params": {},
+        "parent": "49-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "51-work",
+        "action": "work",
+        "year": 12,
+        "revision": 51,
+        "params": {},
+        "parent": "50-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "52-accrue",
+        "action": "accrue",
+        "year": 12,
+        "revision": 52,
+        "params": {},
+        "parent": "51-work",
+        "sources": [
+          "13-transfer",
+          "51-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "53-pay",
+        "action": "pay",
+        "year": 12,
+        "revision": 53,
+        "params": {
+          "task": "51-work",
+          "amount": 150
+        },
+        "parent": "52-accrue",
+        "sources": [
+          "52-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "53-pay",
+            "year": 12,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "54-advance",
+        "action": "advance",
+        "year": 13,
+        "revision": 54,
+        "params": {},
+        "parent": "53-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "55-work",
+        "action": "work",
+        "year": 13,
+        "revision": 55,
+        "params": {},
+        "parent": "54-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "56-accrue",
+        "action": "accrue",
+        "year": 13,
+        "revision": 56,
+        "params": {},
+        "parent": "55-work",
+        "sources": [
+          "13-transfer",
+          "55-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "57-pay",
+        "action": "pay",
+        "year": 13,
+        "revision": 57,
+        "params": {
+          "task": "55-work",
+          "amount": 150
+        },
+        "parent": "56-accrue",
+        "sources": [
+          "56-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "57-pay",
+            "year": 13,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "58-advance",
+        "action": "advance",
+        "year": 14,
+        "revision": 58,
+        "params": {},
+        "parent": "57-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "59-work",
+        "action": "work",
+        "year": 14,
+        "revision": 59,
+        "params": {},
+        "parent": "58-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "60-accrue",
+        "action": "accrue",
+        "year": 14,
+        "revision": 60,
+        "params": {},
+        "parent": "59-work",
+        "sources": [
+          "13-transfer",
+          "59-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "61-pay",
+        "action": "pay",
+        "year": 14,
+        "revision": 61,
+        "params": {
+          "task": "59-work",
+          "amount": 150
+        },
+        "parent": "60-accrue",
+        "sources": [
+          "60-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "61-pay",
+            "year": 14,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "62-advance",
+        "action": "advance",
+        "year": 15,
+        "revision": 62,
+        "params": {},
+        "parent": "61-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "63-work",
+        "action": "work",
+        "year": 15,
+        "revision": 63,
+        "params": {},
+        "parent": "62-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "64-accrue",
+        "action": "accrue",
+        "year": 15,
+        "revision": 64,
+        "params": {},
+        "parent": "63-work",
+        "sources": [
+          "13-transfer",
+          "63-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "65-pay",
+        "action": "pay",
+        "year": 15,
+        "revision": 65,
+        "params": {
+          "task": "63-work",
+          "amount": 150
+        },
+        "parent": "64-accrue",
+        "sources": [
+          "64-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "65-pay",
+            "year": 15,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "66-advance",
+        "action": "advance",
+        "year": 16,
+        "revision": 66,
+        "params": {},
+        "parent": "65-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "67-work",
+        "action": "work",
+        "year": 16,
+        "revision": 67,
+        "params": {},
+        "parent": "66-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "68-accrue",
+        "action": "accrue",
+        "year": 16,
+        "revision": 68,
+        "params": {},
+        "parent": "67-work",
+        "sources": [
+          "13-transfer",
+          "67-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "69-pay",
+        "action": "pay",
+        "year": 16,
+        "revision": 69,
+        "params": {
+          "task": "67-work",
+          "amount": 150
+        },
+        "parent": "68-accrue",
+        "sources": [
+          "68-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "69-pay",
+            "year": 16,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "70-advance",
+        "action": "advance",
+        "year": 17,
+        "revision": 70,
+        "params": {},
+        "parent": "69-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "71-work",
+        "action": "work",
+        "year": 17,
+        "revision": 71,
+        "params": {},
+        "parent": "70-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "72-accrue",
+        "action": "accrue",
+        "year": 17,
+        "revision": 72,
+        "params": {},
+        "parent": "71-work",
+        "sources": [
+          "13-transfer",
+          "71-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "73-pay",
+        "action": "pay",
+        "year": 17,
+        "revision": 73,
+        "params": {
+          "task": "71-work",
+          "amount": 150
+        },
+        "parent": "72-accrue",
+        "sources": [
+          "72-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "73-pay",
+            "year": 17,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "74-advance",
+        "action": "advance",
+        "year": 18,
+        "revision": 74,
+        "params": {},
+        "parent": "73-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "75-work",
+        "action": "work",
+        "year": 18,
+        "revision": 75,
+        "params": {},
+        "parent": "74-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "76-accrue",
+        "action": "accrue",
+        "year": 18,
+        "revision": 76,
+        "params": {},
+        "parent": "75-work",
+        "sources": [
+          "13-transfer",
+          "75-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "77-pay",
+        "action": "pay",
+        "year": 18,
+        "revision": 77,
+        "params": {
+          "task": "75-work",
+          "amount": 150
+        },
+        "parent": "76-accrue",
+        "sources": [
+          "76-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "77-pay",
+            "year": 18,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "78-advance",
+        "action": "advance",
+        "year": 19,
+        "revision": 78,
+        "params": {},
+        "parent": "77-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "79-work",
+        "action": "work",
+        "year": 19,
+        "revision": 79,
+        "params": {},
+        "parent": "78-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "80-accrue",
+        "action": "accrue",
+        "year": 19,
+        "revision": 80,
+        "params": {},
+        "parent": "79-work",
+        "sources": [
+          "13-transfer",
+          "79-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "81-pay",
+        "action": "pay",
+        "year": 19,
+        "revision": 81,
+        "params": {
+          "task": "79-work",
+          "amount": 150
+        },
+        "parent": "80-accrue",
+        "sources": [
+          "80-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "81-pay",
+            "year": 19,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      },
+      {
+        "id": "82-advance",
+        "action": "advance",
+        "year": 20,
+        "revision": 82,
+        "params": {},
+        "parent": "81-pay",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "83-work",
+        "action": "work",
+        "year": 20,
+        "revision": 83,
+        "params": {},
+        "parent": "82-advance",
+        "sources": [
+          "13-transfer"
+        ],
+        "postings": []
+      },
+      {
+        "id": "84-accrue",
+        "action": "accrue",
+        "year": 20,
+        "revision": 84,
+        "params": {},
+        "parent": "83-work",
+        "sources": [
+          "13-transfer",
+          "83-work"
+        ],
+        "postings": []
+      },
+      {
+        "id": "85-pay",
+        "action": "pay",
+        "year": 20,
+        "revision": 85,
+        "params": {
+          "task": "83-work",
+          "amount": 150
+        },
+        "parent": "84-accrue",
+        "sources": [
+          "84-accrue"
+        ],
+        "postings": [
+          {
+            "receipt": "85-pay",
+            "year": 20,
+            "source": "employer",
+            "target": "person",
+            "amount": 150,
+            "kind": "payroll"
+          }
+        ]
+      }
+    ],
+    "journal": [
+      {
+        "receipt": "8-pay",
+        "year": 1,
+        "source": "employer",
+        "target": "person",
+        "amount": 40,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "12-pay",
+        "year": 2,
+        "source": "employer",
+        "target": "person",
+        "amount": 100,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "17-pay",
+        "year": 3,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "21-pay",
+        "year": 4,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "25-pay",
+        "year": 5,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "29-pay",
+        "year": 6,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "33-pay",
+        "year": 7,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "37-pay",
+        "year": 8,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "41-pay",
+        "year": 9,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "45-pay",
+        "year": 10,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "49-pay",
+        "year": 11,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "53-pay",
+        "year": 12,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "57-pay",
+        "year": 13,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "61-pay",
+        "year": 14,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "65-pay",
+        "year": 15,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "69-pay",
+        "year": 16,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "73-pay",
+        "year": 17,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "77-pay",
+        "year": 18,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "81-pay",
+        "year": 19,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      },
+      {
+        "receipt": "85-pay",
+        "year": 20,
+        "source": "employer",
+        "target": "person",
+        "amount": 150,
+        "kind": "payroll"
+      }
+    ]
+  },
+  "business": {
+    "initial": {
+      "mode": "FICTIONAL-QA-ONLY",
+      "year": 0,
+      "revision": 0,
+      "rng": 54,
+      "cash": {
+        "person": 300,
+        "family": 1200,
+        "firm": 0,
+        "employer": 20000,
+        "supplier": 0,
+        "client": 20000,
+        "partner": 100
+      },
+      "journal": [],
+      "history": [],
+      "application": "none",
+      "skills": 0,
+      "tasks": [],
+      "payroll": {},
+      "permit": true,
+      "familyConsent": true,
+      "familyLoan": 0,
+      "capital": {},
+      "firm": "absent",
+      "stock": 0,
+      "orders": {},
+      "sales": 0,
+      "cogs": 0,
+      "expense": 0,
+      "partnerships": [],
+      "people": {
+        "partner": {
+          "alive": true,
+          "goal": "trade",
+          "available": 60,
+          "minimumReserve": 30
+        },
+        "client": {
+          "alive": true,
+          "demand": 1
+        }
+      },
+      "events": []
+    },
+    "checkpoints": {
+      "1": {
+        "cash": {
+          "person": 100,
+          "family": 600,
+          "firm": 750,
+          "employer": 20000,
+          "supplier": 750,
+          "client": 19300,
+          "partner": 100
+        },
+        "familyLoan": 600,
+        "firm": "operating",
+        "history": [],
+        "skills": 0,
+        "payroll": {},
+        "sales": 1000,
+        "cogs": 600,
+        "expense": 150,
+        "orders": {
+          "6-order": {
+            "customer": "client",
+            "price": 1000,
+            "delivered": true,
+            "collected": 700
+          }
+        },
+        "revision": 10,
+        "rng": 2937827200,
+        "lastReceipt": "10-advance"
+      },
+      "3": {
+        "cash": {
+          "person": 100,
+          "family": 600,
+          "firm": 750,
+          "employer": 20000,
+          "supplier": 750,
+          "client": 19300,
+          "partner": 100
+        },
+        "familyLoan": 600,
+        "firm": "operating",
+        "history": [],
+        "skills": 0,
+        "payroll": {},
+        "sales": 1000,
+        "cogs": 600,
+        "expense": 150,
+        "orders": {
+          "6-order": {
+            "customer": "client",
+            "price": 1000,
+            "delivered": true,
+            "collected": 700
+          }
+        },
+        "revision": 12,
+        "rng": 3081307314,
+        "lastReceipt": "12-advance"
+      },
+      "5": {
+        "cash": {
+          "person": 1150,
+          "family": 600,
+          "firm": 0,
+          "employer": 20000,
+          "supplier": 750,
+          "client": 19000,
+          "partner": 100
+        },
+        "familyLoan": 600,
+        "firm": "closed",
+        "history": [],
+        "skills": 0,
+        "payroll": {},
+        "sales": 1000,
+        "cogs": 600,
+        "expense": 150,
+        "orders": {
+          "6-order": {
+            "customer": "client",
+            "price": 1000,
+            "delivered": true,
+            "collected": 1000
+          }
+        },
+        "revision": 17,
+        "rng": 4200737197,
+        "lastReceipt": "17-close"
+      },
+      "10": {
+        "cash": {
+          "person": 1150,
+          "family": 600,
+          "firm": 0,
+          "employer": 20000,
+          "supplier": 750,
+          "client": 19000,
+          "partner": 100
+        },
+        "familyLoan": 600,
+        "firm": "closed",
+        "history": [],
+        "skills": 0,
+        "payroll": {},
+        "sales": 1000,
+        "cogs": 600,
+        "expense": 150,
+        "orders": {
+          "6-order": {
+            "customer": "client",
+            "price": 1000,
+            "delivered": true,
+            "collected": 1000
+          }
+        },
+        "revision": 22,
+        "rng": 4013486300,
+        "lastReceipt": "22-advance"
+      },
+      "20": {
+        "cash": {
+          "person": 1150,
+          "family": 600,
+          "firm": 0,
+          "employer": 20000,
+          "supplier": 750,
+          "client": 19000,
+          "partner": 100
+        },
+        "familyLoan": 600,
+        "firm": "closed",
+        "history": [],
+        "skills": 0,
+        "payroll": {},
+        "sales": 1000,
+        "cogs": 600,
+        "expense": 150,
+        "orders": {
+          "6-order": {
+            "customer": "client",
+            "price": 1000,
+            "delivered": true,
+            "collected": 1000
+          }
+        },
+        "revision": 32,
+        "rng": 1712646102,
+        "lastReceipt": "32-advance"
+      }
+    },
+    "events": [
+      {
+        "id": "1-form",
+        "action": "form",
+        "year": 0,
+        "revision": 1,
+        "params": {},
+        "parent": null,
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "2-loan",
+        "action": "loan",
+        "year": 0,
+        "revision": 2,
+        "params": {},
+        "parent": "1-form",
+        "sources": [],
+        "postings": [
+          {
+            "receipt": "2-loan",
+            "year": 0,
+            "source": "family",
+            "target": "person",
+            "amount": 600,
+            "kind": "family loan"
+          }
+        ]
+      },
+      {
+        "id": "3-invest",
+        "action": "invest",
+        "year": 0,
+        "revision": 3,
+        "params": {},
+        "parent": "2-loan",
+        "sources": [
+          "1-form",
+          "2-loan"
+        ],
+        "postings": [
+          {
+            "receipt": "3-invest",
+            "year": 0,
+            "source": "person",
+            "target": "firm",
+            "amount": 800,
+            "kind": "owner capital"
+          }
+        ]
+      },
+      {
+        "id": "4-open",
+        "action": "open",
+        "year": 0,
+        "revision": 4,
+        "params": {},
+        "parent": "3-invest",
+        "sources": [
+          "1-form",
+          "3-invest"
+        ],
+        "postings": []
+      },
+      {
+        "id": "5-buy",
+        "action": "buy",
+        "year": 0,
+        "revision": 5,
+        "params": {},
+        "parent": "4-open",
+        "sources": [
+          "4-open"
+        ],
+        "postings": [
+          {
+            "receipt": "5-buy",
+            "year": 0,
+            "source": "firm",
+            "target": "supplier",
+            "amount": 600,
+            "kind": "stock purchase"
+          }
+        ]
+      },
+      {
+        "id": "6-order",
+        "action": "order",
+        "year": 0,
+        "revision": 6,
+        "params": {},
+        "parent": "5-buy",
+        "sources": [
+          "5-buy"
+        ],
+        "postings": []
+      },
+      {
+        "id": "7-deliver",
+        "action": "deliver",
+        "year": 0,
+        "revision": 7,
+        "params": {
+          "order": "6-order"
+        },
+        "parent": "6-order",
+        "sources": [
+          "6-order"
+        ],
+        "postings": []
+      },
+      {
+        "id": "8-collect",
+        "action": "collect",
+        "year": 0,
+        "revision": 8,
+        "params": {
+          "order": "6-order",
+          "amount": 700
+        },
+        "parent": "7-deliver",
+        "sources": [
+          "6-order",
+          "7-deliver"
+        ],
+        "postings": [
+          {
+            "receipt": "8-collect",
+            "year": 0,
+            "source": "client",
+            "target": "firm",
+            "amount": 700,
+            "kind": "customer collection"
+          }
+        ]
+      },
+      {
+        "id": "9-fee",
+        "action": "fee",
+        "year": 0,
+        "revision": 9,
+        "params": {},
+        "parent": "8-collect",
+        "sources": [],
+        "postings": [
+          {
+            "receipt": "9-fee",
+            "year": 0,
+            "source": "firm",
+            "target": "supplier",
+            "amount": 150,
+            "kind": "operations"
+          }
+        ]
+      },
+      {
+        "id": "10-advance",
+        "action": "advance",
+        "year": 1,
+        "revision": 10,
+        "params": {},
+        "parent": "9-fee",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "11-advance",
+        "action": "advance",
+        "year": 2,
+        "revision": 11,
+        "params": {},
+        "parent": "10-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "12-advance",
+        "action": "advance",
+        "year": 3,
+        "revision": 12,
+        "params": {},
+        "parent": "11-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "13-advance",
+        "action": "advance",
+        "year": 4,
+        "revision": 13,
+        "params": {},
+        "parent": "12-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "14-advance",
+        "action": "advance",
+        "year": 5,
+        "revision": 14,
+        "params": {},
+        "parent": "13-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "15-suspend",
+        "action": "suspend",
+        "year": 5,
+        "revision": 15,
+        "params": {},
+        "parent": "14-advance",
+        "sources": [
+          "4-open"
+        ],
+        "postings": []
+      },
+      {
+        "id": "16-collect",
+        "action": "collect",
+        "year": 5,
+        "revision": 16,
+        "params": {
+          "order": "6-order",
+          "amount": 300
+        },
+        "parent": "15-suspend",
+        "sources": [
+          "6-order",
+          "7-deliver"
+        ],
+        "postings": [
+          {
+            "receipt": "16-collect",
+            "year": 5,
+            "source": "client",
+            "target": "firm",
+            "amount": 300,
+            "kind": "customer collection"
+          }
+        ]
+      },
+      {
+        "id": "17-close",
+        "action": "close",
+        "year": 5,
+        "revision": 17,
+        "params": {},
+        "parent": "16-collect",
+        "sources": [
+          "15-suspend",
+          "16-collect",
+          "3-invest"
+        ],
+        "postings": [
+          {
+            "receipt": "17-close",
+            "year": 5,
+            "source": "firm",
+            "target": "person",
+            "amount": 1050,
+            "kind": "liquidation distribution"
+          }
+        ]
+      },
+      {
+        "id": "18-advance",
+        "action": "advance",
+        "year": 6,
+        "revision": 18,
+        "params": {},
+        "parent": "17-close",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "19-advance",
+        "action": "advance",
+        "year": 7,
+        "revision": 19,
+        "params": {},
+        "parent": "18-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "20-advance",
+        "action": "advance",
+        "year": 8,
+        "revision": 20,
+        "params": {},
+        "parent": "19-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "21-advance",
+        "action": "advance",
+        "year": 9,
+        "revision": 21,
+        "params": {},
+        "parent": "20-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "22-advance",
+        "action": "advance",
+        "year": 10,
+        "revision": 22,
+        "params": {},
+        "parent": "21-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "23-advance",
+        "action": "advance",
+        "year": 11,
+        "revision": 23,
+        "params": {},
+        "parent": "22-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "24-advance",
+        "action": "advance",
+        "year": 12,
+        "revision": 24,
+        "params": {},
+        "parent": "23-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "25-advance",
+        "action": "advance",
+        "year": 13,
+        "revision": 25,
+        "params": {},
+        "parent": "24-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "26-advance",
+        "action": "advance",
+        "year": 14,
+        "revision": 26,
+        "params": {},
+        "parent": "25-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "27-advance",
+        "action": "advance",
+        "year": 15,
+        "revision": 27,
+        "params": {},
+        "parent": "26-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "28-advance",
+        "action": "advance",
+        "year": 16,
+        "revision": 28,
+        "params": {},
+        "parent": "27-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "29-advance",
+        "action": "advance",
+        "year": 17,
+        "revision": 29,
+        "params": {},
+        "parent": "28-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "30-advance",
+        "action": "advance",
+        "year": 18,
+        "revision": 30,
+        "params": {},
+        "parent": "29-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "31-advance",
+        "action": "advance",
+        "year": 19,
+        "revision": 31,
+        "params": {},
+        "parent": "30-advance",
+        "sources": [],
+        "postings": []
+      },
+      {
+        "id": "32-advance",
+        "action": "advance",
+        "year": 20,
+        "revision": 32,
+        "params": {},
+        "parent": "31-advance",
+        "sources": [],
+        "postings": []
+      }
+    ],
+    "journal": [
+      {
+        "receipt": "2-loan",
+        "year": 0,
+        "source": "family",
+        "target": "person",
+        "amount": 600,
+        "kind": "family loan"
+      },
+      {
+        "receipt": "3-invest",
+        "year": 0,
+        "source": "person",
+        "target": "firm",
+        "amount": 800,
+        "kind": "owner capital"
+      },
+      {
+        "receipt": "5-buy",
+        "year": 0,
+        "source": "firm",
+        "target": "supplier",
+        "amount": 600,
+        "kind": "stock purchase"
+      },
+      {
+        "receipt": "8-collect",
+        "year": 0,
+        "source": "client",
+        "target": "firm",
+        "amount": 700,
+        "kind": "customer collection"
+      },
+      {
+        "receipt": "9-fee",
+        "year": 0,
+        "source": "firm",
+        "target": "supplier",
+        "amount": 150,
+        "kind": "operations"
+      },
+      {
+        "receipt": "16-collect",
+        "year": 5,
+        "source": "client",
+        "target": "firm",
+        "amount": 300,
+        "kind": "customer collection"
+      },
+      {
+        "receipt": "17-close",
+        "year": 5,
+        "source": "firm",
+        "target": "person",
+        "amount": 1050,
+        "kind": "liquidation distribution"
+      }
+    ]
+  }
+}

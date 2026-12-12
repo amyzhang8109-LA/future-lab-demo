@@ -1,0 +1,13 @@
+caseId,source,scenario,expected,approval,testStatus
+B-X01,TECH005/32候选,考试过线自动叠加聪慧学习成长,不能只因考试结果发独立学习成长回执,PROPOSED,NOT_RUN
+B-X02,TECH005/T014,创建自律备考计划但未执行,不能签发completed_self_commitment,PROPOSED,NOT_RUN
+B-X03,TECH005/T014,确实履行有期限承诺,仅可信ACT子类型回执可累计且重放去重,PROPOSED,NOT_RUN
+B-X04,TECH005/T080,备考和学习触发健康意识,不得仅凭学习签发completed_health_practice,PROPOSED,NOT_RUN
+B-X05,TECH005/其他5后天特质,无行为子类型直接解锁,全部保持disabled,PROPOSED,NOT_RUN
+B-X06,TECH005/shortlist,考试已达公开条件且初选记录,初选不再隐蔽抽签且有独立来源记录,PROPOSED,NOT_RUN
+B-X07,EDU-P01/02,落榜继续工作,教育失败不封锁职业且保留准备成本,APPROVED_PRINCIPLE_ONLY,NOT_RUN
+B-X08,EDU-P04,入学但未毕业,学历不提升且在读事件可产生关系/成本回执,APPROVED_PRINCIPLE_ONLY,NOT_RUN
+B-X09,EDU-P03,高分但学校无有效席位,不凭空创造学校岗位或学历,APPROVED_PRINCIPLE_ONLY,NOT_RUN
+B-X10,TECH005/旧绑定,新局候选规则启用时读取老存档,不得静默撤回旧技能/已拥有特质或覆盖旧ACT语义,PROPOSED,NOT_RUN
+B-X11,TECH005/经济,家人拒绝资助入学,无未经授权的资金转移/借贷,PROPOSED,NOT_RUN
+B-X12,TECH005/585契约,重放完成子任务及录取回执,不重复成本成长奖励或RNG推进,PROPOSED,NOT_RUN

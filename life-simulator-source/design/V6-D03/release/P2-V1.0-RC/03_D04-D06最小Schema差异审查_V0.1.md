@@ -18,3 +18,15 @@
 多家企业多人治理、详细继承顺序、全面医疗档案、未来100年宏观预测可按后期独立设计。**不需要它们不代表允许删除已有债务、事件或旧档。**
 ## 唯一发布门槛
 D04 schema diff审批→trusted handlers与事务验证→BR-07浏览器耐久及迁移回退→D05页面/输入门控→D06 E0~E5因果→D08端到端人生测试→用户明确生产启用批准。全未执行本稿新测试。
+
+
+## V0.2  GATE-S01—S04结构批准后的D04/D06接口映射（2026-12-12）
+**产品结构层四项已批，数据字段与Schema仍全部`SCHEMA_PROPOSAL_ONLY`。**
+|已批结构|D04已有权威数据/候选差异|D06及执行责任|不得推断|
+|---|---|---|---|
+|GATE-S01 统一机会|既有`education.stages`、`contracts`、`receipts`；候选`opportunities/challengeInstance`|opportunity只负责机会与资格来源；education、career分别提交真实入学/入职|不凭offer自动授学历/工资|
+|GATE-S02 挑战前锁定|候选`lockedCriteriaVersion/eligibilitySnapshotRef/seatOrVacancyRef/thresholdVersion/rankingTermsRef`|挑战实例与机会事前公开条款相连，回执证明所用版本|既有`meta.mode`只支持FICTIONAL-QA-ONLY；无正式历史开放权限|
+|GATE-S03 条件性机会|候选`decisionReceiptId/acceptanceReceiptId/enrollEvidenceId/startReceiptId/payableRef`|教育完成学制才毕业；职业工作真实履约才应付，economy实付才增现金|候补不等于录取，录取不等于毕业，入职不等于实收|
+|GATE-S04 可信回执与幂等|既有`meta.revision/rngState`、`receipts.commandId/actionInstanceId/parentId`、`journal`；候选多源`receiptSources`及NPC目的性同意|D06记录已发生事件的因果，UI/AI不能写成功回执；重复操作只返回原结果|单个`parentId`不等于多源因果已实现；现有`relations.consent`不等于通用授权|
+
+D04差异仍需独立schema diff、迁移、事务原子/回滚、BR-07浏览器存储恢复、D08正负向测试、用户许可。**没有修改正式Schema、数据库、验证器、代码或旧档**。GATE-Q01~14全部NOT_RUN；P2-C01~12、P2-PAR01~10全部PROPOSED；1977`OP_CN_1977_01`仍DISABLED。权威审批表见`12_GATE-S01-S04_正式审批台账_V0.2.csv`。

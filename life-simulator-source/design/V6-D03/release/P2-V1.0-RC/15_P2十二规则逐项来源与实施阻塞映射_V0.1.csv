@@ -1,0 +1,13 @@
+contractId,approvedPrincipleRefs,executionBoundary,paramGroupsPending,contractApproval,nonNegotiableCondition,singleSourceOwners,plannedAcceptance,implementationStatus,testStatus
+"P2-C01","A-P01/A-P03/A-P04","出生人物创建","origin world seed;family source;birth precision","PROPOSED","不改GDD七步;不将年份差当精确年龄","person/world/household","P2-S01","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C02","B01-B06;A-P04","童年实际行动与成长","action subtype;time costs;completed evidence","PROPOSED","计划无成长;T014/T080只能可信实际行为","time/growth","P2-S01","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C03","EDU-P01/02;GATE-S01","1977年代信息与路线","opportunity era;route eligibility;region","PROPOSED","1977 OP DISABLED;消息不等于报名成功","world/education","P2-S02","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C04","EDU-P03;GATE-S02/03/04","挑战和机会结果","seat;criteria;threshold;ranking;expiry","PROPOSED","赛前锁定;无席位不创造资格;不秘密二次淘汰","opportunity/challenge","P2-S02","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C05","EDU-P02/04;GATE-S03","入学在读和毕业","enroll window;study period;completion evidence","PROPOSED","录取/报到/毕业分离;不自动就业","education/time","P2-S02","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C06","EDU-P01;GATE-S01/03","非升学工作路径","legal role list;minimum eligibility;region","PROPOSED","不报名不贬值;可合法求职","career/world","P2-S02/P2-S03","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C07","APPROVAL-01;GATE-S02/03","岗位挑战与offer","vacancy;prior locked terms;job thresholds","PROPOSED","面试成绩不能凭空造岗位;入职单独确认","career/opportunity","P2-S03","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C08","APPROVAL-04;GATE-S03/04","工作履约与工资","work periods;salary unit;pay cycle;debt","PROPOSED","应付非已付;同一周期仅一次结算","career/economy","P2-S03","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C09","A-P03;D-R01/02;GATE-S04","家人/朋友独立同意","consent purpose;scope;validity;NPC review","PROPOSED","同意不是转账;拒绝是有效结果","npc/relations/economy","P2-S04","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C10","D-R03/04;GATE-S04","时间/健康与行为","time unit;activity duration;health action subtype","PROPOSED","年度计划不是履约;没有实践不授T080","time/health/growth","P2-S05","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C11","D-R04;F-P02;GATE-S04","年度结算与时间推进","annual contract;period time;event trigger","PROPOSED","安静年份允许;回顾不能重记账","time/economy/D06","P2-S05","NOT_IMPLEMENTED","NOT_RUN"
+"P2-C12","F-P03/04;GATE-S04","真实回忆/平行人生","memoir selection;visibility;branch RNG","PROPOSED","已发生本人生回执;资产和学历不跨分支","D06/memoir/life","P2-S06","NOT_IMPLEMENTED","NOT_RUN"

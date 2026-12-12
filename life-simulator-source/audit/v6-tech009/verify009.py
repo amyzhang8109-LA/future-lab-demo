@@ -89,7 +89,7 @@ def main():
         add('REG-'+name,'隔离处理器',pre,act,expected,'正式P2仍待批','PASS' if result.wasSuccessful() else 'FAIL')
     assert len(matrix)==len({r[0] for r in matrix})==44
     with (HERE/'04_p2_test_matrix.csv').open('w') as f:
-        w=csv.writer(f);w.writerow(['id','layer','given','when','then','gap','status']);w.writerows(matrix)
+        w=csv.writer(f,lineterminator="\n");w.writerow(['id','layer','given','when','then','gap','status']);w.writerows(matrix)
     counts={status:sum(row[-1]==status for row in matrix) for status in ('PASS','FAIL','BLOCKED')}
     print('designed',len(matrix),'executed',counts['PASS']+counts['FAIL'],counts,'unimplemented executable P2 adapters',counts['BLOCKED'])
     return bool(counts['FAIL'])

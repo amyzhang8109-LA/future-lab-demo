@@ -1,25 +1,25 @@
 test_education (__main__.Regressions.test_education) ... ok
 
 ----------------------------------------------------------------------
-Ran 1 test in 0.031s
+Ran 1 test in 0.037s
 
 OK
 test_growth (__main__.Regressions.test_growth) ... ok
 
 ----------------------------------------------------------------------
-Ran 1 test in 0.013s
+Ran 1 test in 0.011s
 
 OK
 test_payroll (__main__.Regressions.test_payroll) ... ok
 
 ----------------------------------------------------------------------
-Ran 1 test in 0.074s
+Ran 1 test in 0.092s
 
 OK
 test_time (__main__.Regressions.test_time) ... ok
 
 ----------------------------------------------------------------------
-Ran 1 test in 0.065s
+Ran 1 test in 0.049s
 
 OK
 designed 44 executed 4 {'PASS': 4, 'FAIL': 0, 'BLOCKED': 40} unimplemented executable P2 adapters 40

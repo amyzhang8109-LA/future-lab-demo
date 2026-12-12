@@ -1,0 +1,13 @@
+decisionId,subject,priority,approvalTrack,candidateRefs,requiredEvidence,status,testStatus
+"DEC-P01","教育报名与年龄资格","P0","PARAM-01","EL-01;EL-02","需要时间地区身份和年龄精度来源与版本","PRODUCT_VALUE_PENDING","NOT_RUN"
+"DEC-P02","学校与条件性录取","P0","PARAM-01","EL-03;EL-06;BAL-02","资格席位公开排序候补期限及承诺内容明确","PRODUCT_VALUE_PENDING","NOT_RUN"
+"DEC-P03","考试小游戏平衡","P1","PARAM-01","BAL-01","公平性多组试玩计分版本及失败路线","BALANCING_PENDING","NOT_RUN"
+"DEC-P04","学制课程和毕业","P0","PARAM-01","BAL-03","真实就读周期和毕业回执事先定义","PRODUCT_VALUE_PENDING","NOT_RUN"
+"DEC-P05","非升学与职业岗位","P0","PARAM-01","EL-04;EL-05;BAL-05","P2允许不升学独立继续且岗位来源明确","PRODUCT_VALUE_PENDING","NOT_RUN"
+"DEC-P06","职业工资与家庭资金","P0","PARAM-01","BAL-04;BAL-06","职业应付与实收分离且期初钱有来源","PRODUCT_VALUE_PENDING","NOT_RUN"
+"DEC-P07","时间及NPC","P0","PARAM-01","EL-07;BAL-07;BAL-08","真实NPC同意；时间不能超卖","PRODUCT_VALUE_PENDING","NOT_RUN"
+"DEC-P08","基础健康与回忆","P1","PARAM-01","BAL-09;BAL-10","仅真实实践与本分支回执；不改原8评分","PRODUCT_VALUE_PENDING","NOT_RUN"
+"DEC-S01","D04新增机会与挑战","P0","SCHEMA-01","DIFF-01;DIFF-02;DIFF-03","必填外键唯一键和锁定快照迁移设计","SCHEMA_PROPOSAL_ONLY","NOT_RUN"
+"DEC-S02","可信学历职业经济","P0","SCHEMA-01","DIFF-04;DIFF-05","事实回执、工资义务与实收的事务原子性","SCHEMA_PROPOSAL_ONLY","NOT_RUN"
+"DEC-S03","NPC时间与健康","P0","SCHEMA-01","DIFF-06;DIFF-07;DIFF-12","独立同意和唯一时间消耗","SCHEMA_PROPOSAL_ONLY","NOT_RUN"
+"DEC-S04","D06因果幂等旧档","P0","SCHEMA-01","DIFF-08;DIFF-09;DIFF-10;DIFF-11","原旧档不丢且BR-07/历史开关继续阻断","SCHEMA_PROPOSAL_ONLY","NOT_RUN"

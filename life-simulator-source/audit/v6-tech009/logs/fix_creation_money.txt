@@ -1,0 +1,3 @@
+$ (cd . && node tests/fix_creation_money.js)
+exit=0
+PASS 1-year-old options, separate family budget, no infant allowance, itemized adult deficit

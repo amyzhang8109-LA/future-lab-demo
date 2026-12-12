@@ -1,0 +1,13 @@
+$ (cd prototypes/tech003 && python -m unittest -v verify test_migration)
+exit=0
+test_denied_unknown_expired_failure (verify.TransactionTests.test_denied_unknown_expired_failure) ... ok
+test_duplicate_double_click_and_conflicting_payload (verify.TransactionTests.test_duplicate_double_click_and_conflicting_payload) ... ok
+test_fault_rolls_back_money_rng_receipts_and_revision (verify.TransactionTests.test_fault_rolls_back_money_rng_receipts_and_revision) ... ok
+test_parallel_lives (verify.TransactionTests.test_parallel_lives) ... ok
+test_historical_degree_kept_without_invented_evidence (test_migration.Migration.test_historical_degree_kept_without_invented_evidence) ... ok
+test_original_save_is_not_rewritten (test_migration.Migration.test_original_save_is_not_rewritten) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.720s
+
+OK

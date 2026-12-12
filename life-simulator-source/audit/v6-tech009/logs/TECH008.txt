@@ -1,0 +1,24 @@
+$ (cd prototypes/tech008 && python -m unittest -v test_gate)
+exit=0
+test_abandon_retry (test_gate.Contract.test_abandon_retry) ... ok
+test_boundaries (test_gate.Contract.test_boundaries) ... ok
+test_career (test_gate.Contract.test_career) ... ok
+test_eligibility (test_gate.Contract.test_eligibility) ... ok
+test_expiry (test_gate.Contract.test_expiry) ... ok
+test_finish_replay (test_gate.Contract.test_finish_replay) ... ok
+test_idempotence_fault (test_gate.Contract.test_idempotence_fault) ... ok
+test_memory (test_gate.Contract.test_memory) ... ok
+test_moves_deadlock_and_replay (test_gate.Contract.test_moves_deadlock_and_replay) ... ok
+test_promotion (test_gate.Contract.test_promotion) ... ok
+test_promotion_with_experience_and_vacancy (test_gate.Contract.test_promotion_with_experience_and_vacancy) ... ok
+test_quiet_year (test_gate.Contract.test_quiet_year) ... ok
+test_school (test_gate.Contract.test_school) ... ok
+test_school_own_seat (test_gate.Contract.test_school_own_seat) ... ok
+test_wallet (test_gate.Contract.test_wallet) ... ok
+test_wallet_desk (test_gate.Contract.test_wallet_desk) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.365s
+
+OK
+CAREER [{"id": "r1", "action": "start", "input": {"kind": "match", "level": "普通技术岗位", "timed": true}, "sources": [], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r2", "action": "move", "input": {"i": 16, "j": 17, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r3", "action": "move", "input": {"i": 31, "j": 32, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r4", "action": "move", "input": {"i": 26, "j": 32, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r5", "action": "move", "input": {"i": 29, "j": 35, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r6", "action": "move", "input": {"i": 34, "j": 35, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r7", "action": "move", "input": {"i": 26, "j": 27, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r8", "action": "move", "input": {"i": 1, "j": 7, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r9", "action": "move", "input": {"i": 26, "j": 27, "instance": "run-match-0"}, "sources": ["r1"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r10", "action": "finish", "input": {"instance": "run-match-0"}, "sources": ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r11", "action": "accept", "input": {"op": "match-0"}, "sources": ["r10"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r12", "action": "report", "input": {}, "sources": ["r11"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r13", "action": "work", "input": {}, "sources": ["r12"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r14", "action": "accrue", "input": {}, "sources": ["r13"], "at": 100, "year": 0, "cashDiff": {}}, {"id": "r15", "action": "pay", "input": {"task": "r13", "amount": 40}, "sources": ["r14"], "at": 100, "year": 0, "cashDiff": {"person": 40, "employer": -40}}, {"id": "r16", "action": "advance", "input": {}, "sources": [], "at": 100, "year": 1, "cashDiff": {}}, {"id": "r17", "action": "work", "input": {}, "sources": ["r12"], "at": 100, "year": 1, "cashDiff": {}}, {"id": "r18", "action": "transfer", "input": {}, "sources": ["r13", "r17"], "at": 100, "year": 1, "cashDiff": {}}]

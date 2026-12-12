@@ -1,0 +1,2 @@
+VALID fixtures/valid.json
+INVALID False was expected

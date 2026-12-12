@@ -1,0 +1,46 @@
+{
+  "mode": "FICTIONAL-QA-ONLY",
+  "snapshot": "fixtures/valid.json",
+  "stages": [
+    [
+      "applied",
+      "r0"
+    ],
+    [
+      "examined",
+      "r1"
+    ],
+    [
+      "shortlisted",
+      "r2"
+    ],
+    [
+      "offered",
+      "r3"
+    ],
+    [
+      "enrolled",
+      "r4"
+    ],
+    [
+      "studying",
+      "r5"
+    ],
+    [
+      "graduated",
+      "r6"
+    ]
+  ],
+  "employmentReceipt": "r7",
+  "expectedDeltas": {
+    "personal": 20,
+    "family": -10,
+    "company": -10
+  },
+  "expectedSalaryArrears": {
+    "job1": 60,
+    "job2": 100
+  },
+  "expectedDebtDelta": -8,
+  "expectedInvestmentDelta": 10
+}

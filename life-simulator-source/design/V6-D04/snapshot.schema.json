@@ -1,0 +1,873 @@
+{
+  "type": "object",
+  "properties": {
+    "meta": {
+      "type": "object",
+      "properties": {
+        "lifeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schemaVersion": {
+          "const": "6.0-draft1"
+        },
+        "rulesVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mode": {
+          "enum": [
+            "FICTIONAL-QA-ONLY"
+          ]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "clockCursor": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rngState": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "featureFlags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "lifeId",
+        "schemaVersion",
+        "rulesVersion",
+        "mode",
+        "revision",
+        "clockCursor",
+        "rngState",
+        "featureFlags"
+      ],
+      "additionalProperties": false
+    },
+    "persons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "birthYear": {
+            "type": "integer"
+          },
+          "locality": {
+            "type": "string",
+            "minLength": 1
+          },
+          "identity": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alive": {
+            "type": "boolean"
+          },
+          "health": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "birthYear",
+          "locality",
+          "identity",
+          "alive",
+          "health",
+          "skills"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "households": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "members"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "companies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ownerId": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "ownerId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "otherId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "minLength": 1
+          },
+          "consent": {
+            "enum": [
+              "yes",
+              "no",
+              "unknown"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "actorId",
+          "otherId",
+          "kind",
+          "consent"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "npcs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "personId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "nextTick": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "goal": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "personId",
+          "nextTick",
+          "goal"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "promises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "created": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "due": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "actorId",
+          "created",
+          "due"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "practices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "actorId",
+          "start",
+          "end"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "opportunityId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "stages": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "credential": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "actorId",
+          "opportunityId",
+          "stages",
+          "credential"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "contracts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "companyId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "hourly",
+              "salaried"
+            ]
+          },
+          "startReceipt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amountDue": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "paid": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "actorId",
+          "companyId",
+          "kind",
+          "startReceipt",
+          "amountDue",
+          "paid"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "accounts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ownerType": {
+            "enum": [
+              "person",
+              "household",
+              "company"
+            ]
+          },
+          "ownerId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "opening": {
+            "type": "integer"
+          },
+          "closing": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "ownerType",
+          "ownerId",
+          "opening",
+          "closing"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "journal": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "receiptId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "kind": {
+            "enum": [
+              "tuition",
+              "salary",
+              "investment",
+              "principal",
+              "interest",
+              "loan"
+            ]
+          },
+          "instrumentId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "receiptId",
+          "source",
+          "target",
+          "amount",
+          "kind",
+          "instrumentId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "instruments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "asset",
+              "debt"
+            ]
+          },
+          "ownerId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "opening": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "closing": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "ownerId",
+          "opening",
+          "closing"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "growth": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ruleId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "born",
+              "hidden",
+              "acquired",
+              "challenge"
+            ]
+          },
+          "effective": {
+            "type": "boolean"
+          },
+          "awakened": {
+            "type": "boolean"
+          },
+          "progress": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "legacy": {
+            "type": "boolean"
+          },
+          "evidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "actorId",
+          "ruleId",
+          "kind",
+          "effective",
+          "awakened",
+          "progress",
+          "legacy",
+          "evidenceIds"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "receipts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "commandId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actionInstanceId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actionId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "actorId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "targetId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "expectedRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "stage": {
+            "type": "string",
+            "minLength": 1
+          },
+          "time": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "cost": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "eligibility": {
+            "enum": [
+              "met"
+            ]
+          },
+          "sourceHandler": {
+            "type": "string",
+            "minLength": 1
+          },
+          "parentId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "commandId",
+          "actionInstanceId",
+          "actionId",
+          "actorId",
+          "targetId",
+          "expectedRevision",
+          "stage",
+          "time",
+          "cost",
+          "eligibility",
+          "sourceHandler",
+          "parentId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "receiptId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "activityId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subtype": {
+            "type": "string",
+            "minLength": 1
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "ruleVersion": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "receiptId",
+          "activityId",
+          "subtype",
+          "start",
+          "end",
+          "ruleVersion"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locality": {
+            "type": "string",
+            "minLength": 1
+          },
+          "precision": {
+            "enum": [
+              "year",
+              "day",
+              "unknown"
+            ]
+          },
+          "localEffective": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "approval": {
+            "enum": [
+              "candidate",
+              "reviewed"
+            ]
+          },
+          "enabled": {
+            "const": false
+          }
+        },
+        "required": [
+          "id",
+          "locality",
+          "precision",
+          "localEffective",
+          "source",
+          "approval",
+          "enabled"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "causal": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceReceiptId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "due": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "cancelled",
+              "done"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "sourceReceiptId",
+          "due",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "memoir": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceReceiptId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "achievementId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "sourceReceiptId",
+          "achievementId"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "outbox": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "migration": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "originalRef": {
+            "type": "string",
+            "minLength": 1
+          },
+          "originalSHA256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "oldVersion": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "legacyCredential": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "originalRef",
+          "originalSHA256",
+          "oldVersion",
+          "legacyCredential"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "meta",
+    "persons",
+    "households",
+    "companies",
+    "relations",
+    "npcs",
+    "promises",
+    "practices",
+    "education",
+    "contracts",
+    "accounts",
+    "journal",
+    "instruments",
+    "growth",
+    "receipts",
+    "evidence",
+    "history",
+    "causal",
+    "memoir",
+    "outbox",
+    "migration"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

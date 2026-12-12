@@ -1,0 +1,487 @@
+{
+  "meta": {
+    "lifeId": "life1",
+    "schemaVersion": "6.0-draft1",
+    "rulesVersion": "qa1",
+    "mode": "FICTIONAL-QA-ONLY",
+    "revision": 14,
+    "clockCursor": 20,
+    "rngState": 54,
+    "featureFlags": []
+  },
+  "persons": [
+    {
+      "id": "p",
+      "birthYear": 1980,
+      "locality": "fixture",
+      "identity": "fictional",
+      "alive": true,
+      "health": null,
+      "skills": []
+    },
+    {
+      "id": "n",
+      "birthYear": 1980,
+      "locality": "fixture",
+      "identity": "fictional",
+      "alive": true,
+      "health": null,
+      "skills": []
+    }
+  ],
+  "households": [
+    {
+      "id": "h",
+      "members": [
+        "p",
+        "n"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "co",
+      "ownerId": "p"
+    }
+  ],
+  "relations": [
+    {
+      "id": "edge",
+      "actorId": "p",
+      "otherId": "n",
+      "kind": "peer",
+      "consent": "unknown"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc",
+      "personId": "n",
+      "nextTick": 22,
+      "goal": "learn"
+    }
+  ],
+  "promises": [
+    {
+      "actorId": "p",
+      "id": "aT014",
+      "created": 10,
+      "due": 12
+    }
+  ],
+  "practices": [
+    {
+      "actorId": "p",
+      "id": "aT080",
+      "start": 11,
+      "end": 13
+    }
+  ],
+  "education": [
+    {
+      "id": "ed",
+      "actorId": "p",
+      "opportunityId": "campus",
+      "stages": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6"
+      ],
+      "credential": "fixture-degree"
+    }
+  ],
+  "contracts": [
+    {
+      "id": "job1",
+      "actorId": "p",
+      "companyId": "co",
+      "kind": "hourly",
+      "startReceipt": "r7",
+      "amountDue": 100,
+      "paid": 40
+    },
+    {
+      "id": "job2",
+      "actorId": "p",
+      "companyId": "co",
+      "kind": "salaried",
+      "startReceipt": "r7",
+      "amountDue": 100,
+      "paid": 0
+    }
+  ],
+  "accounts": [
+    {
+      "id": "personal",
+      "ownerId": "p",
+      "ownerType": "person",
+      "opening": 100,
+      "closing": 120
+    },
+    {
+      "id": "family",
+      "ownerId": "h",
+      "ownerType": "household",
+      "opening": 100,
+      "closing": 90
+    },
+    {
+      "id": "company",
+      "ownerId": "co",
+      "ownerType": "company",
+      "opening": 100,
+      "closing": 90
+    }
+  ],
+  "journal": [
+    {
+      "id": "j0",
+      "receiptId": "r4",
+      "source": "family",
+      "target": "company",
+      "amount": 20,
+      "kind": "tuition",
+      "instrumentId": null
+    },
+    {
+      "id": "j1",
+      "receiptId": "r8",
+      "source": "company",
+      "target": "personal",
+      "amount": 40,
+      "kind": "salary",
+      "instrumentId": "job1"
+    },
+    {
+      "id": "j2",
+      "receiptId": "r9",
+      "source": "personal",
+      "target": "company",
+      "amount": 10,
+      "kind": "investment",
+      "instrumentId": "shares"
+    },
+    {
+      "id": "j3",
+      "receiptId": "r10",
+      "source": "personal",
+      "target": "family",
+      "amount": 8,
+      "kind": "principal",
+      "instrumentId": "debt"
+    },
+    {
+      "id": "j4",
+      "receiptId": "r11",
+      "source": "personal",
+      "target": "family",
+      "amount": 2,
+      "kind": "interest",
+      "instrumentId": "debt"
+    }
+  ],
+  "instruments": [
+    {
+      "id": "shares",
+      "kind": "asset",
+      "ownerId": "p",
+      "opening": 0,
+      "closing": 10
+    },
+    {
+      "id": "debt",
+      "kind": "debt",
+      "ownerId": "p",
+      "opening": 30,
+      "closing": 22
+    }
+  ],
+  "growth": [
+    {
+      "id": "gT014",
+      "actorId": "p",
+      "ruleId": "T014",
+      "kind": "acquired",
+      "effective": false,
+      "awakened": false,
+      "progress": 1,
+      "legacy": false,
+      "evidenceIds": [
+        "eT014"
+      ]
+    },
+    {
+      "id": "gT080",
+      "actorId": "p",
+      "ruleId": "T080",
+      "kind": "acquired",
+      "effective": false,
+      "awakened": false,
+      "progress": 1,
+      "legacy": false,
+      "evidenceIds": [
+        "eT080"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "id": "r0",
+      "commandId": "cmd0",
+      "actionInstanceId": "instance0",
+      "actionId": "applied",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 0,
+      "stage": "applied",
+      "time": 0,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": null
+    },
+    {
+      "id": "r1",
+      "commandId": "cmd1",
+      "actionInstanceId": "instance1",
+      "actionId": "examined",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 1,
+      "stage": "examined",
+      "time": 1,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r0"
+    },
+    {
+      "id": "r2",
+      "commandId": "cmd2",
+      "actionInstanceId": "instance2",
+      "actionId": "shortlisted",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 2,
+      "stage": "shortlisted",
+      "time": 2,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r1"
+    },
+    {
+      "id": "r3",
+      "commandId": "cmd3",
+      "actionInstanceId": "instance3",
+      "actionId": "offered",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 3,
+      "stage": "offered",
+      "time": 3,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r2"
+    },
+    {
+      "id": "r4",
+      "commandId": "cmd4",
+      "actionInstanceId": "instance4",
+      "actionId": "enrolled",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 4,
+      "stage": "enrolled",
+      "time": 4,
+      "cost": 20,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r3"
+    },
+    {
+      "id": "r5",
+      "commandId": "cmd5",
+      "actionInstanceId": "instance5",
+      "actionId": "studying",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 5,
+      "stage": "studying",
+      "time": 5,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r4"
+    },
+    {
+      "id": "r6",
+      "commandId": "cmd6",
+      "actionInstanceId": "instance6",
+      "actionId": "graduated",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 6,
+      "stage": "graduated",
+      "time": 6,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r5"
+    },
+    {
+      "id": "r7",
+      "commandId": "cmd7",
+      "actionInstanceId": "instance7",
+      "actionId": "employed",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 7,
+      "stage": "employed",
+      "time": 7,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r6"
+    },
+    {
+      "id": "r8",
+      "commandId": "cmd8",
+      "actionInstanceId": "instance8",
+      "actionId": "salary",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 8,
+      "stage": "salary",
+      "time": 8,
+      "cost": 40,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r7"
+    },
+    {
+      "id": "r9",
+      "commandId": "cmd9",
+      "actionInstanceId": "instance9",
+      "actionId": "investment",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 9,
+      "stage": "investment",
+      "time": 9,
+      "cost": 10,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r8"
+    },
+    {
+      "id": "r10",
+      "commandId": "cmd10",
+      "actionInstanceId": "instance10",
+      "actionId": "principal",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 10,
+      "stage": "principal",
+      "time": 10,
+      "cost": 8,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r9"
+    },
+    {
+      "id": "r11",
+      "commandId": "cmd11",
+      "actionInstanceId": "instance11",
+      "actionId": "interest",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 11,
+      "stage": "interest",
+      "time": 11,
+      "cost": 2,
+      "eligibility": "met",
+      "sourceHandler": "fixture.school",
+      "parentId": "r10"
+    },
+    {
+      "id": "r12",
+      "commandId": "cmd12",
+      "actionInstanceId": "instance12",
+      "actionId": "ACT049",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 12,
+      "stage": "completed",
+      "time": 12,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT049",
+      "parentId": "r11"
+    },
+    {
+      "id": "r13",
+      "commandId": "cmd13",
+      "actionInstanceId": "instance13",
+      "actionId": "ACT058",
+      "actorId": "p",
+      "targetId": null,
+      "expectedRevision": 13,
+      "stage": "completed",
+      "time": 13,
+      "cost": 0,
+      "eligibility": "met",
+      "sourceHandler": "fixture.ACT058",
+      "parentId": "r12"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "eT014",
+      "receiptId": "r12",
+      "activityId": "aT014",
+      "subtype": "completed_self_commitment",
+      "start": 10,
+      "end": 12,
+      "ruleVersion": "qa1"
+    },
+    {
+      "id": "eT080",
+      "receiptId": "r13",
+      "activityId": "aT080",
+      "subtype": "completed_health_practice",
+      "start": 11,
+      "end": 13,
+      "ruleVersion": "qa1"
+    }
+  ],
+  "history": [
+    {
+      "id": "campus",
+      "locality": "fictional",
+      "precision": "unknown",
+      "localEffective": null,
+      "source": null,
+      "approval": "candidate",
+      "enabled": false
+    }
+  ],
+  "causal": [
+    {
+      "id": "follow",
+      "sourceReceiptId": "r7",
+      "due": 23,
+      "status": "pending"
+    }
+  ],
+  "memoir": [],
+  "outbox": [
+    "r7"
+  ],
+  "migration": []
+}

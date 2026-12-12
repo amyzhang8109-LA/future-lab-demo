@@ -1,0 +1,24 @@
+test_balance_and_arrears (test_contracts.Contracts.test_balance_and_arrears) ... ok
+test_cross_year_repeat (test_contracts.Contracts.test_cross_year_repeat) ... ok
+test_early_degree (test_contracts.Contracts.test_early_degree) ... ok
+test_educational_checkpoints (test_contracts.Contracts.test_educational_checkpoints) ... ok
+test_expired_promise (test_contracts.Contracts.test_expired_promise) ... ok
+test_family_ledger (test_contracts.Contracts.test_family_ledger) ... ok
+test_interest_not_principal (test_contracts.Contracts.test_interest_not_principal) ... ok
+test_invalid_fixture (test_contracts.Contracts.test_invalid_fixture) ... ok
+test_legacy_payload (test_contracts.Contracts.test_legacy_payload) ... ok
+test_role_is_not_salary (test_contracts.Contracts.test_role_is_not_salary) ... ok
+test_skip_shortlist (test_contracts.Contracts.test_skip_shortlist) ... ok
+test_three_annual_studies (test_contracts.Contracts.test_three_annual_studies) ... ok
+test_unknown_history (test_contracts.Contracts.test_unknown_history) ... ok
+test_valid (test_contracts.Contracts.test_valid) ... ok
+test_wrong_health_subject (test_contracts.Contracts.test_wrong_health_subject) ... ok
+test_interrupted_close (test_contracts.StorageModel.test_interrupted_close) ... ok
+test_offline_reenter (test_contracts.StorageModel.test_offline_reenter) ... ok
+test_save_failure (test_contracts.StorageModel.test_save_failure) ... ok
+test_stale_writer (test_contracts.StorageModel.test_stale_writer) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.102s
+
+OK

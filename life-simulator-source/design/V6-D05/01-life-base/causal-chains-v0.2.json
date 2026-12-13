@@ -1,0 +1,1287 @@
+{
+  "version": "0.2",
+  "status": "design_review",
+  "correction": "V0.1按序号误配BASE-05至12；本版按实际表义纠正，家庭经济与职业共用BASE-04，BASE-12为全部链的关联索引",
+  "field_paths": "逻辑接口名称，不宣称为现有运行字段",
+  "chains": [
+    {
+      "id": "D05-CHAIN-001",
+      "source": "身份与年龄",
+      "base_table": "BASE-01",
+      "trigger": "年度推进或非零开局",
+      "eligibility": "年份=出生年+年龄；前史已结算",
+      "choices": [
+        {
+          "id": "A",
+          "label": "推进一年"
+        },
+        {
+          "id": "B",
+          "label": "保留当前阶段"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "time.year",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "time.age",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "history",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "年龄资格重新计算"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "保留当前阶段"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "年龄资格重新计算"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "升学、就业、退休候选"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "时间未推进或前史不完整",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "教育资格不得仅凭年龄授予"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-002",
+      "source": "时代",
+      "base_table": "BASE-02",
+      "trigger": "跨年进入新制度或产业环境",
+      "eligibility": "当前年份与历史资格已核实；未来标记虚构",
+      "choices": [
+        {
+          "id": "A",
+          "label": "探索新机会"
+        },
+        {
+          "id": "B",
+          "label": "维持现有路径"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "world.era",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "opportunity.candidates",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "行业机会重新筛选"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "维持现有路径"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "行业机会重新筛选"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "转岗、创业、继续学习"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "政策资格未知或机会关闭",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "1977正式招生仍关闭"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-003",
+      "source": "地域",
+      "base_table": "BASE-03",
+      "trigger": "升学、就业或家庭迁移",
+      "eligibility": "目的地合法、预算及居住条件满足",
+      "choices": [
+        {
+          "id": "A",
+          "label": "迁移"
+        },
+        {
+          "id": "B",
+          "label": "留居或延期"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "person.residence",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "ledger",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "relations",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "持续互动形成当地关系"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "留居或延期"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "持续互动形成当地关系"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "异地就业、返乡创业"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "迁移取消或离开当地",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "出生地不变；迁移成本只扣一次"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-004",
+      "source": "家庭经济",
+      "base_table": "BASE-04",
+      "trigger": "教育投入或家庭收入冲击",
+      "eligibility": "家庭账本可承担且成员同意",
+      "choices": [
+        {
+          "id": "A",
+          "label": "投入资源"
+        },
+        {
+          "id": "B",
+          "label": "低成本替代或延期"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "family.ledger",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "learning.access",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "完成学习才积累能力"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "低成本替代或延期"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "完成学习才积累能力"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "升学、就业、家庭互助"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "资金不足或资源中断",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "家庭钱不自动归个人"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-005",
+      "source": "家庭职业",
+      "base_table": "BASE-04",
+      "trigger": "父母提供职业接触或指导",
+      "eligibility": "父母真实职业、时间与意愿匹配",
+      "choices": [
+        {
+          "id": "A",
+          "label": "参与适龄实践"
+        },
+        {
+          "id": "B",
+          "label": "探索其他领域"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "history",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "skills",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "relations",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "实践积累与行业关系"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "探索其他领域"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "实践积累与行业关系"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "职业探索、创业或转型"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "父母离职或拒绝；已有经历保留",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "不继承职业资格"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-006",
+      "source": "家庭成员",
+      "base_table": "BASE-05",
+      "trigger": "出生、迁移、照护变化",
+      "eligibility": "亲属年龄及家庭事件资格一致",
+      "choices": [
+        {
+          "id": "A",
+          "label": "参与照护"
+        },
+        {
+          "id": "B",
+          "label": "协商分工或不参与"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "npc",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "relations",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "family.ledger",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "共同经历改变亲情与负担"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "协商分工或不参与"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "共同经历改变亲情与负担"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "互助、养老、独立生活"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "成员离开或死亡；保留历史",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "NPC独立成长，新增成员不重复"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-007",
+      "source": "姓名",
+      "base_table": "BASE-06",
+      "trigger": "随机生成或自填",
+      "eligibility": "合法输入，身份ID不变",
+      "choices": [
+        {
+          "id": "A",
+          "label": "确认姓名"
+        },
+        {
+          "id": "B",
+          "label": "重新生成或取消"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "person.name",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "仅显示与称呼更新"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "重新生成或取消"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "仅显示与称呼更新"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "人物检索及履历展示"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "取消编辑",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "同名不合并；不产生能力经济奖励"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-008",
+      "source": "天赋",
+      "base_table": "BASE-07",
+      "trigger": "执行匹配标签行动",
+      "eligibility": "已选择或觉醒、年龄及行动资格满足",
+      "choices": [
+        {
+          "id": "A",
+          "label": "使用匹配行动"
+        },
+        {
+          "id": "B",
+          "label": "选择其他行动"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "action.modifier",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "skills",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "history",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "实际训练积累能力"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "选择其他行动"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "实际训练积累能力"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "竞赛、职业、特殊机会"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "未觉醒或标签不匹配",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "不直接发学历、钱、职位"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-009",
+      "source": "性格",
+      "base_table": "BASE-08",
+      "trigger": "重复经历或重大事件",
+      "eligibility": "实际经历证据、变化上限及映射规则",
+      "choices": [
+        {
+          "id": "A",
+          "label": "复盘调整"
+        },
+        {
+          "id": "B",
+          "label": "保持原行为"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "personality",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "challenge",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "history",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "持续行为改变互动倾向"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "保持原行为"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "持续行为改变互动倾向"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "团队合作、风险决策、转型"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "证据不足或映射未批准",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "不把性格等同于能力或疾病"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-010",
+      "source": "愿望",
+      "base_table": "BASE-09",
+      "trigger": "设定或修改主要目标",
+      "eligibility": "玩家确认；目标不等于资格",
+      "choices": [
+        {
+          "id": "A",
+          "label": "制定行动计划"
+        },
+        {
+          "id": "B",
+          "label": "保留旧目标或取消"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "goal",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "plan",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "history",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "实际行动推进目标"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "保留旧目标或取消"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "实际行动推进目标"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "新规划或成就评价"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "目标变更；旧经历保留",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "修改愿望不发奖励"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-011",
+      "source": "初始状态",
+      "base_table": "BASE-10",
+      "trigger": "出生初始化及年度结算",
+      "eligibility": "独立账本、统一事务、真实来源",
+      "choices": [
+        {
+          "id": "A",
+          "label": "执行合法行动"
+        },
+        {
+          "id": "B",
+          "label": "拒绝或回滚"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "health",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "skills",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "ledger",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "history",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "状态累积改变可选行动"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "拒绝或回滚"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "状态累积改变可选行动"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "教育、工作、资产及家庭发展"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "事务失败或资格不足",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "出生无学历岗位；资金守恒"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-012",
+      "source": "前史",
+      "base_table": "BASE-11",
+      "trigger": "非零年龄开局",
+      "eligibility": "逐年合法模拟、固定种子、运行范围校验",
+      "choices": [
+        {
+          "id": "A",
+          "label": "模拟并接管"
+        },
+        {
+          "id": "B",
+          "label": "阻塞并报告缺口"
+        }
+      ],
+      "costs": {
+        "policy": "由实际行动或事件规则结算；未定义则阻止有成本执行",
+        "amount": null
+      },
+      "outcomes": [
+        {
+          "id": "SUCCESS",
+          "condition": "资格满足且实际执行成功",
+          "immediate": [
+            {
+              "field": "history",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "npc",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "ledger",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "education",
+              "operation": "domain_transaction",
+              "value": null
+            },
+            {
+              "field": "career",
+              "operation": "domain_transaction",
+              "value": null
+            }
+          ],
+          "next": "已有经历延续至正式游戏"
+        },
+        {
+          "id": "PARTIAL",
+          "condition": "允许部分完成且有实际证据",
+          "immediate": "只结算已完成部分及已发生合法成本；不授予完整资格",
+          "next": "补足条件或调整计划"
+        },
+        {
+          "id": "BLOCKED",
+          "condition": "资格或资源不足",
+          "immediate": "不提交未授权状态变化",
+          "next": "阻塞并报告缺口"
+        },
+        {
+          "id": "FAILED",
+          "condition": "执行失败",
+          "immediate": "按已批准失败规则结算；事务错误则回滚",
+          "next": "复盘、重试或替代路径"
+        }
+      ],
+      "delayed": [
+        {
+          "window": "1年内",
+          "condition": "即时结果已提交且相关条件持续有效",
+          "effect": "已有经历延续至正式游戏"
+        },
+        {
+          "window": "1—5年",
+          "condition": "实际积累满足下游资格",
+          "effect": "继续学习、就业、社交"
+        },
+        {
+          "window": "5年以上",
+          "condition": "持续重新评估，不保证发生",
+          "effect": "延续实际经历；开放合法替代路径"
+        }
+      ],
+      "cancel": "模拟失败或超运行范围",
+      "feedback": "相关状态变动及年度结算后重新计算候选；已发生历史不删除",
+      "downstream": {
+        "action_ids": [],
+        "event_ids": [],
+        "status": "pending_D05_02_to_07"
+      },
+      "tests": [
+        {
+          "case": "成功",
+          "expected": "不凭空授予学历岗位；可复现"
+        },
+        {
+          "case": "受阻",
+          "expected": "不发生未经授权的状态变化"
+        },
+        {
+          "case": "延迟失效",
+          "expected": "取消未发生机会，保留历史"
+        },
+        {
+          "case": "重复提交",
+          "expected": "不重复结算"
+        }
+      ],
+      "execution_enabled": false
+    }
+  ],
+  "validation": {
+    "unique": true,
+    "coverage": true,
+    "branches": true,
+    "test_contracts": 48,
+    "execution_disabled": true
+  },
+  "pending": [
+    "具体成本、权重、状态字段映射",
+    "D05-02至07真实ID绑定",
+    "运行测试"
+  ]
+}

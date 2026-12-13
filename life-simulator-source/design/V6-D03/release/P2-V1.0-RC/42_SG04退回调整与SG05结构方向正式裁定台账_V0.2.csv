@@ -1,0 +1,3 @@
+gateId,subject,structureDecision,decisionDate,decisionScope,unchangedApprovedBoundary,pendingDetails,fieldSchemaApproval,handlerAuthorization,testStatus
+"SG-04","学校与岗位机会结构","REVISE_REQUESTED_NOT_APPROVED","2026-12-13","用户要求调整原V0.1 SG04结构方向，未提供具体调整条款；原机会模型不视为已批准","CORE-04原则与GATE-S01~04及P0-EL02/JB01边界保持已批；赛前公开条件及业务结果分离不变","调整具体内容待用户裁定；机会类型/参赛与席位锁定/竞争候补等仍候选","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
+"SG-05","真实因果与旧档恢复结构","APPROVED_SCHEMA_STRUCTURE_DIRECTION","2026-12-13","已提交回执的同人生多源因果，回忆只读；旧档原件校验备份，失败回滚/已提交授权冲正分离","CORE-05原则已批；历史单源字段及原旧存档保留","独立边ID/外键/枚举/备份介质/迁移与冲正细则/BR-07均待批","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"

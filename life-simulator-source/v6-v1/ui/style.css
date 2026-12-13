@@ -304,3 +304,19 @@ summary {
 .game:has(textarea:focus) {
   padding-bottom: 45vh;
 }
+.wizard label {
+  display: block;
+  color: #edd3ab;
+  margin: 14px 0;
+}
+.wizard select {
+  color: #fff;
+  max-width: 100%;
+}
+.wizard small {
+  display: block;
+  margin: 8px 0;
+}
+.wizard button {
+  max-width: 100%;
+}

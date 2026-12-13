@@ -1,0 +1,43 @@
+一线城市 1970 0 0
+二线城市 1989 16 10
+三四线城市 1994 18 11
+县城/乡镇 1995 16 10
+农村 1982 0 0
+✔ 201-203 开局范围及无虚构资格 (141.123182ms)
+✔ 204-206 210 家庭关系、成员年龄、家庭账户 (75.867821ms)
+✖ 207-209 三组不重复、限档与愿望 (12.335433ms)
+1 -1 6 13
+1450 1 0 9
+2000 1 6 15
+3000 -1 0 7
+✔ 211 交易、开奖、重放、跨期、来源和资金守恒 (135.701257ms)
+✔ 211 212 未成年、年代、余额、历史限制 (63.717205ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 4
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 777.74279
+
+✖ failing tests:
+
+test at tests/002.test.js:46:1
+✖ 207-209 三组不重复、限档与愿望 (12.335433ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - '持续成长'
+  
+      at TestContext.<anonymous> (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/002.test.js:52:9)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: '持续成长',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -11,16 +11,12 @@ export function publish(s, track) {
     era: s.year,
     termsVersion: s.rulesVersion,
     eligible:
-      (s.year >= 1977 &&
-        s.person.region === "山东兖州" &&
-        !s.job &&
-        !s.enrolled &&
-        !s.degree) ||
-      (job &&
-        s.year >= 1977 &&
-        !s.job &&
-        !s.enrolled &&
-        s.person.region === "山东兖州"),
+      s.year >= 1977 &&
+      s.year - s.person.birthYear >= 17 &&
+      !!s.person.region &&
+      !s.job &&
+      !s.enrolled &&
+      (job || !s.degree),
     mode: ranked ? "RANKED_COMPETITIVE" : "GUARANTEED_CONDITIONAL",
     capacity: cap,
     threshold: s.rules[job ? "JOB-NORMAL" : ranked ? "EDU-COMP" : "EDU-NORMAL"],

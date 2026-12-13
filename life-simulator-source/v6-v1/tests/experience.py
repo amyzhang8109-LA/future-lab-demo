@@ -1,7 +1,7 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 import re
-out=Path('../audit/v6-v1-ux')
+out=Path('../audit/v6-v1-002')
 with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
  print(b.version)

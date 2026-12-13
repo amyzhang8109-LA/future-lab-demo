@@ -1,0 +1,45 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import re
+out=Path('../audit/v6-v1-002')
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+ print(b.version)
+ for w in [390,1440]:
+  p=b.new_page(viewport={'width':w,'height':900})
+  p.set_default_timeout(6000)
+  p.on('pageerror',lambda e:print('ERROR',e))
+  p.goto('http://localhost:3000/?version=1.0.2')
+  def hit(name):
+   el=p.get_by_role('button',name=re.compile('^'+name)).first.element_handle()
+   el.click();p.wait_for_function('x=>!x.isConnected',arg=el)
+  def shot(name):
+   assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+   p.evaluate("window.scrollTo(0,0)")
+   p.screenshot(path=out/f'{name}-{w}.png',full_page=True)
+   print(w,name,p.inner_text('main')[:74])
+  hit('开启新的人生')
+  p.select_option('#birthYear','1980');p.select_option('#startAge','18');shot('start')
+  hit('下一步');p.select_option('#region','农村');shot('region')
+  hit('下一步');p.get_by_placeholder('姓名').fill('小溪');p.get_by_placeholder('性别或称呼').fill('她')
+  hit('下一步');p.select_option('#family','中产');p.select_option('#siblings','older');shot('family')
+  hit('下一步')
+  for i in [1,2,3]:
+   assert f'第 {i} 组' in p.inner_text('main')
+   p.locator('button').first.click()
+   p.reload();p.get_by_text('已选 1',exact=False).wait_for()
+   if i<3:hit('免费刷新')
+  assert not p.get_by_text('免费刷新',exact=False).count()
+  for i in [1,2]:p.locator('button').nth(i).click()
+  shot('talents')
+  hit('下一步');p.select_option('#wish','持续成长');shot('wish')
+  hit('下一步');hit('开启这一生')
+  assert '1998' in p.inner_text('header')
+  hit('社交');p.locator('details').last.locator('summary').click();shot('network')
+  hit('陪(姐姐|哥哥)玩');assert '亲情 1' in p.locator('details').last.inner_text()
+  hit('资产');hit('买入一股');hit('购买彩票');shot('market')
+  hit('人生');hit('结算并进入');hit('资产');hit('卖出 1998');shot('settled')
+  p.reload();hit('继续我的人生');hit('成长');assert '持续成长' in p.inner_text('main')
+  hit('资产');assert '1998 年' in p.inner_text('main') and '持仓 0 股' in p.inner_text('main')
+  print('PASS',w)
+  p.close()

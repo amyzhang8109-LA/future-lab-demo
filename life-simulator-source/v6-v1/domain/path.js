@@ -2,12 +2,13 @@ import { check, reserve } from "../engine/life.js";
 import { transfer } from "./economy.js";
 export function path(s, type, p, emit) {
   const offer = s.offers.find((o) => o.id === p.id);
-  const year = s.year;
+  const year = s.year,
+    age = year - s.person.birthYear;
   const request = s.requests.find((r) => r.id === p.id);
   switch (type) {
     case "PRACTICE": {
-      check(year >= 1966 && s.preparedYear !== year);
-      const r = emit(year < 1977 ? "图书室里读完了一本书" : "参加短期技能培训");
+      check(age >= 6 && s.preparedYear !== year);
+      const r = emit(age < 17 ? "图书室里读完了一本书" : "参加短期技能培训");
       reserve(s, "练习", s.rules["TIME-PRACTICE"], r.id);
       s.person.skill++;
       s.preparation = r.id;
@@ -69,7 +70,7 @@ export function path(s, type, p, emit) {
       return r;
     }
     case "ASK": {
-      check(!s.requests.some((r) => r.year === year) && year >= 1966);
+      check(!s.requests.some((r) => r.year === year) && age >= 6);
       const limit = s.rules["NPC-SUPPORT-MAX"];
       const yes =
         s.accounts.family - limit >= s.npc.reserve && s.preparedYear === year;
@@ -106,7 +107,7 @@ export function path(s, type, p, emit) {
       return r;
     }
     case "CARE": {
-      check(year >= 1970 && s.npc.careYear !== year);
+      check(age >= 10 && s.npc.careYear !== year);
       const r = emit("陪母亲去复诊，关系更亲近了");
       reserve(s, "照护", s.rules["TIME-CARE"], r.id);
       s.npc.careYear = year;

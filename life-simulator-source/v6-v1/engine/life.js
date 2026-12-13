@@ -1,3 +1,12 @@
+import { freeDraw } from "../domain/draw.js";
+import {
+  validate,
+  backgrounds,
+  initFamily,
+  simulate,
+  familyYear,
+} from "../domain/start.js";
+import { trade, closeMarket, marketRules } from "../domain/market.js";
 import { household, activity, stats, mature } from "../domain/activity.js";
 import { path } from "../domain/path.js";
 import { start, answer } from "../domain/opportunity.js";
@@ -35,9 +44,10 @@ function birth(lifeId, p) {
     seed,
     profile,
   } = p;
+  const modern = p.creationVersion === 2;
+  if (modern) validate(p);
   check(
-    birthYear === 1960 &&
-      region === "山东兖州" &&
+    (modern || (birthYear === 1960 && region === "山东兖州")) &&
       name?.trim() &&
       gender?.trim() &&
       family?.trim() &&
@@ -46,12 +56,30 @@ function birth(lifeId, p) {
       seed < 2 ** 32 &&
       ["A", "B", "C"].includes(profile),
   );
-  const cards = draw(seed).filter((t) => talents.includes(t.id));
+  const cards = (modern ? freeDraw(seed, p.round) : draw(seed)).filter((t) =>
+    talents.includes(t.id),
+  );
   check(cards.length === 3 && talents.length === 3);
   const rules = config.profiles[profile];
   return {
     lifeId,
     rootLifeId: lifeId,
+    ...(modern
+      ? {
+          start: {
+            seed,
+            startAge: p.startAge,
+            round: p.round,
+            siblings: p.siblings,
+          },
+          exchange: {
+            lots: [],
+            tickets: [],
+            profit: 0,
+            price: marketRules.price,
+          },
+        }
+      : {}),
     schemaVersion: schema,
     rulesVersion: "V1-BALANCING-1",
     mode: config.mode,
@@ -66,6 +94,7 @@ function birth(lifeId, p) {
       id: "self",
       birthYear,
       region,
+      city: modern ? p.city : "",
       name,
       gender,
       talents: cards,
@@ -76,7 +105,8 @@ function birth(lifeId, p) {
     npc: { id: "mother", reserve: 20, bond: 0, goal: "保留家用，支持实际学习" },
     accounts: {
       personal: rules["PERSON-OPEN"],
-      family: rules["FAMILY-OPEN"],
+      family: modern ? backgrounds[family][0] : rules["FAMILY-OPEN"],
+      ...(modern ? { exchange: marketRules.reserve } : {}),
       employer: 1000,
       market: 0,
     },
@@ -117,6 +147,10 @@ function apply(s, type, p, emit) {
     case "ACTIVITY":
     case "PLAN":
       return activity(s, type, p, emit);
+    case "BUY":
+    case "SELL":
+    case "TICKET":
+      return trade(s, type, p, emit);
     case "FORK":
       return emit("从此刻开启平行人生", [], s.parentBranchRef);
     case "START":
@@ -154,6 +188,7 @@ function apply(s, type, p, emit) {
             o.status = "已过期";
             delete s.capacityLocks[o.reservationId];
           }
+        closeMarket(s, emit);
         const delta = s.journal
           .filter((j) => j.period === s.year)
           .reduce(
@@ -187,6 +222,7 @@ function apply(s, type, p, emit) {
           { delta, accounts: { ...s.accounts } },
         );
         s.year++;
+        familyYear(s, emit);
         mature(s, emit);
         s.lastYear = { year: s.year - 1, before: s.opening, after: stats(s) };
         s.opening = stats(s);
@@ -292,7 +328,11 @@ export class LifeCoordinator {
       s.outbox.push(id);
       return receipt;
     }
-    const receipt = apply(s, type, payload, emit);
+    let receipt = apply(s, type, payload, emit);
+    if (type === "CREATE" && s.start) {
+      initFamily(s, payload, emit);
+      if (s.start.startAge) receipt = simulate(s, apply, emit);
+    }
     receipt.detail.change = {
       before,
       after: stats(s),

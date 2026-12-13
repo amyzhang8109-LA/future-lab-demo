@@ -29,7 +29,11 @@ export function stats(s) {
     个人: s.accounts.personal,
     家庭: s.accounts.family,
     照护: h.careEnvironment,
-    亲情: h.familyRelations.father + h.familyRelations.mother + s.npc.bond,
+    亲情:
+      h.familyRelations.father +
+      h.familyRelations.mother +
+      (h.familyRelations.sibling || 0) +
+      s.npc.bond,
     早期经历: h.earlyExperience.length,
     成长: Object.values(h.traits).reduce((a, b) => a + b, 0),
     能力: s.person.skill,
@@ -97,6 +101,8 @@ export function choices(s) {
       "skill",
     ],
   ];
+  if (h.members.sibling)
+    pool.push(["siblings", "陪" + h.members.sibling.name + "玩", 1, "sibling"]);
   return pool
     .filter(
       ([id]) => !h.activities.some((x) => x.period === s.year && x.id === id),
@@ -181,6 +187,7 @@ export function activity(s, type, p, emit) {
   const parent = x.actor !== "self";
   const r = emit(x.name, [], {
     actionName: x.name,
+    npcId: h.members[x.field]?.id ?? h.members[x.actor]?.id ?? null,
     actor: x.actor,
     beneficiary: "self",
     time: x.time,
@@ -205,7 +212,7 @@ export function activity(s, type, p, emit) {
     reserve(s, x.name, x.time, r.id);
     if (x.cash) transfer(s, "personal", "market", -x.cash, r);
     if (x.field === "skill") s.person.skill++;
-    else if (["mother", "father"].includes(x.field))
+    else if (["mother", "father", "sibling"].includes(x.field))
       h.familyRelations[x.field]++;
     else h[x.field]++;
     h.activities.push({ period: s.year, id: x.id, source: r.id });

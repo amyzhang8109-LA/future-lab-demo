@@ -1498,3 +1498,24 @@ function dualHash(text) {
     hash = Math.imul(hash ^ input.charCodeAt(i), 16777619);
   return hash >>> 0;
 }
+
+// Free sets use the original sampler, rejecting premium ranks and duplicate roots.
+export function freeDraw(seed, round) {
+  if (!Number.isInteger(round) || round < 0 || round > 2)
+    throw Error("刷新次数已用尽");
+  const seen = new Set();
+  for (let i = 0; i <= round; i++) {
+    const cards = [];
+    for (let j = 0; j < 100 && cards.length < 6; j++) {
+      for (const c of draw(seed + "|free|" + i + "|" + j)) {
+        if (!["common", "uncommon"].includes(c.rank) || seen.has(c.id))
+          continue;
+        seen.add(c.id);
+        cards.push({ ...c, grade: c.rank === "common" ? "普通" : "优质" });
+        if (cards.length === 6) break;
+      }
+    }
+    if (cards.length !== 6) throw Error("可用天赋不足");
+    if (i === round) return cards;
+  }
+}

@@ -43,3 +43,8 @@
 5. 历史1977`OP_CN_1977_01`继续`DISABLED`，未经另批不得创建可执行的正式历史机会。
 
 **所有12项Diff仍PROPOSED/SCHEMA_PROPOSAL_ONLY，测试NOT_RUN；正式Schema与Codex开发任务均未启动。**
+
+## V0.3 CORE原则已批、D04/D06 Schema仍未批准（2026-12-13）
+用户已批准五项CORE最小技术产品合同原则：唯一人生状态与分支（CORE-01）；统一时间与原子事务（CORE-02）；工资实付由economy唯一写现金且旧新版隔离（CORE-03）；教育招聘赛前机会预锁（CORE-04）；旧档保护、恢复及真实回执因果（CORE-05）。**这只改变“产品合同原则”状态，不改变本文件任何字段/handler的Schema提案状态。**
+核心映射：CORE-01→DIFF-09/10；CORE-02→DIFF-07/09；CORE-03→DIFF-05/09；CORE-04→DIFF-01/02/03/04/11；CORE-05→DIFF-08/09/10。DIFF-06 NPC定向同意及DIFF-12健康仍为独立未批细则。逐ID见`27_CORE-D04-D06最小Schema差异逐项审批矩阵_V0.1.csv`、`30_CORE-01至05正式合同原则审批台账_V0.2.csv`。
+**正式Schema继续SCHEMA_PROPOSAL_ONLY**，`snapshot.schema.json`、`validate.py`、数据库、事务代码、迁移均未获批准。本次未新增Codex任务；P2-C01~12及P2-PAR01~10仍PROPOSED、`OP_CN_1977_01=DISABLED`、CORE-Q14项均NOT_RUN。

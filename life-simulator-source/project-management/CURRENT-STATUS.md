@@ -2,10 +2,16 @@
 
 - 项目：《人生模拟器》V6
 - 工作分支：`v6-rearchitecture`
-- 当前任务：[003 补充试玩](tasks/TASK-20261213-003.md) · [开发反馈](codex-feedback/TASK-20261213-003-REPORT.md) · [临时试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2-003)
-- 最新开发提交：361e4fa52ecfccfa360ee5b3b28949da42912be0
+- 当前任务：[004 人生基础数据库](tasks/TASK-20261213-004.md) · [开发反馈](codex-feedback/TASK-20261213-004-REPORT.md) · [游戏](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=d05-01) · [工作台](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/lab/)
+- 最新开发提交：2278ec3d7906b62bfddd822ebdcfbd4d11f240f6
+- D05-01 · PARTIAL，待 ChatGPT 审查与用户试玩。58 项契约含引擎 36 及隔离夹具 22。三个案例 32 节点中 5 完整、9 部分、4 夹具、14 未测。跨库正式处理器及数值未批，详见报告。按[总计划](D05-MASTER-PLAN.md)暂停 D05-02 至 07，最终验收 0/7。
+
+## 003 交付记录
+
+- 历史任务：[003 补充试玩](tasks/TASK-20261213-003.md) · [开发反馈](codex-feedback/TASK-20261213-003-REPORT.md) · [临时试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2-003)
+- 003 开发提交：361e4fa52ecfccfa360ee5b3b28949da42912be0
 - 003 在 002 基础上恢复随机换名和自填、规划与自由行动反馈、人脉和分户账本详情。Codex 自测22项通过，双视口通过，尚待用户试玩；正式库、因果图谱和大模型接入待评审。
-- 最新产品阶段：**V1.0.2_IMPLEMENTED_PENDING_USER_PLAYTEST**
+- 当时产品阶段：**V1.0.2_IMPLEMENTED_PENDING_USER_PLAYTEST**
 
 ## 002 交付记录
 
@@ -18,10 +24,16 @@
 ## 前版 V1.0.1 归档
 
 - 用户提供并经 GitHub 核对的 V1.0.1 交付 commit：`ab1466280a6d4d5ff32eb96d2801cd95e58bb801`
-- 当前任务：[003 补充试玩](tasks/TASK-20261213-003.md) · [开发反馈](codex-feedback/TASK-20261213-003-REPORT.md) · [临时试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2-003)
-- 最新开发提交：361e4fa52ecfccfa360ee5b3b28949da42912be0
+- 当前任务：[004 人生基础数据库](tasks/TASK-20261213-004.md) · [开发反馈](codex-feedback/TASK-20261213-004-REPORT.md) · [游戏](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=d05-01) · [工作台](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/lab/)
+- 最新开发提交：2278ec3d7906b62bfddd822ebdcfbd4d11f240f6
+- D05-01 · PARTIAL，待 ChatGPT 审查与用户试玩。58 项契约含引擎 36 及隔离夹具 22。三个案例 32 节点中 5 完整、9 部分、4 夹具、14 未测。跨库正式处理器及数值未批，详见报告。按[总计划](D05-MASTER-PLAN.md)暂停 D05-02 至 07，最终验收 0/7。
+
+## 003 交付记录
+
+- 历史任务：[003 补充试玩](tasks/TASK-20261213-003.md) · [开发反馈](codex-feedback/TASK-20261213-003-REPORT.md) · [临时试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2-003)
+- 003 开发提交：361e4fa52ecfccfa360ee5b3b28949da42912be0
 - 003 在 002 基础上恢复随机换名和自填、规划与自由行动反馈、人脉和分户账本详情。Codex 自测22项通过，双视口通过，尚待用户试玩；正式库、因果图谱和大模型接入待评审。
-- 最新产品阶段：**V1.0.1_IMPLEMENTED_PENDING_USER_PLAYTEST**
+- 当时产品阶段：**V1.0.1_IMPLEMENTED_PENDING_USER_PLAYTEST**
 - 试玩地址：https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.1
 - 原开发验收证据：[v6-v1-ux/README.md](../audit/v6-v1-ux/README.md)
 - 首轮修复：原首页、0—5岁家长代理、年度行动候选、自由文字输入和语音入口、阶段反馈、底部五区导航。

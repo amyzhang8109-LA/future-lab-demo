@@ -1,0 +1,8 @@
+decisionId,gateId,topic,proposal,acceptance,decisionStatus,fieldSchemaStatus,runtimeStatus
+"DEC-F01","SG-01","独立新版Schema与旧版只读","6.0-p2-draft2候选const;旧6.0-draft1保留;未知版本拒写","独立快照版本与原件哈希/分支来源","NOT_APPROVED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED"
+"DEC-F02","SG-02","命令身份与业务身份分开","(lifeId,commandId)唯一;payload摘要比对;业务键跨年份","同命令不同载荷拒绝;不同命令同业务不得重演","NOT_APPROVED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED"
+"DEC-F03","SG-02","同事务多回执与时间预留","commitRevision+receiptSeq候选;timeReservations允许预约未履行独立态","同事务来源顺序;相邻时间可用;已履行不删除","NOT_APPROVED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED"
+"DEC-F04","SG-03","工资义务与分期实体正规化","一合同多payrollObligation;一义务多受信paymentInstallment","PAY-QA同分期防重;PAY-QB合法新分期可付","NOT_APPROVED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED"
+"DEC-F05","SG-03","新旧工资版本互斥","legacy_annual/verified_payment仅一现金写权","旧档工资不变;同一新局工资不得双记","NOT_APPROVED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED"
+"DEC-S04","SG-04","机会预锁结构方向","发行者/资格/条款/参赛权与录取席位双层凭证候选","最后席位只能一次;禁1977正式机会","NOT_APPROVED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED"
+"DEC-S05","SG-05","因果及旧档恢复结构方向","独立sourceEdge id, same-life DAG;原件SHA/恢复指针;追加冲正","孤立循环跨人生拒绝;BR-07浏览器实测","NOT_APPROVED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED"

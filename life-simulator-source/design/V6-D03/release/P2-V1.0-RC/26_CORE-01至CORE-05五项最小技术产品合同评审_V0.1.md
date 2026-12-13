@@ -58,3 +58,8 @@
 - `CORE-01~05` **5/5 PRODUCT_TECHNICAL_CONTRACT_PROPOSED**，用户尚未批准任何一条；不表示将P2-C01~12整包批准。
 - `P2-C01~12` 12/12 PROPOSED；`P2-PAR01~10` 10/10 PROPOSED，A/B/C数值BALANCING_DRAFT。D04/D06`SCHEMA_PROPOSAL_ONLY`；正式技术执行及TECH-010/011尚未授权。
 - 先独立裁定CORE合同→单独批准最小Schema差异、权威Handler和版本化旧/新工资策略→TECH-010/011开发任务授权→隔离/浏览器真实验证→D08六首发故事→单独生产/历史开关批准。
+
+
+## V0.2 2026-12-13用户正式裁定（最新状态）
+用户已逐项明确批准`CORE-01`、`CORE-02`、`CORE-03`、`CORE-04`、`CORE-05`五项**最小技术产品合同原则**，当前均`APPROVED_PRODUCT_TECHNICAL_CONTRACT_PRINCIPLE`。上文`PROPOSED / NOT_APPROVED`属于V0.1起草历史。
+现行权威审批见`30_CORE-01至05正式合同原则审批台账_V0.2.csv`与`31_CORE五项已批合同原则与Schema未批边界_V0.2.md`。**此批准不含**D04/D06字段/枚举/唯一键/处理器、P2-C01~12细则、P2-PAR01~10参数、TECH-010/011开发或1977历史机会；`CORE-Q01~14`仍NOT_RUN、`BR-07`未验证；不修改数据库、Schema、旧档和代码。

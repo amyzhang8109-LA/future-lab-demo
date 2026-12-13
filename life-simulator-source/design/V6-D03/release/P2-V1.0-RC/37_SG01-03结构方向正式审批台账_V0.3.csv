@@ -1,0 +1,4 @@
+gateId,subject,approvedStructureDirection,stillUnapprovedDetails,relatedApprovedCore,structureApproval,fieldSchemaApproval,handlerApproval,tech010Authorization,testStatus,decisionDate
+"SG-01","人生身份、版本和旧档保护","独立版本与lifeId作用域、出生精度未知不补造、原件与旧档只读保护","6.0-p2-draft2具体版本const;各字段类型和required/nullable;分支外键;迁移执行方案","CORE-01","APPROVED_SCHEMA_STRUCTURE_DIRECTION","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_AUTHORIZED","NOT_RUN","2026-12-13"
+"SG-02","统一事务、时间与跨年幂等","唯一受信事务提交、时间冲突门控、命令和业务实例分开去重、跨年幂等","时间单位;具体索引与签名;receipt子序;预约撤回与冲正结构;正式处理器","CORE-02","APPROVED_SCHEMA_STRUCTURE_DIRECTION","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_AUTHORIZED","NOT_RUN","2026-12-13"
+"SG-03","工资唯一写入与受信付款分期","职业应付/经济实付分权、旧新发薪路径互斥、受信分期身份区分重试和合法新付款","paymentInstanceId签发与授权实现;唯一键具体Schema;工资数值周期;旧档迁移;处理器","CORE-03","APPROVED_SCHEMA_STRUCTURE_DIRECTION","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_AUTHORIZED","NOT_RUN","2026-12-13"

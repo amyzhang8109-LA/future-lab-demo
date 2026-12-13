@@ -1,0 +1,211 @@
+FICTIONAL_QA_ONLY Linux-6.18.64-x86_64-with-glibc2.41 3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ] 3.53.1 4.26.0
+source SHA256
+0608afd6ec1db0f97365834d5b55a0b8704cb4d8fcdb69bb2649dfacbe913de7 design/V6-D03/release/P2-V1.0-RC/01_12项关键规则与状态转移_待批.csv
+22954a5e8ad4e741527354b0506d1bea412118c68aac65cf8d3e521fbc010a84 design/V6-D03/release/P2-V1.0-RC/17_D04-D06逐字段Schema差异及发布门槛_V0.2.md
+1739c9ed210665eb78f091abff026931685c6ca7c4686b444d975e8ee115b9fb design/V6-D03/release/P2-V1.0-RC/29_CORE跨域冲突与14项验收阻塞_V0.1.md
+307e866fafd2ae9995e479bea0bf47a440e86bf8a1a158e796ae9a55013f11ab design/V6-D03/release/P2-V1.0-RC/30_CORE-01至05正式合同原则审批台账_V0.2.csv
+a175d5537c8e0597d69d9c2f9816565450fba8c9344c71c7f0331ffcadb63470 design/V6-D03/release/P2-V1.0-RC/31_CORE五项已批合同原则与Schema未批边界_V0.2.md
+09fe83797e2a0e92ce03286d25a99d9c0c3db6f4f8d1468a26a6d6747070e62b design/V6-D03/release/P2-V1.0-RC/32_SCHEMA-01最小正式结构分层审批候选_V0.1.md
+be925834671f14ee2ddf7fc528062b584c73c03f447135a3e17dd832bb855532 design/V6-D03/release/P2-V1.0-RC/33_SCHEMA-01逐字段候选与权威规则_V0.1.csv
+01852e4a5fdab81a7f2c114e56c0417694ab784d0a0779ae49c92808ab8f29b6 design/V6-D03/release/P2-V1.0-RC/34_CODEX_V6-TECH-010-PREP只读Schema预审任务书_V0.1.md
+ca959558022e3fa680d0d89eee1fbd30e13b4ad6299575bed0747ade24e870e9 design/V6-D04/01_实体与字段字典.md
+9da4362adc6d9d507471fbdcd769924cb0dfccb1ad1848c1e957d538e31e3d0b design/V6-D04/02_关系与主外键.md
+8d45f02a9bbe081bd89f8162eeeeea306dd83645bdbf6c28ffdbd7b5cb580ec2 design/V6-D04/03_行动与行为证据协议.md
+8a1a222ea29b6dad72ef33b1ccee0d5e3d6a347a8eac19d17aad5a89d8d0a40f design/V6-D04/snapshot.schema.json
+81039d8e139e56d0501d60cfc148db65c3a65609fa1cd847c23178860161ca7c design/V6-D04/validate.py
+905174e02caea62e5e5de0ac6b40144f6a7ccb31859bc21f4d2a4dab89741d2d audit/v6-tech009/01_existing_code_audit.md
+fdb15cdcca7b96e8046c4d4db6154a6e8abfa6fbb594fc7615103eb96fcbb4dd audit/v6-tech009/03_d04_d06_schema_diff_proposal.md
+5dda05ecc4100996f0b904738f2742f278228047c1679c73181cb2e389c13ab7 audit/v6-tech009/04_p2_test_matrix.csv
+4c0ab9d8ed720f8c76d04056583ba35d1c3fd64d7edc6317cc99fc06b44c1a11 audit/v6-tech009/07_risks_and_approval_requests.md
+test_baseline (__main__.Checks.test_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+test_edges (__main__.Checks.test_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+test_existing_pay_replay (__main__.Checks.test_existing_pay_replay) ... TECH008 new cmd, same task and amount 340 380
+FAIL
+
+======================================================================
+FAIL: test_existing_pay_replay (__main__.Checks.test_existing_pay_replay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/work/v52/repo/life-simulator-source/audit/v6-tech010-prep/preflight.py", line 179, in test_existing_pay_replay
+    self.assertEqual(before,r.s,'same intended installment under a new command')
+AssertionError: {'mod[44 chars]n': 16, 'rng': 2937297414, 'cash': {'person': [4269 chars]: ''} != {'mod[44 chars]n': 17, 'rng': 4200737197, 'cash': {'person': [4534 chars]: ''}
+Diff is 8857 characters long. Set self.maxDiff to None to see it. : same intended installment under a new command
+
+----------------------------------------------------------------------
+Ran 1 test in 0.071s
+
+FAILED (failures=1)
+test_field_01 (__main__.Checks.test_field_01) ... meta ['originSnapshotRef'] old rejection: Additional properties are not allowed ('originSnapshotRef' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_field_02 (__main__.Checks.test_field_02) ... persons ['birthPrecision'] old rejection: Additional properties are not allowed ('birthPrecision' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+test_field_03 (__main__.Checks.test_field_03) ... meta ['originConfigVersion'] old rejection: Additional properties are not allowed ('originConfigVersion' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_field_04 (__main__.Checks.test_field_04) ... receipts ['commandDigest'] old rejection: Additional properties are not allowed ('commandDigest' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+test_field_05 (__main__.Checks.test_field_05) ... receipts ['businessInstanceKey'] old rejection: Additional properties are not allowed ('businessInstanceKey' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+test_field_06 (__main__.Checks.test_field_06) ... timeReservations ['id', 'actorId', 'periodId', 'start', 'end', 'status', 'sourceReceiptRef'] old rejection: Additional properties are not allowed ('timeReservations' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+OK
+test_field_07 (__main__.Checks.test_field_07) ... meta ['periodBudget'] old rejection: Additional properties are not allowed ('periodBudget' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_field_08 (__main__.Checks.test_field_08) ... contracts ['workPeriodRef'] old rejection: Additional properties are not allowed ('workPeriodRef' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_field_09 (__main__.Checks.test_field_09) ... contracts ['obligationId'] old rejection: Additional properties are not allowed ('obligationId' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_field_10 (__main__.Checks.test_field_10) ... journal ['settlementKey'] old rejection: Additional properties are not allowed ('settlementKey' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+test_field_11 (__main__.Checks.test_field_11) ... journal ['paymentReceiptId'] old rejection: Additional properties are not allowed ('paymentReceiptId' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_field_12 (__main__.Checks.test_field_12) ... meta ['payrollMode'] old rejection: Additional properties are not allowed ('payrollMode' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+test_field_13 (__main__.Checks.test_field_13) ... opportunityInstances ['id', 'issuerId', 'termsVersion', 'eligibilitySnapshotRef', 'capacityRef', 'expiresAt', 'status'] old rejection: Additional properties are not allowed ('opportunityInstances' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+OK
+test_field_14 (__main__.Checks.test_field_14) ... opportunityInstances ['rankOrWaitlistTermsRef'] old rejection: Additional properties are not allowed ('opportunityInstances' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+test_field_15 (__main__.Checks.test_field_15) ... receipts ['scoredResultRef', 'decisionReceiptId'] old rejection: Additional properties are not allowed ('decisionReceiptId', 'scoredResultRef' were unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+test_field_16 (__main__.Checks.test_field_16) ... receiptSources ['effectReceiptId', 'sourceReceiptId', 'sourceType', 'ruleVersion'] old rejection: Additional properties are not allowed ('receiptSources' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+OK
+test_field_17 (__main__.Checks.test_field_17) ... receipts ['reversalOf'] old rejection: Additional properties are not allowed ('reversalOf' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+test_field_18 (__main__.Checks.test_field_18) ... migration ['recoveryCheckpointRef'] old rejection: Additional properties are not allowed ('recoveryCheckpointRef' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK
+test_field_19 (__main__.Checks.test_field_19) ... memoir ['memoirVisibility'] old rejection: Additional properties are not allowed ('memoirVisibility' was unexpected)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+OK
+test_last_seat (__main__.Checks.test_last_seat) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.014s
+
+OK
+test_rollback (__main__.Checks.test_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+test_time (__main__.Checks.test_time) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+test_unique_payment (__main__.Checks.test_unique_payment) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+test_version (__main__.Checks.test_version) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+{'PASS': 26, 'FAIL': 1, 'BLOCKED': 14}

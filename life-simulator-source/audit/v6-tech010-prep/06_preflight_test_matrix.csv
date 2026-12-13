@@ -1,0 +1,42 @@
+id,layer,status,evidence
+test_baseline,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_baseline
+test_edges,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_edges
+test_existing_pay_replay,FICTIONAL_QA_ONLY,FAIL,logs/run.txt#test_existing_pay_replay
+test_field_01,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_01
+test_field_02,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_02
+test_field_03,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_03
+test_field_04,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_04
+test_field_05,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_05
+test_field_06,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_06
+test_field_07,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_07
+test_field_08,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_08
+test_field_09,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_09
+test_field_10,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_10
+test_field_11,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_11
+test_field_12,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_12
+test_field_13,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_13
+test_field_14,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_14
+test_field_15,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_15
+test_field_16,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_16
+test_field_17,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_17
+test_field_18,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_18
+test_field_19,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_field_19
+test_last_seat,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_last_seat
+test_rollback,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_rollback
+test_time,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_time
+test_unique_payment,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_unique_payment
+test_version,FICTIONAL_QA_ONLY,PASS,logs/run.txt#test_version
+CORE-Q01,正式 NOT_RUN,BLOCKED,分支A/B同一起点、各自lifeId、各自资金和RNG状态 / 创建+各自跨年回执 / 独立分支创建器待实施审批
+CORE-Q02,正式 NOT_RUN,BLOCKED,旧人物/学位/旧绑定不因新增字段被重写 / 只读迁移对照、旧存档SHA / 旧版本迁移授权待实施审批
+CORE-Q03,正式 NOT_RUN,BLOCKED,相同命令重放且请求内容一致返回原结果，变更payload拒绝 / command摘要/receipt状态 / 正式摘要冲突协议待实施审批
+CORE-Q04,正式 NOT_RUN,BLOCKED,跨年换commandId重发同一工资业务周期也不得再支付 / businessSettlementKey唯一约束 / 缺稳定分期身份待实施审批
+CORE-Q05,正式 NOT_RUN,BLOCKED,同年学习、工作和照护超过时间预算时全事务无副作用 / time reservation、RNG和accounts对照 / 统一时间协调器待实施审批
+CORE-Q06,正式 NOT_RUN,BLOCKED,旧年度薪水与新pay处理器在同一新局/工资期间不能双发 / 版本与入账权隔离证据 / 缺版本互斥路由待实施审批
+CORE-Q07,正式 NOT_RUN,BLOCKED,应付工资尚未实际付款不得增加个人现金；部分支付保留余额 / journal/contract/accounts三方对账 / 正式工资义务及对账待实施审批
+CORE-Q08,正式 NOT_RUN,BLOCKED,同一有效最后名额不得被两个机会实例占用 / 预锁容量并发与公开承诺回执 / 真实发行与锁位事务待实施审批
+CORE-Q09,正式 NOT_RUN,BLOCKED,成绩达标但没有合法资格或席位，不产生真实录取或就业 / 资格锁定与决策凭证 / 挑战前资格快照待实施审批
+CORE-Q10,正式 NOT_RUN,BLOCKED,毕业/到岗不能由challenge结果自动直接签发 / 教育/职业独立业务回执 / 分域后续履约待实施审批
+CORE-Q11,正式 NOT_RUN,BLOCKED,旧档损坏、配额或断电失败可恢复原件（BR-07） / 真实浏览器操作和备份恢复日志 / 真实浏览器配额及断电恢复待实施审批
+CORE-Q12,正式 NOT_RUN,BLOCKED,D06因果无孤立、跨lifeId、循环引用；回忆只读 / receiptSources与memoir投影 / 正式D06关联与只读投影待实施审批
+CORE-Q13,正式 NOT_RUN,BLOCKED,NPC对借款拒绝或授权范围不足，不得支付家庭钱 / purpose/limit/expiry/receipt / NPC范围和有效期待实施审批
+CORE-Q14,正式 NOT_RUN,BLOCKED,被拒的操作不留成功收据；已付款冲正需追加授权交易 / diagnostic/receipt/reversal ledger / 授权追加冲正待实施审批

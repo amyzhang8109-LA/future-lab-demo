@@ -50,3 +50,8 @@
 
 ## V0.2 TECH010-PREP实测补证（2026-12-13）
 TECH010-PREP日志与代码确认原D04-A拒绝全部19组候选新增字段，26 PASS/1 FAIL为隔离结果，14项CORE正式验收仍BLOCKED。失败付款案例是“不同commandId、同task、支付同金额但无稳定付款分期身份”，既可能是重复尝试，也可能是合法再次清偿，故不能只以金额/任务号禁止第二次支付。应补**受信paymentInstanceId签发、经济义务余额与分期授权、(lifeId,obligationId,originalPeriod,paymentInstanceId)唯一键**，并保持旧工资系统与新pay互斥。新增`35_TECH-010-PREP审计验收与工资分期身份风险复核_V0.1.md`与`36_SG-01至03联合结构审批候选_V0.2.md`供进一步正式审批，所有Schema依旧SCHEMA_PROPOSAL_ONLY。
+
+
+## V0.3 SG-01—03结构方向已批、字段Schema仍未批（2026-12-13）
+用户批准`SG-01`人生身份与版本、`SG-02`统一事务/时间与跨年幂等、`SG-03`工资唯一写入与可信分期的**结构方向**，批准级别`APPROVED_SCHEMA_STRUCTURE_DIRECTION`。现行正式台账`37_SG01-03结构方向正式审批台账_V0.3.csv`和范围说明`38_SG01-03已批结构与双分期验收边界_V0.3.md`。
+本文件此前“SG-01~05全部待批”现应解读为**字段与具体Schema方案仍待批**；SG-04/05结构方向依旧未批。`33`中的所有19组候选字段及版本标签`6.0-p2-draft2`仍`SCHEMA_PROPOSAL_ONLY`。工资同受信分期防重与合法新分期继续支付两项都属于未来必须实测的验收条件，不是已修复。正式Schema和运行处理器未获授权。

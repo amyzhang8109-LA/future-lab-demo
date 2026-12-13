@@ -2,8 +2,14 @@
 
 - 项目：《人生模拟器》V6
 - 工作分支：`v6-rearchitecture`
-- 当前任务：[005 首轮试玩修复](tasks/TASK-20261213-005.md) · [反馈](codex-feedback/TASK-20261213-005-REPORT.md) · [游戏](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=d05-01-005) · [工作台](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/lab/?version=005)
-- 最新开发提交：7ad68f0ffbb713451b9e1fb646f2904eda33e1dd
+- 当前任务：[006 申请入口修复](tasks/TASK-20261213-006.md) · [反馈](codex-feedback/TASK-20261213-006-REPORT.md) · [试玩 006](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=006)
+- 最新开发提交：7bc79d4ab433edf522fab1bc7adc96ea4921392f
+- D05-01 PARTIAL。三机构双视口嵌入首选 6/6 进入考核，旧档回执恢复已测。外部登录预览和用户真机待复验。保留 005 审批项，等待 ChatGPT 审查及用户试玩，D05-02 冻结。
+
+## 005 交付记录
+
+- 历史任务：[005 首轮试玩修复](tasks/TASK-20261213-005.md) · [反馈](codex-feedback/TASK-20261213-005-REPORT.md) · [游戏](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=d05-01-005) · [工作台](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/lab/?version=005)
+- 005 开发提交：7ad68f0ffbb713451b9e1fb646f2904eda33e1dd
 - D05-01 PARTIAL。时间、计划、年度申请互斥已修复。绘画天赋有实际行动证据，额外增益仅限夹具。新增 15 项通过，原 36 GAME 和 22 FIXTURE 复测通过。待 ChatGPT 审查及用户再次试玩。[主计划](D05-MASTER-PLAN.md)最终验收 0/7，D05-02 至 07 暂停。
 
 ## 004 交付记录

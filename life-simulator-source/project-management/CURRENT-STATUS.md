@@ -2,6 +2,15 @@
 
 - 项目：《人生模拟器》V6
 - 工作分支：`v6-rearchitecture`
+- 最新产品阶段：**V1.0.2_IMPLEMENTED_PENDING_USER_PLAYTEST**
+- 最新开发提交：1e1fa1c42ce1d85cecee68854887a166a81814ab
+- [任务](tasks/TASK-20261213-002.md) · [正式开发回执](codex-feedback/TASK-20261213-002-REPORT.md) · [试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2)
+- 新局可选年份、地区、年龄、家庭、三组天赋与愿望。家庭关系和模拟市场已接入统一事务。旧局不追补市场与前史。
+- Codex 自测 UX201—212 在任务最小模拟范围通过，原15项与本轮5项通过。非独立验收。实体手机、真人语音、软键盘和 BR-07 待验证。
+- 下一步由用户试玩、ChatGPT 审查。模拟参数不得作为正式规则。未恢复旧事件库，待新图谱设计；1977 正式招生继续关闭。
+
+## 前版 V1.0.1 归档
+
 - 用户提供并经 GitHub 核对的 V1.0.1 交付 commit：`ab1466280a6d4d5ff32eb96d2801cd95e58bb801`
 - 最新产品阶段：**V1.0.1_IMPLEMENTED_PENDING_USER_PLAYTEST**
 - 试玩地址：https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.1
@@ -9,9 +18,6 @@
 - 首轮修复：原首页、0—5岁家长代理、年度行动候选、自由文字输入和语音入口、阶段反馈、底部五区导航。
 - UX101—UX111：10 PASS、UX106 PARTIAL（根据开发报告；未进行新的用户试玩验收）。
 - 仍需验证：真人中文语音、实体手机键盘与布局、BR-07存储配额异常；自由文本目前仅有限本地意图识别，尚未接入大模型。
-- 当前下一个动作：用户体验 V1.0.1 并提交反馈；如安排新开发，先在 [tasks](tasks/README.md) 建任务，再由 Codex 在 [codex-feedback](codex-feedback/README.md) 回执。
-- 本次仅新增项目交接文档，不改游戏代码、历史资格或旧存档。
-
 ## 责任与验收
 - 用户：产品方向和最终试玩验收。
 - ChatGPT：产品任务、需求/架构审查与验收意见。

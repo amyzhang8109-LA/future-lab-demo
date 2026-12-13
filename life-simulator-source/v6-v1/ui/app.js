@@ -1,4 +1,6 @@
-import { age, household, choices, suggest } from "../domain/activity.js";
+import { newName } from "./names.js";
+import { accounts, statement } from "./details.js";
+import { age, household, choices, suggest, stats } from "../domain/activity.js";
 import { publish } from "../domain/opportunity.js";
 import { LifeCoordinator, phases } from "../engine/life.js";
 import { BrowserStore } from "../storage/db.js";
@@ -91,7 +93,7 @@ async function home() {
         creationVersion: 2,
         round: 0,
         siblings: "auto",
-        name: "",
+        name: newName(),
         gender: "",
         family: "小康",
         profile: "B",
@@ -192,6 +194,7 @@ function wizard() {
       persist();
     };
     field.ariaLabel = label;
+    return field;
   }
   function select(key, label, items) {
     const box = add("label", label),
@@ -236,7 +239,15 @@ function wizard() {
     add("small", "留空按地域类型和时代模拟。");
   }
   if (step === 2) {
-    input("name", "姓名");
+    add("small", "系统已为你取名，也可以直接输入自己的名字。");
+    const field = input("name", "姓名");
+    button("随机换名", () => {
+      draft.name = newName(draft.name, draft.gender);
+      field.value = draft.name;
+      persist();
+      field.focus();
+      field.select();
+    });
     input("gender", "性别或称呼");
   }
   if (step === 3) {
@@ -473,6 +484,8 @@ function explain(x) {
 }
 function ideas(root) {
   const b = card("你想做什么？", root);
+  b.id = "intent";
+  add("small", "本地识别 · 未接入大模型。先预览，确认后才执行。", b);
   const field = add("textarea", "", b);
   field.onfocus = () => field.scrollIntoView({ block: "center" });
   field.maxLength = 120;
@@ -522,30 +535,78 @@ function ideas(root) {
     );
   } else note.textContent = "浏览器不支持语音，请直接打字。";
   const preview = add("div", "", b);
-  field.oninput = () => preview.replaceChildren();
+  preview.className = "intentResult";
+  preview.role = "status";
+  preview.tabIndex = -1;
+  function show(text) {
+    preview.replaceChildren();
+    add("p", text, preview);
+  }
+  function reveal() {
+    preview.focus({ preventScroll: true });
+    preview.scrollIntoView({ block: "center" });
+  }
+  field.oninput = () => {
+    preview.replaceChildren();
+    if (field.value.trim()) add("small", "待预览 · 尚未执行", preview);
+  };
   button(
     "预览行动",
     () => {
       stopVoice();
-      preview.replaceChildren();
-      const x = suggest(s, field.value);
-      add("p", explain(x), preview);
-      if (x.reason && x.type !== "PLAN") return add("p", x.reason, preview);
-      const period = s.year;
-      action(
+      try {
+        const x = suggest(s, field.value);
+        show((x.type === "PLAN" ? "仅可作为计划　" : "已识别　") + explain(x));
+        if (x.reason && x.type !== "PLAN") show("暂时无法执行 · " + x.reason);
+        else {
+          const period = s.year;
+          const payload =
+            x.type === "PLAN"
+              ? { period, text: x.text }
+              : x.type === "WORK"
+                ? { period }
+                : { period, id: x.id };
+          button(
+            x.type === "PLAN" ? "仅记入计划" : "确认行动",
+            async () => {
+              try {
+                await act(x.type, payload);
+              } catch (err) {
+                show(
+                  "未完成 · " +
+                    ({
+                      STALE_REVISION: "请刷新，其他页面已更新进度",
+                      TIME_CONFLICT: "今年剩余时间不足",
+                      INVALID_STATE: "此行动已完成或不符合条件",
+                    }[err.message] || err.message),
+                );
+                reveal();
+              }
+            },
+            preview,
+          ).className = "primary";
+        }
+      } catch (err) {
+        show(err.message);
+      }
+      button(
+        "取消预览",
+        () => {
+          show("已取消 · 未执行，输入内容已保留。");
+          reveal();
+        },
         preview,
-        x.type === "PLAN" ? "仅记入计划" : "确认行动",
-        x.type,
-        x.type === "PLAN"
-          ? { period, text: x.text }
-          : x.type === "WORK"
-            ? { period }
-            : { period, id: x.id },
-      ).className = "primary";
-      preview.scrollIntoView({ block: "nearest" });
+      );
+      reveal();
     },
     b,
   );
+  field.onkeydown = (e) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) {
+      e.preventDefault();
+      preview.previousElementSibling.click();
+    }
+  };
   b.append(preview);
   const plans = household(s).plans;
   if (plans.length) add("p", "待办愿望 · " + plans.at(-1).text, b);
@@ -577,6 +638,12 @@ function outcome(root) {
   );
   if (d.annual) add("p", d.annual.year + " 年度结算 · 新一年时间已重置", b);
   compare(b, d.annual || d.change, !!d.annual);
+  if (phase && s.phase === 1)
+    add(
+      "p",
+      "已进入人生规划。展开下方规划可查看安排和剩余时间，查看不会过年。",
+      b,
+    );
   if (d.actionName)
     add(
       "small",
@@ -620,6 +687,31 @@ function life(root) {
     );
   if (s.challenge) return opportunities(root);
   outcome(root);
+  const plan = add("details", "", root);
+  plan.className = "planner";
+  plan.open = s.phase === 1;
+  add("summary", s.year + " 年人生规划 · 查看安排", plan);
+  add(
+    "p",
+    "本年可用 " + stats(s).剩余时间 + " 点时间 · 查看规划不会推进阶段。",
+    plan,
+  );
+  for (const x of household(s).plans) add("p", "未执行愿望 · " + x.text, plan);
+  for (const x of s.reservations.filter((x) => x.period === s.year))
+    add("small", "已完成 " + x.kind + " · " + (x.end - x.start) + " 点", plan);
+  const options = choices(s).filter((x) => !x.reason);
+  add(
+    "p",
+    options.length
+      ? "可选安排 · " + options.map((x) => x.name).join("、")
+      : "暂无更多日常安排，可查看本年度决策与后果。",
+    plan,
+  );
+  button(
+    "写下我的想法",
+    () => document.querySelector("#intent textarea").focus(),
+    plan,
+  );
   const b = card(
     age(s) < 6
       ? "这一年，家里发生了什么？"
@@ -746,12 +838,14 @@ function social(root) {
     );
   for (const [id, m] of Object.entries(h.members)) {
     const row = add("details", "", net);
+    row.className = "personRow";
     add(
       "summary",
       m.name +
         (m.birthYear ? " · " + (s.year - m.birthYear) + "岁" : "") +
         " · 亲情 " +
-        (h.familyRelations[id] + (id === "mother" ? s.npc.bond : 0)),
+        (h.familyRelations[id] + (id === "mother" ? s.npc.bond : 0)) +
+        "　查看详情",
       row,
     );
     add(
@@ -769,7 +863,23 @@ function social(root) {
           ["CARE", "ASK", "SUPPORT"].includes(r.sourceHandler)) ||
         m.source === r.id,
     );
-    for (const r of records.slice(-4)) add("p", r.year + " · " + r.text, row);
+    add("h3", "共同经历", row);
+    if (!records.length) add("small", "暂无共同经历记录", row);
+    for (const r of records.slice().reverse())
+      add("p", r.year + " · " + r.text + "  #" + r.id, row);
+    add("h3", "现在可以做什么", row);
+    if (id === "mother")
+      button(
+        "查看资助与照护",
+        () => {
+          b.tabIndex = -1;
+          b.focus();
+          b.scrollIntoView({ block: "center" });
+        },
+        row,
+      );
+    if (id !== "mother" && !choices(s).some((x) => x.field === id && !x.reason))
+      add("small", "今年暂无可用互动", row);
     for (const x of choices(s).filter((x) => x.field === id && !x.reason))
       action(row, x.name, "ACTIVITY", { period: s.year, id: x.id });
   }
@@ -801,10 +911,49 @@ function social(root) {
   }
 }
 function assets(root) {
+  const ledger = card("资产详情与收支账本", root);
+  ledger.className = "ledger";
+  add("small", "按账户查看收支。企业为雇主账户，不计入个人资产。", ledger);
+  for (const id of Object.keys(accounts).filter((k) =>
+    Object.hasOwn(s.accounts, k),
+  )) {
+    const x = statement(s, id),
+      row = add("details", "", ledger);
+    row.dataset.account = id;
+    add("summary", accounts[id] + " · 余额 " + x.balance + "　查看明细", row);
+    add("strong", "累计收入 " + x.income + "　支出 " + x.spent, row);
+    if (!x.lines.length) add("p", "暂无收支记录", row);
+    for (const line of x.lines) {
+      add(
+        "p",
+        line.period +
+          " 年 · " +
+          line.counterparty +
+          "　" +
+          (line.delta > 0 ? "+" : "") +
+          line.delta,
+        row,
+      );
+      add("small", line.source + " · 回执 #" + line.ref, row);
+    }
+  }
+  function goto(label, target) {
+    button(
+      label,
+      () => {
+        target.tabIndex = -1;
+        target.focus();
+        target.scrollIntoView({ block: "center" });
+      },
+      ledger,
+    );
+  }
+
   const b = card(
     "个人余额 " + s.accounts.personal + " · 家庭 " + s.accounts.family,
     root,
   );
+  goto("工资与欠薪", b);
   add("h3", "工资与欠薪", b);
   if (!s.obligations.length)
     add(
@@ -819,6 +968,7 @@ function assets(root) {
     const stocks = card("股票 · 模拟练习", root);
     if (s.receipts.at(-1).sourceHandler === "SELL")
       add("small", s.receipts.at(-1).text, stocks);
+    goto("股票持仓", stocks);
     const held = m.lots.filter((x) => !x.sale);
     add("p", "持仓 " + held.length + " 股 · 已实现盈亏 " + m.profit, stocks);
     if (allowed(s, "stock")) {
@@ -838,6 +988,7 @@ function assets(root) {
         );
     } else add("small", "模拟条件 · 1990 年起，年满18岁。", stocks);
     const ticket = card("彩票 · 模拟体验", root);
+    goto("彩票记录", ticket);
     add(
       "small",
       "仅限虚构点数，无充值或兑换。每年一张，年末开奖。测试值：2点一张，四分之一机会返6点。",
@@ -875,19 +1026,24 @@ function assets(root) {
         paymentInstanceId: i.paymentInstanceId,
       });
   }
-  const names = {
-    personal: "个人",
-    family: "家庭",
-    employer: "工厂",
-    market: "市场",
-    exchange: "模拟交易账户",
-  };
-  for (const j of s.journal.slice().reverse())
-    add(
-      "p",
-      j.period + "　" + names[j.from] + " → " + names[j.to] + "　" + j.amount,
-      b,
-    );
+  if (s.journal.length) {
+    const all = add("details", "", b);
+    add("summary", "全部资金流水", all);
+    for (const j of s.journal.slice().reverse())
+      add(
+        "p",
+        j.period +
+          " · " +
+          accounts[j.from] +
+          " → " +
+          accounts[j.to] +
+          " " +
+          j.amount +
+          " · #" +
+          j.receipt,
+        all,
+      );
+  }
 }
 async function memories(root) {
   const b = card("平行人生", root);

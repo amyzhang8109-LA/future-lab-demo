@@ -138,6 +138,10 @@ export function suggest(s, raw) {
   const plan = { type: "PLAN", name: "仅记入计划，尚未执行", text: t };
   if (/不想|不要|或者|还是|不去|不打算|不愿|不学|不做/.test(t)) return plan;
   if (/打工|工作|赚钱/.test(t)) {
+    if (s.job && s.obligations.some((o) => o.originalPeriod === s.year))
+      return { ...plan, reason: "本期工作已经完成" };
+    if (s.job && stats(s).剩余时间 < s.rules["TIME-FULL"])
+      return { ...plan, reason: "本年剩余时间不足" };
     if (a < 17 || !s.job)
       return {
         ...plan,

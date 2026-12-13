@@ -23,7 +23,7 @@ with sync_playwright() as pw:
  return (await db.read('compat')).current.sha
  }""")
  p.reload();p.get_by_text('继续我的人生',exact=False).click()
- p.get_by_text('父亲接夜班',exact=False).click()
+ p.get_by_role('button',name='父亲接夜班').click()
  p.locator('.outcome').wait_for()
  data=p.evaluate("""async()=>{
  const {BrowserStore,digest}=await import('/storage/db.js')

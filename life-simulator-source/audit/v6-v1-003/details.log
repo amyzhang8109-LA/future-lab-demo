@@ -1,0 +1,54 @@
+✔ 七步起点和年度恢复 (31.400281ms)
+✔ 重放与冲突 (8.879565ms)
+✔ PAY-QA / PAY-QB · 受信分期和跨年重放 (31.491224ms)
+✔ 同一保障席仅一位持有者 (0.413138ms)
+✔ 达线候补、条件录取与历史隔离 (44.455312ms)
+✔ 毕业需四学年和跨年 (35.228703ms)
+✔ NPC拒绝、时间互斥和独立分支 (46.119123ms)
+1982 云杉工学院 青川机械厂 [
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 8,
+    receipt: '56-1',
+    period: 1981
+  }
+]
+✔ S01 S02 S06 · 1960→1981毕业再就业，跨局及旧年拒绝 (266.00137ms)
+✔ S03 S05 · 同分候补、拒绝、培训转岗、冲突后次年陪诊 (146.124366ms)
+{
+  contractId: '30-2',
+  obligationId: '33-2',
+  originalPeriod: 1977,
+  amountDue: 100,
+  amountPaid: 80,
+  workReceiptRef: '33-1'
+} [
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 40,
+    receipt: '34-1',
+    period: 1977
+  },
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 40,
+    receipt: '36-1',
+    period: 1978
+  }
+]
+✔ S04 · 真实直聘，夹具100/40/重试/40/欠20 (84.668176ms)
+✔ 家庭用途、限额、期限和转账守恒 (55.311758ms)
+✔ 保存失败回滚、种子重现、退出释放、过期失效 (97.433258ms)
+✔ UX215 预览无写入，双击家务仅一次 (13.278115ms)
+✔ UX218 雇主和家庭分户，流水回执可追溯，明细只读 (6.189447ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1087.637793

@@ -320,3 +320,34 @@ summary {
 .wizard button {
   max-width: 100%;
 }
+.planner,
+.ledger {
+  grid-column: 1/-1;
+}
+.planner {
+  background: #23383d;
+  padding: 10px 20px;
+  border-radius: 14px;
+}
+.personRow,
+.ledger details {
+  margin: 9px 0;
+  padding: 4px 14px;
+  border: 1px solid #496067;
+  border-radius: 12px;
+}
+.personRow summary,
+.ledger summary,
+.planner summary {
+  color: #f3d7a7;
+  font-weight: 600;
+}
+.intentResult:not(:empty) {
+  background: #16282d;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.intentResult p {
+  margin: 4px 0 10px;
+}

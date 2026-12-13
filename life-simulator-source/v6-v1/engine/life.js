@@ -1,3 +1,4 @@
+import {work,pay} from '../domain/economy.js'
 import {draw} from '../domain/draw.js'
 import {digest} from '../storage/db.js'
 import config from '../config/balancing.qa.json' with {type:'json'}
@@ -20,6 +21,8 @@ export function reserve(s,kind,cost,ref){
 }
 function apply(s,type,p,emit){
  switch(type){
+case 'WORK':return work(s,emit)
+ case 'PAY':return pay(s,p,emit)
  case 'CREATE':return emit('开启人生',[],{seed:s.rngState,profile:s.profile,opening:{...s.accounts}})
  case 'NEXT':
  if(s.phase===7){s.year++;s.phase=0}else s.phase++
@@ -38,6 +41,11 @@ export class LifeCoordinator{
  if(prior){check(hash===prior.hash,'CONFLICTING_RETRY');return prior.receipt}
  check((old?.revision??0)===expectedRevision,'STALE_REVISION')
  check(type==='CREATE'?!old:old)
+ if(type==='PAY'){
+ check(Object.keys(payload).length===1&&typeof payload.paymentInstanceId==='string','UNTRUSTED_PAYMENT')
+ const paid=old.installments.find(i=>i.paymentInstanceId===payload.paymentInstanceId&&i.status==='paid')
+ if(paid)return old.receipts.find(r=>r.id===paid.receiptRef)
+ }
  const s=old?structuredClone(old):birth(lifeId,payload)
  check(s.schemaVersion===schema&&s.mode===config.mode&&!s.historyOpportunityEnabled&&s.payrollMode==='verified_payment','UNKNOWN_VERSION')
  s.revision++

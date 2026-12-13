@@ -1,3 +1,4 @@
+import { household, activity, stats, mature } from "../domain/activity.js";
 import { path } from "../domain/path.js";
 import { start, answer } from "../domain/opportunity.js";
 import { work, pay } from "../domain/economy.js";
@@ -113,6 +114,9 @@ function apply(s, type, p, emit) {
   if (["WORK", "STUDY"].includes(type))
     check(p.period === s.year, "STALE_PERIOD");
   switch (type) {
+    case "ACTIVITY":
+    case "PLAN":
+      return activity(s, type, p, emit);
     case "FORK":
       return emit("从此刻开启平行人生", [], s.parentBranchRef);
     case "START":
@@ -183,6 +187,9 @@ function apply(s, type, p, emit) {
           { delta, accounts: { ...s.accounts } },
         );
         s.year++;
+        mature(s, emit);
+        s.lastYear = { year: s.year - 1, before: s.opening, after: stats(s) };
+        s.opening = stats(s);
         s.phase = 0;
       } else s.phase++;
       return emit(phases[s.phase]);
@@ -246,6 +253,10 @@ export class LifeCoordinator {
         s.payrollMode === "verified_payment",
       "UNKNOWN_VERSION",
     );
+    s.household ??= household(s);
+    const before = stats(s),
+      from = phases[s.phase];
+    s.opening ??= before;
     s.revision++;
     let seq = 0;
     function emit(text, sources = [], detail = {}) {
@@ -282,6 +293,19 @@ export class LifeCoordinator {
       return receipt;
     }
     const receipt = apply(s, type, payload, emit);
+    receipt.detail.change = {
+      before,
+      after: stats(s),
+      from,
+      to: phases[s.phase],
+    };
+    if (
+      s.lastYear?.year === s.year - 1 &&
+      before &&
+      ["NEXT", "YEAR"].includes(type) &&
+      s.phase === 0
+    )
+      receipt.detail.annual = s.lastYear;
     s.commands["cmd:" + commandId] = { hash, receipt };
     await this.store.save(s, old);
     return receipt;

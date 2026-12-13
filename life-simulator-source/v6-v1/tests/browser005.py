@@ -31,7 +31,6 @@ with sync_playwright() as pw:
   assert btn("绘画天赋").count()==1
   for i in [0,1,4]:p.locator("button").nth(i).click()
   hit("下一步");hit("下一步");hit("开启这一生")
-  p.on('dialog',lambda d:d.accept())
   def openPlan():
    if not p.locator('.planner').evaluate('e=>e.open'):p.locator('.planner summary').click()
   def capture(sel,name):
@@ -56,7 +55,7 @@ with sync_playwright() as pw:
   capture("summary:has-text('绘画天赋')","growth")
   print(w,"seed 15 actual T062 evidence PASS")
   hit("人生")
-  hit("参加排名");hit("退出挑战")
+  btn("参加排名").click();hit("确认申请");hit("退出挑战")
   p.reload();hit('继续我的人生')
   assert "本轮其他申请已关闭" in p.inner_text("main")
   assert not btn("应聘机械厂").count()

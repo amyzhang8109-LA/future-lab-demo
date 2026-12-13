@@ -354,3 +354,17 @@ summary {
 .timeLedger, .goalRow {margin:12px 0;padding:12px;border-radius:12px;background:#182630ed;color:#eee5d6;overflow-wrap:anywhere}
 .timeLedger summary,details summary {cursor:pointer;min-height:44px;line-height:1.6;padding:10px 0}
 .goalRow small{display:block;margin:8px 0}
+.decision006 {
+  width:min(420px,92vw);
+  padding:24px;
+  background:#22353e;
+  color:#f6eedc;
+  border:1px solid #bba077;
+  border-radius:20px;
+  box-shadow:0 18px 56px #080e14a1;
+}
+.decision006::backdrop { background:#06121cd9 }
+.decision006 h2 { margin:8px 0; color:#f1cf91 }
+.decision006 button { display:block;width:100%;margin:10px 0 0;min-height:48px }
+.decision006 .proceed { background:#e4bd7c;color:#142026;font-weight:bold }
+.decision006 button:focus-visible {outline:3px solid #a1dfcf;outline-offset:2px}

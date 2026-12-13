@@ -49,25 +49,60 @@ function button(label, fn, parent = main) {
   };
   return e;
 }
+function decide(title, message, accept) {
+  const modal = add("dialog", "", document.body);
+  modal.className = "decision006";
+  modal.setAttribute("aria-labelledby", "decision-title");
+  modal.setAttribute("aria-describedby", "decision-body");
+  add("small", s.year + " 年 · 虚构模拟", modal);
+  add("h2", title, modal).id = "decision-title";
+  add("p", message, modal).id = "decision-body";
+  const back = button("取消，返回选择", () => modal.close("cancel"), modal);
+  back.autofocus = true;
+  button(accept, () => modal.close("accept"), modal).className = "proceed";
+  try {
+    modal.showModal();
+  } catch (err) {
+    modal.remove();
+    throw err;
+  }
+  return new Promise((resolve) =>
+    modal.addEventListener(
+      "close",
+      () => {
+        modal.remove();
+        resolve(modal.returnValue === "accept");
+      },
+      { once: true },
+    ),
+  );
+}
 async function act(type, payload = {}) {
-  if (busy) return;
-  if (
-    type === "START" &&
-    !confirm(
-      "确认申请" +
-        publish(s, payload.track).issuer +
-        "？本轮三选一，成功、候补、失败、退出或放弃均不能重新选择。",
-    )
-  )
-    return;
-  if (
-    (type === "YEAR" || (type === "NEXT" && s.phase === 7)) &&
-    s.offers.some((o) => ["待接受", "待报到"].includes(o.status)) &&
-    !confirm("跨年会让尚未接受或报到的机会过期，继续吗？")
-  )
-    return;
+  if (busy) return feedback("正在处理上一项操作，请稍候。");
   busy = true;
   try {
+    if (type === "START") {
+      const terms = publish(s, payload.track);
+      if (!terms.eligible) throw Error("UNKNOWN_ELIGIBILITY");
+      if (
+        !(await decide(
+          "申请" + terms.issuer + "？",
+          "本轮只能选一家。确认后，另外两项将关闭，即使落选、候补、退出或放弃也不能改报。取消不占名额。",
+          "确认申请，进入考核",
+        ))
+      )
+        return;
+    }
+    if (
+      (type === "YEAR" || (type === "NEXT" && s.phase === 7)) &&
+      s.offers.some((o) => ["待接受", "待报到"].includes(o.status)) &&
+      !(await decide(
+        "进入下一年？",
+        "尚未接受或报到的机会将过期。",
+        "确认跨年",
+      ))
+    )
+      return;
     const lifeId = s?.lifeId || crypto.randomUUID();
     await engine.dispatch({
       type,
@@ -79,7 +114,9 @@ async function act(type, payload = {}) {
     if (type === "CREATE") sessionStorage.removeItem(draftKey);
     s = await db.load(lifeId);
     render();
-    const box = main.querySelector(".outcome");
+    const box = s.challenge
+      ? main.querySelector(".exam006")
+      : main.querySelector(".outcome");
     if (box) {
       box.focus({ preventScroll: true });
       box.scrollIntoView({ block: "center" });
@@ -443,13 +480,20 @@ function wizard() {
 }
 function feedback(code) {
   const messages = {
+    UNKNOWN_ELIGIBILITY: "资格不符合或本轮已有申请，请核对本年报名记录。",
+    NO_CAPACITY: "名额已满，申请未提交。",
+    InvalidStateError: "页面或存储暂不可用，请刷新后继续原有存档。",
+    AbortError: "保存中断，请刷新后核对原存档。",
     TIME_CONFLICT: "时间不够了。可以保留已完成的安排，明年再行动。",
     STALE_REVISION: "其他页面已更新存档，请刷新后再试。",
     INVALID_STATE: "当前条件不满足",
     QuotaExceededError: "存储空间不足，请保留当前存档。",
   };
   main.querySelector(".error")?.remove();
-  const bar = add("div", messages[code] || code);
+  const bar = add(
+    "div",
+    messages[code] || code || "操作未完成，请刷新后核对存档。",
+  );
   bar.className = "error";
   bar.role = "alert";
   bar.onclick = () => bar.remove();
@@ -472,6 +516,8 @@ function opportunities(root) {
       c.terms.issuer + " · 第 " + (c.answers.length + 1) + " 题",
       root,
     );
+    block.classList.add("exam006");
+    block.tabIndex = -1;
     add("p", "找出规律，选择下一个数。", block);
     add("h2", q.series.join("　·　") + "　·　？", block);
     for (const value of q.choices)
@@ -490,6 +536,9 @@ function opportunities(root) {
       s.year +
         " 年已选择虚构机构 " +
         locked.issuer +
+        "（报名或机会记录 #" +
+        locked.source +
+        "）" +
         "。本轮其他申请已关闭，下一年度重新审核资格。",
       root,
     );
@@ -707,6 +756,12 @@ function ideas(root) {
                   "未完成 · " +
                     ({
                       STALE_REVISION: "请刷新，其他页面已更新进度",
+                      UNKNOWN_ELIGIBILITY:
+                        "资格不符合或本轮已有申请，请核对本年报名记录。",
+                      NO_CAPACITY: "名额已满，申请未提交。",
+                      InvalidStateError:
+                        "页面或存储暂不可用，请刷新后继续原有存档。",
+                      AbortError: "保存中断，请刷新后核对原存档。",
                       TIME_CONFLICT: "今年剩余时间不足",
                       INVALID_STATE: "此行动已完成或不符合条件",
                     }[err.message] || err.message),

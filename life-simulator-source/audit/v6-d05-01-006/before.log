@@ -1,0 +1,14 @@
+156.0.8078.79 http://localhost:3000/?version=005 iframe sandbox allow-scripts allow-same-origin; no allow-modals
+console error Failed to load resource: the server responded with a status of 404 (File not found)
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+390 云杉工学院 before [1977, 1, None, None, 0]
+console error Ignored call to 'confirm()'. The document is sandboxed, and the 'allow-modals' keyword is not set.
+click 申请保障名额 [1977, 1, None, None, 0] alerts 0
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+390 星河设计学院 before [1977, 1, None, None, 0]
+console error Ignored call to 'confirm()'. The document is sandboxed, and the 'allow-modals' keyword is not set.
+click 参加排名挑战 [1977, 1, None, None, 0] alerts 0
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+390 青川机械厂 before [1977, 1, None, None, 0]
+console error Ignored call to 'confirm()'. The document is sandboxed, and the 'allow-modals' keyword is not set.
+click 应聘机械厂 [1977, 1, None, None, 0] alerts 0

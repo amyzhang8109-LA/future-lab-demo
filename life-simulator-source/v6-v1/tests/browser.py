@@ -10,9 +10,8 @@ with sync_playwright() as pw:
   ctx=b.new_context(viewport={'width':w,'height':900})
   def page():
    t=ctx.new_page()
-   t.set_default_timeout(3500)
+   t.set_default_timeout(10000)
    t.on('pageerror',lambda e: print('error',e))
-   t.on('dialog',lambda d:d.accept())
    t.goto(url)
    return t
   p=page()
@@ -25,9 +24,10 @@ with sync_playwright() as pw:
    p.screenshot(path=out/f'{name}-{w}.png',full_page=True)
    print(w,name,p.locator('article').inner_text(),p.locator('footer').inner_text())
   def exam(label,hits):
-   click(label)
+   p.get_by_role('button',name=re.compile('^'+label)).first.click()
+   click('确认申请')
    for i in range(10):
-    a,x,y=map(int,re.findall(r'\d+',p.locator('h2').filter(has_text='？').last.inner_text()))
+    a,x,y=map(int,re.findall(r'\d+',p.locator('.exam006 h2').filter(has_text='？').last.inner_text()))
     correct=y+x-a
     if i==0:shot('quiz'+str(hits))
     click(str(correct)+'$' if i<hits else '(?!'+str(correct)+'$)[0-9]+$')
@@ -58,6 +58,7 @@ with sync_playwright() as pw:
   exam('参加排名',8)
   assert '候补' in p.inner_text('main')
   stale.get_by_role('button',name='申请保障名额').click()
+  stale.get_by_role('button',name=re.compile('^确认申请')).click()
   assert '其他页面' in stale.get_by_role('alert').inner_text()
   print('stale refused');stale.close();p.bring_to_front()
   assert not p.get_by_role('button',name='应聘机械厂').count()

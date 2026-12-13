@@ -1,0 +1,2 @@
+gateId,approvedScheme,structureApproval,approvedBoundary,unapprovedDetailIds,fieldSchemaApproval,parameterApproval,handlerAuthorization,tech010Authorization,tech011Authorization,testStatus,historyOpportunity,decisionDate
+"SG-04","C-MIXED_GUARANTEE_AND_RANKED","APPROVED_SCHEMA_STRUCTURE_DIRECTION","机会发行前固定保障兑现型或竞争排名型的公开承诺；挑战前锁定对应资格名额与条款；可信成绩和教育职业履约分离","C-01~C-08 (all STRUCTURE_DETAIL_PROPOSED)","SCHEMA_PROPOSAL_ONLY","PROPOSED","NOT_AUTHORIZED","NOT_AUTHORIZED","NOT_AUTHORIZED","NOT_RUN","OP_CN_1977_01=DISABLED","2026-12-13"

@@ -1,0 +1,347 @@
+{
+  "version": "0.1",
+  "status": "causal_design_draft",
+  "principles": [
+    "所有七库必须包含条件、触发、成本、分支、即时变化、延迟条件、后续机会、反馈及验收",
+    "不是固定剧情；未来机会不保证发生",
+    "统一事务、独立账本、历史资格、实际行动成长",
+    "未知参数不执行；无因果效果的数据如姓名明确标记"
+  ],
+  "chains": [
+    {
+      "id": "D05-CHAIN-001",
+      "base_table": "BASE-01",
+      "source": "身份与年龄",
+      "initial_condition": "出生年及开局年龄",
+      "trigger": "逐年模拟或时间推进",
+      "guard": "年龄年份一致",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "履历、资格状态"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "前史缺失则阻止接管"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "升学就业候选随年龄变化",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "教育与职业",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-002",
+      "base_table": "BASE-02",
+      "source": "时代",
+      "initial_condition": "当前年份",
+      "trigger": "跨入新年代",
+      "guard": "历史资格有证据或模拟明确标记",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "可用机会集合变化"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "未知资格不开放"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "产业变化后重新评估职业",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "事件、职业、资产",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-003",
+      "base_table": "BASE-03",
+      "source": "地域",
+      "initial_condition": "居住地及时代",
+      "trigger": "迁移申请",
+      "guard": "资格、交通与住房成本满足",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "居住地、账本、接触范围"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "资金不足则留原地"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "持续居住才积累新关系",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "人脉、教育、职业",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-004",
+      "base_table": "BASE-04",
+      "source": "家庭经济",
+      "initial_condition": "家庭预算",
+      "trigger": "申请学习资源",
+      "guard": "家庭同意且可承担",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "家庭支出及学习机会"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "拒绝或选择低成本替代"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "完成学习才积累技能",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "行动、教育、资产",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-005",
+      "base_table": "BASE-05",
+      "source": "家庭职业",
+      "initial_condition": "父母实际任职",
+      "trigger": "请求职业指导",
+      "guard": "父母有时间及相关经验",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "接触知识与人物"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "无资源则寻找其他导师"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "实践及资格满足后出现职业机会",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "人脉、职业",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-006",
+      "base_table": "BASE-06",
+      "source": "家庭成员",
+      "initial_condition": "家庭结构",
+      "trigger": "新增兄弟姐妹",
+      "guard": "符合家庭及时代规则",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "新增NPC、关系及养育责任"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "不满足则不生成"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "持续互动影响亲情与互助",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "事件、人脉、资产",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-007",
+      "base_table": "BASE-07",
+      "source": "姓名",
+      "initial_condition": "身份及姓名资源",
+      "trigger": "随机或自填姓名",
+      "guard": "合法输入、唯一人物ID",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "显示姓名更新"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "无效输入提示重填"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "同名不合并人物；无能力奖励",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "身份、人脉",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-008",
+      "base_table": "BASE-08",
+      "source": "天赋",
+      "initial_condition": "已选天赋",
+      "trigger": "执行匹配行动",
+      "guard": "年龄、标签、激活及成本满足",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "行动效率或机会权重修正"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "不匹配则无修正"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "实际积累满足资格才开放机会",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "行动、教育、职业",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-009",
+      "base_table": "BASE-09",
+      "source": "性格",
+      "initial_condition": "初始性格与挑战",
+      "trigger": "重复实际经历",
+      "guard": "证据、方向与变化上限满足",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "性格状态及互动倾向"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "无证据不改变"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "后续行动结果重新评估",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "行动、人脉",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-010",
+      "base_table": "BASE-10",
+      "source": "愿望",
+      "initial_condition": "主要人生愿望",
+      "trigger": "制定或修改规划",
+      "guard": "玩家确认",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "推荐及进度评价改变"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "取消则保持旧目标"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "实际完成目标才形成成就",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "行动、职业",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-011",
+      "base_table": "BASE-11",
+      "source": "初始状态",
+      "initial_condition": "出生状态与独立账本",
+      "trigger": "年度行动结算",
+      "guard": "统一事务及资金守恒",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "状态及履历更新"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "失败回滚或按已确认成本结算"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "积累资源影响后续选择",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "全部模块",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    },
+    {
+      "id": "D05-CHAIN-012",
+      "base_table": "BASE-12",
+      "source": "前史",
+      "initial_condition": "非零开局年龄",
+      "trigger": "逐年执行合法模拟行动",
+      "guard": "每年资格及资源校验",
+      "outcomes": [
+        {
+          "branch": "eligible",
+          "effect": "前史、账本、人物及成长"
+        },
+        {
+          "branch": "blocked_or_failed",
+          "effect": "缺少规则则记录缺口不授予资格"
+        }
+      ],
+      "future": {
+        "condition": "实际状态满足后续规则；不按时间自动发奖",
+        "development": "玩家接管后继续沿用实际状态",
+        "reevaluate_after": "每次相关状态变化及年度结算"
+      },
+      "downstream": "全部模块",
+      "cost_policy": "按已批准行动规则；未定义不得执行",
+      "parameter_status": "pending_binding",
+      "execution_enabled": false
+    }
+  ],
+  "coverage": {
+    "base_tables": 12,
+    "chains": 12
+  },
+  "validation": {
+    "unique_ids": true,
+    "all_tables": true,
+    "branches": true,
+    "disabled": true
+  },
+  "pending": "逐条细化具体状态字段、行动ID、成本、结果权重、延迟条件、取消条件、测试契约；与D05-02及后续库交叉绑定后才可结项"
+}

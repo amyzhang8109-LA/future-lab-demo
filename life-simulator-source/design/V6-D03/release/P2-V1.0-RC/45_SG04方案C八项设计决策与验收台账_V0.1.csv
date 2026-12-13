@@ -1,0 +1,9 @@
+reviewId,topicKey,productDecision,designCandidate,negativeAcceptance,decisionStatus,schemaStatus,runtimeStatus,historicalOpportunityStatus,testStatus
+"C-01","type_lock","同一实例保障与竞争类型是否互斥","设计建议同实例互斥，发布前固定","不能赛后改型或隐藏变更","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"
+"C-02","guarantee_capacity","保障席位如何预锁","发行者在挑战前提供可兑现容量凭证","同时保障不得超过可信容量","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"
+"C-03","ranked_capacity","竞争型参赛资格和录取席位如何分开","冻结公开总容量与排名规则，赛后分配","不能因参赛者多就提前占最终席位","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"
+"C-04","explanation","达线落选如何解释","显示门槛/规则/排名/容量/候补","达线不等于保证入学","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"
+"C-05","tie_waitlist","同分候补退出释放","按公示版本与可信回执","不允许UI/AI临时裁量","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"
+"C-06","alternatives","未录取/不升学如何保持可玩","培训就业照护等真实分支及因果","不能自动降人格幸福分数","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"
+"C-07","ranking_scope","排名范围、参赛窗口和结果时点","发行前公开并冻结","不可赛后改截止/规则","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"
+"C-08","cross_domain","共同机会外壳与独立履约","challenge只签分数，教育/职业独立兑现","不自动毕业/到岗/发薪","STRUCTURE_DETAIL_PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","DISABLED","NOT_RUN"

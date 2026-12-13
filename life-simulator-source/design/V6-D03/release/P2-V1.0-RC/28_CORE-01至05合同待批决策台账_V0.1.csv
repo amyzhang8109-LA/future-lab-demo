@@ -1,0 +1,6 @@
+decisionId,subject,productContractProposal,notApproved,productApproval,schemaApproval,releaseAuthorization,testStatus
+"CORE-01","唯一人生状态及分支","独立lifeId;一致事务身份;单源RNG/版本/游标;旧档只读保护","origin snapshot格式;birthPrecision枚举;正式迁移方案","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
+"CORE-02","共享时间和原子提交","时间唯一权威;受信行动提交;幂等查询在版本失败前;跨年业务去重","时间计量;预约撤回语义;命令摘要和Schema实现","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
+"CORE-03","工资唯一现金写入权","career记录工作及应付;economy唯一实付现金变更;新旧发薪不能并行重复","payrollMode版本切换;工资周期/金额;欠薪争议;冲正授权","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
+"CORE-04","机会预锁定与公开承诺","world/opportunity签发有来源的实例;赛前锁定资格名额条款;challenge只出分数","学校岗位类型;名额/成绩/候补数值;并发预留Schema","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
+"CORE-05","存档旧档与真实因果","旧档原件只读留存;失败回滚/既成交易冲正区分;D06依真实回执构成因果","多来源因果字段;BR-07恢复;迁移权限/回忆可见性","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"

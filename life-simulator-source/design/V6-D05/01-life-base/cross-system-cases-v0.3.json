@@ -1,0 +1,687 @@
+{
+  "version": "0.3",
+  "status": "design_review_not_runtime_tested",
+  "source_blob": "7f9adef534ab25fa53e9241e91bee6b7382d7661",
+  "cases": [
+    {
+      "id": "A",
+      "name": "李建国",
+      "birth": 1960,
+      "start": 0,
+      "origin": "农村低收入农民家庭",
+      "events": [
+        {
+          "id": "A01",
+          "year": 1960,
+          "age": 0,
+          "world": "historical_context_only",
+          "title": "出生",
+          "rule": "生成独立身份、家庭NPC及账本",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-003",
+            "D05-CHAIN-004",
+            "D05-CHAIN-005",
+            "D05-CHAIN-006",
+            "D05-CHAIN-007",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "A02",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A02",
+          "year": 1967,
+          "age": 7,
+          "world": "historical_context_only",
+          "title": "学习",
+          "rule": "实际学习才积累知识",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-002",
+            "D05-CHAIN-008"
+          ],
+          "status": "design_fixture",
+          "next": "A03",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A03",
+          "year": 1972,
+          "age": 12,
+          "world": "historical_context_only",
+          "title": "父亲受伤",
+          "rule": "继续学习/适龄家务/求助；收入照护预算联动",
+          "chains": [
+            "D05-CHAIN-004",
+            "D05-CHAIN-006",
+            "D05-CHAIN-009"
+          ],
+          "status": "design_fixture",
+          "next": "A04",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A04",
+          "year": 1978,
+          "age": 18,
+          "world": "historical_context_only",
+          "title": "教育职业探索",
+          "rule": "历史资格未知则阻止正式行动",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-002",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": "A05",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A05",
+          "year": 1984,
+          "age": 24,
+          "world": "historical_context_only",
+          "title": "技术成长",
+          "rule": "培训与实践形成技能及师徒关系",
+          "chains": [
+            "D05-CHAIN-005",
+            "D05-CHAIN-008",
+            "D05-CHAIN-009"
+          ],
+          "status": "design_fixture",
+          "next": "A06",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A06",
+          "year": 1992,
+          "age": 32,
+          "world": "historical_context_only",
+          "title": "创业",
+          "rule": "继续就业/小规模经营/合作；独立企业账本",
+          "chains": [
+            "D05-CHAIN-002",
+            "D05-CHAIN-004",
+            "D05-CHAIN-005",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "A07",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A07",
+          "year": 1998,
+          "age": 38,
+          "world": "historical_context_only",
+          "title": "经营危机",
+          "rule": "缩减/转型/退出；处理实际债务",
+          "chains": [
+            "D05-CHAIN-004",
+            "D05-CHAIN-009",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "A08",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A08",
+          "year": 2008,
+          "age": 48,
+          "world": "historical_context_only",
+          "title": "再发展",
+          "rule": "根据真实技能资金关系重新筛选机会",
+          "chains": [
+            "D05-CHAIN-002",
+            "D05-CHAIN-008",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": "A09",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "A09",
+          "year": 2020,
+          "age": 60,
+          "world": "historical_context_only",
+          "title": "重心调整",
+          "rule": "继续经营/退休候选/兴趣",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": null,
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "张晓梅",
+      "birth": 1980,
+      "start": 18,
+      "origin": "二线城市普通工人家庭",
+      "events": [
+        {
+          "id": "B01",
+          "year": 1980,
+          "age": 0,
+          "world": "historical_context_only",
+          "title": "出生",
+          "rule": "独立身份家庭账本",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-003",
+            "D05-CHAIN-004",
+            "D05-CHAIN-005",
+            "D05-CHAIN-007",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "B02",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B02",
+          "year": 1985,
+          "age": 5,
+          "world": "historical_context_only",
+          "title": "弟弟出生",
+          "rule": "新增NPC及照护责任",
+          "chains": [
+            "D05-CHAIN-006"
+          ],
+          "status": "design_fixture",
+          "next": "B03",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B03",
+          "year": 1986,
+          "age": 6,
+          "world": "historical_context_only",
+          "title": "小学阶段",
+          "rule": "合法入学学习",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-002",
+            "D05-CHAIN-008"
+          ],
+          "status": "design_fixture",
+          "next": "B04",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B04",
+          "year": 1992,
+          "age": 12,
+          "world": "historical_context_only",
+          "title": "中学阶段",
+          "rule": "教育履历连续",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-008"
+          ],
+          "status": "design_fixture",
+          "next": "B05",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B05",
+          "year": 1995,
+          "age": 15,
+          "world": "historical_context_only",
+          "title": "学校活动",
+          "rule": "实际互动与性格证据",
+          "chains": [
+            "D05-CHAIN-009"
+          ],
+          "status": "design_fixture",
+          "next": "B06",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B06",
+          "year": 1997,
+          "age": 17,
+          "world": "historical_context_only",
+          "title": "家庭收入变化",
+          "rule": "父母职业与家庭账本联动",
+          "chains": [
+            "D05-CHAIN-004",
+            "D05-CHAIN-005"
+          ],
+          "status": "design_fixture",
+          "next": "B07",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B07",
+          "year": 1998,
+          "age": 18,
+          "world": "historical_context_only",
+          "title": "接管与升学",
+          "rule": "前史逐年结算；考试录取分离",
+          "chains": [
+            "D05-CHAIN-012",
+            "D05-CHAIN-001",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": "B08",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B08",
+          "year": 2002,
+          "age": 22,
+          "world": "historical_context_only",
+          "title": "毕业求职",
+          "rule": "毕业、录用、入职、工资分离",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-008",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "B09",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B09",
+          "year": 2005,
+          "age": 25,
+          "world": "historical_context_only",
+          "title": "异地邀请",
+          "rule": "接受/留任/继续寻找；迁移成本",
+          "chains": [
+            "D05-CHAIN-003",
+            "D05-CHAIN-006",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "B10",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B10",
+          "year": 2008,
+          "age": 28,
+          "world": "historical_context_only",
+          "title": "住房",
+          "rule": "买房/租房；审批、资金守恒",
+          "chains": [
+            "D05-CHAIN-004",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "B11",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B11",
+          "year": 2012,
+          "age": 32,
+          "world": "historical_context_only",
+          "title": "家庭照护",
+          "rule": "继续工作/调整/离职/协商/外部照护",
+          "chains": [
+            "D05-CHAIN-006",
+            "D05-CHAIN-009",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "B12",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B12",
+          "year": 2018,
+          "age": 38,
+          "world": "historical_context_only",
+          "title": "职业瓶颈",
+          "rule": "晋升/转岗/创业/调整节奏",
+          "chains": [
+            "D05-CHAIN-008",
+            "D05-CHAIN-009",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": "B13",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B13",
+          "year": 2026,
+          "age": 46,
+          "world": "historical_context_only",
+          "title": "愿望改变",
+          "rule": "保留旧经历及资产",
+          "chains": [
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": "B14",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "B14",
+          "year": 2035,
+          "age": 55,
+          "world": "fiction",
+          "title": "未来发展",
+          "rule": "明确虚构，机会重新筛选",
+          "chains": [
+            "D05-CHAIN-002",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": null,
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "陈宇轩",
+      "birth": 2000,
+      "start": 0,
+      "origin": "一线城市富裕企业管理家庭",
+      "events": [
+        {
+          "id": "C01",
+          "year": 2000,
+          "age": 0,
+          "world": "historical_context_only",
+          "title": "出生",
+          "rule": "独立身份家庭账本；资源不等于能力",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-003",
+            "D05-CHAIN-004",
+            "D05-CHAIN-005",
+            "D05-CHAIN-006",
+            "D05-CHAIN-007",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "C02",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C02",
+          "year": 2008,
+          "age": 8,
+          "world": "historical_context_only",
+          "title": "兴趣探索",
+          "rule": "持续训练/更换兴趣；天赋仅修正行动",
+          "chains": [
+            "D05-CHAIN-008",
+            "D05-CHAIN-009"
+          ],
+          "status": "design_fixture",
+          "next": "C03",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C03",
+          "year": 2018,
+          "age": 18,
+          "world": "historical_context_only",
+          "title": "升学",
+          "rule": "考试录取学习分离",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-008"
+          ],
+          "status": "design_fixture",
+          "next": "C04",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C04",
+          "year": 2022,
+          "age": 22,
+          "world": "historical_context_only",
+          "title": "就业或创业",
+          "rule": "家庭资助需实际转账及同意",
+          "chains": [
+            "D05-CHAIN-004",
+            "D05-CHAIN-005",
+            "D05-CHAIN-010",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "C05",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C05",
+          "year": 2025,
+          "age": 25,
+          "world": "historical_context_only",
+          "title": "创业失败",
+          "rule": "企业亏损；个人责任按合同，不自动继承企业债务",
+          "chains": [
+            "D05-CHAIN-004",
+            "D05-CHAIN-009",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": "C06",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C06",
+          "year": 2027,
+          "age": 27,
+          "world": "fiction",
+          "title": "重新发展",
+          "rule": "就业/学习/再创业；未来标记虚构",
+          "chains": [
+            "D05-CHAIN-002",
+            "D05-CHAIN-008",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": "C07",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C07",
+          "year": 2032,
+          "age": 32,
+          "world": "fiction",
+          "title": "新行业机会",
+          "rule": "资格、技能、资金、关系重新筛选",
+          "chains": [
+            "D05-CHAIN-002",
+            "D05-CHAIN-003",
+            "D05-CHAIN-005"
+          ],
+          "status": "design_fixture",
+          "next": "C08",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C08",
+          "year": 2040,
+          "age": 40,
+          "world": "fiction",
+          "title": "家庭及目标调整",
+          "rule": "家庭互动与愿望变化；NPC独立",
+          "chains": [
+            "D05-CHAIN-006",
+            "D05-CHAIN-009",
+            "D05-CHAIN-010"
+          ],
+          "status": "design_fixture",
+          "next": "C09",
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        },
+        {
+          "id": "C09",
+          "year": 2050,
+          "age": 50,
+          "world": "fiction",
+          "title": "长期发展",
+          "rule": "继续工作/传承/兴趣；不保证成功",
+          "chains": [
+            "D05-CHAIN-001",
+            "D05-CHAIN-010",
+            "D05-CHAIN-011"
+          ],
+          "status": "design_fixture",
+          "next": null,
+          "next_condition": "仅为测试时间线候选；实际状态与资格满足才触发"
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "id": "D05-CHAIN-001",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-002",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-003",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-004",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-005",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-006",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-007",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-008",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-009",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-010",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-011",
+      "cases": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "D05-CHAIN-012",
+      "cases": [
+        "B"
+      ]
+    }
+  ],
+  "checks": {
+    "age": true,
+    "all_chains": true,
+    "arithmetic": [
+      {
+        "case_id": "A",
+        "input": "创业个人现金12000转6000企业",
+        "expected": "个人6000；企业初始6000；合计12000",
+        "pass": true,
+        "scope": "arithmetic_only"
+      },
+      {
+        "case_id": "B",
+        "input": "房价500000首付150000贷款350000",
+        "expected": "现金30000；房产500000；负债350000；净资产180000",
+        "pass": true,
+        "scope": "arithmetic_only"
+      },
+      {
+        "case_id": "B",
+        "input": "首付200000超过现金180000",
+        "expected": "拒绝交易",
+        "pass": true,
+        "scope": "arithmetic_only"
+      },
+      {
+        "case_id": "C",
+        "input": "企业投入100000，经营净流出80000",
+        "expected": "企业现金20000；无担保不新增个人债务",
+        "pass": true,
+        "scope": "arithmetic_only"
+      }
+    ]
+  },
+  "gaps": [
+    "真实历史资格",
+    "行动与事件ID绑定",
+    "NPC独立决策与关系变更",
+    "预算及时间竞争",
+    "企业股权担保与债务",
+    "前史实际模拟与存档复现",
+    "延迟事件取消及替代路径",
+    "具体天赋ID和性格映射"
+  ],
+  "execution_enabled": false
+}

@@ -1,0 +1,29 @@
+file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/draw.js:23
+  var word = dualHash(seed) || 1;
+             ^
+
+ReferenceError: dualHash is not defined
+    at dualRandom (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/draw.js:23:14)
+    at dualDraftFor (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/draw.js:68:56)
+    at draw (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/draw.js:71:35)
+    at file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:5:102
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.22.3
+✖ tests/core.test.js (94.694952ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 107.083889
+
+✖ failing tests:
+
+test at tests/core.test.js:1:1
+✖ tests/core.test.js (94.694952ms)
+  'test failed'

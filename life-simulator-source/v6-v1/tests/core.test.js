@@ -71,3 +71,25 @@ test('达线候补、条件录取与历史隔离',async()=>{
  assert.equal((await challenge(g,'school')).status,'待接受')
  assert.ok(!g.state().degree&&!g.state().job)
 })
+test('毕业需四学年和跨年',async()=>{
+ const g=await adult()
+ const {id}=await challenge(g,'school')
+ await g.act('ACCEPT',{id});await g.act('REPORT',{id})
+ await assert.rejects(g.act('GRADUATE'))
+ for(let i=0;i<4;i++){await g.act('STUDY');await g.act('YEAR',{period:g.state().year})}
+ await g.act('GRADUATE')
+ assert.ok(g.state().degree&&!g.state().job)
+})
+test('NPC拒绝、时间互斥和独立分支',async()=>{
+ const g=await adult()
+ const {id}=await challenge(g,'job')
+ await g.act('ACCEPT',{id});await g.act('REPORT',{id})
+ await g.act('ASK')
+ await assert.rejects(g.act('SUPPORT',{id:g.state().requests[0].id,amount:10,purpose:'学习'}))
+ await g.act('WORK');await g.act('PRACTICE')
+ await assert.rejects(g.act('CARE'),/TIME_CONFLICT/)
+ const rev=g.state().revision
+ await g.run.dispatch({lifeId:'two',commandId:'fork',type:'FORK',expectedRevision:0,payload:{parent:'one',revision:rev}})
+ await g.act('PAY',{paymentInstanceId:g.state().installments[0].paymentInstanceId})
+ assert.equal((await g.store.load('two')).accounts.personal,10)
+})

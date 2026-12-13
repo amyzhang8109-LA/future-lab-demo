@@ -1,3 +1,4 @@
+import {path} from '../domain/path.js'
 import {start,answer} from '../domain/opportunity.js'
 import {work,pay} from '../domain/economy.js'
 import {draw} from '../domain/draw.js'
@@ -13,7 +14,7 @@ function birth(lifeId,p){
  const cards=draw(seed).filter(t=>talents.includes(t.id))
  check(cards.length===3&&talents.length===3)
  const rules=config.profiles[profile]
- return {lifeId,rootLifeId:lifeId,schemaVersion:schema,rulesVersion:'V1-BALANCING-1',mode:config.mode,historyOpportunityEnabled:false,revision:0,year:birthYear,rngState:seed,phase:0,profile,rules,person:{id:'self',birthYear,region,name,gender,talents:cards,wish,skill:0},family,accounts:{personal:rules['PERSON-OPEN'],family:rules['FAMILY-OPEN'],employer:1000,market:0},payrollMode:'verified_payment',commands:{},receipts:[],outbox:[],edges:[],reservations:[],journal:[],obligations:[],installments:[],offers:[],requests:[],study:0}
+ return {lifeId,rootLifeId:lifeId,schemaVersion:schema,rulesVersion:'V1-BALANCING-1',mode:config.mode,historyOpportunityEnabled:false,revision:0,year:birthYear,rngState:seed,phase:0,profile,rules,person:{id:'self',birthYear,region,name,gender,talents:cards,wish,skill:0},family,npc:{id:'mother',reserve:20,bond:0,goal:'保留家用，支持实际学习'},accounts:{personal:rules['PERSON-OPEN'],family:rules['FAMILY-OPEN'],employer:1000,market:0},payrollMode:'verified_payment',commands:{},receipts:[],outbox:[],edges:[],reservations:[],journal:[],obligations:[],installments:[],offers:[],requests:[],study:0}
 }
 export function reserve(s,kind,cost,ref){
  const start=s.reservations.filter(r=>r.period===s.year).reduce((n,r)=>n+r.end-r.start,0)
@@ -28,11 +29,20 @@ case 'START':return start(s,p,emit)
 case 'WORK':return work(s,emit)
  case 'PAY':return pay(s,p,emit)
  case 'CREATE':return emit('开启人生',[],{seed:s.rngState,profile:s.profile,opening:{...s.accounts}})
+ case 'YEAR':{
+ check(!s.challenge&&p.period===s.year)
+ let result
+ do{result=apply(s,'NEXT',{},emit)}while(s.phase!==0)
+ return result
+ }
  case 'NEXT':
 check(!s.challenge)
- if(s.phase===7){s.year++;s.phase=0}else s.phase++
+ if(s.phase===7){
+ for(const o of s.offers)if(['待接受','待报到'].includes(o.status))o.status='已过期'
+ s.year++;s.phase=0
+ }else s.phase++
  return emit(phases[s.phase])
- default:throw Error('UNKNOWN_COMMAND')
+ default:return path(s,type,p,emit)
  }
 }
 export class LifeCoordinator{
@@ -45,6 +55,18 @@ export class LifeCoordinator{
  const prior=old?.commands['cmd:'+commandId]
  if(prior){check(hash===prior.hash,'CONFLICTING_RETRY');return prior.receipt}
  check((old?.revision??0)===expectedRevision,'STALE_REVISION')
+ if(type==='FORK'){
+ check(!old)
+ const parent=await this.store.load(payload.parent)
+ check(parent&&parent.revision===payload.revision,'STALE_REVISION')
+ const branch=structuredClone(parent)
+ branch.lifeId=lifeId
+ branch.parentBranchRef={id:parent.lifeId,revision:parent.revision,sha:await digest(parent)}
+ branch.commands={}
+ for(const row of [...branch.receipts,...branch.edges])row.lifeId=lifeId
+ await this.store.save(branch,null)
+ return branch.parentBranchRef
+ }
  check(type==='CREATE'?!old:old)
  if(type==='PAY'){
  check(Object.keys(payload).length===1&&typeof payload.paymentInstanceId==='string','UNTRUSTED_PAYMENT')

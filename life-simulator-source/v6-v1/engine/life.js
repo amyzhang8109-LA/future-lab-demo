@@ -89,6 +89,7 @@ function birth(lifeId, p) {
     obligations: [],
     installments: [],
     offers: [],
+    capacityLocks: {},
     requests: [],
     study: 0,
   };
@@ -109,13 +110,18 @@ export function reserve(s, kind, cost, ref) {
   });
 }
 function apply(s, type, p, emit) {
+  if (["WORK", "STUDY"].includes(type))
+    check(p.period === s.year, "STALE_PERIOD");
   switch (type) {
+    case "FORK":
+      return emit("从此刻开启平行人生", [], s.parentBranchRef);
     case "START":
       return start(s, p, emit);
     case "ANSWER":
       return answer(s, p, emit);
     case "QUIT":
       check(s.challenge);
+      delete s.capacityLocks[s.challenge.reservationId];
       s.challenge = null;
       return emit("退出挑战，释放名额");
     case "WORK":
@@ -140,7 +146,42 @@ function apply(s, type, p, emit) {
       check(!s.challenge);
       if (s.phase === 7) {
         for (const o of s.offers)
-          if (["待接受", "待报到"].includes(o.status)) o.status = "已过期";
+          if (["待接受", "待报到"].includes(o.status)) {
+            o.status = "已过期";
+            delete s.capacityLocks[o.reservationId];
+          }
+        const delta = s.journal
+          .filter((j) => j.period === s.year)
+          .reduce(
+            (sum, j) =>
+              sum +
+              (j.to === "personal"
+                ? j.amount
+                : j.from === "personal"
+                  ? -j.amount
+                  : 0),
+            0,
+          );
+        const sources = s.receipts
+          .filter(
+            (r) =>
+              r.year === s.year &&
+              !phases.includes(r.text) &&
+              !r.text.startsWith("完成第 "),
+          )
+          .map((r) => r.id);
+        emit(
+          s.year +
+            " 回顾 · 现金变化 " +
+            (delta >= 0 ? "+" : "") +
+            delta +
+            " · 能力 " +
+            s.person.skill +
+            " · 完成学年 " +
+            s.study,
+          sources,
+          { delta, accounts: { ...s.accounts } },
+        );
         s.year++;
         s.phase = 0;
       } else s.phase++;
@@ -166,12 +207,12 @@ export class LifeCoordinator {
       check(hash === prior.hash, "CONFLICTING_RETRY");
       return prior.receipt;
     }
-    check((old?.revision ?? 0) === expectedRevision, "STALE_REVISION");
+    let branch;
     if (type === "FORK") {
       check(!old);
       const parent = await this.store.load(payload.parent);
       check(parent && parent.revision === payload.revision, "STALE_REVISION");
-      const branch = structuredClone(parent);
+      branch = structuredClone(parent);
       branch.lifeId = lifeId;
       branch.parentBranchRef = {
         id: parent.lifeId,
@@ -181,10 +222,8 @@ export class LifeCoordinator {
       branch.commands = {};
       for (const row of [...branch.receipts, ...branch.edges])
         row.lifeId = lifeId;
-      await this.store.save(branch, null);
-      return branch.parentBranchRef;
     }
-    check(type === "CREATE" ? !old : old);
+    check(type === "CREATE" ? !old : old || branch);
     if (type === "PAY") {
       check(
         Object.keys(payload).length === 1 &&
@@ -198,7 +237,8 @@ export class LifeCoordinator {
       );
       if (paid) return old.receipts.find((r) => r.id === paid.receiptRef);
     }
-    const s = old ? structuredClone(old) : birth(lifeId, payload);
+    check((old?.revision ?? 0) === expectedRevision, "STALE_REVISION");
+    const s = branch ?? (old ? structuredClone(old) : birth(lifeId, payload));
     check(
       s.schemaVersion === schema &&
         s.mode === config.mode &&

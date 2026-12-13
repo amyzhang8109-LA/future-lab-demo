@@ -1,0 +1,4 @@
+  File "/workspace/work/v52/repo/life-simulator-source/v6-v1/tests/storage.py", line 33
+    except Exception as err:print(str(err).splitlines()[0])
+    ^^^^^^
+SyntaxError: invalid syntax

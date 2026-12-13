@@ -170,6 +170,7 @@ function card(title, parent = main) {
   return e;
 }
 function action(parent, label, type, payload = {}) {
+  if (["WORK", "STUDY"].includes(type)) payload = { period: s.year };
   return button(label, () => act(type, payload), parent);
 }
 function opportunities(root) {
@@ -202,7 +203,12 @@ function opportunities(root) {
           : ""),
       block,
     );
-    if (o.status === "待接受") {
+    if (
+      o.status === "待接受" &&
+      !s.job &&
+      !s.enrolled &&
+      !s.offers.some((x) => x.status === "待报到")
+    ) {
       action(block, "接受机会", "ACCEPT", { id: o.id });
       action(block, "放弃", "DECLINE", { id: o.id });
     }
@@ -294,6 +300,8 @@ function life(root) {
     );
   if (s.year >= 1977) opportunities(root);
   const summary = card("这一年的足迹", root);
+  const last = s.receipts.find((r) => r.text.startsWith(s.year - 1 + " 回顾"));
+  if (last) add("small", last.text, summary);
   const pace = add("select", "", summary);
   pace.ariaLabel = "回顾详略";
   for (const [v, label] of [

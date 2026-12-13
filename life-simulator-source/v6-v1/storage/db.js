@@ -16,6 +16,7 @@ export async function digest(value) {
   ).join("");
 }
 export class BrowserStore {
+  recovered = new WeakMap();
   async open() {
     this.db = await new Promise((resolve, reject) => {
       const r = indexedDB.open("v6-v1", 1);
@@ -39,7 +40,15 @@ export class BrowserStore {
     const row = await this.read(id);
     if (!row) return null;
     for (const slot of [row.current, row.backup]) {
-      if (slot && (await digest(slot.value)) === slot.sha) return slot.value;
+      if (
+        slot &&
+        slot.value.lifeId === id &&
+        (await digest(slot.value)) === slot.sha
+      ) {
+        if (slot === row.backup)
+          this.recovered.set(slot.value, JSON.stringify(row));
+        return slot.value;
+      }
     }
     throw Error("存档校验失败");
   }
@@ -54,8 +63,17 @@ export class BrowserStore {
       tx.onabort = () => reject(tx.error || Error("STALE_REVISION"));
       r.onsuccess = () => {
         const row = r.result;
-        if ((row?.current.sha ?? null) !== previousHash) return tx.abort();
-        store.put({ current, backup: row?.current }, s.lifeId);
+        const head = this.recovered.get(previous);
+        if (
+          head
+            ? JSON.stringify(row) !== head
+            : (row?.current?.sha ?? null) !== previousHash
+        )
+          return tx.abort();
+        store.put(
+          { current, backup: head ? row.backup : row?.current },
+          s.lifeId,
+        );
       };
     });
   }

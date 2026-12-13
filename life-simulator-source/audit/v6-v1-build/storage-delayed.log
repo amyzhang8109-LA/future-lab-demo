@@ -1,0 +1,9 @@
+156.0.8078.79
+['CAS and damaged head recovery', ['fulfilled', 'rejected'], 2]
+quota controlled via CDP 1
+before {'usage': 23429, 'quota': 1, 'overrideActive': True, 'usageBreakdown': [{'storageType': 'file_systems', 'usage': 0}, {'storageType': 'indexeddb', 'usage': 23429}, {'storageType': 'cache_storage', 'usage': 0}, {'storageType': 'service_workers', 'usage': 0}]}
+quota [None, 3] NOT_VERIFIED
+post quota 4
+Page.goto: net::ERR_ABORTED at chrome://crash
+crash event [True]
+after renderer restart FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 4

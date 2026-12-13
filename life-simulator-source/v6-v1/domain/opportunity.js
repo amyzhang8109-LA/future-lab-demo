@@ -47,8 +47,18 @@ export function start(s, p, emit) {
   );
   const terms = publish(s, p.track);
   const rec = emit(terms.issuer + " · 报名", [s.preparation].filter(Boolean));
-  const holders = [];
+  const key = terms.era + "-" + terms.track;
+  const holders = Object.values(s.capacityLocks)
+    .filter((x) => x.key === key)
+    .map((x) => x.id);
   lock(terms, holders, rec.id);
+  const reservationId = terms.rivals.length ? null : rec.id;
+  if (reservationId)
+    s.capacityLocks[reservationId] = {
+      key,
+      id: reservationId,
+      expires: terms.openUntil,
+    };
   const seed = s.rngState;
   const questions = Array.from({ length: terms.count }, () => {
     const a = Math.floor(random(s) * 20) + 1,
@@ -61,7 +71,14 @@ export function start(s, p, emit) {
       correct,
     };
   });
-  s.challenge = { id: rec.id, terms, holders, seed, questions, answers: [] };
+  s.challenge = {
+    id: rec.id,
+    terms,
+    reservationId,
+    seed,
+    questions,
+    answers: [],
+  };
   return rec;
 }
 export function answer(s, p, emit) {
@@ -83,7 +100,7 @@ export function answer(s, p, emit) {
   });
   const rank = 1 + terms.rivals.filter((x) => x >= score).length;
   if (terms.mode === "GUARANTEED_CONDITIONAL")
-    check(c.holders.includes(c.id), "NO_CAPACITY");
+    check(s.capacityLocks[c.id]?.expires === s.year, "NO_CAPACITY");
   const status =
     score < terms.threshold
       ? "未通过"
@@ -94,7 +111,15 @@ export function answer(s, p, emit) {
     rank,
     score,
   });
-  s.offers.push({ terms, score, rank, status, id: decision.id });
+  if (status !== "待接受") delete s.capacityLocks[c.id];
+  s.offers.push({
+    reservationId: c.reservationId,
+    terms,
+    score,
+    rank,
+    status,
+    id: decision.id,
+  });
   s.challenge = null;
   return decision;
 }

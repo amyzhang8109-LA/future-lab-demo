@@ -29,6 +29,7 @@ export function path(s, type, p, emit) {
         offer.id,
       ]);
       offer.choice = decision.id;
+      if (type === "DECLINE") delete s.capacityLocks[offer.reservationId];
       return decision;
     case "REPORT": {
       check(

@@ -46,3 +46,7 @@
 - 本稿没有修改`snapshot.schema.json`/`validate.py`/生产库/游戏/旧档/历史开关，也没有授权Codex正式实现。
 
 **下一步**：由Codex执行仅限隔离校验的TECH-010-PREP任务，针对本稿生成可机器检验的字段类型/索引和与原D04-A不兼容性报告，并提交在`audit/v6-tech010-prep/`；之后产品/技术独立批准SG-01~05，才可给TECH-010正式开发任务。
+
+
+## V0.2 TECH010-PREP实测补证（2026-12-13）
+TECH010-PREP日志与代码确认原D04-A拒绝全部19组候选新增字段，26 PASS/1 FAIL为隔离结果，14项CORE正式验收仍BLOCKED。失败付款案例是“不同commandId、同task、支付同金额但无稳定付款分期身份”，既可能是重复尝试，也可能是合法再次清偿，故不能只以金额/任务号禁止第二次支付。应补**受信paymentInstanceId签发、经济义务余额与分期授权、(lifeId,obligationId,originalPeriod,paymentInstanceId)唯一键**，并保持旧工资系统与新pay互斥。新增`35_TECH-010-PREP审计验收与工资分期身份风险复核_V0.1.md`与`36_SG-01至03联合结构审批候选_V0.2.md`供进一步正式审批，所有Schema依旧SCHEMA_PROPOSAL_ONLY。

@@ -11,6 +11,8 @@ life-simulator-source/audit/v6-v1-build/dev03.log
 life-simulator-source/audit/v6-v1-build/dev04.log
 life-simulator-source/audit/v6-v1-build/dev05.log
 life-simulator-source/audit/v6-v1-build/dev06-trial.log
+life-simulator-source/audit/v6-v1-build/dev06.log
+life-simulator-source/audit/v6-v1-build/files.txt
 life-simulator-source/audit/v6-v1-build/fix_save.log
 life-simulator-source/audit/v6-v1-build/fix_seed.log
 life-simulator-source/audit/v6-v1-build/fix_v3_ui.log
@@ -54,4 +56,3 @@ life-simulator-source/v6-v1/ui/images/home.jpg
 life-simulator-source/v6-v1/ui/images/office.jpg
 life-simulator-source/v6-v1/ui/images/street.jpg
 life-simulator-source/v6-v1/ui/style.css
-life-simulator-source/audit/v6-v1-build/files.txt

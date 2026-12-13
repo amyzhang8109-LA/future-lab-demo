@@ -37,4 +37,4 @@ python -B -m unittest -v test_contracts
 - 9366f10b13a161636a729dc150552a6414443d15 DEV-03 Freeze simulation terms and score interactive ranked and guaranteed challenges
 - 2d5b1a1f03d7215c00ec4f86dd354ca15daa12ff DEV-04 Connect study periods, work, family authorization, yearly time and life branches
 - 9042868c79ec2e26ab77a00479fd5d63459f08c5 DEV-05 Play both school and work branches through responsive browser UI
-- DEV-06 用 git log -1 --format=%H -- ../../v6-v1/tests/storage.py 定位，另见工单 #2。
+- af2a309c7e5d90e7f8315956e26dbd15a05e9fa4 DEV-06 验收、回滚与恢复，见 dev06.log、ui-final.log、storage-seat.log。

@@ -1,3 +1,4 @@
+import { recordLinks } from "../domain/links.js";
 import {
   deals,
   initial,
@@ -16,9 +17,15 @@ import {
   familyYear,
 } from "../domain/start.js";
 import { trade, closeMarket, marketRules } from "../domain/market.js";
-import { household, activity, stats, mature } from "../domain/activity.js";
+import {
+  household,
+  activity,
+  stats,
+  mature,
+  planChange,
+} from "../domain/activity.js";
 import { path } from "../domain/path.js";
-import { start, answer } from "../domain/opportunity.js";
+import { start, answer, roundLock } from "../domain/opportunity.js";
 import { work, pay } from "../domain/economy.js";
 import { draw } from "../domain/draw.js";
 import { digest } from "../storage/db.js";
@@ -159,9 +166,15 @@ function apply(s, type, p, emit) {
   switch (type) {
     case "WISH":
       return changeWish(s, p, emit);
+    case "EDIT_PLAN":
+    case "CANCEL_PLAN":
+    case "EXEC_PLAN":
+      return planChange(s, type, p, emit, (t, x, e) => apply(s, t, x, e));
     case "ACTIVITY": {
+      const snapshot = stats(s);
       const r = activity(s, type, p, emit);
       remember(s, p, r);
+      recordLinks(s, p.id, r, snapshot, stats(s));
       return r;
     }
     case "PLAN":
@@ -176,11 +189,13 @@ function apply(s, type, p, emit) {
       return start(s, p, emit);
     case "ANSWER":
       return answer(s, p, emit);
-    case "QUIT":
+    case "QUIT": {
       check(s.challenge);
+      const id = s.challenge.id;
       delete s.capacityLocks[s.challenge.reservationId];
       s.challenge = null;
-      return emit("退出挑战，释放名额");
+      return emit("退出挑战，释放名额 · 本轮其他机会仍关闭", [id]);
+    }
     case "WORK":
       return work(s, emit);
     case "PAY":
@@ -319,6 +334,16 @@ export class LifeCoordinator {
         s.payrollMode === "verified_payment",
       "UNKNOWN_VERSION",
     );
+    const current = roundLock(s);
+    if (current) {
+      (s.roundLocks ??= {})[s.year] = current;
+      if (type === "ACCEPT" || type === "REPORT")
+        check(
+          s.offers.find((o) => o.id === payload.id)?.terms.issuer ===
+            current.issuer,
+          "本轮其他机会已关闭",
+        );
+    }
     s.household ??= household(s);
     const before = stats(s),
       from = phases[s.phase];

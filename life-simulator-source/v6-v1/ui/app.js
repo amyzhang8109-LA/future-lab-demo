@@ -1,3 +1,4 @@
+import { explainTalent } from "../domain/links.js";
 import {
   deals,
   families,
@@ -12,7 +13,7 @@ import { sandbox } from "../engine/sandbox.js";
 import { newName } from "./names.js";
 import { accounts, statement } from "./details.js";
 import { age, household, choices, suggest, stats } from "../domain/activity.js";
-import { publish } from "../domain/opportunity.js";
+import { publish, roundLock } from "../domain/opportunity.js";
 import { LifeCoordinator, phases } from "../engine/life.js";
 import { BrowserStore } from "../storage/db.js";
 import { regions, backgrounds, wishes, validate } from "../domain/start.js";
@@ -50,6 +51,15 @@ function button(label, fn, parent = main) {
 }
 async function act(type, payload = {}) {
   if (busy) return;
+  if (
+    type === "START" &&
+    !confirm(
+      "确认申请" +
+        publish(s, payload.track).issuer +
+        "？本轮三选一，成功、候补、失败、退出或放弃均不能重新选择。",
+    )
+  )
+    return;
   if (
     (type === "YEAR" || (type === "NEXT" && s.phase === 7)) &&
     s.offers.some((o) => ["待接受", "待报到"].includes(o.status)) &&
@@ -473,6 +483,16 @@ function opportunities(root) {
     action(block, "退出挑战", "QUIT");
     return;
   }
+  const locked = roundLock(s);
+  if (locked)
+    add(
+      "p",
+      s.year +
+        " 年已选择虚构机构 " +
+        locked.issuer +
+        "。本轮其他申请已关闭，下一年度重新审核资格。",
+      root,
+    );
   for (const o of s.offers.filter((o) => o.terms.era === s.year)) {
     const block = card(o.terms.issuer + " · " + o.status, root);
     add(
@@ -484,6 +504,10 @@ function opportunities(root) {
           : ""),
       block,
     );
+    if (locked && locked.issuer !== o.terms.issuer) {
+      add("small", "历史记录 · 本轮已关闭", block);
+      continue;
+    }
     if (
       o.status === "待接受" &&
       !s.job &&
@@ -525,7 +549,7 @@ function opportunities(root) {
             t.rivals.join(" / ") +
             "。"
           : "达线取得条件机会。") +
-        "交卷公布，当年报到有效。退出或落选可培训或另选路线。",
+        "交卷公布，当年报到有效。本轮限选一项，退出或落选也不能改报。",
       b,
     );
     action(
@@ -716,7 +740,8 @@ function ideas(root) {
   };
   b.append(preview);
   const plans = household(s).plans;
-  if (plans.length) add("p", "待办愿望 · " + plans.at(-1).text, b);
+  const pending = plans.filter((x) => !x.status);
+  if (pending.length) add("p", "待办愿望 · " + pending.at(-1).text, b);
 }
 function compare(parent, change, all = false) {
   if (!change) return;
@@ -796,16 +821,63 @@ function life(root) {
   outcome(root);
   const plan = add("details", "", root);
   plan.className = "planner";
-  plan.open = s.phase === 1;
+  plan.open =
+    s.phase === 1 ||
+    ["PLAN", "EDIT_PLAN", "CANCEL_PLAN", "EXEC_PLAN"].includes(
+      s.receipts.at(-1)?.sourceHandler,
+    );
   add("summary", s.year + " 年人生规划 · 查看安排", plan);
   add(
     "p",
     "本年可用 " + stats(s).剩余时间 + " 点时间 · 查看规划不会推进阶段。",
     plan,
   );
-  for (const x of household(s).plans) add("p", "未执行愿望 · " + x.text, plan);
-  for (const x of s.reservations.filter((x) => x.period === s.year))
-    add("small", "已完成 " + x.kind + " · " + (x.end - x.start) + " 点", plan);
+  const entry = add("input", "", plan);
+  entry.placeholder = "新计划，如学画画";
+  entry.maxLength = 120;
+  button(
+    "保存计划",
+    () => act("PLAN", { period: s.year, text: entry.value }),
+    plan,
+  );
+  for (const x of household(s).plans.slice().reverse()) {
+    const row = add("section", "", plan);
+    row.className = "goalRow";
+    add("strong", (x.status || "待办") + " · " + x.text, row);
+    add(
+      "small",
+      "创建回执 " +
+        x.source +
+        (x.result
+          ? " · 结果 " +
+            x.result +
+            " " +
+            s.receipts.find((r) => r.id === x.result)?.text
+          : ""),
+      row,
+    );
+    if (x.status) continue;
+    const params = { source: x.source, period: s.year, previous: x.text };
+    const field = add("input", "", row);
+    field.value = x.text;
+    field.ariaLabel = "编辑计划";
+    field.maxLength = 120;
+    button(
+      "保存修改",
+      () => act("EDIT_PLAN", { ...params, text: field.value }),
+      row,
+    );
+    action(row, "取消计划", "CANCEL_PLAN", params);
+    const match = suggest(s, x.text);
+    add("p", match.reason || explain(match), row);
+    if (match.type !== "PLAN" && !match.reason) {
+      const go = action(row, "执行计划 · " + match.name, "EXEC_PLAN", {
+        ...params,
+        match: match.id || match.type,
+      });
+      field.oninput = () => (go.disabled = field.value !== x.text);
+    }
+  }
   const options = choices(s).filter((x) => !x.reason);
   add(
     "p",
@@ -1255,6 +1327,33 @@ function render() {
     era(s.year).name + (s.year >= 2027 ? " · 虚构未来" : " · 时代背景"),
     hero,
   );
+  const timer = add("details", "", hero);
+  timer.className = "timeLedger";
+  add(
+    "summary",
+    "时间明细 · 已用 " + used + " / " + s.rules["TIME-TOTAL"] + " 点",
+    timer,
+  );
+  add(
+    "p",
+    "试玩参数 balancing.qa.json · " +
+      s.profile +
+      " 档 TIME-TOTAL。每年刷新，不跨年累积。家长代理不占个人时间。",
+    timer,
+  );
+  for (const r of s.reservations.filter((r) => r.period === s.year)) {
+    const receipt = s.receipts.find((a) => a.id === r.ref);
+    add(
+      "p",
+      (receipt?.text || r.kind) +
+        "　−" +
+        (r.end - r.start) +
+        " 点 · 回执 " +
+        r.ref,
+      timer,
+    );
+  }
+  add("strong", "剩余 " + (s.rules["TIME-TOTAL"] - used) + " 点", timer);
   const nav = add("nav");
   nav.ariaLabel = "主要页面";
   for (const name of ["人生", "社交", "资产", "成长", "回忆"]) {
@@ -1336,7 +1435,34 @@ function render() {
         b,
       );
     add("p", s.family + " · " + (s.person.wish || "随心生活"), b);
-    for (const t of s.person.talents) add("p", t.name + " · " + t.grade, b);
+    for (const t of s.person.talents) {
+      const info = explainTalent(t, age(s));
+      const row = add("details", "", b);
+      add("summary", t.name + " · " + t.grade, row);
+      add("p", (info.condition || info.reason) + " · 额外加成未启用", row);
+      const checks = s.receipts.flatMap((r) =>
+        (r.detail.talentChecks || [])
+          .filter((x) => x.id === t.id)
+          .map((x) => ({ r, x })),
+      );
+      if (!checks.length) add("small", "尚无验证回执 · " + info.reason, row);
+      for (const { r, x } of checks.reverse())
+        add(
+          "p",
+          r.year +
+            " · " +
+            r.text +
+            " #" +
+            r.id +
+            " · " +
+            x.reason +
+            (x.field
+              ? " · " + x.field + " " + x.before + " → " + x.after
+              : "") +
+            " · 天赋额外 +0",
+          row,
+        );
+    }
     for (const r of s.reservations.slice().reverse())
       add("p", r.period + " · " + r.kind + " · " + (r.end - r.start) + "点", b);
   }

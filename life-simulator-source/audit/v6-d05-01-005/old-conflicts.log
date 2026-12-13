@@ -1,0 +1,91 @@
+✔ 七步起点和年度恢复 (27.855719ms)
+✔ 重放与冲突 (7.225832ms)
+✔ PAY-QA / PAY-QB · 受信分期和跨年重放 (15.358719ms)
+✔ 同一保障席仅一位持有者 (0.508391ms)
+✖ 达线候补、条件录取与历史隔离 (11.744066ms)
+✔ 毕业需四学年和跨年 (25.382616ms)
+✔ NPC拒绝、时间互斥和独立分支 (27.003995ms)
+1982 云杉工学院 青川机械厂 [
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 8,
+    receipt: '56-1',
+    period: 1981
+  }
+]
+✔ S01 S02 S06 · 1960→1981毕业再就业，跨局及旧年拒绝 (200.580946ms)
+✖ S03 S05 · 同分候补、拒绝、培训转岗、冲突后次年陪诊 (76.73704ms)
+{
+  contractId: '30-2',
+  obligationId: '33-2',
+  originalPeriod: 1977,
+  amountDue: 100,
+  amountPaid: 80,
+  workReceiptRef: '33-1'
+} [
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 40,
+    receipt: '34-1',
+    period: 1977
+  },
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 40,
+    receipt: '36-1',
+    period: 1978
+  }
+]
+✔ S04 · 真实直聘，夹具100/40/重试/40/欠20 (103.796734ms)
+✔ 家庭用途、限额、期限和转账守恒 (53.368457ms)
+✖ 保存失败回滚、种子重现、退出释放、过期失效 (64.377116ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 9
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 774.485368
+
+✖ failing tests:
+
+test at tests/core.test.js:108:1
+✖ 达线候补、条件录取与历史隔离 (11.744066ms)
+  Error: 本轮已选择，其他机会已关闭
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:39:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:54:37)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:180:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:376:19)
+      at async challenge (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:92:3)
+      at async TestContext.<anonymous> (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:112:17)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests/core.test.js:214:1
+✖ S03 S05 · 同分候补、拒绝、培训转岗、冲突后次年陪诊 (76.73704ms)
+  Error: 本轮已选择，其他机会已关闭
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:39:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:54:37)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:180:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:376:19)
+      at async challenge (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:92:3)
+      at async enter (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:169:18)
+      at async TestContext.<anonymous> (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:222:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests/core.test.js:268:1
+✖ 保存失败回滚、种子重现、退出释放、过期失效 (64.377116ms)
+  Error: 本轮已选择，其他机会已关闭
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:39:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:54:37)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:180:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:376:19)
+      at async challenge (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:92:3)
+      at async TestContext.<anonymous> (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/core.test.js:283:18)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

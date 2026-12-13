@@ -178,7 +178,7 @@ export function activity(s, type, p, emit) {
   const h = s.household;
   if (type === "PLAN") {
     const text = sanitize(p.text);
-    check(!h.plans.some((x) => x.text === text), "已经记入计划");
+    check(!h.plans.some((x) => !x.status && x.text === text), "已经记入计划");
     const r = emit("已记入计划，尚未执行 · " + text, [], {
       status: "PLAN_ONLY",
     });
@@ -240,4 +240,47 @@ export function mature(s, emit) {
       x.source,
     ]).id;
   }
+}
+
+export function planChange(s, type, p, emit, execute) {
+  const list = s.household.plans;
+  const item = list.find((x) => x.source === p.source);
+  check(
+    item && !item.status && s.year === p.period && item.text === p.previous,
+    "计划已变更，请重新查看",
+  );
+  const refs = [item.source, item.edit].filter(Boolean);
+  if (type === "EDIT_PLAN") {
+    const text = sanitize(p.text);
+    check(
+      text !== item.text && !list.some((x) => !x.status && x.text === text),
+      "计划未改变或已存在",
+    );
+    const r = emit("修改计划 · " + item.text + " → " + text, refs);
+    item.text = text;
+    item.edit = r.id;
+    return r;
+  }
+  if (type === "CANCEL_PLAN") {
+    const r = emit("取消计划 · " + item.text, refs);
+    item.status = "已取消";
+    item.result = r.id;
+    return r;
+  }
+  const x = suggest(s, item.text);
+  check(
+    !s.challenge &&
+      !x.reason &&
+      ["ACTIVITY", "WORK"].includes(x.type) &&
+      p.match === (x.id || x.type),
+    x.reason || "无法匹配当前合法行动",
+  );
+  const r = execute(
+    x.type,
+    { period: s.year, id: x.id },
+    (label, sources = [], detail) => emit(label, [...refs, ...sources], detail),
+  );
+  item.status = "已执行";
+  item.result = r.id;
+  return r;
 }

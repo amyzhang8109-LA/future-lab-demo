@@ -17,7 +17,7 @@ import {
 } from "../lab/adapters.js";
 const eq = assert.deepStrictEqual,
   results = [],
-  dir = "../audit/v6-d05-01/";
+  dir = process.env.D05_RETEST ? "../audit/v6-d05-01-005/" : "../audit/v6-d05-01/";
 const save = (path, obj) =>
   writeFileSync(path, JSON.stringify(obj, null, 2) + "\n");
 const input = (age) => ({ ...payload(0), startAge: age });
@@ -375,7 +375,7 @@ for (const c of Object.values(d.acceptance).flat()) {
   console.log(c.id, mode, status, status === "FAIL" ? evidence : "");
 }
 eq(results.length, 58);
-save("lab/results.json", results);
+save(process.env.D05_RETEST ? dir+"results.json" : "lab/results.json", results);
 for (const [i, c] of contracts.entries()) {
   const a = Object.fromEntries(
     c.input.map((k, j) => [

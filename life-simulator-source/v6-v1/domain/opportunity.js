@@ -1,4 +1,18 @@
 import { check, random } from "../engine/life.js";
+// Read legacy evidence without writing to the loaded save. A retired challenge
+// still has its original START receipt even after QUIT released capacity.
+export function roundLock(s) {
+  const stored = s.roundLocks?.[s.year];
+  if (stored) return stored;
+  const r = s.receipts?.find(
+    (x) => x.year === s.year && x.sourceHandler === "START",
+  );
+  if (r) return { issuer: r.text.split(" · ")[0], source: r.id };
+  const item = [s.challenge, ...(s.offers || [])].find(
+    (x) => x?.terms.era === s.year,
+  );
+  return item && { issuer: item.terms.issuer, source: item.id };
+}
 export function publish(s, track) {
   check(["school", "rank", "job"].includes(track), "UNKNOWN_ELIGIBILITY");
   const ranked = track === "rank",
@@ -11,6 +25,7 @@ export function publish(s, track) {
     era: s.year,
     termsVersion: s.rulesVersion,
     eligible:
+      !roundLock(s) &&
       s.year >= 1977 &&
       s.year - s.person.birthYear >= 17 &&
       !!s.person.region &&
@@ -42,12 +57,18 @@ export function start(s, p, emit) {
       ),
   );
   const terms = publish(s, p.track);
+  check(!roundLock(s), "本轮已选择，其他机会已关闭");
   const rec = emit(terms.issuer + " · 报名", [s.preparation].filter(Boolean));
   const key = terms.era + "-" + terms.track;
   const holders = Object.values(s.capacityLocks)
     .filter((x) => x.key === key)
     .map((x) => x.id);
   lock(terms, holders, rec.id);
+  (s.roundLocks ??= {})[s.year] = {
+    track: p.track,
+    issuer: terms.issuer,
+    source: rec.id,
+  };
   const reservationId = terms.rivals.length ? null : rec.id;
   if (reservationId)
     s.capacityLocks[reservationId] = {

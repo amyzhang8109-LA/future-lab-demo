@@ -1,3 +1,4 @@
+import { demo } from "./talent.js";
 import d from "./design.json" with { type: "json" };
 import tables from "../config/base.json" with { type: "json" };
 import results from "./results.json" with { type: "json" };
@@ -225,6 +226,33 @@ for (const [label, fn] of Object.entries({
   因果图谱: graph,
   人生案例: cases,
   契约报告: report,
+  天赋验证: () => {
+    add("h2", "绘画天赋 · 仅限隔离夹具");
+    add(
+      "p",
+      "同种子、同年龄，执行学画画。夹具额外 1 个演示单位，仅验证接口，不写入游戏。",
+    );
+    const box = add("article");
+    btn("运行对照", async () => {
+      box.replaceChildren();
+      for (const r of await demo())
+        add(
+          "p",
+          (r.matched ? "已选 T062" : "未选 T062") +
+            " · 种子 " +
+            r.seed +
+            " · 回执 " +
+            r.receipt +
+            " · 实际绘画 " +
+            r.before +
+            " → " +
+            r.actual +
+            " · 夹具结果 " +
+            r.fixture,
+          box,
+        );
+    });
+  },
 })) {
   const button = btn(
     label,

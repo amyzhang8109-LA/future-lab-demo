@@ -351,3 +351,6 @@ summary {
 .intentResult p {
   margin: 4px 0 10px;
 }
+.timeLedger, .goalRow {margin:12px 0;padding:12px;border-radius:12px;background:#182630ed;color:#eee5d6;overflow-wrap:anywhere}
+.timeLedger summary,details summary {cursor:pointer;min-height:44px;line-height:1.6;padding:10px 0}
+.goalRow small{display:block;margin:8px 0}

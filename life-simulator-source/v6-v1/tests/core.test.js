@@ -109,6 +109,8 @@ test("达线候补、条件录取与历史隔离", async () => {
   const g = await adult();
   await assert.rejects(g.act("START", { track: "OP_CN_1977_01" }));
   assert.equal((await challenge(g, "rank", 8)).status, "候补");
+  await assert.rejects(g.act("START", { track: "school" }), /本轮/);
+  await year(g);
   assert.equal((await challenge(g, "school")).status, "待接受");
   assert.ok(!g.state().degree && !g.state().job);
 });
@@ -218,6 +220,8 @@ test("S03 S05 · 同分候补、拒绝、培训转岗、冲突后次年陪诊", 
   assert.equal(result.status, "候补");
   await g.act("ASK");
   assert.equal(g.state().requests[0].status, "拒绝");
+  await assert.rejects(g.act("START", { track: "job" }), /本轮/);
+  await year(g);
   await g.act("PRACTICE");
   await enter(g, "job");
   await g.act("WORK");
@@ -279,6 +283,9 @@ test("保存失败回滚、种子重现、退出释放、过期失效", async ()
   for (const x of [g, h]) await x.act("START", { track: "school" });
   assert.deepEqual(g.state().challenge, h.state().challenge);
   await g.act("QUIT");
+  assert.deepEqual(g.state().capacityLocks, {});
+  await assert.rejects(g.act("START", { track: "job" }), /本轮/);
+  await year(g);
   assert.deepEqual(g.state().capacityLocks, {});
   const { id } = await challenge(g, "job");
   await year(g);

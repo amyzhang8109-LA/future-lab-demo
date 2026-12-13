@@ -1,0 +1,120 @@
+{
+  "version": "0.1",
+  "status": "design_draft",
+  "depends_on": "../01-life-base/final-causal-baseline-v1.0.json",
+  "categories": [
+    "照护启蒙",
+    "学习教育",
+    "兴趣娱乐",
+    "运动健康",
+    "社交关系",
+    "职业工作",
+    "家庭生活",
+    "消费资产",
+    "投资经营",
+    "旅行迁移",
+    "公益传承",
+    "复盘转型"
+  ],
+  "age_bands": [
+    [
+      0,
+      5
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      12,
+      15
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      19,
+      25
+    ],
+    [
+      26,
+      35
+    ],
+    [
+      36,
+      45
+    ],
+    [
+      46,
+      60
+    ],
+    [
+      61,
+      null
+    ]
+  ],
+  "required_fields": [
+    "action_id",
+    "actor_id",
+    "age_guard",
+    "era_guard",
+    "resource_guard",
+    "choice",
+    "costs",
+    "outcome_branches",
+    "immediate_effects",
+    "delayed_effects",
+    "expiry",
+    "next_action_refs",
+    "next_event_refs",
+    "npc_refs",
+    "ledger_refs",
+    "test_cases"
+  ],
+  "examples": [
+    {
+      "id": "ACT-DRAFT-001",
+      "name": "持续学习",
+      "guard": "适龄、资源及学习资格",
+      "cost": "时间及实际费用",
+      "branches": [
+        "完成",
+        "部分完成",
+        "失败",
+        "受阻"
+      ],
+      "effect": "按实际学习积累知识，不直接授予学历",
+      "future": "满足资格后出现考试或进阶学习候选"
+    },
+    {
+      "id": "ACT-DRAFT-002",
+      "name": "联系导师",
+      "guard": "实际接触渠道、NPC意愿及时间",
+      "cost": "时间及实际交通费用",
+      "branches": [
+        "接受指导",
+        "延期",
+        "拒绝",
+        "受阻"
+      ],
+      "effect": "记录互动及实际指导成果",
+      "future": "持续关系与能力满足后可能出现推荐机会"
+    },
+    {
+      "id": "ACT-DRAFT-003",
+      "name": "职业转型准备",
+      "guard": "实际职业状态及可用资源",
+      "cost": "学习时间及费用",
+      "branches": [
+        "完成",
+        "部分完成",
+        "失败",
+        "受阻"
+      ],
+      "effect": "实际技能积累及履历记录",
+      "future": "符合资格后出现求职候选，不自动录用"
+    }
+  ],
+  "execution_enabled": false
+}

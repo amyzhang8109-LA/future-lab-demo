@@ -5,7 +5,7 @@ import { draw } from "../domain/draw.js";
 const db = await new BrowserStore().open(),
   engine = new LifeCoordinator(db),
   main = document.querySelector("main");
-let density = 5;
+let density = Number(localStorage.getItem("v6-v1-density")) || 5;
 let s,
   draft,
   step = 0,
@@ -51,38 +51,91 @@ async function home() {
   tab = "人生";
   main.className = "home";
   main.replaceChildren();
-  add("small", "时光来信　 /　1960");
-  add("h1", "人生模拟器");
-  add("p", "再走一次，看看另一条路上的自己。");
-  button("开启新人生", () => {
-    step = 0;
-    draft = {
-      birthYear: 1960,
-      region: "山东兖州",
-      name: "",
-      gender: "",
-      family: "工人家庭",
-      profile: "B",
-      wish: "",
-      seed: crypto.getRandomValues(new Uint32Array(1))[0],
-      talents: [],
-    };
-    wizard();
-  });
+  const img = add("img");
+  img.src = "./ui/images/cover.jpg";
+  img.alt = "人生模拟器封面";
+  img.className = "chapter-cover";
+  const panel = add("div");
+  panel.className = "chapter-home-body";
+  add("h1", "人生模拟器", panel);
+  add("p", "真实的时代，不同的选择，无限种人生。", panel);
+  button(
+    "开启新的人生",
+    () => {
+      step = 0;
+      draft = {
+        birthYear: 1960,
+        region: "山东兖州",
+        name: "",
+        gender: "",
+        family: "工人家庭",
+        profile: "B",
+        wish: "",
+        seed: crypto.getRandomValues(new Uint32Array(1))[0],
+        talents: [],
+      };
+      wizard();
+    },
+    panel,
+  ).className = "chapter-home-primary";
+  const links = add("div", "", panel);
+  links.className = "chapter-home-links";
+  const list = [];
+  function sheet(title) {
+    main.replaceChildren();
+    main.className = "wizard";
+    add("h2", title);
+    button("返回首页", home);
+  }
+  async function resume(id) {
+    s = await db.load(id);
+    render();
+  }
+  button(
+    "人生档案",
+    () => {
+      sheet("人生档案");
+      if (!list.length) add("p", "还没有新人生存档。");
+      for (const x of list) button("继续 · " + x.label, () => resume(x.id));
+    },
+    links,
+  );
+  button(
+    "游戏设置",
+    () => {
+      sheet("游戏设置");
+      add("p", "年度回顾详略 · 只影响显示");
+      for (const [n, label] of [
+        [2, "轻松"],
+        [5, "标准"],
+        [999, "深度经营"],
+      ])
+        button((density === n ? "✓ " : "") + label, () => {
+          density = n;
+          localStorage.setItem("v6-v1-density", n);
+          home();
+        });
+    },
+    links,
+  );
   for (const id of await db.read()) {
-    const life = await db.load(id);
-    button(
-      "继续 · " +
-        life.person.name +
-        " · " +
-        life.year +
-        "年 · " +
-        id.slice(0, 5),
-      async () => {
-        s = await db.load(id);
-        render();
-      },
-    );
+    try {
+      const x = await db.load(id);
+      list.push({
+        id,
+        label: x.person.name + " · " + x.year + "年 · " + id.slice(0, 5),
+      });
+    } catch {
+      add("small", "存档校验失败，已保留原件。", panel);
+    }
+  }
+  const chosen =
+    list.find((x) => x.id === localStorage.getItem("v6-v1-last")) || list[0];
+  if (chosen) {
+    const btn = button("继续我的人生", () => resume(chosen.id), panel);
+    btn.className = "chapter-home-continue";
+    add("span", chosen.label, btn).id = "continuePreview";
+    panel.insertBefore(btn, links);
   }
 }
 function wizard() {
@@ -436,6 +489,7 @@ async function memories(root) {
   }
 }
 function render() {
+  localStorage.setItem("v6-v1-last", s.lifeId);
   main.className = "game";
   main.replaceChildren();
   const top = add("header");
@@ -468,15 +522,21 @@ function render() {
     hero,
   );
   const nav = add("nav");
-  for (const name of ["人生", "社交", "资产", "成长", "回忆"])
-    button(
+  nav.ariaLabel = "主要页面";
+  for (const name of ["人生", "社交", "资产", "成长", "回忆"]) {
+    const link = button(
       name,
       () => {
         tab = name;
         render();
       },
       nav,
-    ).className = name === tab ? "active" : "";
+    );
+    if (name === tab) {
+      link.className = "active";
+      link.setAttribute("aria-current", "page");
+    }
+  }
   const root = add("div");
   root.className = "grid";
   if (tab === "人生") life(root);

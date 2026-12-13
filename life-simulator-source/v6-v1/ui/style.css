@@ -22,12 +22,6 @@ main {
   border-radius: 22px;
   background: #24343b;
 }
-.home {
-  background:
-    linear-gradient(0deg, #142026 30%, #14202600),
-    url(images/street.jpg) center top/cover;
-  padding-top: 32vh;
-}
 h1,
 h2 {
   font-family: serif;
@@ -70,7 +64,6 @@ button:active {
 }
 .primary,
 .active,
-.home button:first-of-type,
 .wizard button:last-child {
   background: #edc486;
   color: #192427;
@@ -83,10 +76,15 @@ nav {
   justify-content: space-between;
 }
 nav {
-  position: sticky;
-  top: 0;
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(970px, 100%);
+  z-index: 5;
+  border-top: 1px solid #415159;
   background: #142026;
-  padding: 8px 0;
+  padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
 }
 nav button {
   flex: 1;
@@ -124,7 +122,8 @@ footer {
   color: #522619;
   padding: 14px;
   position: fixed;
-  bottom: 12px;
+  bottom: calc(85px + env(safe-area-inset-bottom));
+  z-index: 6;
   left: 5%;
   width: 90%;
   border-radius: 12px;
@@ -143,5 +142,130 @@ footer {
   }
   nav button {
     font-size: 15px;
+  }
+}
+.chapter-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/8;
+  object-fit: cover;
+  object-position: 50% 49%;
+}
+.chapter-home-body {
+  padding: 24px clamp(16px, 4vw, 42px) 17px;
+  text-align: center;
+  background: #202b30;
+}
+.chapter-home-body h1 {
+  font-size: clamp(29px, 5.4vw, 47px);
+  color: #e9cfa0;
+  margin: 0 0 6px;
+  letter-spacing: 0.045em;
+}
+.chapter-home-body p {
+  margin: 0 0 18px;
+  color: #c4cece;
+  font-size: clamp(14px, 2vw, 17px);
+}
+.chapter-home-primary,
+.chapter-home-continue,
+.chapter-home-links button,
+.chapter-link,
+.chapter-steps button,
+.era-tile {
+  font: inherit;
+  cursor: pointer;
+  min-height: 44px;
+  border: 1px solid transparent;
+}
+.chapter-home-primary,
+.chapter-home-continue {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-weight: 750;
+  font-size: 16px;
+}
+.chapter-home-primary {
+  background: #d1af74;
+  color: #202827;
+  box-shadow: 0 3px 0 #9e8157;
+}
+.chapter-home-continue {
+  margin-top: 12px;
+  background: transparent;
+  color: #eff1eb;
+  border-color: #637477;
+}
+#continuePreview {
+  display: block;
+  font-size: 13px;
+  color: #bdc7c8;
+  font-weight: 400;
+}
+.chapter-home-links {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-top: 7px;
+}
+.chapter-home-links button {
+  background: none;
+  color: #c6cfce;
+  padding: 6px 7px;
+}
+body:has(.home) {
+  background: #eeede6;
+  padding: 20px 10px;
+  min-height: 100vh;
+}
+main.home {
+  max-width: 744px;
+  background: #202b30;
+  overflow: hidden;
+  margin: auto;
+  padding: 0;
+  min-height: 0;
+  box-shadow: 0 16px 42px #17262718;
+}
+.home button {
+  margin: 0;
+  width: auto;
+}
+.home .chapter-home-primary,
+.home .chapter-home-continue {
+  width: 100%;
+}
+.home .chapter-home-continue {
+  margin-top: 12px;
+}
+.home button:hover {
+  filter: brightness(1.2);
+  color: white;
+}
+.home .chapter-home-primary:hover {
+  color: #202827;
+}
+.game {
+  padding-bottom: calc(108px + env(safe-area-inset-bottom));
+}
+nav button {
+  margin: 0;
+  min-width: 0;
+}
+:focus-visible {
+  outline: 3px solid #ffc983;
+  outline-offset: 2px;
+}
+html {
+  scroll-padding-bottom: 105px;
+}
+@media (max-width: 600px) {
+  body:has(.home) {
+    padding: 9px;
+  }
+  .chapter-cover {
+    aspect-ratio: 4/3;
   }
 }

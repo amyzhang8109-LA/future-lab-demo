@@ -2,8 +2,14 @@
 
 - 项目：《人生模拟器》V6
 - 工作分支：`v6-rearchitecture`
+- 当前任务：[003 补充试玩](tasks/TASK-20261213-003.md) · [开发反馈](codex-feedback/TASK-20261213-003-REPORT.md) · [临时试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2-003)
+- 最新开发提交：361e4fa52ecfccfa360ee5b3b28949da42912be0
+- 003 在 002 基础上恢复随机换名和自填、规划与自由行动反馈、人脉和分户账本详情。Codex 自测22项通过，双视口通过，尚待用户试玩；正式库、因果图谱和大模型接入待评审。
 - 最新产品阶段：**V1.0.2_IMPLEMENTED_PENDING_USER_PLAYTEST**
-- 最新开发提交：1e1fa1c42ce1d85cecee68854887a166a81814ab
+
+## 002 交付记录
+
+- 002 开发提交：1e1fa1c42ce1d85cecee68854887a166a81814ab
 - [任务](tasks/TASK-20261213-002.md) · [正式开发回执](codex-feedback/TASK-20261213-002-REPORT.md) · [试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2)
 - 新局可选年份、地区、年龄、家庭、三组天赋与愿望。家庭关系和模拟市场已接入统一事务。旧局不追补市场与前史。
 - Codex 自测 UX201—212 在任务最小模拟范围通过，原15项与本轮5项通过。非独立验收。实体手机、真人语音、软键盘和 BR-07 待验证。
@@ -12,6 +18,9 @@
 ## 前版 V1.0.1 归档
 
 - 用户提供并经 GitHub 核对的 V1.0.1 交付 commit：`ab1466280a6d4d5ff32eb96d2801cd95e58bb801`
+- 当前任务：[003 补充试玩](tasks/TASK-20261213-003.md) · [开发反馈](codex-feedback/TASK-20261213-003-REPORT.md) · [临时试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.2-003)
+- 最新开发提交：361e4fa52ecfccfa360ee5b3b28949da42912be0
+- 003 在 002 基础上恢复随机换名和自填、规划与自由行动反馈、人脉和分户账本详情。Codex 自测22项通过，双视口通过，尚待用户试玩；正式库、因果图谱和大模型接入待评审。
 - 最新产品阶段：**V1.0.1_IMPLEMENTED_PENDING_USER_PLAYTEST**
 - 试玩地址：https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=1.0.1
 - 原开发验收证据：[v6-v1-ux/README.md](../audit/v6-v1-ux/README.md)

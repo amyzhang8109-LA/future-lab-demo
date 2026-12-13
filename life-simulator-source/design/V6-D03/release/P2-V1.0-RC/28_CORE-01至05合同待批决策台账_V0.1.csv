@@ -4,3 +4,6 @@ decisionId,subject,productContractProposal,notApproved,productApproval,schemaApp
 "CORE-03","工资唯一现金写入权","career记录工作及应付;economy唯一实付现金变更;新旧发薪不能并行重复","payrollMode版本切换;工资周期/金额;欠薪争议;冲正授权","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
 "CORE-04","机会预锁定与公开承诺","world/opportunity签发有来源的实例;赛前锁定资格名额条款;challenge只出分数","学校岗位类型;名额/成绩/候补数值;并发预留Schema","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
 "CORE-05","存档旧档与真实因果","旧档原件只读留存;失败回滚/既成交易冲正区分;D06依真实回执构成因果","多来源因果字段;BR-07恢复;迁移权限/回忆可见性","PROPOSED","SCHEMA_PROPOSAL_ONLY","NOT_AUTHORIZED","NOT_RUN"
+
+
+# CURRENT_STATUS_ADDENDUM_2026-12-13: CORE-01 through CORE-05 approved as PRODUCT_TECHNICAL_CONTRACT_PRINCIPLE only. The above PROPOSED rows are historical V0.1 snapshots. Authoritative current machine-readable ledger: 30_CORE-01至05正式合同原则审批台账_V0.2.csv. Schema remains SCHEMA_PROPOSAL_ONLY; runtime NOT_AUTHORIZED; tests NOT_RUN.

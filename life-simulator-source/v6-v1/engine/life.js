@@ -1,3 +1,4 @@
+import {start,answer} from '../domain/opportunity.js'
 import {work,pay} from '../domain/economy.js'
 import {draw} from '../domain/draw.js'
 import {digest} from '../storage/db.js'
@@ -21,10 +22,14 @@ export function reserve(s,kind,cost,ref){
 }
 function apply(s,type,p,emit){
  switch(type){
+case 'START':return start(s,p,emit)
+ case 'ANSWER':return answer(s,p,emit)
+ case 'QUIT':check(s.challenge);s.challenge=null;return emit('退出挑战，释放名额')
 case 'WORK':return work(s,emit)
  case 'PAY':return pay(s,p,emit)
  case 'CREATE':return emit('开启人生',[],{seed:s.rngState,profile:s.profile,opening:{...s.accounts}})
  case 'NEXT':
+check(!s.challenge)
  if(s.phase===7){s.year++;s.phase=0}else s.phase++
  return emit(phases[s.phase])
  default:throw Error('UNKNOWN_COMMAND')

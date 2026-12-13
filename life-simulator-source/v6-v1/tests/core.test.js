@@ -47,3 +47,27 @@ test('PAY-QA / PAY-QB · 受信分期和跨年重放',async()=>{
  state().payrollMode='legacy_annual'
  await assert.rejects(act('NEXT'),/UNKNOWN_VERSION/)
 })
+import {lock} from '../domain/opportunity.js'
+async function adult(){
+ const g=await game()
+ g.state().year=1977
+ return g
+}
+async function challenge(g,track,hits=10){
+ await g.act('START',{track})
+ const c=g.state().challenge
+ for(const [index,q] of c.questions.entries())await g.act('ANSWER',{id:c.id,index,value:index<hits?q.correct:q.choices.find(x=>x!==q.correct)})
+ return g.state().offers.at(-1)
+}
+test('同一保障席仅一位持有者',()=>{
+ const holders=[],terms={eligible:true,capacity:1,mode:'GUARANTEED_CONDITIONAL'}
+ lock(terms,holders,'a')
+ assert.throws(()=>lock(terms,holders,'b'),/NO_CAPACITY/)
+})
+test('达线候补、条件录取与历史隔离',async()=>{
+ const g=await adult()
+ await assert.rejects(g.act('START',{track:'OP_CN_1977_01'}))
+ assert.equal((await challenge(g,'rank',8)).status,'候补')
+ assert.equal((await challenge(g,'school')).status,'待接受')
+ assert.ok(!g.state().degree&&!g.state().job)
+})

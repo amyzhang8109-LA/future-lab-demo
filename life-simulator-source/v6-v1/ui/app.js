@@ -1,3 +1,14 @@
+import {
+  deals,
+  families,
+  jobs,
+  places,
+  goals,
+  era,
+  dimensions,
+  randomLife,
+} from "../domain/base.js";
+import { sandbox } from "../engine/sandbox.js";
 import { newName } from "./names.js";
 import { accounts, statement } from "./details.js";
 import { age, household, choices, suggest, stats } from "../domain/activity.js";
@@ -87,17 +98,19 @@ async function home() {
       step = 0;
       draft = {
         birthYear: 1960,
-        region: "县城/乡镇",
+        region: "县城",
+        birthMonth: 1,
+        occupation: "BG012",
         city: "",
         startAge: 0,
-        creationVersion: 2,
+        creationVersion: 3,
         round: 0,
         siblings: "auto",
         name: newName(),
         gender: "",
         family: "小康",
         profile: "B",
-        wish: "",
+        wish: "自由探索人生",
         seed: crypto.getRandomValues(new Uint32Array(1))[0],
         talents: [],
       };
@@ -105,6 +118,15 @@ async function home() {
     },
     panel,
   ).className = "chapter-home-primary";
+  button(
+    "随机人生 · 先看前史",
+    () => {
+      draft = randomLife(crypto.getRandomValues(new Uint32Array(1))[0]);
+      step = 6;
+      wizard();
+    },
+    panel,
+  ).className = "chapter-home-continue-random";
   const links = add("div", "", panel);
   links.inert = true;
   links.className = "chapter-home-links";
@@ -168,6 +190,7 @@ async function home() {
   }
 }
 function wizard() {
+  const base = draft.creationVersion === 3;
   persist();
   main.className = "wizard";
   main.replaceChildren();
@@ -218,6 +241,12 @@ function wizard() {
       "出生年份",
       Array.from({ length: 81 }, (_, i) => 1950 + i),
     );
+    if (base)
+      select(
+        "birthMonth",
+        "出生月份",
+        Array.from({ length: 12 }, (_, i) => i + 1),
+      );
     select(
       "startAge",
       "从几岁开始",
@@ -234,7 +263,7 @@ function wizard() {
     );
   }
   if (step === 1) {
-    select("region", "地域类型", regions);
+    select("region", "地域类型", base ? places.map((x) => x.name) : regions);
     input("city", "具体城市（选填）");
     add("small", "留空按地域类型和时代模拟。");
   }
@@ -251,7 +280,28 @@ function wizard() {
     input("gender", "性别或称呼");
   }
   if (step === 3) {
-    select("family", "家庭经济档", Object.keys(backgrounds));
+    select(
+      "family",
+      "家庭经济档",
+      base ? families.map((f) => f.name) : Object.keys(backgrounds),
+    );
+    if (base) {
+      select(
+        "occupation",
+        "家庭职业背景（模拟意向）",
+        jobs.map((j) => [j.id, j.name]),
+      );
+      button("随机家庭", () => {
+        const x = randomLife(crypto.getRandomValues(new Uint32Array(1))[0]);
+        draft.family = x.family;
+        draft.occupation = x.occupation;
+        wizard();
+      });
+      add(
+        "small",
+        "职业背景不授予实际职位或资源。缺少对应金额的档位沿用试玩基础余额。",
+      );
+    }
     select("siblings", "兄弟姐妹", [
       ["auto", "随家庭生成"],
       ["older", "已有哥哥或姐姐"],
@@ -259,9 +309,9 @@ function wizard() {
     ]);
     add(
       "p",
-      backgrounds[draft.family][1] +
+      (backgrounds[draft.family]?.[1] ?? draft.family) +
         " · 模拟家庭余额 " +
-        backgrounds[draft.family][0],
+        (backgrounds[draft.family]?.[0] ?? 60),
     );
   }
   if (step === 4) {
@@ -269,7 +319,7 @@ function wizard() {
       "p",
       "第 " + (draft.round + 1) + " 组 · 已选 " + draft.talents.length + " / 3",
     );
-    for (const t of freeDraw(draft.seed, draft.round)) {
+    for (const t of (base ? deals : freeDraw)(draft.seed, draft.round)) {
       const ids = draft.talents,
         on = ids.includes(t.id);
       button((on ? "✓ " : "") + t.name + " · " + t.grade, () => {
@@ -284,9 +334,19 @@ function wizard() {
         draft.talents = [];
         wizard();
       });
-    add("small", "本次仅开放普通与优质天赋，高级天赋暂未开放。");
+    add(
+      "small",
+      base
+        ? "普通与优质免费候选 · 具体等级待定，暂不加成。"
+        : "本次仅开放普通与优质天赋，高级天赋暂未开放。",
+    );
   }
-  if (step === 5) select("wish", "人生愿望（选填）", wishes);
+  if (step === 5)
+    select(
+      "wish",
+      "人生愿望（选填）",
+      base ? goals.map((g) => g.name) : wishes,
+    );
   if (step === 6)
     add(
       "p",
@@ -302,6 +362,49 @@ function wizard() {
         .filter(Boolean)
         .join(" · "),
     );
+  let preview;
+  if (step === 6 && base) {
+    const area = add("section");
+    const copy = structuredClone(draft);
+    preview = async (btn) => {
+      try {
+        const g = sandbox();
+        await g.call("CREATE", copy);
+        const x = g.get();
+        add("h2", x.year + " · " + era(x.year).name + " · 模拟前史", area);
+        add(
+          "p",
+          jobs.find((j) => j.id === x.base.background).name +
+            "背景 · 家庭余额 " +
+            x.accounts.family +
+            " · 个人余额 " +
+            x.accounts.personal,
+          area,
+        );
+        add("p", x.person.talents.map((t) => t.name).join(" · "), area);
+        add("small", "模拟经历不授予历史资格、学历或职位。确认后接管。", area);
+        for (const y of x.base.years) {
+          const row = add("details", "", area);
+          add(
+            "summary",
+            y.year +
+              " 年 · " +
+              y.age +
+              "岁 · " +
+              era(y.year).name +
+              " · 家庭 " +
+              y.end.家庭,
+            row,
+          );
+          for (const r of x.receipts.filter((r) => y.sources.includes(r.id)))
+            add("p", r.text, row);
+        }
+        btn.disabled = false;
+      } catch (e) {
+        add("p", e.message, area);
+      }
+    };
+  }
   button("取消", () => {
     sessionStorage.removeItem(draftKey);
     home();
@@ -311,7 +414,7 @@ function wizard() {
       step--;
       wizard();
     });
-  button(step === 6 ? "开启这一生" : "下一步", () => {
+  const forward = button(step === 6 ? "开启这一生" : "下一步", () => {
     if (
       (step === 2 && (!draft.name || !draft.gender)) ||
       (step === 3 && !draft.family) ||
@@ -323,6 +426,10 @@ function wizard() {
     step++;
     wizard();
   });
+  if (preview) {
+    forward.disabled = true;
+    preview(forward);
+  }
 }
 function feedback(code) {
   const messages = {
@@ -1143,6 +1250,11 @@ function render() {
       (s.rules["TIME-TOTAL"] - used),
     hero,
   );
+  add(
+    "small",
+    era(s.year).name + (s.year >= 2027 ? " · 虚构未来" : " · 时代背景"),
+    hero,
+  );
   const nav = add("nav");
   nav.ariaLabel = "主要页面";
   for (const name of ["人生", "社交", "资产", "成长", "回忆"]) {
@@ -1166,6 +1278,43 @@ function render() {
   if (tab === "社交") social(root);
   if (tab === "资产") assets(root);
   if (tab === "成长") {
+    if (s.base) {
+      const panel = card("人生愿望", root),
+        sel = add("select", "", panel);
+      sel.ariaLabel = "主要愿望";
+      for (const x of goals) add("option", x.name, sel).value = x.id;
+      sel.value = s.base.wish;
+      button(
+        "确认修改愿望",
+        () =>
+          act("WISH", { id: sel.value, previous: s.base.wish, period: s.year }),
+        panel,
+      );
+      for (const x of s.base.wishHistory)
+        add(
+          "small",
+          x.year + " · " + s.receipts.find((r) => r.id === x.receipt).text,
+          panel,
+        );
+      const traits = card("性格轨迹", root);
+      add("small", "试玩演示刻度，仅记录经历，不影响能力或奖励。", traits);
+      for (const x of dimensions)
+        add("p", x.name + "　" + s.base.personality[x.id], traits);
+      for (const x of s.base.changes.slice(-4))
+        add(
+          "small",
+          x.year +
+            " · " +
+            s.receipts.find((r) => r.id === x.source).text +
+            " → " +
+            dimensions.find((v) => v.id === x.id).name +
+            " " +
+            x.before +
+            " → " +
+            x.after,
+          traits,
+        );
+    }
     const b = card(s.degree ? "毕业 · " + s.degree : "成长档案", root);
     const h = household(s);
     add(

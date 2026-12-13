@@ -1,0 +1,239 @@
+import d from "./design.json" with { type: "json" };
+import tables from "../config/base.json" with { type: "json" };
+import results from "./results.json" with { type: "json" };
+import { runCase } from "./cases.js";
+const root = document.querySelector("main");
+function add(tag, text = "", parent = root) {
+  const n = document.createElement(tag);
+  n.textContent = text;
+  parent.append(n);
+  return n;
+}
+function btn(label, fn, parent) {
+  const n = add("button", label, parent);
+  n.onclick = fn;
+  return n;
+}
+function show(obj, parent) {
+  add("pre", JSON.stringify(obj, null, 2), parent);
+}
+function more(label, obj, parent) {
+  const n = add("details", "", parent);
+  add("summary", label, n);
+  show(obj, n);
+}
+function select(items, fn, parent) {
+  const n = add("select", "", parent);
+  items.forEach((x) => add("option", x, n));
+  n.onchange = () => fn(n.selectedIndex);
+  return n;
+}
+function query() {
+  const data = { ...tables, 跨库接口: d.interfaces, 产品决策: d.decisions };
+  const bar = add("section"),
+    keys = Object.keys(data),
+    sel = select(["全部表", ...keys], render, bar),
+    q = add("input", "", bar),
+    list = add("div");
+  q.placeholder = "查 ID、名称或字段";
+  q.oninput = render;
+  function render() {
+    list.replaceChildren();
+    const search = q.value.toLowerCase();
+    for (const k of sel.selectedIndex ? [sel.value] : keys) {
+      const obj = data[k],
+        entries = Array.isArray(obj) ? [["", obj]] : Object.entries(obj);
+      for (const [field, values] of entries) {
+        const rows = (Array.isArray(values) ? values : [values]).filter((x) =>
+          [k, field, JSON.stringify(x)]
+            .join(" ")
+            .toLowerCase()
+            .includes(search),
+        );
+        if (rows.length)
+          more(k + "　" + field + " · " + rows.length, rows, list);
+      }
+    }
+    if (!list.children.length) add("p", "没有匹配记录", list);
+  }
+  render();
+}
+function graph() {
+  select(
+    d.chains.map((c) => c.id + " · " + c.source),
+    draw,
+  );
+  const panel = add("article");
+  function draw(i) {
+    panel.replaceChildren();
+    const c = d.chains[i];
+    add("h2", c.source + " · " + c.base_table, panel);
+    add("p", c.trigger + "　→　" + c.eligibility, panel);
+    const flow = add("section", "", panel),
+      detail = add("div", "", panel);
+    for (const [name, x] of [
+      ["触发", c.trigger],
+      ["资格", c.eligibility],
+      ["选择与成本", [c.choices, c.costs]],
+      ["即时结果", c.outcomes],
+      ["延迟影响", c.delayed],
+      ["失效", c.cancel],
+    ]) {
+      if (flow.children.length) add("b", "→", flow);
+      btn(
+        name,
+        () => {
+          detail.replaceChildren();
+          add("b", name, detail);
+          show(x, detail);
+        },
+        flow,
+      );
+    }
+    flow.querySelectorAll("button")[3].click();
+    more("边与下游绑定 · 待审", c.downstream, panel);
+    for (const edge of tables["BASE-12"].links)
+      more(edge.from + " → " + edge.to, edge, panel);
+  }
+  draw(0);
+}
+function cases() {
+  const bar = add("section"),
+    panel = add("div");
+  d.cases.forEach((x, i) =>
+    btn(
+      x.id + " · " + x.name,
+      async () => {
+        panel.replaceChildren();
+        add("p", "逐年执行中…", panel);
+        for (const n of bar.children) n.disabled = true;
+        try {
+          const {
+            input,
+            state: s,
+            timeline,
+            financeFixture,
+          } = await runCase(i);
+          panel.replaceChildren();
+          add("h2", x.id + " · " + s.year + " 年　种子 " + input.seed, panel);
+          add(
+            "p",
+            "已推进 " +
+              s.base.years.length +
+              " 年 · " +
+              s.receipts.length +
+              " 份回执 · " +
+              s.edges.length +
+              " 条因果边。剧情标题来自设计，执行范围以记录为准。",
+            panel,
+          );
+          const box = add("article", "", panel);
+          const pick = select(
+              s.base.years.map((y) => y.year + " 年 · " + y.age + " 岁"),
+              year,
+              box,
+            ),
+            diff = add("div", "", box);
+          function year(j) {
+            diff.replaceChildren();
+            const y = s.base.years[j];
+            for (const [k, v] of Object.entries(y.end))
+              if (v !== y.opening[k])
+                add("p", k + "　" + y.opening[k] + " → " + v, diff);
+            const edges = s.edges.filter(
+              (e) =>
+                e.effectReceiptId === y.summary ||
+                y.sources.includes(e.effectReceiptId),
+            );
+            const lookup = (id) => s.receipts.find((r) => r.id === id);
+            for (const e of edges)
+              more(
+                lookup(e.sourceReceiptId).text +
+                  " → " +
+                  lookup(e.effectReceiptId).text,
+                {
+                  edge: e,
+                  source: lookup(e.sourceReceiptId),
+                  result: lookup(e.effectReceiptId),
+                },
+                diff,
+              );
+            more("年初、年末及来源", y, diff);
+          }
+          pick.selectedIndex = Math.max(
+            0,
+            s.base.years.findLastIndex((y) => y.sources.length),
+          );
+          year(pick.selectedIndex);
+          for (const e of timeline)
+            more(
+              e.year + " · " + e.title + "　" + e.status + "　" + e.note,
+              {
+                ...e,
+                actual: s.receipts.filter((r) => e.receipts.includes(r.id)),
+              },
+              panel,
+            );
+          more("独立财务夹具 · 不计入人生余额", financeFixture, panel);
+          more(
+            "事务及资金流水",
+            { input, transactions: s.base.transactions, journal: s.journal },
+            panel,
+          );
+        } catch (e) {
+          add("p", "执行失败 · " + e.message, panel);
+          throw e;
+        } finally {
+          for (const n of bar.children) n.disabled = false;
+        }
+      },
+      bar,
+    ),
+  );
+}
+function report() {
+  add("p", "上次自动化记录 · GAME 为真实引擎内存运行，FIXTURE 仅验证接口。");
+  const sel = select(
+      ["全部", "GAME", "FIXTURE", "PARTIAL", "FAIL", "NOT TESTED"],
+      render,
+    ),
+    list = add("div");
+  function render() {
+    const rows = results.filter(
+      (r) => !sel.selectedIndex || [r.status, r.mode].includes(sel.value),
+    );
+    list.replaceChildren();
+    add(
+      "h2",
+      rows.length +
+        " 项 · 通过 " +
+        rows.filter((r) => r.status === "PASS").length,
+      list,
+    );
+    for (const r of rows)
+      more(
+        r.id + " · " + r.mode + " · " + r.status + "　" + r.expected,
+        r,
+        list,
+      );
+  }
+  render();
+}
+const nav = document.querySelector("nav");
+for (const [label, fn] of Object.entries({
+  数据查询: query,
+  因果图谱: graph,
+  人生案例: cases,
+  契约报告: report,
+})) {
+  const button = btn(
+    label,
+    () => {
+      root.replaceChildren();
+      for (const n of nav.children) n.classList.toggle("active", n === button);
+      fn();
+    },
+    nav,
+  );
+}
+nav.firstChild.click();

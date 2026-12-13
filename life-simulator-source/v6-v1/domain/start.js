@@ -1,3 +1,4 @@
+import { validateBase, era } from "./base.js";
 import { choices, age } from "./activity.js";
 import { check } from "../engine/life.js";
 export const regions = [
@@ -34,6 +35,16 @@ export function validate(p) {
       p.birthYear + p.startAge <= 2030,
     "试玩年份为1950—2030年，起始年龄为0—18岁",
   );
+  if (p.creationVersion === 3) {
+    validateBase(p);
+    check(
+      typeof p.city === "string" &&
+        p.city.length <= 50 &&
+        p.profile === "B" &&
+        ["auto", "older", "only"].includes(p.siblings),
+    );
+    return;
+  }
   check(
     regions.includes(p.region) &&
       typeof p.city === "string" &&
@@ -97,6 +108,10 @@ function context(p) {
 export function initFamily(s, p, emit) {
   const h = s.household;
   h.origin = context(p);
+  if (s.base) {
+    h.origin.era = era(p.birthYear).name;
+    h.origin.locality = p.region;
+  }
   const r = emit("家庭起点 · " + s.family + " · " + s.person.region, [], {
     familyBalance: s.accounts.family,
     ...h.origin,
@@ -109,7 +124,7 @@ export function initFamily(s, p, emit) {
       id: role,
       birthYear: s.year - gap,
       source: r.id,
-      background: backgrounds[p.family][1],
+      background: backgrounds[p.family]?.[1] ?? p.family,
     });
   }
   if (p.siblings === "older" || (p.siblings === "auto" && p.seed % 2))

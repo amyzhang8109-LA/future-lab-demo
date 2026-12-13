@@ -1,3 +1,12 @@
+import {
+  deals,
+  initial,
+  changeWish,
+  remember,
+  syncFamily,
+  trace,
+  era,
+} from "../domain/base.js";
 import { freeDraw } from "../domain/draw.js";
 import {
   validate,
@@ -44,7 +53,8 @@ function birth(lifeId, p) {
     seed,
     profile,
   } = p;
-  const modern = p.creationVersion === 2;
+  const base = p.creationVersion === 3,
+    modern = base || p.creationVersion === 2;
   if (modern) validate(p);
   check(
     (modern || (birthYear === 1960 && region === "山东兖州")) &&
@@ -56,14 +66,15 @@ function birth(lifeId, p) {
       seed < 2 ** 32 &&
       ["A", "B", "C"].includes(profile),
   );
-  const cards = (modern ? freeDraw(seed, p.round) : draw(seed)).filter((t) =>
-    talents.includes(t.id),
-  );
+  const cards = (
+    base ? deals(seed, p.round) : modern ? freeDraw(seed, p.round) : draw(seed)
+  ).filter((t) => talents.includes(t.id));
   check(cards.length === 3 && talents.length === 3);
   const rules = config.profiles[profile];
   return {
     lifeId,
     rootLifeId: lifeId,
+    ...(base ? { base: initial(p) } : {}),
     ...(modern
       ? {
           start: {
@@ -105,7 +116,9 @@ function birth(lifeId, p) {
     npc: { id: "mother", reserve: 20, bond: 0, goal: "保留家用，支持实际学习" },
     accounts: {
       personal: rules["PERSON-OPEN"],
-      family: modern ? backgrounds[family][0] : rules["FAMILY-OPEN"],
+      family: modern
+        ? (backgrounds[family]?.[0] ?? rules["FAMILY-OPEN"])
+        : rules["FAMILY-OPEN"],
       ...(modern ? { exchange: marketRules.reserve } : {}),
       employer: 1000,
       market: 0,
@@ -144,7 +157,13 @@ function apply(s, type, p, emit) {
   if (["WORK", "STUDY"].includes(type))
     check(p.period === s.year, "STALE_PERIOD");
   switch (type) {
-    case "ACTIVITY":
+    case "WISH":
+      return changeWish(s, p, emit);
+    case "ACTIVITY": {
+      const r = activity(s, type, p, emit);
+      remember(s, p, r);
+      return r;
+    }
     case "PLAN":
       return activity(s, type, p, emit);
     case "BUY":
@@ -221,8 +240,19 @@ function apply(s, type, p, emit) {
           sources,
           { delta, accounts: { ...s.accounts } },
         );
+        if (s.base)
+          s.base.years.push({
+            year: s.year,
+            era: era(s.year).id,
+            age: s.year - s.person.birthYear,
+            opening: s.opening,
+            end: stats(s),
+            sources,
+            summary: s.receipts.at(-1).id,
+          });
         s.year++;
         familyYear(s, emit);
+        syncFamily(s);
         mature(s, emit);
         s.lastYear = { year: s.year - 1, before: s.opening, after: stats(s) };
         s.opening = stats(s);
@@ -293,6 +323,12 @@ export class LifeCoordinator {
     const before = stats(s),
       from = phases[s.phase];
     s.opening ??= before;
+    const offsets = {
+      r: s.receipts.length,
+      t: s.reservations.length,
+      j: s.journal.length,
+      e: s.edges.length,
+    };
     s.revision++;
     let seq = 0;
     function emit(text, sources = [], detail = {}) {
@@ -331,6 +367,7 @@ export class LifeCoordinator {
     let receipt = apply(s, type, payload, emit);
     if (type === "CREATE" && s.start) {
       initFamily(s, payload, emit);
+      syncFamily(s);
       if (s.start.startAge) receipt = simulate(s, apply, emit);
     }
     receipt.detail.change = {
@@ -346,6 +383,7 @@ export class LifeCoordinator {
       s.phase === 0
     )
       receipt.detail.annual = s.lastYear;
+    trace(s, commandId, expectedRevision, receipt, offsets);
     s.commands["cmd:" + commandId] = { hash, receipt };
     await this.store.save(s, old);
     return receipt;

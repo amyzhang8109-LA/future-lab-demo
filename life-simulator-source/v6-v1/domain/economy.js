@@ -17,7 +17,17 @@ export function work(s, emit) {
   reserve(s, "工作", s.rules["TIME-FULL"], done.id);
   s.person.skill++;
   const amountDue = s.rules["WAGE-DUE"];
+  Object.assign(done.detail, {
+    actor: "self",
+    beneficiary: "self",
+    actionName: "完成本期工作",
+    time: s.rules["TIME-FULL"],
+    cash: 0,
+    account: "个人",
+    future: "应付与到账分开记录",
+  });
   const due = emit("本期工资应付 " + amountDue, [done.id]);
+  Object.assign(due.detail, done.detail);
   const o = {
     contractId: s.job.id,
     obligationId: due.id,

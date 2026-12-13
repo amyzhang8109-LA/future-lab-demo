@@ -59,8 +59,8 @@ export function choices(s) {
       time: 0,
       reason: !h.members[actor]?.available
         ? "家长暂时无法安排"
-        : cash < 0 && s.accounts.family < -cash
-          ? "家庭余额不足，请选另一安排"
+        : cash < 0 && s.accounts.family + cash < s.npc.reserve
+          ? "家里要留足日常开支，请选另一安排"
           : cash > 0 && s.accounts.employer < cash
             ? "单位无力支付，请选陪伴"
             : "",
@@ -130,7 +130,7 @@ export function suggest(s, raw) {
   const t = sanitize(raw),
     a = age(s);
   const plan = { type: "PLAN", name: "仅记入计划，尚未执行", text: t };
-  if (/不想|不要|或者|还是|不去|不打算/.test(t)) return plan;
+  if (/不想|不要|或者|还是|不去|不打算|不愿|不学|不做/.test(t)) return plan;
   if (/打工|工作|赚钱/.test(t)) {
     if (a < 17 || !s.job)
       return {

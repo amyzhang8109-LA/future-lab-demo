@@ -269,3 +269,38 @@ html {
     aspect-ratio: 4/3;
   }
 }
+textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  font: inherit;
+  background: #15252c;
+  color: white;
+  padding: 12px;
+  border: 1px solid #70898f;
+  border-radius: 12px;
+}
+.grid small {
+  display: block;
+  margin: 8px 0;
+}
+.grid button {
+  max-width: 100%;
+  text-align: left;
+}
+.outcome {
+  grid-column: 1/-1;
+  border-left: 4px solid #edc486;
+  background: #294440;
+}
+.outcome h2 {
+  font-size: 17px;
+  margin-top: 0;
+}
+summary {
+  cursor: pointer;
+  padding: 10px 0;
+}
+.game:has(textarea:focus) {
+  padding-bottom: 45vh;
+}

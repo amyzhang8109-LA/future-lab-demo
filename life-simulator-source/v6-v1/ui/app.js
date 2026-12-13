@@ -1,3 +1,4 @@
+import { age, household, choices, suggest } from "../domain/activity.js";
 import { publish } from "../domain/opportunity.js";
 import { LifeCoordinator, phases } from "../engine/life.js";
 import { BrowserStore } from "../storage/db.js";
@@ -30,6 +31,12 @@ function button(label, fn, parent = main) {
 }
 async function act(type, payload = {}) {
   if (busy) return;
+  if (
+    (type === "YEAR" || (type === "NEXT" && s.phase === 7)) &&
+    s.offers.some((o) => ["待接受", "待报到"].includes(o.status)) &&
+    !confirm("跨年会让尚未接受或报到的机会过期，继续吗？")
+  )
+    return;
   busy = true;
   try {
     const lifeId = s?.lifeId || crypto.randomUUID();
@@ -42,11 +49,17 @@ async function act(type, payload = {}) {
     });
     s = await db.load(lifeId);
     render();
+    const box = main.querySelector(".outcome");
+    if (box) {
+      box.focus({ preventScroll: true });
+      box.scrollIntoView({ block: "center" });
+    }
   } finally {
     busy = false;
   }
 }
 async function home() {
+  stopVoice();
   s = null;
   tab = "人生";
   main.className = "home";
@@ -79,6 +92,7 @@ async function home() {
     panel,
   ).className = "chapter-home-primary";
   const links = add("div", "", panel);
+  links.inert = true;
   links.className = "chapter-home-links";
   const list = [];
   function sheet(title) {
@@ -129,6 +143,7 @@ async function home() {
       add("small", "存档校验失败，已保留原件。", panel);
     }
   }
+  links.inert = false;
   const chosen =
     list.find((x) => x.id === localStorage.getItem("v6-v1-last")) || list[0];
   if (chosen) {
@@ -213,9 +228,12 @@ function feedback(code) {
     INVALID_STATE: "当前条件不满足",
     QuotaExceededError: "存储空间不足，请保留当前存档。",
   };
+  main.querySelector(".error")?.remove();
   const bar = add("div", messages[code] || code);
   bar.className = "error";
   bar.role = "alert";
+  bar.onclick = () => bar.remove();
+  setTimeout(() => bar.remove(), 4500);
 }
 function card(title, parent = main) {
   const e = add("section", "", parent);
@@ -312,6 +330,194 @@ function opportunities(root) {
     );
   }
 }
+let listening;
+function stopVoice() {
+  const current = listening;
+  listening = null;
+  current?.abort();
+}
+window.visualViewport?.addEventListener("resize", () => {
+  if (document.activeElement?.tagName === "TEXTAREA")
+    document.activeElement.scrollIntoView({ block: "center" });
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) stopVoice();
+});
+function explain(x) {
+  const who = x.actor === "self" ? "本人" : household(s).members[x.actor]?.name;
+  if (x.type === "PLAN")
+    return (
+      (x.reason || "没有找到确定的行动，请改写或选择上面的安排") +
+      "。仅记录计划，不产生奖励。"
+    );
+  if (x.type === "WORK")
+    return (
+      "本人 · 工作耗时 " +
+      x.time +
+      " 点，完成后产生应付 " +
+      s.rules["WAGE-DUE"] +
+      "，不会直接到账。"
+    );
+  const effect = {
+    art: "绘画",
+    mother: "亲情",
+    father: "亲情",
+    community: "邻里",
+    health: "体能",
+    skill: "能力",
+  }[x.field];
+  return (
+    (x.time ? who + " · " : "") +
+    x.name +
+    "　" +
+    (x.time
+      ? x.time + " 点时间 · " + effect + " +1"
+      : "亲情 +" + x.bond + " · " + x.env + " · 六岁复核" + x.trait) +
+    (x.cash
+      ? " · " + (x.time ? "个人" : "家庭") + (x.cash > 0 ? " +" : " ") + x.cash
+      : "")
+  );
+}
+function ideas(root) {
+  const b = card("你想做什么？", root);
+  const field = add("textarea", "", b);
+  field.onfocus = () => field.scrollIntoView({ block: "center" });
+  field.maxLength = 120;
+  field.rows = 2;
+  field.ariaLabel = "你想做什么？";
+  field.placeholder =
+    age(s) < 6
+      ? "给家人一个建议，比如陪爸爸多待一会儿"
+      : "比如帮妈妈做家务、学画画、去打工";
+  const note = add("small", "", b);
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (SR) {
+    add("small", "语音可能由浏览器提供者处理，仅回填文字。", b);
+    const mic = button(
+      "语音输入",
+      () => {
+        if (listening) {
+          listening.stop();
+          return;
+        }
+        const rec = new SR();
+        rec.lang = "zh-CN";
+        rec.onresult = (e) => {
+          if (listening !== rec) return;
+          field.value = e.results[0][0].transcript.slice(0, 120);
+          field.oninput();
+          note.textContent = "请检查识别的文字，再预览。";
+        };
+        rec.onerror = () => {
+          note.textContent = "无法识别或麦克风未授权，请打字。";
+          reset();
+        };
+        function reset() {
+          if (listening === rec) listening = null;
+          mic.textContent = "语音输入";
+        }
+        rec.onend = reset;
+        try {
+          listening = rec;
+          rec.start();
+          mic.textContent = "停止语音";
+        } catch {
+          rec.onerror();
+        }
+      },
+      b,
+    );
+  } else note.textContent = "浏览器不支持语音，请直接打字。";
+  const preview = add("div", "", b);
+  field.oninput = () => preview.replaceChildren();
+  button(
+    "预览行动",
+    () => {
+      stopVoice();
+      preview.replaceChildren();
+      const x = suggest(s, field.value);
+      add("p", explain(x), preview);
+      if (x.reason && x.type !== "PLAN") return add("p", x.reason, preview);
+      const period = s.year;
+      action(
+        preview,
+        x.type === "PLAN" ? "仅记入计划" : "确认行动",
+        x.type,
+        x.type === "PLAN"
+          ? { period, text: x.text }
+          : x.type === "WORK"
+            ? { period }
+            : { period, id: x.id },
+      ).className = "primary";
+      preview.scrollIntoView({ block: "nearest" });
+    },
+    b,
+  );
+  b.append(preview);
+  const plans = household(s).plans;
+  if (plans.length) add("p", "待办愿望 · " + plans.at(-1).text, b);
+}
+function compare(parent, change, all = false) {
+  if (!change) return;
+  const { before, after } = change;
+  const keys = Object.keys(before).filter((k) => all || before[k] !== after[k]);
+  add(
+    "p",
+    keys.map((k) => k + " " + before[k] + " → " + after[k]).join("　") ||
+      "本阶段尚无结算变化",
+    parent,
+  );
+}
+function outcome(root) {
+  const r = s.receipts.at(-1),
+    d = r.detail;
+  if (!d?.change || r.sourceHandler === "CREATE") return;
+  const b = card("刚刚发生了什么", root);
+  b.className = "outcome";
+  b.tabIndex = -1;
+  b.role = "status";
+  const phase = ["NEXT", "YEAR"].includes(r.sourceHandler);
+  add(
+    "strong",
+    phase ? d.change.from + " → 进入" + d.change.to + "阶段" : r.text,
+    b,
+  );
+  if (d.annual) add("p", d.annual.year + " 年度结算 · 新一年时间已重置", b);
+  compare(b, d.annual || d.change, !!d.annual);
+  if (d.actionName)
+    add(
+      "small",
+      (d.actor === "self" ? "本人" : household(s).members[d.actor].name) +
+        " → " +
+        s.person.name +
+        " · 耗时 " +
+        d.time +
+        " 点 · " +
+        d.account +
+        "现金变化 " +
+        d.cash +
+        " · " +
+        d.future +
+        " · 回执 " +
+        r.id,
+      b,
+    );
+  if (d.annual)
+    for (const x of household(s).earlyExperience.filter(
+      (x) => x.due === s.year && x.effect,
+    ))
+      add(
+        "p",
+        x.year +
+          " 年 · " +
+          s.receipts.find((v) => v.id === x.source).text +
+          " → " +
+          x.trait +
+          " +1",
+        b,
+      );
+}
+
 function life(root) {
   if (s.year === 1977)
     add(
@@ -320,10 +526,43 @@ function life(root) {
       root,
     );
   if (s.challenge) return opportunities(root);
-  const b = card(s.job?.name || s.enrolled?.name || "今年，你想怎么过？", root);
-  if (s.year < 1966)
-    add("p", "小院里传来收音机的声音。六岁起可以自己去图书室。", b);
-  if (s.year >= 1966 && s.preparedYear !== s.year)
+  outcome(root);
+  const b = card(
+    age(s) < 6
+      ? "这一年，家里发生了什么？"
+      : s.job?.name || s.enrolled?.name || "今年，你想怎么过？",
+    root,
+  );
+  if (age(s) < 6) {
+    const stories = [
+      "孩子刚出生，夜班和陪伴怎么选？",
+      "一岁了，妈妈的晚上怎么安排？",
+      "两岁了，饭桌和院子里都有新发现。",
+      "三岁，听故事还是搭积木？",
+      "四岁，试着走进小集体。",
+      "五岁，为入学做准备。",
+    ];
+    add("p", stories[age(s)], b);
+    add(
+      "small",
+      "家长代为决定 · 家庭余额 " +
+        s.accounts.family +
+        " · " +
+        household(s).careEnvironment,
+      b,
+    );
+    if (!choices(s).length)
+      add("p", "家里已作决定，年度结算后可看下一年的故事。", b);
+  }
+  for (const x of choices(s)) {
+    if (x.reason) {
+      add("small", x.name + " · " + x.reason, b);
+      continue;
+    }
+    action(b, explain(x), "ACTIVITY", { period: s.year, id: x.id });
+  }
+  ideas(root);
+  if (age(s) >= 6 && s.preparedYear !== s.year)
     action(
       b,
       (s.year < 1977 ? "去图书室读书" : "参加技能培训") +
@@ -352,7 +591,16 @@ function life(root) {
       b,
     );
   if (s.year >= 1977) opportunities(root);
-  const summary = card("这一年的足迹", root);
+  const summary = card("本年度决策与后果", root);
+  if (s.offers.some((o) => ["待接受", "待报到"].includes(o.status)))
+    add("p", "跨年时，尚未接受或报到的机会将过期。", summary);
+  if (age(s) < 6 && choices(s).length)
+    add("p", "尚未决定家庭安排，跨年将跳过本次选择。", summary);
+  if (s.lastYear) {
+    const detail = add("details", "", summary);
+    add("summary", s.lastYear.year + " 年度对照", detail);
+    compare(detail, s.lastYear, true);
+  }
   const last = s.receipts.find((r) => r.text.startsWith(s.year - 1 + " 回顾"));
   if (last) add("small", last.text, summary);
   const pace = add("select", "", summary);
@@ -374,15 +622,23 @@ function life(root) {
         r.year === s.year &&
         (!phases.includes(r.text) || r.text === "年度开启"),
     )
-    .slice(-density))
+    .slice(-density)) {
     add("p", r.text, summary);
+    if (r.detail?.actionName) compare(summary, r.detail.change);
+  }
   action(summary, "下一阶段 · " + phases[(s.phase + 1) % 8], "NEXT");
   action(summary, "结算并进入 " + (s.year + 1) + " 年", "YEAR", {
     period: s.year,
   }).className = "primary";
 }
 function social(root) {
-  const b = card("母亲 · 共同生活", root);
+  const b = card("家人 · 共同生活", root);
+  const rel = household(s).familyRelations;
+  add(
+    "p",
+    "父亲 · 亲情 " + rel.father + "　母亲 · 亲情 " + (rel.mother + s.npc.bond),
+    b,
+  );
   add(
     "p",
     s.npc.goal + "。先完成读书或培训，再申请资助。陪诊 " + s.npc.bond + " 次。",
@@ -482,6 +738,7 @@ async function memories(root) {
     .reverse()
     .filter((r) => !phases.includes(r.text) && !r.text.startsWith("完成第 "))) {
     add("p", r.year + "　" + r.text, history);
+    if (r.detail?.actionName) compare(history, r.detail.change);
     for (const edge of s.edges.filter((e) => e.effectReceiptId === r.id)) {
       const source = s.receipts.find((x) => x.id === edge.sourceReceiptId);
       add("small", "源自 " + source.year + " · " + source.text, history);
@@ -489,6 +746,7 @@ async function memories(root) {
   }
 }
 function render() {
+  stopVoice();
   localStorage.setItem("v6-v1-last", s.lifeId);
   main.className = "game";
   main.replaceChildren();
@@ -506,8 +764,12 @@ function render() {
           ? "home"
           : "street") +
     ".jpg)";
-  add("small", "山东 · 兖州　 /　" + phases[s.phase], hero);
-  add("h1", s.person.name + "，" + (s.year - 1960) + " 岁", hero);
+  add(
+    "small",
+    "山东 · 兖州　 /　" + (s.phase + 1) + " / 8　" + phases[s.phase],
+    hero,
+  );
+  add("h1", s.person.name + "，" + age(s) + " 岁", hero);
   const used = s.reservations
     .filter((r) => r.period === s.year)
     .reduce((v, r) => v + r.end - r.start, 0);
@@ -527,6 +789,7 @@ function render() {
     const link = button(
       name,
       () => {
+        window.scrollTo(0, 0);
         tab = name;
         render();
       },
@@ -544,6 +807,14 @@ function render() {
   if (tab === "资产") assets(root);
   if (tab === "成长") {
     const b = card(s.degree ? "毕业 · " + s.degree : "成长档案", root);
+    const h = household(s);
+    add(
+      "p",
+      "体能 " + h.health + " · 邻里 " + h.community + " · 绘画 " + h.art,
+      b,
+    );
+    for (const [name, v] of Object.entries(h.traits))
+      add("p", name + " " + v, b);
     add("p", s.family + " · " + (s.wish || "随心生活"), b);
     for (const t of s.person.talents) add("p", t.name + " · " + t.grade, b);
     for (const r of s.reservations.slice().reverse())

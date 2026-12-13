@@ -1,0 +1,26 @@
+156.0.8078.79
+390 baby FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 1
+390 guardian FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 2
+390 phase FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 3
+390 annual FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 4
+390 future FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 14
+390 preview FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 15
+390 result FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 B　·　自动保存 16
+browser native speech interface True
+Traceback (most recent call last):
+  File "/workspace/work/v52/repo/life-simulator-source/v6-v1/tests/experience.py", line 55, in <module>
+    session.send("Browser.setPermission",{"permission":{"name":"audioCapture"},"setting":"denied","origin":"http://localhost:3000","browserContextId":session.send("Target.getTargetInfo")["targetInfo"]["browserContextId"]})
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 15797, in send
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_cdp_session.py", line 40, in send
+    return await self._channel.send("send", None, locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: CDPSession.send: Protocol error (Browser.setPermission): Invalid PermissionDescriptor name: audioCapture

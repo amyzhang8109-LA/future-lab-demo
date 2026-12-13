@@ -1,8 +1,8 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 import re,os
-out=Path('../audit/v6-v1-build')
-url=os.getenv('GAME_URL','http://localhost:3010/')
+out=Path('../audit/v6-v1-ux')
+url=os.getenv('GAME_URL','http://localhost:3000/')
 with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--disable-background-timer-throttling','--disable-renderer-backgrounding','--disable-backgrounding-occluded-windows'])
  print(b.version)

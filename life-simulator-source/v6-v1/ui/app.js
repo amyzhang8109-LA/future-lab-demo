@@ -1,53 +1,493 @@
-import {LifeCoordinator,phases} from '../engine/life.js'
-import {BrowserStore} from '../storage/db.js'
-import {draw} from '../domain/draw.js'
-const db=await new BrowserStore().open(),engine=new LifeCoordinator(db),main=document.querySelector('main')
-let s,draft,step=0,tab='人生',busy=false
-function add(tag,text='',parent=main){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
-function button(label,fn,parent=main){const e=add('button',label,parent);e.onclick=async()=>{try{await fn()}catch(err){alert(err.message)}};return e}
-async function act(type,payload={}){
- if(busy)return
- busy=true
- try{
- const lifeId=s?.lifeId||crypto.randomUUID()
- await engine.dispatch({type,payload,lifeId,commandId:crypto.randomUUID(),expectedRevision:s?.revision||0})
- s=await db.load(lifeId);render()
- }finally{busy=false}
+import { publish } from "../domain/opportunity.js";
+import { LifeCoordinator, phases } from "../engine/life.js";
+import { BrowserStore } from "../storage/db.js";
+import { draw } from "../domain/draw.js";
+const db = await new BrowserStore().open(),
+  engine = new LifeCoordinator(db),
+  main = document.querySelector("main");
+let density = 5;
+let s,
+  draft,
+  step = 0,
+  tab = "人生",
+  busy = false;
+function add(tag, text = "", parent = main) {
+  const e = document.createElement(tag);
+  e.textContent = text;
+  parent.append(e);
+  return e;
 }
-async function home(){
- s=null;tab='人生';main.replaceChildren();add('h1','人生模拟器')
- button('开启新人生',()=>{step=0;draft={birthYear:1960,region:'山东兖州',name:'',gender:'',family:'工人家庭',profile:'B',wish:'',seed:crypto.getRandomValues(new Uint32Array(1))[0],talents:[]};wizard()})
- for(const id of await db.read()){
- const life=await db.load(id)
- button('继续 · '+life.person.name+' · '+life.year+'年',()=>{s=life;render()})
- }
+function button(label, fn, parent = main) {
+  const e = add("button", label, parent);
+  e.onclick = async () => {
+    try {
+      await fn();
+    } catch (err) {
+      feedback(err.name === "QuotaExceededError" ? err.name : err.message);
+    }
+  };
+  return e;
 }
-function wizard(){
- main.replaceChildren();add('small','第 '+(step+1)+' / 7 步')
- add('h2',['出生年代','出生地域','你是谁？','家庭起点','六选三 · 你的天赋','人生愿望（选填）','准备出发'][step])
- function input(key,label){
- const field=add('input');field.placeholder=label;field.value=draft[key];field.maxLength=50;field.oninput=()=>draft[key]=field.value.trim()
- }
- if(step===0)add('p','1960 年 · 新的开始')
- if(step===1)add('p',draft.region)
- if(step===2){input('name','姓名');input('gender','性别或称呼')}
- if(step===3){input('family','家庭背景');add('p','开发设置 · 模拟参数');const select=add('select');for(const k of ['A','B','C'])add('option',k,select);select.value=draft.profile;select.onchange=()=>draft.profile=select.value}
- if(step===4)for(const t of draw(draft.seed)){
- const ids=draft.talents,on=ids.includes(t.id)
- button((on?'✓ ':'')+t.name+' · '+t.grade,()=>{if(on)ids.splice(ids.indexOf(t.id),1);else if(ids.length<3)ids.push(t.id);wizard()})
- }
- if(step===5)input('wish','写下一个心愿')
- if(step===6)add('p',[draft.name,draft.region,draft.family,draft.wish].join(' · '))
- button('取消',home)
- if(step)button('上一步',()=>{step--;wizard()})
- button(step===6?'开启这一生':'下一步',()=>{
- if(step===2&&(!draft.name||!draft.gender)||step===3&&!draft.family||step===4&&draft.talents.length!==3)throw Error('请完成本步选择')
- if(step===6)return act('CREATE',draft)
- step++;wizard()
- })
+async function act(type, payload = {}) {
+  if (busy) return;
+  busy = true;
+  try {
+    const lifeId = s?.lifeId || crypto.randomUUID();
+    await engine.dispatch({
+      type,
+      payload,
+      lifeId,
+      commandId: crypto.randomUUID(),
+      expectedRevision: s?.revision || 0,
+    });
+    s = await db.load(lifeId);
+    render();
+  } finally {
+    busy = false;
+  }
 }
-function render(){
- main.replaceChildren();button('存档',home);add('h1',s.person.name+' · '+s.year+'年')
- add('p',phases[s.phase]);button('继续',()=>act('NEXT'))
+async function home() {
+  s = null;
+  tab = "人生";
+  main.className = "home";
+  main.replaceChildren();
+  add("small", "时光来信　 /　1960");
+  add("h1", "人生模拟器");
+  add("p", "再走一次，看看另一条路上的自己。");
+  button("开启新人生", () => {
+    step = 0;
+    draft = {
+      birthYear: 1960,
+      region: "山东兖州",
+      name: "",
+      gender: "",
+      family: "工人家庭",
+      profile: "B",
+      wish: "",
+      seed: crypto.getRandomValues(new Uint32Array(1))[0],
+      talents: [],
+    };
+    wizard();
+  });
+  for (const id of await db.read()) {
+    const life = await db.load(id);
+    button(
+      "继续 · " +
+        life.person.name +
+        " · " +
+        life.year +
+        "年 · " +
+        id.slice(0, 5),
+      async () => {
+        s = await db.load(id);
+        render();
+      },
+    );
+  }
 }
-home()
+function wizard() {
+  main.className = "wizard";
+  main.replaceChildren();
+  add("small", "第 " + (step + 1) + " / 7 步");
+  add(
+    "h2",
+    [
+      "出生年代",
+      "出生地域",
+      "你是谁？",
+      "家庭起点",
+      "六选三 · 你的天赋",
+      "人生愿望（选填）",
+      "准备出发",
+    ][step],
+  );
+  function input(key, label) {
+    const field = add("input");
+    field.placeholder = label;
+    field.value = draft[key];
+    field.maxLength = 50;
+    field.oninput = () => (draft[key] = field.value.trim());
+  }
+  if (step === 0) add("p", "1960 年 · 新的开始");
+  if (step === 1) add("p", draft.region);
+  if (step === 2) {
+    input("name", "姓名");
+    input("gender", "性别或称呼");
+  }
+  if (step === 3) {
+    input("family", "家庭背景");
+    add("p", "开发设置 · 模拟参数");
+    const select = add("select");
+    for (const k of ["A", "B", "C"]) add("option", k, select);
+    select.value = draft.profile;
+    select.onchange = () => (draft.profile = select.value);
+  }
+  if (step === 4)
+    for (const t of draw(draft.seed)) {
+      const ids = draft.talents,
+        on = ids.includes(t.id);
+      button((on ? "✓ " : "") + t.name + " · " + t.grade, () => {
+        if (on) ids.splice(ids.indexOf(t.id), 1);
+        else if (ids.length < 3) ids.push(t.id);
+        wizard();
+      });
+    }
+  if (step === 5) input("wish", "写下一个心愿");
+  if (step === 6)
+    add("p", [draft.name, draft.region, draft.family, draft.wish].join(" · "));
+  button("取消", home);
+  if (step)
+    button("上一步", () => {
+      step--;
+      wizard();
+    });
+  button(step === 6 ? "开启这一生" : "下一步", () => {
+    if (
+      (step === 2 && (!draft.name || !draft.gender)) ||
+      (step === 3 && !draft.family) ||
+      (step === 4 && draft.talents.length !== 3)
+    )
+      throw Error("请完成本步选择");
+    if (step === 6) return act("CREATE", draft);
+    step++;
+    wizard();
+  });
+}
+function feedback(code) {
+  const messages = {
+    TIME_CONFLICT: "时间不够了。可以保留已完成的安排，明年再行动。",
+    STALE_REVISION: "其他页面已更新存档，请刷新后再试。",
+    INVALID_STATE: "当前条件不满足",
+    QuotaExceededError: "存储空间不足，请保留当前存档。",
+  };
+  const bar = add("div", messages[code] || code);
+  bar.className = "error";
+  bar.role = "alert";
+}
+function card(title, parent = main) {
+  const e = add("section", "", parent);
+  add("h2", title, e);
+  return e;
+}
+function action(parent, label, type, payload = {}) {
+  return button(label, () => act(type, payload), parent);
+}
+function opportunities(root) {
+  const c = s.challenge;
+  if (c) {
+    const q = c.questions[c.answers.length];
+    const block = card(
+      c.terms.issuer + " · 第 " + (c.answers.length + 1) + " 题",
+      root,
+    );
+    add("p", "找出规律，选择下一个数。", block);
+    add("h2", q.series.join("　·　") + "　·　？", block);
+    for (const value of q.choices)
+      action(block, String(value), "ANSWER", {
+        index: c.answers.length,
+        id: c.id,
+        value,
+      });
+    action(block, "退出挑战", "QUIT");
+    return;
+  }
+  for (const o of s.offers.filter((o) => o.terms.era === s.year)) {
+    const block = card(o.terms.issuer + " · " + o.status, root);
+    add(
+      "p",
+      o.score +
+        " 分" +
+        (o.terms.rivals.length
+          ? "，排名第 " + o.rank + "，共 " + o.terms.capacity + " 席"
+          : ""),
+      block,
+    );
+    if (o.status === "待接受") {
+      action(block, "接受机会", "ACCEPT", { id: o.id });
+      action(block, "放弃", "DECLINE", { id: o.id });
+    }
+    if (o.status === "待报到")
+      action(block, "正式报到", "REPORT", { id: o.id });
+  }
+  if (s.job || s.enrolled || s.offers.some((o) => o.status === "待报到"))
+    return;
+  for (const track of ["school", "rank", "job"]) {
+    const t = publish(s, track);
+    if (
+      !t.eligible ||
+      s.offers.some((o) => o.terms.era === s.year && o.terms.track === track)
+    )
+      continue;
+    const b = card(
+      t.issuer + " · " + (t.rivals.length ? "竞争" : "保障"),
+      root,
+    );
+    add(
+      "p",
+      "虚构模拟 · 本地满17岁，符合条件。" +
+        t.capacity +
+        " 席，" +
+        t.count +
+        " 道数字题，门槛 " +
+        t.threshold +
+        " 分。" +
+        (t.rivals.length
+          ? "按分数排名，超额候补。" +
+            t.tie +
+            "，对手成绩 " +
+            t.rivals.join(" / ") +
+            "。"
+          : "达线取得条件机会。") +
+        "交卷公布，当年报到有效。退出或落选可培训或另选路线。",
+      b,
+    );
+    action(
+      b,
+      track === "school"
+        ? "申请保障名额"
+        : track === "rank"
+          ? "参加排名挑战"
+          : "应聘机械厂",
+      "START",
+      { track },
+    );
+  }
+}
+function life(root) {
+  if (s.year === 1977)
+    add(
+      "p",
+      "广播里传来恢复高考的消息。下方为虚构学校与岗位，独立于真实招生。",
+      root,
+    );
+  if (s.challenge) return opportunities(root);
+  const b = card(s.job?.name || s.enrolled?.name || "今年，你想怎么过？", root);
+  if (s.year < 1966)
+    add("p", "小院里传来收音机的声音。六岁起可以自己去图书室。", b);
+  if (s.year >= 1966 && s.preparedYear !== s.year)
+    action(
+      b,
+      (s.year < 1977 ? "去图书室读书" : "参加技能培训") +
+        " · " +
+        s.rules["TIME-PRACTICE"] +
+        "点",
+      "PRACTICE",
+    );
+  if (s.enrolled) {
+    add("p", "已完成 " + s.study + " / " + s.rules["STUDY-YEARS"] + " 学年", b);
+    if (s.studyYear !== s.year) {
+      if (s.study === s.rules["STUDY-YEARS"])
+        action(b, "领取毕业证", "GRADUATE");
+      else action(b, "完成本学年 · " + s.rules["TIME-FULL"] + "点", "STUDY");
+    }
+  }
+  if (s.job && !s.obligations.some((o) => o.originalPeriod === s.year))
+    action(b, "完成本期工作 · " + s.rules["TIME-FULL"] + "点", "WORK");
+  if (s.installments.some((i) => i.status === "pending"))
+    button(
+      "查看待领工资",
+      () => {
+        tab = "资产";
+        render();
+      },
+      b,
+    );
+  if (s.year >= 1977) opportunities(root);
+  const summary = card("这一年的足迹", root);
+  const pace = add("select", "", summary);
+  pace.ariaLabel = "回顾详略";
+  for (const [v, label] of [
+    [2, "轻松"],
+    [5, "标准"],
+    [999, "深度经营"],
+  ])
+    add("option", label, pace).value = v;
+  pace.value = density;
+  pace.onchange = () => {
+    density = Number(pace.value);
+    render();
+  };
+  for (const r of s.receipts
+    .filter(
+      (r) =>
+        r.year === s.year &&
+        (!phases.includes(r.text) || r.text === "年度开启"),
+    )
+    .slice(-density))
+    add("p", r.text, summary);
+  action(summary, "下一阶段 · " + phases[(s.phase + 1) % 8], "NEXT");
+  action(summary, "结算并进入 " + (s.year + 1) + " 年", "YEAR", {
+    period: s.year,
+  }).className = "primary";
+}
+function social(root) {
+  const b = card("母亲 · 共同生活", root);
+  add(
+    "p",
+    s.npc.goal + "。先完成读书或培训，再申请资助。陪诊 " + s.npc.bond + " 次。",
+    b,
+  );
+  if (s.year >= 1970 && s.npc.careYear !== s.year)
+    action(b, "陪母亲复诊 · " + s.rules["TIME-CARE"] + "点", "CARE");
+  const r = s.requests.find((x) => x.year === s.year);
+  if (s.year < 1966) add("p", "六岁起可以申请学习资助。", b);
+  else if (!r) action(b, "申请学习资助", "ASK");
+  else {
+    add("p", "母亲的回复 · " + r.status, b);
+    if (r.status === "同意")
+      action(b, "领取资助 " + r.amountLimit, "SUPPORT", {
+        id: r.id,
+        amount: r.amountLimit,
+        purpose: r.purpose,
+      });
+  }
+}
+function assets(root) {
+  const b = card(
+    "个人余额 " + s.accounts.personal + " · 家庭 " + s.accounts.family,
+    root,
+  );
+  for (const o of s.obligations.slice().reverse()) {
+    add(
+      "p",
+      o.originalPeriod +
+        " 年　应付 " +
+        o.amountDue +
+        "　已付 " +
+        o.amountPaid +
+        "　欠薪 " +
+        (o.amountDue - o.amountPaid),
+      b,
+    );
+    for (const i of s.installments.filter(
+      (i) => i.obligationId === o.obligationId && i.status === "pending",
+    ))
+      action(b, "领取分期 " + i.amount, "PAY", {
+        paymentInstanceId: i.paymentInstanceId,
+      });
+  }
+  const names = {
+    personal: "个人",
+    family: "家庭",
+    employer: "工厂",
+    market: "市场",
+  };
+  for (const j of s.journal.slice().reverse())
+    add(
+      "p",
+      j.period + "　" + names[j.from] + " → " + names[j.to] + "　" + j.amount,
+      b,
+    );
+}
+async function memories(root) {
+  const b = card("平行人生", root);
+  button(
+    "从此刻分叉",
+    async () => {
+      const lifeId = crypto.randomUUID();
+      await engine.dispatch({
+        type: "FORK",
+        lifeId,
+        commandId: crypto.randomUUID(),
+        expectedRevision: 0,
+        payload: { parent: s.lifeId, revision: s.revision },
+      });
+      s = await db.load(lifeId);
+      render();
+    },
+    b,
+  );
+  for (const id of await db.read()) {
+    const x = await db.load(id);
+    if (x.rootLifeId === s.rootLifeId)
+      add(
+        "p",
+        (id === s.lifeId ? "当前 " : "") +
+          id.slice(0, 5) +
+          " · " +
+          x.year +
+          " · " +
+          (x.job?.name || x.degree || "成长中") +
+          " · 现金 " +
+          x.accounts.personal +
+          " · 能力 " +
+          x.person.skill,
+        b,
+      );
+  }
+  const history = card("私人回忆", root);
+  for (const r of s.receipts
+    .slice()
+    .reverse()
+    .filter((r) => !phases.includes(r.text) && !r.text.startsWith("完成第 "))) {
+    add("p", r.year + "　" + r.text, history);
+    for (const edge of s.edges.filter((e) => e.effectReceiptId === r.id)) {
+      const source = s.receipts.find((x) => x.id === edge.sourceReceiptId);
+      add("small", "源自 " + source.year + " · " + source.text, history);
+    }
+  }
+}
+function render() {
+  main.className = "game";
+  main.replaceChildren();
+  const top = add("header");
+  add("strong", "人生模拟器　 /　" + s.year + " 年", top);
+  button("存档与首页", home, top);
+  const hero = add("article");
+  hero.style.backgroundImage =
+    "linear-gradient(90deg,#132c2acc,transparent),url(./ui/images/" +
+    (s.job
+      ? "office"
+      : s.enrolled
+        ? "campus"
+        : s.year < 1966
+          ? "home"
+          : "street") +
+    ".jpg)";
+  add("small", "山东 · 兖州　 /　" + phases[s.phase], hero);
+  add("h1", s.person.name + "，" + (s.year - 1960) + " 岁", hero);
+  const used = s.reservations
+    .filter((r) => r.period === s.year)
+    .reduce((v, r) => v + r.end - r.start, 0);
+  add(
+    "div",
+    "现金 " +
+      s.accounts.personal +
+      "　能力 " +
+      s.person.skill +
+      "　可用时间 " +
+      (s.rules["TIME-TOTAL"] - used),
+    hero,
+  );
+  const nav = add("nav");
+  for (const name of ["人生", "社交", "资产", "成长", "回忆"])
+    button(
+      name,
+      () => {
+        tab = name;
+        render();
+      },
+      nav,
+    ).className = name === tab ? "active" : "";
+  const root = add("div");
+  root.className = "grid";
+  if (tab === "人生") life(root);
+  if (tab === "社交") social(root);
+  if (tab === "资产") assets(root);
+  if (tab === "成长") {
+    const b = card(s.degree ? "毕业 · " + s.degree : "成长档案", root);
+    add("p", s.family + " · " + (s.wish || "随心生活"), b);
+    for (const t of s.person.talents) add("p", t.name + " · " + t.grade, b);
+    for (const r of s.reservations.slice().reverse())
+      add("p", r.period + " · " + r.kind + " · " + (r.end - r.start) + "点", b);
+  }
+  if (tab === "回忆") memories(root);
+  add(
+    "footer",
+    "FICTIONAL_GAME_SIMULATION　·　虚构试玩参数 " +
+      s.profile +
+      "　·　自动保存 " +
+      s.revision,
+  );
+}
+home();

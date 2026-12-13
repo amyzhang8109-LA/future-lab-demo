@@ -1,0 +1,4220 @@
+{
+  "version": "1.1-design",
+  "status": "approved_mechanism_pending_implementation",
+  "sources": [
+    {
+      "path": "data/talents.json",
+      "sha": "7871c4dce74acfd69172b6b2cf1ad6e7dfa44248"
+    },
+    {
+      "path": "data/v51-module-v1/talent_effects.json",
+      "sha": "53bd724d7ab45349e83f4ea6a3d1edeb7ffbc1f1"
+    }
+  ],
+  "decisions": [
+    "T-A independent cultivation and annual recommendation",
+    "T-B five growth rates",
+    "T-C max per group, total cap",
+    "T-D original awakening evidence",
+    "T-E all 120 reviewed, minimal action scope",
+    "T-F actual contribution and conditional opportunities"
+  ],
+  "rates": {
+    "common": 0.1,
+    "uncommon": 0.2,
+    "rare": 0.35,
+    "epic": 0.5,
+    "legendary": 0.8
+  },
+  "cap": 1,
+  "grade_policy": "free candidates only common/uncommon; distribution and legacy null rank migration require explicit proposal, no silent assignment; existing fixed rarity retained; no payment",
+  "formula": "base positive matching delta * (1 + min(1,sum(max eligible rate per stack_group))); preserve fractional remainder or fixed point; no retroactive bonus",
+  "actions": [
+    {
+      "tag": "study",
+      "id": "homework",
+      "name": "课后练习",
+      "time": 3,
+      "min_age": 6,
+      "target": "skill",
+      "status": "verify_existing",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "painting",
+      "id": "draw",
+      "name": "学画画",
+      "time": 2,
+      "min_age": 6,
+      "target": "art",
+      "status": "verify_existing",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "craft",
+      "id": "craft",
+      "name": "跟师傅练手艺",
+      "time": 3,
+      "min_age": 17,
+      "target": "skill",
+      "status": "verify_existing",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "research",
+      "id": "research",
+      "name": "读书研讨",
+      "time": 3,
+      "min_age": 6,
+      "target": "skill",
+      "status": "verify_existing",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "math",
+      "id": "talent-math",
+      "name": "数学训练",
+      "time": 2,
+      "min_age": 6,
+      "target": "skill",
+      "status": "minimal_proposed",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "reading",
+      "id": "talent-reading",
+      "name": "阅读训练",
+      "time": 2,
+      "min_age": 6,
+      "target": "skill",
+      "status": "minimal_proposed",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "language",
+      "id": "talent-language",
+      "name": "语言练习",
+      "time": 2,
+      "min_age": 6,
+      "target": "skill",
+      "status": "minimal_proposed",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "endurance",
+      "id": "run",
+      "name": "跑步训练",
+      "time": 2,
+      "min_age": 6,
+      "target": "health",
+      "status": "verify_existing",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "sports",
+      "id": "talent-sports",
+      "name": "基础运动训练",
+      "time": 2,
+      "min_age": 6,
+      "target": "health",
+      "status": "minimal_proposed",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "music",
+      "id": "talent-music",
+      "name": "音乐练习",
+      "time": 2,
+      "min_age": 6,
+      "target": "music",
+      "status": "minimal_proposed",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "writing",
+      "id": "talent-writing",
+      "name": "写作练习",
+      "time": 2,
+      "min_age": 6,
+      "target": "writing",
+      "status": "minimal_proposed",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    },
+    {
+      "tag": "memory",
+      "id": "talent-memory",
+      "name": "记忆练习",
+      "time": 2,
+      "min_age": 6,
+      "target": "memory",
+      "status": "minimal_proposed",
+      "cost_policy": "existing cost for existing actions; new minimal action time is proposed QA value, no invented cash cost",
+      "guard": "actual age/era/resources and existing action restrictions; no double settlement",
+      "outcomes": [
+        "completed",
+        "blocked",
+        "failed"
+      ],
+      "next": "conditional evidence only"
+    }
+  ],
+  "records": [
+    {
+      "id": "T001",
+      "name": "聪慧好学",
+      "kind": "aptitude",
+      "tag": "study",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "study",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "study",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT001",
+        "ACT006",
+        "ACT007",
+        "ACT008",
+        "ACT009",
+        "ACT010"
+      ],
+      "legacy_path_ids": [
+        "PATH-01"
+      ],
+      "binding": {
+        "action_id": "homework",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T002",
+      "name": "过目不忘",
+      "kind": "aptitude",
+      "tag": "memory",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "memory",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "memory",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT001",
+        "ACT004"
+      ],
+      "legacy_path_ids": [],
+      "binding": {
+        "action_id": "talent-memory",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T003",
+      "name": "逻辑缜密",
+      "kind": "aptitude",
+      "tag": "math",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "math",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "math",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT002",
+        "ACT008"
+      ],
+      "legacy_path_ids": [
+        "PATH-01"
+      ],
+      "binding": {
+        "action_id": "talent-math",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T004",
+      "name": "举一反三",
+      "kind": "aptitude",
+      "tag": "transfer",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "transfer",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "transfer",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT002",
+        "ACT014",
+        "ACT050"
+      ],
+      "legacy_path_ids": [
+        "PATH-02"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T005",
+      "name": "求知若渴",
+      "kind": "aptitude",
+      "tag": "reading",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "reading",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "reading",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT001",
+        "ACT003"
+      ],
+      "legacy_path_ids": [],
+      "binding": {
+        "action_id": "talent-reading",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T006",
+      "name": "语言敏锐",
+      "kind": "aptitude",
+      "tag": "language",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "language",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "language",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT004",
+        "ACT008",
+        "ACT070"
+      ],
+      "legacy_path_ids": [
+        "PATH-01"
+      ],
+      "binding": {
+        "action_id": "talent-language",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T007",
+      "name": "专注入微",
+      "kind": "aptitude",
+      "tag": "focus",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "focus",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "focus",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT001",
+        "ACT006"
+      ],
+      "legacy_path_ids": [
+        "PATH-01"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T008",
+      "name": "思维敏捷",
+      "kind": "aptitude",
+      "tag": "problem_solving",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "problem_solving",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "problem_solving",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT002"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T009",
+      "name": "独立思考",
+      "kind": "aptitude",
+      "tag": "research",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "research",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "research",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT005"
+      ],
+      "legacy_path_ids": [],
+      "binding": {
+        "action_id": "research",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T010",
+      "name": "博闻广识",
+      "kind": "aptitude",
+      "tag": "general_learning",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "general_learning",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "general_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT003",
+        "ACT052"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T011",
+      "name": "坚韧不拔",
+      "kind": "disposition",
+      "tag": "persistence",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "persistence",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "persistence",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT006",
+        "ACT010",
+        "ACT065"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T012",
+      "name": "乐观开朗",
+      "kind": "disposition",
+      "tag": "optimism",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "optimism",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "optimism",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT058"
+      ],
+      "legacy_path_ids": [
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T013",
+      "name": "沉着冷静",
+      "kind": "disposition",
+      "tag": "crisis",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "crisis",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "crisis",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT063"
+      ],
+      "legacy_path_ids": [
+        "PATH-09"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T014",
+      "name": "高度自律",
+      "kind": "acquired",
+      "tag": "habit",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "habit",
+      "rarity_fixed": null,
+      "draw_eligible": false,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "habit",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT007",
+        "ACT058"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T015",
+      "name": "勇于尝试",
+      "kind": "disposition",
+      "tag": "exploration",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "exploration",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "exploration",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT009",
+        "ACT012",
+        "ACT021",
+        "ACT052"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-02",
+        "PATH-03",
+        "PATH-05",
+        "PATH-09",
+        "PATH-10",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T016",
+      "name": "谨慎稳健",
+      "kind": "disposition",
+      "tag": "risk_review",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "risk_review",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "risk_review",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT017",
+        "ACT030",
+        "ACT032",
+        "ACT035",
+        "ACT038",
+        "ACT063",
+        "ACT064",
+        "ACT072"
+      ],
+      "legacy_path_ids": [
+        "PATH-04",
+        "PATH-08",
+        "PATH-09"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T017",
+      "name": "适应力强",
+      "kind": "disposition",
+      "tag": "adaptation",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "adaptation",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "adaptation",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT012",
+        "ACT014",
+        "ACT022",
+        "ACT064",
+        "ACT070"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-02",
+        "PATH-03",
+        "PATH-05",
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T018",
+      "name": "耐心十足",
+      "kind": "disposition",
+      "tag": "patience",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "patience",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "patience",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT072"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T019",
+      "name": "内心坚定",
+      "kind": "disposition",
+      "tag": "goal",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "goal",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "goal",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT006",
+        "ACT062",
+        "ACT069"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T020",
+      "name": "反思能力强",
+      "kind": "acquired",
+      "tag": "reflection",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "reflection",
+      "rarity_fixed": null,
+      "draw_eligible": false,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "reflection",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT030",
+        "ACT062"
+      ],
+      "legacy_path_ids": [
+        "PATH-04",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T021",
+      "name": "天性外向",
+      "kind": "disposition",
+      "tag": "meet",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "meet",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "meet",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT044"
+      ],
+      "legacy_path_ids": [
+        "PATH-06"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T022",
+      "name": "善解人意",
+      "kind": "disposition",
+      "tag": "empathy",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "empathy",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "empathy",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT040",
+        "ACT045",
+        "ACT061",
+        "ACT068",
+        "ACT073"
+      ],
+      "legacy_path_ids": [
+        "PATH-06",
+        "PATH-07",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T023",
+      "name": "能言善辩",
+      "kind": "disposition",
+      "tag": "debate",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "debate",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "debate",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT048"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T024",
+      "name": "亲和力强",
+      "kind": "disposition",
+      "tag": "rapport",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "rapport",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "rapport",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT044",
+        "ACT073"
+      ],
+      "legacy_path_ids": [
+        "PATH-06"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T025",
+      "name": "察言观色",
+      "kind": "disposition",
+      "tag": "observation",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "observation",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "observation",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT019",
+        "ACT025",
+        "ACT045"
+      ],
+      "legacy_path_ids": [
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T026",
+      "name": "重情重义",
+      "kind": "disposition",
+      "tag": "loyalty",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "loyalty",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "loyalty",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT041",
+        "ACT049",
+        "ACT068",
+        "ACT074"
+      ],
+      "legacy_path_ids": [
+        "PATH-06",
+        "PATH-07"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T027",
+      "name": "善于倾听",
+      "kind": "disposition",
+      "tag": "listening",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "listening",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "listening",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT040",
+        "ACT045"
+      ],
+      "legacy_path_ids": [
+        "PATH-06",
+        "PATH-07"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T028",
+      "name": "社交桥梁",
+      "kind": "disposition",
+      "tag": "introduction",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "introduction",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "introduction",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT046"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T029",
+      "name": "幽默风趣",
+      "kind": "disposition",
+      "tag": "humor",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "humor",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "humor",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT044"
+      ],
+      "legacy_path_ids": [
+        "PATH-06"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T030",
+      "name": "组织达人",
+      "kind": "disposition",
+      "tag": "organize",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "organize",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "organize",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT020",
+        "ACT047"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T031",
+      "name": "商业嗅觉",
+      "kind": "aptitude",
+      "tag": "business",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "business",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "business",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT025",
+        "ACT027",
+        "ACT071"
+      ],
+      "legacy_path_ids": [
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T032",
+      "name": "数字敏感",
+      "kind": "aptitude",
+      "tag": "accounting",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "accounting",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "accounting",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT030",
+        "ACT039"
+      ],
+      "legacy_path_ids": [
+        "PATH-04",
+        "PATH-08"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T033",
+      "name": "精打细算",
+      "kind": "aptitude",
+      "tag": "budgeting",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "budgeting",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "budgeting",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT033",
+        "ACT034",
+        "ACT038",
+        "ACT039"
+      ],
+      "legacy_path_ids": [
+        "PATH-08",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T034",
+      "name": "谈判高手",
+      "kind": "aptitude",
+      "tag": "negotiation",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "negotiation",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "negotiation",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT028",
+        "ACT036",
+        "ACT037",
+        "ACT040",
+        "ACT051",
+        "ACT067"
+      ],
+      "legacy_path_ids": [
+        "PATH-06",
+        "PATH-07"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T035",
+      "name": "市场洞察",
+      "kind": "aptitude",
+      "tag": "market",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "market",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "market",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT025",
+        "ACT027"
+      ],
+      "legacy_path_ids": [
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T036",
+      "name": "资源整合",
+      "kind": "aptitude",
+      "tag": "resources",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "resources",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "resources",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT026",
+        "ACT028",
+        "ACT037",
+        "ACT046"
+      ],
+      "legacy_path_ids": [
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T037",
+      "name": "长线思维",
+      "kind": "aptitude",
+      "tag": "planning",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "planning",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "planning",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT007",
+        "ACT023",
+        "ACT026",
+        "ACT033",
+        "ACT034",
+        "ACT035",
+        "ACT043",
+        "ACT051",
+        "ACT062",
+        "ACT066",
+        "ACT068"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-04",
+        "PATH-05",
+        "PATH-07",
+        "PATH-08",
+        "PATH-10",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T038",
+      "name": "风险敏感",
+      "kind": "aptitude",
+      "tag": "risk_review",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "risk_review",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "risk_review",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT017",
+        "ACT030",
+        "ACT032",
+        "ACT035",
+        "ACT038",
+        "ACT063",
+        "ACT064",
+        "ACT072"
+      ],
+      "legacy_path_ids": [
+        "PATH-04",
+        "PATH-08",
+        "PATH-09"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T039",
+      "name": "销售潜质",
+      "kind": "aptitude",
+      "tag": "sales",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "sales",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "sales",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT027",
+        "ACT071"
+      ],
+      "legacy_path_ids": [
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T040",
+      "name": "创业精神",
+      "kind": "aptitude",
+      "tag": "entrepreneurship",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "entrepreneurship",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "entrepreneurship",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT026",
+        "ACT029"
+      ],
+      "legacy_path_ids": [
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T041",
+      "name": "领导潜质",
+      "kind": "aptitude",
+      "tag": "lead",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "lead",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "lead",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT016",
+        "ACT020",
+        "ACT047"
+      ],
+      "legacy_path_ids": [
+        "PATH-02"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T042",
+      "name": "执行力强",
+      "kind": "aptitude",
+      "tag": "execution",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "execution",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "execution",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT013",
+        "ACT015",
+        "ACT029"
+      ],
+      "legacy_path_ids": [
+        "PATH-02",
+        "PATH-04",
+        "PATH-05",
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T043",
+      "name": "责任心强",
+      "kind": "aptitude",
+      "tag": "responsibility",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "responsibility",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "responsibility",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT010",
+        "ACT013",
+        "ACT020",
+        "ACT043",
+        "ACT049",
+        "ACT069",
+        "ACT074"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-02",
+        "PATH-05",
+        "PATH-06",
+        "PATH-07",
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T044",
+      "name": "战略思维",
+      "kind": "acquired",
+      "tag": "strategy",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "strategy",
+      "rarity_fixed": null,
+      "draw_eligible": false,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "strategy",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT016",
+        "ACT031"
+      ],
+      "legacy_path_ids": [
+        "PATH-02",
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T045",
+      "name": "善于协调",
+      "kind": "aptitude",
+      "tag": "coordination",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "coordination",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "coordination",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT014",
+        "ACT015",
+        "ACT057",
+        "ACT067"
+      ],
+      "legacy_path_ids": [
+        "PATH-02",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T046",
+      "name": "决策果断",
+      "kind": "aptitude",
+      "tag": "decision",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "decision",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "decision",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT016",
+        "ACT017",
+        "ACT031"
+      ],
+      "legacy_path_ids": [
+        "PATH-02",
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T047",
+      "name": "人才识别",
+      "kind": "aptitude",
+      "tag": "recruiting",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "recruiting",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "recruiting",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT019"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T048",
+      "name": "计划周密",
+      "kind": "acquired",
+      "tag": "planning",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "planning",
+      "rarity_fixed": null,
+      "draw_eligible": false,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "planning",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT007",
+        "ACT023",
+        "ACT026",
+        "ACT033",
+        "ACT034",
+        "ACT035",
+        "ACT043",
+        "ACT051",
+        "ACT062",
+        "ACT066",
+        "ACT068"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-04",
+        "PATH-05",
+        "PATH-07",
+        "PATH-08",
+        "PATH-10",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T049",
+      "name": "团队意识",
+      "kind": "aptitude",
+      "tag": "teamwork",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "teamwork",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "teamwork",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT015",
+        "ACT028",
+        "ACT050",
+        "ACT070"
+      ],
+      "legacy_path_ids": [
+        "PATH-02"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T050",
+      "name": "系统思维",
+      "kind": "aptitude",
+      "tag": "systems",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "systems",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "systems",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT018",
+        "ACT031"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T051",
+      "name": "技术天赋",
+      "kind": "aptitude",
+      "tag": "technology",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "technology",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "technology",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT055",
+        "ACT056"
+      ],
+      "legacy_path_ids": [
+        "PATH-03"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T052",
+      "name": "动手能力强",
+      "kind": "aptitude",
+      "tag": "craft",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "craft",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "craft",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT054",
+        "ACT059"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-11"
+      ],
+      "binding": {
+        "action_id": "craft",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T053",
+      "name": "创意无限",
+      "kind": "aptitude",
+      "tag": "design",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "design",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "design",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT054"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T054",
+      "name": "空间想象力",
+      "kind": "aptitude",
+      "tag": "spatial",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "spatial",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "spatial",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT054"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T055",
+      "name": "科学好奇心",
+      "kind": "aptitude",
+      "tag": "experiment",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "experiment",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "experiment",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT005",
+        "ACT055"
+      ],
+      "legacy_path_ids": [
+        "PATH-03"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T056",
+      "name": "发明家潜质",
+      "kind": "aptitude",
+      "tag": "invention",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "invention",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "invention",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT055"
+      ],
+      "legacy_path_ids": [
+        "PATH-03"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T057",
+      "name": "数字化思维",
+      "kind": "aptitude",
+      "tag": "digital",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "digital",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "digital",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT056"
+      ],
+      "legacy_path_ids": [
+        "PATH-03"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T058",
+      "name": "工程思维",
+      "kind": "aptitude",
+      "tag": "engineering",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "engineering",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "engineering",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT018",
+        "ACT055"
+      ],
+      "legacy_path_ids": [
+        "PATH-03"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T059",
+      "name": "精密操作",
+      "kind": "aptitude",
+      "tag": "precision",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "precision",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "precision",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT018",
+        "ACT054"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T060",
+      "name": "跨界创新",
+      "kind": "aptitude",
+      "tag": "transfer",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "transfer",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "transfer",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT002",
+        "ACT014",
+        "ACT050"
+      ],
+      "legacy_path_ids": [
+        "PATH-02"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T061",
+      "name": "音乐天赋",
+      "kind": "aptitude",
+      "tag": "music",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "music",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "music",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": {
+        "action_id": "talent-music",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T062",
+      "name": "绘画天赋",
+      "kind": "aptitude",
+      "tag": "painting",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "painting",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "painting",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": {
+        "action_id": "draw",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T063",
+      "name": "文学才华",
+      "kind": "aptitude",
+      "tag": "writing",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "writing",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "writing",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": {
+        "action_id": "talent-writing",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T064",
+      "name": "表演天赋",
+      "kind": "aptitude",
+      "tag": "acting",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "acting",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "acting",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T065",
+      "name": "审美敏锐",
+      "kind": "aptitude",
+      "tag": "aesthetics",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "aesthetics",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "aesthetics",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053",
+        "ACT060"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T066",
+      "name": "摄影眼光",
+      "kind": "aptitude",
+      "tag": "photography",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "photography",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "photography",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T067",
+      "name": "故事表达",
+      "kind": "aptitude",
+      "tag": "storytelling",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "storytelling",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "storytelling",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT048",
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T068",
+      "name": "舞蹈潜质",
+      "kind": "aptitude",
+      "tag": "dance",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "dance",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "dance",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T069",
+      "name": "手工匠心",
+      "kind": "aptitude",
+      "tag": "craft",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "craft",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "craft",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT054",
+        "ACT059"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-11"
+      ],
+      "binding": {
+        "action_id": "craft",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T070",
+      "name": "文化洞察",
+      "kind": "aptitude",
+      "tag": "culture",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "culture",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "culture",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT003"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T071",
+      "name": "耐力出众",
+      "kind": "aptitude",
+      "tag": "endurance",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "endurance",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "endurance",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": {
+        "action_id": "run",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T072",
+      "name": "爆发力强",
+      "kind": "aptitude",
+      "tag": "sprint",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "sprint",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "sprint",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T073",
+      "name": "身体协调",
+      "kind": "aptitude",
+      "tag": "coordination",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "coordination",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "coordination",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT014",
+        "ACT015",
+        "ACT057",
+        "ACT067"
+      ],
+      "legacy_path_ids": [
+        "PATH-02",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T074",
+      "name": "反应迅速",
+      "kind": "aptitude",
+      "tag": "reaction",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "reaction",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "reaction",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T075",
+      "name": "平衡感强",
+      "kind": "aptitude",
+      "tag": "balance",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "balance",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "balance",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T076",
+      "name": "力量潜质",
+      "kind": "aptitude",
+      "tag": "strength",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "strength",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "strength",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T077",
+      "name": "柔韧性好",
+      "kind": "aptitude",
+      "tag": "flexibility",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "flexibility",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "flexibility",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T078",
+      "name": "运动悟性",
+      "kind": "aptitude",
+      "tag": "sports",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "sports",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "sports",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": {
+        "action_id": "talent-sports",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T079",
+      "name": "户外适应",
+      "kind": "aptitude",
+      "tag": "outdoor",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "outdoor",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "outdoor",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT022",
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-05",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T080",
+      "name": "健康意识",
+      "kind": "acquired",
+      "tag": "habit",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "habit",
+      "rarity_fixed": null,
+      "draw_eligible": false,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "habit",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT007",
+        "ACT058"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T081",
+      "name": "善于经营生活",
+      "kind": "disposition",
+      "tag": "living",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "living",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "living",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT033",
+        "ACT036",
+        "ACT042",
+        "ACT058",
+        "ACT060",
+        "ACT066"
+      ],
+      "legacy_path_ids": [
+        "PATH-07",
+        "PATH-08",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T082",
+      "name": "烹饪天赋",
+      "kind": "disposition",
+      "tag": "cooking",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "cooking",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "cooking",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT059"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T083",
+      "name": "情绪觉察",
+      "kind": "disposition",
+      "tag": "emotion",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "emotion",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "emotion",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT045",
+        "ACT058"
+      ],
+      "legacy_path_ids": [
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T084",
+      "name": "善于照顾他人",
+      "kind": "disposition",
+      "tag": "care",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "care",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "care",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT041",
+        "ACT042",
+        "ACT075"
+      ],
+      "legacy_path_ids": [
+        "PATH-07"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T085",
+      "name": "教育潜质",
+      "kind": "disposition",
+      "tag": "teaching",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "teaching",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "teaching",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT061",
+        "ACT075"
+      ],
+      "legacy_path_ids": [
+        "PATH-07",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T086",
+      "name": "生活规划",
+      "kind": "acquired",
+      "tag": "planning",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "planning",
+      "rarity_fixed": null,
+      "draw_eligible": false,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "planning",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT007",
+        "ACT023",
+        "ACT026",
+        "ACT033",
+        "ACT034",
+        "ACT035",
+        "ACT043",
+        "ACT051",
+        "ACT062",
+        "ACT066",
+        "ACT068"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-04",
+        "PATH-05",
+        "PATH-07",
+        "PATH-08",
+        "PATH-10",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T087",
+      "name": "环境营造",
+      "kind": "disposition",
+      "tag": "home",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "home",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "home",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT060"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T088",
+      "name": "珍惜关系",
+      "kind": "disposition",
+      "tag": "loyalty",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "loyalty",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "loyalty",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT041",
+        "ACT049",
+        "ACT068",
+        "ACT074"
+      ],
+      "legacy_path_ids": [
+        "PATH-06",
+        "PATH-07"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T089",
+      "name": "知足常乐",
+      "kind": "disposition",
+      "tag": "contentment",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "contentment",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "contentment",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT052",
+        "ACT058"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T090",
+      "name": "独处自在",
+      "kind": "disposition",
+      "tag": "solitude",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "solitude",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "solitude",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT052",
+        "ACT058"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T091",
+      "name": "时代敏锐",
+      "kind": "aptitude",
+      "tag": "trend",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "trend",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "trend",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT021",
+        "ACT025"
+      ],
+      "legacy_path_ids": [
+        "PATH-04",
+        "PATH-05",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T092",
+      "name": "机会捕手",
+      "kind": "aptitude",
+      "tag": "exploration",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "exploration",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "exploration",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT009",
+        "ACT012",
+        "ACT021",
+        "ACT052"
+      ],
+      "legacy_path_ids": [
+        "PATH-01",
+        "PATH-02",
+        "PATH-03",
+        "PATH-05",
+        "PATH-09",
+        "PATH-10",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T093",
+      "name": "逆境成长",
+      "kind": "aptitude",
+      "tag": "recovery",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "recovery",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "recovery",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT024",
+        "ACT032",
+        "ACT065"
+      ],
+      "legacy_path_ids": [
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T094",
+      "name": "大器晚成",
+      "kind": "aptitude",
+      "tag": "late_learning",
+      "age": [
+        40,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "late_learning",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "late_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 40
+      },
+      "legacy_action_ids": [
+        "ACT065"
+      ],
+      "legacy_path_ids": [
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T095",
+      "name": "少年早慧",
+      "kind": "aptitude",
+      "tag": "early_learning",
+      "age": [
+        16,
+        17
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "early_learning",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "early_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT001"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T096",
+      "name": "跨界达人",
+      "kind": "aptitude",
+      "tag": "transfer",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "transfer",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "transfer",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT002",
+        "ACT014",
+        "ACT050"
+      ],
+      "legacy_path_ids": [
+        "PATH-02"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T097",
+      "name": "伯乐之眼",
+      "kind": "aptitude",
+      "tag": "recruiting",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "recruiting",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "recruiting",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT019"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T098",
+      "name": "终身学习者",
+      "kind": "acquired",
+      "tag": "adult_learning",
+      "age": [
+        18,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "adult_learning",
+      "rarity_fixed": null,
+      "draw_eligible": false,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "adult_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 18
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT065"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T099",
+      "name": "开拓精神",
+      "kind": "aptitude",
+      "tag": "migration",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "migration",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "migration",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT021",
+        "ACT022",
+        "ACT023",
+        "ACT024"
+      ],
+      "legacy_path_ids": [
+        "PATH-05",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "T100",
+      "name": "多才多艺",
+      "kind": "aptitude",
+      "tag": "general_learning",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "general_learning",
+      "rarity_fixed": null,
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "general_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT003",
+        "ACT052"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L001",
+      "name": "百年一遇",
+      "kind": "legendary_special",
+      "tag": "study",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "study",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "study",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT001",
+        "ACT006",
+        "ACT007",
+        "ACT008",
+        "ACT009",
+        "ACT010"
+      ],
+      "legacy_path_ids": [
+        "PATH-01"
+      ],
+      "binding": {
+        "action_id": "homework",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L002",
+      "name": "时代弄潮儿",
+      "kind": "legendary_special",
+      "tag": "trend",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "trend",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "trend",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT021",
+        "ACT025"
+      ],
+      "legacy_path_ids": [
+        "PATH-04",
+        "PATH-05",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L003",
+      "name": "商业奇才",
+      "kind": "legendary_special",
+      "tag": "business",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "business",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "business",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT025",
+        "ACT027",
+        "ACT071"
+      ],
+      "legacy_path_ids": [
+        "PATH-04"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L004",
+      "name": "天生领袖",
+      "kind": "legendary_special",
+      "tag": "lead",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "lead",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "lead",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT016",
+        "ACT020",
+        "ACT047"
+      ],
+      "legacy_path_ids": [
+        "PATH-02"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L005",
+      "name": "科技先驱",
+      "kind": "legendary_special",
+      "tag": "technology",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "technology",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "technology",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT055",
+        "ACT056"
+      ],
+      "legacy_path_ids": [
+        "PATH-03"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L006",
+      "name": "绝处逢生",
+      "kind": "legendary_special",
+      "tag": "recovery",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "recovery",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "recovery",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT024",
+        "ACT032",
+        "ACT065"
+      ],
+      "legacy_path_ids": [
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L007",
+      "name": "晚年新星",
+      "kind": "legendary_special",
+      "tag": "late_learning",
+      "age": [
+        40,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "late_learning",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "late_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 40
+      },
+      "legacy_action_ids": [
+        "ACT065"
+      ],
+      "legacy_path_ids": [
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L008",
+      "name": "跨界天才",
+      "kind": "legendary_special",
+      "tag": "transfer",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "transfer",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "transfer",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT002",
+        "ACT014",
+        "ACT050"
+      ],
+      "legacy_path_ids": [
+        "PATH-02"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L009",
+      "name": "贵人缘",
+      "kind": "legendary_special",
+      "tag": "introduction",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "introduction",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "introduction",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT046"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L010",
+      "name": "传奇匠人",
+      "kind": "legendary_special",
+      "tag": "craft",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "craft",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "craft",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT054",
+        "ACT059"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-11"
+      ],
+      "binding": {
+        "action_id": "craft",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L011",
+      "name": "学术先锋",
+      "kind": "legendary_special",
+      "tag": "research",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "research",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "research",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT005"
+      ],
+      "legacy_path_ids": [],
+      "binding": {
+        "action_id": "research",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L012",
+      "name": "金牌教练",
+      "kind": "legendary_special",
+      "tag": "teaching",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "teaching",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "teaching",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT061",
+        "ACT075"
+      ],
+      "legacy_path_ids": [
+        "PATH-07",
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L013",
+      "name": "艺术灵感",
+      "kind": "legendary_special",
+      "tag": "music",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "music",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "music",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": {
+        "action_id": "talent-music",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L014",
+      "name": "语言奇才",
+      "kind": "legendary_special",
+      "tag": "language",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "language",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "language",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT004",
+        "ACT008",
+        "ACT070"
+      ],
+      "legacy_path_ids": [
+        "PATH-01"
+      ],
+      "binding": {
+        "action_id": "talent-language",
+        "status": "minimal_action_to_implement",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L015",
+      "name": "危机舵手",
+      "kind": "legendary_special",
+      "tag": "crisis",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "crisis",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "crisis",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT063"
+      ],
+      "legacy_path_ids": [
+        "PATH-09"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L016",
+      "name": "社群发动机",
+      "kind": "legendary_special",
+      "tag": "organize",
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "organize",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "organize",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "legacy_action_ids": [
+        "ACT020",
+        "ACT047"
+      ],
+      "legacy_path_ids": [],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L017",
+      "name": "创新工匠",
+      "kind": "legendary_special",
+      "tag": "invention",
+      "age": [
+        16,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "invention",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "invention",
+        "successful_distinct_actions": 3,
+        "min_age": 16
+      },
+      "legacy_action_ids": [
+        "ACT055"
+      ],
+      "legacy_path_ids": [
+        "PATH-03"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L018",
+      "name": "长跑之星",
+      "kind": "legendary_special",
+      "tag": "endurance",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "endurance",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "endurance",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT057"
+      ],
+      "legacy_path_ids": [
+        "PATH-11",
+        "PATH-12"
+      ],
+      "binding": {
+        "action_id": "run",
+        "status": "existing_action_to_verify",
+        "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+        "effect": "positive matching growth delta only"
+      },
+      "status": "implementation_candidate",
+      "reason": null,
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L019",
+      "name": "叙事大师",
+      "kind": "legendary_special",
+      "tag": "storytelling",
+      "age": [
+        6,
+        null
+      ],
+      "channel": "growth_multiplier",
+      "stack_group": "storytelling",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "storytelling",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "legacy_action_ids": [
+        "ACT048",
+        "ACT053"
+      ],
+      "legacy_path_ids": [
+        "PATH-11"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    },
+    {
+      "id": "L020",
+      "name": "终身探索者",
+      "kind": "legendary_special",
+      "tag": "adult_learning",
+      "age": [
+        18,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "stack_group": "adult_learning",
+      "rarity_fixed": "legendary",
+      "draw_eligible": true,
+      "hidden_eligible": true,
+      "awakening": {
+        "activity_tag": "adult_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 18
+      },
+      "legacy_action_ids": [
+        "ACT011",
+        "ACT065"
+      ],
+      "legacy_path_ids": [
+        "PATH-03",
+        "PATH-09",
+        "PATH-10"
+      ],
+      "binding": null,
+      "status": "deferred",
+      "reason": "对应正式行动待后续数据库",
+      "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+    }
+  ],
+  "tests": [
+    "120 unique IDs and source join",
+    "five rates and cap",
+    "same group max",
+    "fractional accumulation",
+    "age and subtype mismatch",
+    "hidden awakening distinct successful receipts",
+    "acquired not birth",
+    "recommendation and real action same transaction",
+    "no direct grant",
+    "save/reload and duplicate",
+    "old null grade explicit migration",
+    "paired same seed real game comparison"
+  ],
+  "execution_enabled": false
+}

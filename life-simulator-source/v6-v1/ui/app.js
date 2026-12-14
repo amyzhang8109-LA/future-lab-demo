@@ -1,3 +1,158 @@
+import { samples } from "../domain/atlas.js";
+import { options } from "../domain/story/core.js";
+function stories(root, full) {
+  if (!s.world009 || s.challenge || qa8 || (qa && !qa9)) return;
+  const ids = qa9
+    ? [s.focus009]
+    : s.person.talents.map((c) => c.id).filter((k) => samples.includes(k));
+  if (qa9)
+    button("重选样板 · 110 项", () => (location.href = "./lab/009.html"), root);
+  for (const id of ids) {
+    const list = options(s, id),
+      b = s.world009.episodes[id],
+      talent = ts[id];
+    if (!talent || (!list.length && !full)) continue;
+    const box = card(
+      talent.name +
+        " · " +
+        (s.person.talents.find((c) => c.id === id)?.grade || "无天赋对照"),
+      root,
+    );
+    box.classList.add("path009");
+    box.dataset.talent = id;
+    const event = talent.events.find((e) => fits(age(s), e.age));
+    add(
+      "small",
+      "游戏模拟 · " +
+        (event?.action || "未到适用阶段") +
+        " · 余 " +
+        stats(s).剩余时间 +
+        " 点",
+      box,
+    );
+    if (b) {
+      const r = s.receipts.find((x) => x.id === b.last);
+      add(
+        "p",
+        (r?.text || "") +
+          " #" +
+          b.last +
+          (b.expired
+            ? " · 已过期"
+            : b.closed
+              ? " · 已结束"
+              : " · 有效至 " + b.until + " 年"),
+        box,
+      );
+    }
+    if (!list.length && !b)
+      add(
+        "p",
+        !fits(age(s), talent.age)
+          ? "表现年龄 " + talent.age.join("–") + " 岁"
+          : "本年龄尚无可执行节点，或缺前序经历、天赋及必要资格",
+        box,
+      );
+    for (const x of list) {
+      const area = add("section", "", box);
+      let field;
+      if (x.question) {
+        const label = add("label", x.question, area);
+        field = add("input", "", label);
+        field.placeholder = "输入内容";
+        field.maxLength = 120;
+      }
+      const btn = button(
+        x.label + " · " + x.time + " 点",
+        async () => {
+          if (
+            x.key === "decline" &&
+            !(await decide(
+              "放弃这次机会？",
+              "已发生的投入不会退回。",
+              "确认放弃",
+            ))
+          )
+            return;
+          await act("STORY009", {
+            id,
+            period: s.year,
+            token: x.token,
+            answer: field?.value || "",
+          });
+        },
+        area,
+      );
+      btn.disabled = !!x.reason;
+      if (x.reason) add("small", x.reason, area);
+      if (x.efficiency)
+        add(
+          "small",
+          "原 " +
+            x.cost +
+            " 点 · " +
+            x.efficiency.source +
+            " 节省 " +
+            x.efficiency.saved +
+            " 点",
+          area,
+        );
+    }
+    if (full) {
+      const history = add("details", "", box);
+      add("summary", "节点与实际回执", history);
+      for (const r of s.receipts.filter((r) => r.detail.story === id).reverse())
+        add(
+          "p",
+          r.year +
+            " · " +
+            r.detail.node +
+            " #" +
+            r.id +
+            " · " +
+            r.text +
+            " · 用时 " +
+            r.detail.time,
+          history,
+        );
+      for (const n of Object.values(s.world009.npcs))
+        if (
+          n.history.some((key) =>
+            s.receipts.some((r) => r.id === key && r.detail.story === id),
+          )
+        )
+          add(
+            "small",
+            n.name +
+              " · " +
+              n.age +
+              " 岁 · " +
+              n.job +
+              " · 信任 " +
+              n.trust +
+              " · " +
+              (n.available ? "在当地" : "已离开"),
+            history,
+          );
+      if (id.startsWith("L"))
+        for (const stage of talent.stages) {
+          const proof =
+            id === "L003"
+              ? [b?.first, b?.project]
+              : [b?.first, b?.letter, b?.cooperation];
+          add(
+            "p",
+            stage.name +
+              " · " +
+              (proof[stage.stage - 1]
+                ? "凭证 #" + proof[stage.stage - 1]
+                : "尚无有效凭证"),
+            history,
+          );
+        }
+    }
+  }
+}
 import { guidance, candidate } from "../domain/mentor.js";
 import { lesson } from "../domain/lesson.js";
 import { ts, follow, active, fits } from "../domain/atlas.js";
@@ -7,6 +162,7 @@ import { practice } from "../domain/practice.js";
 import { reviewable, progress } from "../domain/recovery.js";
 import { archives, profileTitles } from "../domain/profiles.js";
 function paths008(root, full = false) {
+  stories(root, full);
   const ids = qa8
     ? [s.lab008]
     : s.person.talents.map((t) => t.id).filter((id) => ts[id]);
@@ -37,7 +193,7 @@ function paths008(root, full = false) {
   }
   for (const id of ids) {
     const t = ts[id];
-    if (!t) continue;
+    if (!t || (s.world009 && !qa8 && samples.includes(id))) continue;
     const focus = active(s, id),
       route = routes[id],
       prev = follow(s, id);
@@ -46,7 +202,11 @@ function paths008(root, full = false) {
       t.name +
         " · " +
         (focus
-          ? (/^[a-z_]+$/.test(t.effect)?(t.channel==="opportunity_weight"?"机会方向":"成长方向"):t.effect)
+          ? /^[a-z_]+$/.test(t.effect)
+            ? t.channel === "opportunity_weight"
+              ? "机会方向"
+              : "成长方向"
+            : t.effect
           : !s.person.talents.length
             ? "无天赋对照"
             : "年龄或觉醒条件未满足"),
@@ -68,7 +228,8 @@ function paths008(root, full = false) {
       }
     }
     if (route && (focus || qa8)) recommend(route.action, "基础行动");
-    if (qa8&&focus&&!trainingFor(focus))add("small","本项未绑定等级成长倍率，优先看建议、资格和后续回执。",box);
+    if (qa8 && focus && !trainingFor(focus))
+      add("small", "本项未绑定等级成长倍率，优先看建议、资格和后续回执。", box);
     if (full) {
       const n = t.events.filter((e) => fits(age(s), e.age));
       add(
@@ -240,14 +401,27 @@ import { BrowserStore } from "../storage/db.js";
 import { regions, backgrounds, wishes, validate } from "../domain/start.js";
 import { allowed } from "../domain/market.js";
 import { freeDraw } from "../domain/draw.js";
+const qa9 = new URLSearchParams(location.search).get("profile") === "qa009";
 const qa8 = new URLSearchParams(location.search).get("profile") === "qa008";
 const qa =
-  qa8 || new URLSearchParams(location.search).get("profile") === "qa007";
-const lastKey = qa8 ? "qa008-last" : qa ? "qa007-last" : "v6-v1-last";
-const db = await new BrowserStore().open(qa8 ? "008" : qa),
+  qa9 || qa8 || new URLSearchParams(location.search).get("profile") === "qa007";
+const lastKey = qa9
+  ? "qa009-last"
+  : qa8
+    ? "qa008-last"
+    : qa
+      ? "qa007-last"
+      : "v6-v1-last";
+const db = await new BrowserStore().open(qa9 ? "009" : qa8 ? "008" : qa),
   engine = new LifeCoordinator(db),
   main = document.querySelector("main");
-const draftKey = qa8 ? "qa008-draft" : qa ? "qa007-draft" : "v6-v1-creation-2";
+const draftKey = qa9
+  ? "qa009-draft"
+  : qa8
+    ? "qa008-draft"
+    : qa
+      ? "qa007-draft"
+      : "v6-v1-creation-2";
 function persist() {
   sessionStorage.setItem(draftKey, JSON.stringify({ step, draft }));
 }
@@ -1049,6 +1223,20 @@ function outcome(root) {
     phase ? d.change.from + " → 进入" + d.change.to + "阶段" : r.text,
     b,
   );
+  if (d.story)
+    add(
+      "p",
+      d.node +
+        " · 回执 " +
+        r.id +
+        " · 耗时 " +
+        d.time +
+        " · 余 " +
+        d.change.after.剩余时间 +
+        " 点" +
+        (d.cash ? " · 现金 " + d.cash : ""),
+      b,
+    );
   if (d.efficiency)
     add(
       "p",
@@ -1076,7 +1264,7 @@ function outcome(root) {
         g.bonus,
       b,
     ).className = "growthResult";
-    for (const x of d.talentChecks)
+    for (const x of d.talentChecks || [])
       add(
         "small",
         x.id +
@@ -1563,12 +1751,31 @@ function assets(root) {
 }
 async function memories(root) {
   const b = card("平行人生", root);
- if(!qa&&s.base&&!s.talentVersion)button("创建升级副本",async()=>{
- if(!await decide("升级到 009 副本？","保留原件、已有等级、未定级卡与历史记录。不会补发收益。","确认复制"))return
- const lifeId=crypto.randomUUID()
- await engine.dispatch({type:"UPGRADE009",lifeId,commandId:crypto.randomUUID(),expectedRevision:0,payload:{parent:s.lifeId,revision:s.revision}})
- s=await db.load(lifeId);render()
- },b);
+  if (!qa && s.base && !s.talentVersion)
+    button(
+      "创建升级副本",
+      async () => {
+        if (
+          !(await decide(
+            "升级到 009 副本？",
+            "保留原件、已有等级、未定级卡与历史记录。不会补发收益。",
+            "确认复制",
+          ))
+        )
+          return;
+        const lifeId = crypto.randomUUID();
+        await engine.dispatch({
+          type: "UPGRADE009",
+          lifeId,
+          commandId: crypto.randomUUID(),
+          expectedRevision: 0,
+          payload: { parent: s.lifeId, revision: s.revision },
+        });
+        s = await db.load(lifeId);
+        render();
+      },
+      b,
+    );
   button(
     "从此刻分叉",
     async () => {
@@ -1626,7 +1833,7 @@ async function memories(root) {
 function cultivation(root) {
   const panel = card("天赋培养", root);
   panel.className = "cultivate";
-  if (qa && !qa8)
+  if (qa && !qa8 && !qa9)
     button(
       "重新选择天赋 · 19 项",
       () => (location.href = "./lab/?version=007b#train"),
@@ -1641,6 +1848,8 @@ function cultivation(root) {
   );
   const rows = choices(s);
   for (const t of s.person.talents) {
+    if (s.world009 && !qa8 && samples.includes(t.id) && !trainingFor(t))
+      continue;
     const rule = trainingFor(t),
       info = explainTalent(t, age(s));
     const row = add("section", "", panel);
@@ -1818,7 +2027,12 @@ function render() {
   if (tab === "社交") social(root);
   if (tab === "资产") assets(root);
   if (tab === "成长") {
-    if (qa8 || s.receipts.at(-1)?.detail.growth) outcome(root);
+    if (
+      qa8 ||
+      s.receipts.at(-1)?.detail.story ||
+      s.receipts.at(-1)?.detail.growth
+    )
+      outcome(root);
     paths008(root, true);
     cultivation(root);
     if (s.base) {
@@ -1925,7 +2139,11 @@ function render() {
 if (qa)
   add(
     "aside",
-    qa8 ? "008 · 虚构测试参数 · 独立存储" : "007 显式等级测试档 · 独立存储",
+    qa9
+      ? "009 · 独立样板档"
+      : qa8
+        ? "008 · 虚构测试参数 · 独立存储"
+        : "007 显式等级测试档 · 独立存储",
     document.body,
   ).className = "qaBanner";
 const saved = sessionStorage.getItem(draftKey);

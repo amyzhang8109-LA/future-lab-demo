@@ -20,7 +20,7 @@ export class BrowserStore {
   async open(qa = false) {
     this.db = await new Promise((resolve, reject) => {
       const r = indexedDB.open(
-        qa === "008" ? "v6-qa-008" : qa === true ? "v6-qa-007" : "v6-v1",
+        qa==="009"?"v6-qa-009":qa === "008" ? "v6-qa-008" : qa === true ? "v6-qa-007" : "v6-v1",
         1,
       );
       r.onupgradeneeded = () => r.result.createObjectStore("lives");

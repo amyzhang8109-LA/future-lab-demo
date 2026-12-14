@@ -69,6 +69,7 @@ export function track(s, x, r, emit) {
     links = [],
     resolved = [];
   for (const c of s.person.talents) {
+    if(s.world009&&!s.lab008&&samples.includes(c.id))continue;
     const route = routes[c.id];
     if (!route || !active(s, c.id)) continue;
     if (route.action === x.id) ids.push(c.id);

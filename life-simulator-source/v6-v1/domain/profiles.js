@@ -16,6 +16,10 @@ export function archives(s) {
   for (const r of s.receipts) {
     const d = r.detail;
     if (d.simulation) continue;
+    if(d.story){
+      const group={T031:0,T041:1,T051:2,T061:3,T071:4,T024:5,T085:5,L003:7,L009:7}[d.story]??6
+      if(group!==0||!d.cash)push(group,r,r.text)
+    }
     const entries = s.journal.filter((x) => x.receipt === r.id);
     for (const j of entries) push(0, r, j.from + " → " + j.to + " " + j.amount);
     if (

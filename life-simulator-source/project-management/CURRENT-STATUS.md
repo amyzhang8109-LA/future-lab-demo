@@ -1,9 +1,8 @@
 # 当前项目状态｜2026-12-14
 
-- 当前任务：[008 110项天赋真实游戏接入](tasks/TASK-20261214-008.md)，已发布待Codex执行。
-- 用户确认第十一批全部21项，暂停L011–L020，先开发110项。11批931节点，M01–M85、UI01–UI08；设计归档commit 822d298085f38b9d5b32444f22842e0026754c7e。
-- D05-01 PARTIAL，007b代码13565ff0efb1dc1e820beed921edad6615bce375，19项旧绑定及未定级等限制仍有效。008未实施或测试。D05-02–07冻结，最终验收0/7。
-- 预期反馈：codex-feedback/TASK-20261214-008-REPORT.md。
+- [008 天赋接入](tasks/TASK-20261214-008.md) · [正式反馈](codex-feedback/TASK-20261214-008-REPORT.md) · [普通试玩](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/?version=008) · [110 项工作台](https://bff4d50979408191ad98442bbda50d0b--3000--preview.chatgpt.site/lab/008.html)
+- 最新代码 78dddf1e5d516ea4d1c911ee2c835c31fe4adf51。110 项隔离对照，15 项出现成长差异，4 项另有时间差异。931 个正式节点未开放，其中 10 个有练习夹具。85 项机制与八类档案见反馈。
+- D05-01 PARTIAL，等待 ChatGPT 审查和用户试玩。最终验收 0/7。L011–L020 不扩展，D05-02–07 继续冻结。
 
 ## 007b 历史状态
 

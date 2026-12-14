@@ -1,3 +1,4 @@
+import {quote,track} from "./atlas.js";
 import { actions, labels } from "./links.js";
 import cfg from "../config/childhood.json" with { type: "json" };
 import { check, reserve } from "../engine/life.js";
@@ -121,7 +122,7 @@ export function choices(s) {
     .filter(
       ([id]) => !h.activities.some((x) => x.period === s.year && x.id === id),
     )
-    .map(([id, name, time, field, cash = 0]) => ({
+    .map(([id, name, base, field, cash = 0]) => {const {time,efficiency}=quote(s,id,base);return {efficiency,
       id,
       name,
       time,
@@ -134,7 +135,7 @@ export function choices(s) {
           : s.accounts.personal + cash < 0
             ? "个人余额不足"
             : "",
-    }));
+    }});
 }
 export function sanitize(raw) {
   check(
@@ -237,6 +238,7 @@ export function activity(s, type, p, emit) {
       h.familyRelations[x.field]++;
     else h[x.field]++;
     h.activities.push({ period: s.year, id: x.id, source: r.id });
+    track(s,x,r,emit);
   }
   return r;
 }

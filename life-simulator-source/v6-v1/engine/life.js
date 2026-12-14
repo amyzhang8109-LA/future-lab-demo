@@ -1,3 +1,4 @@
+import {decision} from "../domain/atlas.js";
 import { recordLinks } from "../domain/links.js";
 import {
   deals,
@@ -170,6 +171,7 @@ function apply(s, type, p, emit) {
     case "CANCEL_PLAN":
     case "EXEC_PLAN":
       return planChange(s, type, p, emit, (t, x, e) => apply(s, t, x, e));
+    case "DECLINE_PATH": return decision(s,p,emit);
     case "ACTIVITY": {
       const snapshot = stats(s);
       const r = activity(s, type, p, emit);

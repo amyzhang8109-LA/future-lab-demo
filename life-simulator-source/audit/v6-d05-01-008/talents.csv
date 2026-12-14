@@ -1,0 +1,111 @@
+﻿ID,名称,表现,旧资格,渠道,机制,方向,节点数
+T001,聪慧好学,"[3, None]","[6, None]",growth_multiplier,[],学习效率,8
+T002,过目不忘,"[3, None]","[6, None]",growth_multiplier,[],记忆复习效率,8
+T003,逻辑缜密,"[4, None]","[6, None]",growth_multiplier,[],复杂推理,8
+T004,举一反三,"[5, None]","[6, None]",growth_multiplier,[],知识迁移,8
+T005,求知若渴,"[3, None]","[6, None]",growth_multiplier,[],免费资源发现,8
+T006,语言敏锐,"[3, None]","[6, None]",growth_multiplier,[],语言学习效率,8
+T007,专注入微,"[4, None]","[6, None]",growth_multiplier,[],质量与返工,8
+T008,思维敏捷,"[4, None]","[6, None]",growth_multiplier,[],限时挑战,8
+T009,独立思考,"[5, None]","[6, None]",growth_multiplier,[],原创选项,8
+T010,博闻广识,"[5, None]","[6, None]",growth_multiplier,[],跨领域知识关联,8
+T011,坚韧不拔,"[4, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",失败恢复,8
+T012,乐观开朗,"[3, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",情绪恢复与社交,8
+T013,沉着冷静,"[5, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",危机处理,8
+T014,高度自律,"[5, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06', 'M03']",计划执行,8
+T015,勇于尝试,"[4, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",低成本探索,8
+T016,谨慎稳健,"[6, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",风险调查,7
+T017,适应力强,"[3, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",环境适应,8
+T018,耐心十足,"[4, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",长期项目,8
+T019,内心坚定,"[6, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",梦想里程碑,7
+T020,反思能力强,"[6, None]","[12, None]",growth_multiplier,"['M04', 'M05', 'M06']",失败复盘,7
+T021,天性外向,"[3, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09']",社交广度,8
+T022,善解人意,"[4, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09']",情感信任,8
+T023,能言善辩,"[5, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09', 'M11']",表达谈判,8
+T024,亲和力强,"[3, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09']",贵人培养,8
+T025,察言观色,"[5, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09', 'M10']",隐藏线索,8
+T026,重情重义,"[5, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09']",长期互助,8
+T027,善于倾听,"[4, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09']",经验传承,8
+T028,社交桥梁,"[6, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09', 'M11']",资源撮合,7
+T029,幽默风趣,"[4, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09', 'M11']",影响力变现,8
+T030,组织达人,"[5, None]","[12, None]",opportunity_weight,"['M06', 'M07', 'M08', 'M09', 'M12']",组织成长,8
+T031,商业嗅觉,"[6, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17']",发现商机,8
+T032,数字敏感,"[5, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17']",数字分析,8
+T033,精打细算,"[6, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17']",成本优化,8
+T034,谈判高手,"[7, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17', 'M16']",交易条件,8
+T035,市场洞察,"[8, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17']",需求趋势,8
+T036,资源整合,"[8, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17', 'M16', 'M18']",资源合作,8
+T037,长线思维,"[8, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17']",长期规划,8
+T038,风险敏感,"[7, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17']",风险识别,8
+T039,销售潜质,"[6, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17', 'M16']",销售成交,8
+T040,创业精神,"[6, None]","[16, None]",opportunity_weight,"['M13', 'M14', 'M15', 'M17', 'M19']",创业生命周期,8
+T041,领导潜质,"[4, None]","[16, None]",growth_multiplier,"['M20', 'M21', 'M22']",领导授权,9
+T042,执行力强,"[5, None]","[16, None]",growth_multiplier,"['M21', 'M26']",执行时间,9
+T043,责任心强,"[4, None]","[16, None]",growth_multiplier,"['M20', 'M21', 'M22']",履约信任,9
+T044,战略思维,"[8, None]","[16, None]",growth_multiplier,"['M23', 'M24']",战略选择,8
+T045,善于协调,"[5, None]","[16, None]",growth_multiplier,"['M20', 'M21', 'M26']",组织协调,9
+T046,决策果断,"[6, None]","[16, None]",growth_multiplier,"['M23', 'M24']",决策窗口,8
+T047,人才识别,"[7, None]","[16, None]",growth_multiplier,"['M25', 'M26']",人才识别,8
+T048,计划周密,"[5, None]","[16, None]",growth_multiplier,"['M23', 'M24', 'M26']",计划优化,9
+T049,团队意识,"[4, None]","[16, None]",growth_multiplier,"['M25', 'M26']",团队互补,9
+T050,系统思维,"[7, None]","[16, None]",growth_multiplier,"['M20', 'M26', 'M27']",组织系统,8
+T051,技术天赋,"[5, None]","[16, None]",growth_multiplier,"['M28', 'M32', 'M33']",技术学习效率,9
+T052,动手能力强,"[3, None]","[16, None]",growth_multiplier,"['M28', 'M29', 'M34', 'M36']",制作维修,9
+T053,创意无限,"[3, None]","[16, None]",growth_multiplier,"['M29', 'M30', 'M31', 'M36']",原创设计,9
+T054,空间想象力,"[4, None]","[16, None]",growth_multiplier,"['M28', 'M29', 'M34']",空间结构,9
+T055,科学好奇心,"[4, None]","[16, None]",growth_multiplier,"['M29', 'M30', 'M32']",科学研究,9
+T056,发明家潜质,"[6, None]","[16, None]",growth_multiplier,"['M29', 'M30', 'M31', 'M36']",发明创新,8
+T057,数字化思维,"[6, None]","[16, None]",growth_multiplier,"['M28', 'M29', 'M33', 'M36']",数字自动化,8
+T058,工程思维,"[6, None]","[16, None]",growth_multiplier,"['M28', 'M30', 'M34']",工程交付,8
+T059,精密操作,"[5, None]","[16, None]",growth_multiplier,"['M28', 'M34', 'M36']",精密质量,9
+T060,跨界创新,"[8, None]","[16, None]",growth_multiplier,"['M28', 'M35', 'M36']",跨领域创新,8
+T061,音乐天赋,"[3, None]","[6, None]",growth_multiplier,[],音乐学习与原创,9
+T062,绘画天赋,"[3, None]","[6, None]",growth_multiplier,[],绘画与艺术品,9
+T063,文学才华,"[6, None]","[6, None]",growth_multiplier,[],文学创作,9
+T064,表演天赋,"[4, None]","[6, None]",growth_multiplier,[],角色表演,9
+T065,审美敏锐,"[4, None]","[6, None]",growth_multiplier,[],审美设计,9
+T066,摄影眼光,"[6, None]","[6, None]",growth_multiplier,[],摄影影像,9
+T067,故事表达,"[4, None]","[6, None]",growth_multiplier,[],跨媒介叙事,9
+T068,舞蹈潜质,"[3, None]","[6, None]",growth_multiplier,[],舞蹈表达,9
+T069,手工匠心,"[3, None]","[6, None]",growth_multiplier,[],原创艺术工艺,9
+T070,文化洞察,"[8, None]","[6, None]",growth_multiplier,[],文化理解与需求发现,8
+T071,耐力出众,"[4, None]","[6, None]",growth_multiplier,[],耐力,9
+T072,爆发力强,"[4, None]","[6, None]",growth_multiplier,[],爆发,9
+T073,身体协调,"[3, None]","[6, None]",growth_multiplier,[],身体协调,9
+T074,反应迅速,"[4, None]","[6, None]",growth_multiplier,[],反应,9
+T075,平衡感强,"[3, None]","[6, None]",growth_multiplier,[],平衡,9
+T076,力量潜质,"[6, None]","[6, None]",growth_multiplier,[],力量,9
+T077,柔韧性好,"[3, None]","[6, None]",growth_multiplier,[],柔韧,9
+T078,运动悟性,"[4, None]","[6, None]",growth_multiplier,[],运动悟性,9
+T079,户外适应,"[5, None]","[6, None]",growth_multiplier,[],户外,9
+T080,健康意识,"[6, None]","[6, None]",growth_multiplier,[],健康习惯,9
+T081,善于经营生活,"[5, None]","[12, None]",growth_multiplier,"['M56', 'M65']",生活资源优化,9
+T082,烹饪天赋,"[5, None]","[12, None]",growth_multiplier,"['M57', 'M65']",烹饪,9
+T083,情绪觉察,"[4, None]","[12, None]",growth_multiplier,"['M58', 'M65']",自我情绪觉察,9
+T084,善于照顾他人,"[5, None]","[12, None]",growth_multiplier,"['M59', 'M65']",照护,9
+T085,教育潜质,"[6, None]","[12, None]",growth_multiplier,"['M60', 'M65']",教学,9
+T086,生活规划,"[6, None]","[12, None]",growth_multiplier,"['M61', 'M65']",生活规划,9
+T087,环境营造,"[4, None]","[12, None]",growth_multiplier,"['M62', 'M65']",环境营造,9
+T088,珍惜关系,"[5, None]","[12, None]",growth_multiplier,"['M63', 'M65']",长期关系维护,9
+T089,知足常乐,"[5, None]","[12, None]",growth_multiplier,"['M64', 'M65']",价值一致与满足,9
+T090,独处自在,"[6, None]","[12, None]",growth_multiplier,"['M64', 'M65']",独立兴趣成长,9
+T091,时代敏锐,"[12, None]","[16, None]",opportunity_weight,['M66'],trend,8
+T092,机会捕手,"[6, None]","[16, None]",opportunity_weight,['M67'],exploration,9
+T093,逆境成长,"[5, None]","[16, None]",opportunity_weight,['M68'],recovery,9
+T094,大器晚成,"[40, None]","[40, None]",opportunity_weight,['M69'],late_learning,6
+T095,少年早慧,"[3, 17]","[16, 17]",opportunity_weight,['M70'],early_learning,8
+T096,跨界达人,"[9, None]","[16, None]",opportunity_weight,['M71'],transfer,8
+T097,伯乐之眼,"[9, None]","[16, None]",opportunity_weight,['M72'],recruiting,8
+T098,终身学习者,"[18, None]","[18, None]",opportunity_weight,['M73'],adult_learning,8
+T099,开拓精神,"[8, None]","[16, None]",opportunity_weight,['M74'],migration,8
+T100,多才多艺,"[6, None]","[16, None]",opportunity_weight,['M75'],general_learning,9
+L001,百年一遇,"[3, None]","[6, None]",growth_multiplier,"['M76', 'M77']",study,10
+L002,时代弄潮儿,"[12, None]","[16, None]",opportunity_weight,"['M76', 'M78']",trend,8
+L003,商业奇才,"[6, None]","[16, None]",opportunity_weight,"['M76', 'M79']",business,10
+L004,天生领袖,"[5, None]","[16, None]",growth_multiplier,"['M76', 'M80']",lead,10
+L005,科技先驱,"[6, None]","[16, None]",growth_multiplier,"['M76', 'M81']",technology,10
+L006,绝处逢生,"[6, None]","[16, None]",opportunity_weight,"['M76', 'M82']",recovery,9
+L007,晚年新星,"[40, None]","[40, None]",opportunity_weight,"['M76', 'M83']",late_learning,8
+L008,跨界天才,"[8, None]","[16, None]",opportunity_weight,"['M76', 'M84']",transfer,8
+L009,贵人缘,"[3, None]","[12, None]",opportunity_weight,"['M76', 'M85']",introduction,10
+L010,传奇匠人,"[5, None]","[6, None]",growth_multiplier,"['M76', 'M85']",craft,10

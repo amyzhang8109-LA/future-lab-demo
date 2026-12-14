@@ -1,3 +1,4 @@
+import { actions, labels } from "./links.js";
 import cfg from "../config/childhood.json" with { type: "json" };
 import { check, reserve } from "../engine/life.js";
 import { transfer } from "./economy.js";
@@ -26,6 +27,11 @@ export function household(s) {
 export function stats(s) {
   const h = household(s);
   return {
+    ...Object.fromEntries(
+      actions
+        .filter((a) => a.status === "minimal_proposed")
+        .map((a) => [labels[a.tag], s.person.training?.[a.tag] ?? 0]),
+    ),
     个人: s.accounts.personal,
     家庭: s.accounts.family,
     照护: h.careEnvironment,
@@ -103,6 +109,14 @@ export function choices(s) {
   ];
   if (h.members.sibling)
     pool.push(["siblings", "陪" + h.members.sibling.name + "玩", 1, "sibling"]);
+  for (const action of actions) {
+    if (
+      action.status === "minimal_proposed" &&
+      a >= action.min_age &&
+      s.year >= 1950
+    )
+      pool.push([action.id, action.name, action.time, action.tag]);
+  }
   return pool
     .filter(
       ([id]) => !h.activities.some((x) => x.period === s.year && x.id === id),
@@ -215,7 +229,10 @@ export function activity(s, type, p, emit) {
   } else {
     reserve(s, x.name, x.time, r.id);
     if (x.cash) transfer(s, "personal", "market", -x.cash, r);
-    if (x.field === "skill") s.person.skill++;
+    if (x.id.startsWith("talent-")) {
+      const skills = (s.person.training ??= {});
+      skills[x.field] = (skills[x.field] ?? 0) + 1;
+    } else if (x.field === "skill") s.person.skill++;
     else if (["mother", "father", "sibling"].includes(x.field))
       h.familyRelations[x.field]++;
     else h[x.field]++;

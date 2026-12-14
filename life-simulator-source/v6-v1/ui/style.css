@@ -368,3 +368,7 @@ summary {
 .decision006 button { display:block;width:100%;margin:10px 0 0;min-height:48px }
 .decision006 .proceed { background:#e4bd7c;color:#142026;font-weight:bold }
 .decision006 button:focus-visible {outline:3px solid #a1dfcf;outline-offset:2px}
+.cultivate section{padding:14px;background:#192830;margin:10px 0;border-left:3px solid #d5b786}
+.cultivate small,.outcome small{display:block}
+.cultivate strong,.growthResult{color:#f7d193}
+.qaBanner{position:fixed;top:0;left:50%;transform:translateX(-50%);background:#efd09b;color:#182932;font-size:12px;white-space:nowrap;pointer-events:none;z-index:7;padding:1px 10px;border-radius:0 0 8px 8px}

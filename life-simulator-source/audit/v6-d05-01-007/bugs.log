@@ -1,0 +1,41 @@
+✔ school 成功 (140.122775ms)
+✔ school 失败 (91.705096ms)
+✔ school 退出 (44.102603ms)
+✔ school 放弃 (103.577142ms)
+✔ rank 成功 (93.911138ms)
+✔ rank 失败 (86.873192ms)
+✔ rank 退出 (54.216092ms)
+✔ rank 放弃 (98.738466ms)
+✔ job 成功 (77.640126ms)
+✔ job 失败 (103.533471ms)
+✔ job 退出 (41.75043ms)
+✔ job 放弃 (85.59981ms)
+✔ time budget (49.398995ms)
+✔ plan edit run retry and cancel (49.451744ms)
+[
+  {
+    seed: 15,
+    matched: false,
+    receipt: '2-1',
+    before: 0,
+    actual: 1,
+    fixture: 1
+  },
+  {
+    seed: 15,
+    matched: true,
+    receipt: '2-1',
+    before: 0,
+    actual: 1,
+    fixture: 2
+  }
+]
+✔ 120 records + QA controls (31.610095ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1276.636403

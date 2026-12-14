@@ -1,0 +1,52 @@
+✔ paired T001 (55.51541ms)
+✔ paired T002 (28.649765ms)
+✔ paired T003 (18.638449ms)
+✔ paired T005 (13.530733ms)
+✔ paired T006 (22.82862ms)
+✔ paired T009 (344.437773ms)
+✔ paired T052 (141.028139ms)
+✔ paired T061 (18.264834ms)
+✔ paired T062 (13.116567ms)
+✔ paired T063 (10.490873ms)
+✔ paired T069 (131.408439ms)
+✔ paired T071 (11.559153ms)
+✔ paired T078 (8.599867ms)
+✔ paired L001 (9.406782ms)
+✔ paired L010 (138.877766ms)
+✔ paired L011 (275.198241ms)
+✔ paired L013 (23.653029ms)
+✔ paired L014 (10.522619ms)
+✔ paired L018 (8.863183ms)
+✔ paired uncommon (12.554519ms)
+✔ paired rare (8.567961ms)
+✔ paired epic (10.298886ms)
+✔ paired legendary (10.297015ms)
+✔ same group, no arbitrary grant; cap unit test (16.641499ms)
+✖ age, tag, no rank, resources, locked 1977 (14.193561ms)
+awakening 1988 3-1 [ '3-1' ] 1
+awakening 1989 5-1 [ '3-1', '5-1' ] 2
+awakening 1990 7-1 [ '3-1', '5-1', '7-1' ] 3
+awakening 1991 9-1 [ '3-1', '5-1', '7-1' ] 4.35
+✔ hidden evidence, IO failure, replay, different command, no retroactive awards (58.775932ms)
+✔ ten fractional years and plan (83.757037ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 26
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1689.821296
+
+✖ failing tests:
+
+test at tests/007.js:51:1
+✖ age, tag, no rank, resources, locked 1977 (14.193561ms)
+  Error: 当前没有这项安排，或今年已完成
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:45:18)
+      at activity (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/activity.js:195:3)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:175:17)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:392:19)
+      at async TestContext.<anonymous> (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:55:82)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

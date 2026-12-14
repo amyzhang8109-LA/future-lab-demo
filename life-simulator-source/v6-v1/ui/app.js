@@ -1,4 +1,11 @@
-import { explainTalent } from "../domain/links.js";
+import {
+  explainTalent,
+  trainingFor,
+  definition,
+  actions,
+  labels,
+  fieldOf,
+} from "../domain/links.js";
 import {
   deals,
   families,
@@ -19,10 +26,12 @@ import { BrowserStore } from "../storage/db.js";
 import { regions, backgrounds, wishes, validate } from "../domain/start.js";
 import { allowed } from "../domain/market.js";
 import { freeDraw } from "../domain/draw.js";
-const db = await new BrowserStore().open(),
+const qa = new URLSearchParams(location.search).get("profile") === "qa007";
+const lastKey = qa ? "qa007-last" : "v6-v1-last";
+const db = await new BrowserStore().open(qa),
   engine = new LifeCoordinator(db),
   main = document.querySelector("main");
-const draftKey = "v6-v1-creation-2";
+const draftKey = qa ? "qa007-draft" : "v6-v1-creation-2";
 function persist() {
   sessionStorage.setItem(draftKey, JSON.stringify({ step, draft }));
 }
@@ -228,7 +237,7 @@ async function home() {
   }
   links.inert = false;
   const chosen =
-    list.find((x) => x.id === localStorage.getItem("v6-v1-last")) || list[0];
+    list.find((x) => x.id === localStorage.getItem(lastKey)) || list[0];
   if (chosen) {
     const btn = button("继续我的人生", () => resume(chosen.id), panel);
     btn.className = "chapter-home-continue";
@@ -384,7 +393,7 @@ function wizard() {
     add(
       "small",
       base
-        ? "普通与优质免费候选 · 具体等级待定，暂不加成。"
+        ? "普通与优质免费候选 · 等级比例待定，未定级暂不加成。"
         : "本次仅开放普通与优质天赋，高级天赋暂未开放。",
     );
   }
@@ -642,6 +651,7 @@ function explain(x) {
       "，不会直接到账。"
     );
   const effect = {
+    ...labels,
     art: "绘画",
     mother: "亲情",
     father: "亲情",
@@ -655,7 +665,7 @@ function explain(x) {
     x.name +
     "　" +
     (x.time
-      ? x.time + " 点时间 · " + effect + " +1"
+      ? x.time + " 点时间 · " + effect + " 基础 +1"
       : "亲情 +" + x.bond + " · " + x.env + " · 六岁复核" + x.trait) +
     (x.cash
       ? " · " + (x.time ? "个人" : "家庭") + (x.cash > 0 ? " +" : " ") + x.cash
@@ -823,6 +833,36 @@ function outcome(root) {
     phase ? d.change.from + " → 进入" + d.change.to + "阶段" : r.text,
     b,
   );
+  if (d.growth) {
+    const g = d.growth;
+    add(
+      "p",
+      g.label +
+        " " +
+        g.before +
+        " → " +
+        g.after +
+        " · 基础 +" +
+        g.base +
+        " · 天赋额外 +" +
+        g.bonus,
+      b,
+    ).className = "growthResult";
+    for (const x of d.talentChecks)
+      add(
+        "small",
+        x.id +
+          " " +
+          (definition(x)?.name || "") +
+          " · " +
+          x.reason +
+          " · +" +
+          x.bonus,
+        b,
+      );
+    for (const id of g.awakened)
+      add("strong", id + " 已觉醒，下次符合条件时生效", b);
+  }
   if (d.annual) add("p", d.annual.year + " 年度结算 · 新一年时间已重置", b);
   compare(b, d.annual || d.change, !!d.annual);
   if (phase && s.phase === 1)
@@ -973,7 +1013,20 @@ function life(root) {
     if (!choices(s).length)
       add("p", "家里已作决定，年度结算后可看下一年的故事。", b);
   }
+  const recommended = new Set(
+    s.person.talents.map((t) => trainingFor(t)?.id).filter(Boolean),
+  );
+  const extras = add("details", "", b);
+  extras.hidden = age(s) < 6;
+  add("summary", "更多训练 · 试玩时间参数", extras);
+  for (const x of choices(s).filter((v) => recommended.has(v.id) && !v.reason))
+    trainingButton(b, x, "天赋推荐 · ");
   for (const x of choices(s)) {
+    if (x.id.startsWith("talent-")) {
+      if (x.reason) add("small", x.name + " · " + x.reason, extras);
+      else trainingButton(extras, x, "练习 · ");
+      continue;
+    }
     if (x.reason) {
       add("small", x.name + " · " + x.reason, b);
       continue;
@@ -1335,9 +1388,101 @@ async function memories(root) {
     }
   }
 }
+function cultivation(root) {
+  const panel = card("天赋培养", root);
+  panel.className = "cultivate";
+  add(
+    "small",
+    "同一行动每年一次。当前可用 " +
+      stats(s).剩余时间 +
+      " 点时间。未定级卡只积累基础成长。",
+    panel,
+  );
+  const rows = choices(s);
+  for (const t of s.person.talents) {
+    const rule = trainingFor(t),
+      info = explainTalent(t, age(s));
+    const row = add("section", "", panel);
+    add("strong", t.name + " · " + (t.rank ? t.grade : "未定级"), row);
+    add(
+      "p",
+      (info.condition || "") +
+        "　" +
+        (info.rate
+          ? "匹配成长 +" + Math.round(info.rate * 100) + "%"
+          : info.reason),
+      row,
+    );
+    if (!rule) continue;
+    if (t.hidden)
+      add(
+        "small",
+        t.awakened
+          ? "已觉醒 · 来源 #" + t.awakenedAt
+          : "觉醒进度 " +
+              (t.growthEvidence?.length || 0) +
+              " / " +
+              definition(t).awakening.successful_distinct_actions +
+              " · 觉醒后下次匹配生效",
+        row,
+      );
+    const x = rows.find((v) => v.id === rule.id);
+    if (!x || x.reason) {
+      const done = s.household.activities.some(
+        (a) => a.period === s.year && a.id === rule.id,
+      );
+      add(
+        "small",
+        x?.reason ||
+          (done
+            ? "本年已练习，下一年可再尝试"
+            : age(s) < rule.min_age
+              ? "未到训练年龄"
+              : rule.id === "craft"
+                ? "需要实际任职"
+                : rule.id === "research"
+                  ? "需要在读"
+                  : "当前阶段没有课后练习"),
+        row,
+      );
+    } else trainingButton(row, x, "培养 · ");
+  }
+  const practice = add("details", "", panel);
+  add("summary", "全部可用训练与能力记录", practice);
+  for (const rule of actions) {
+    const label = labels[fieldOf(rule)];
+    const x = rows.find((v) => v.id === rule.id);
+    add(
+      "small",
+      rule.name +
+        " · " +
+        label +
+        " " +
+        stats(s)[label] +
+        (x?.reason ? " · " + x.reason : ""),
+      practice,
+    );
+    if (x && !x.reason) trainingButton(practice, x, "练习 · ");
+  }
+}
+function trainingButton(parent, x, prefix) {
+  const b = action(
+    parent,
+    prefix +
+      x.name +
+      " · " +
+      x.time +
+      " 点" +
+      (x.id.startsWith("talent-") ? "（QA）" : ""),
+    "ACTIVITY",
+    { id: x.id, period: s.year },
+  );
+  b.dataset.training = x.id;
+}
+
 function render() {
   stopVoice();
-  localStorage.setItem("v6-v1-last", s.lifeId);
+  localStorage.setItem(lastKey, s.lifeId);
   main.className = "game";
   main.replaceChildren();
   const top = add("header");
@@ -1432,6 +1577,8 @@ function render() {
   if (tab === "社交") social(root);
   if (tab === "资产") assets(root);
   if (tab === "成长") {
+    if (s.receipts.at(-1)?.detail.growth) outcome(root);
+    cultivation(root);
     if (s.base) {
       const panel = card("人生愿望", root),
         sel = add("select", "", panel);
@@ -1494,7 +1641,15 @@ function render() {
       const info = explainTalent(t, age(s));
       const row = add("details", "", b);
       add("summary", t.name + " · " + t.grade, row);
-      add("p", (info.condition || info.reason) + " · 额外加成未启用", row);
+      add(
+        "p",
+        (info.condition || info.reason) +
+          " · " +
+          (info.rate
+            ? "匹配成长 +" + Math.round(info.rate * 100) + "%"
+            : info.reason),
+        row,
+      );
       const checks = s.receipts.flatMap((r) =>
         (r.detail.talentChecks || [])
           .filter((x) => x.id === t.id)
@@ -1514,7 +1669,8 @@ function render() {
             (x.field
               ? " · " + x.field + " " + x.before + " → " + x.after
               : "") +
-            " · 天赋额外 +0",
+            " · 天赋额外 +" +
+            x.bonus,
           row,
         );
     }
@@ -1524,8 +1680,16 @@ function render() {
   if (tab === "回忆") memories(root);
   add("footer", "虚构游戏模拟" + "　·　自动保存 " + s.revision);
 }
+if (qa)
+  add("aside", "007 显式等级测试档 · 独立存储", document.body).className =
+    "qaBanner";
 const saved = sessionStorage.getItem(draftKey);
 if (saved) {
   ({ step, draft } = JSON.parse(saved));
   wizard();
-} else home();
+} else if (
+  qa &&
+  (s = await db.load(localStorage.getItem(lastKey) || "missing"))
+)
+  render();
+else home();

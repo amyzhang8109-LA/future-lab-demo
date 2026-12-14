@@ -1,0 +1,47 @@
+156.0.8078.79 http://localhost:3000/?version=007 iframe sandbox allow-scripts allow-same-origin; no allow-modals
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+390 云杉工学院 before [1977, 1, None, None, 0]
+cancel [1977, 1, None, None, 0]
+confirmed [1977, 2, '云杉工学院', '云杉工学院', 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+locked after reload [1977, 3, '云杉工学院', None, 1]
+new year [1978, 4, None, None, 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+390 星河设计学院 before [1977, 1, None, None, 0]
+cancel [1977, 1, None, None, 0]
+confirmed [1977, 2, '星河设计学院', '星河设计学院', 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+locked after reload [1977, 3, '星河设计学院', None, 1]
+new year [1978, 4, None, None, 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+390 青川机械厂 before [1977, 1, None, None, 0]
+cancel [1977, 1, None, None, 0]
+confirmed [1977, 2, '青川机械厂', '青川机械厂', 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+locked after reload [1977, 3, '青川机械厂', None, 1]
+new year [1978, 4, None, None, 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+1440 云杉工学院 before [1977, 1, None, None, 0]
+cancel [1977, 1, None, None, 0]
+confirmed [1977, 2, '云杉工学院', '云杉工学院', 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+locked after reload [1977, 13, '云杉工学院', None, 1]
+new year [1978, 14, None, None, 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+1440 星河设计学院 before [1977, 1, None, None, 0]
+cancel [1977, 1, None, None, 0]
+confirmed [1977, 2, '星河设计学院', '星河设计学院', 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+locked after reload [1977, 12, '星河设计学院', None, 1]
+new year [1978, 13, None, None, 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+1440 青川机械厂 before [1977, 1, None, None, 0]
+cancel [1977, 1, None, None, 0]
+confirmed [1977, 2, '青川机械厂', '青川机械厂', 1]
+console warning An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+success + year confirmed [1978, 13, None, None, 1]

@@ -1,3 +1,4 @@
+import { launch } from "./graded.js";
 import { demo } from "./talent.js";
 import d from "./design.json" with { type: "json" };
 import tables from "../config/base.json" with { type: "json" };
@@ -226,6 +227,14 @@ for (const [label, fn] of Object.entries({
   因果图谱: graph,
   人生案例: cases,
   契约报告: report,
+  培养试玩: () => {
+    add("h2", "007 · 显式等级测试档");
+    add(
+      "p",
+      "8岁 · 普通学习、优质绘画、隐藏稀有数学。进入成长页执行训练。数学完成三个不同年度后觉醒，第四次开始加成。独立 IndexedDB，不改普通存档。",
+    );
+    btn("开启独立测试档", launch);
+  },
   天赋验证: () => {
     add("h2", "绘画天赋 · 仅限隔离夹具");
     add(

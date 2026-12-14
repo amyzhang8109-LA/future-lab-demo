@@ -1,0 +1,5505 @@
+{
+  "version": "1.2-batch06",
+  "status": "approved_product_direction_detailed_design_pending_parameter_and_binding_review",
+  "source": {
+    "path": "life-simulator-source/design/V6-D05/01-life-base/talent-causal-v1.1.json",
+    "blob": "bbbee608f874de111bd9e5f7291c01748da4c138"
+  },
+  "approved": [
+    "M28",
+    "M29",
+    "M30",
+    "M31",
+    "M32",
+    "M33",
+    "M34",
+    "M35",
+    "M36",
+    "T051",
+    "T052",
+    "T053",
+    "T054",
+    "T055",
+    "T056",
+    "T057",
+    "T058",
+    "T059",
+    "T060",
+    "UI03"
+  ],
+  "mechanisms": {
+    "M28": "独立技术领域、熟练度、证据及资格；天赋不直接授予资格",
+    "M29": "成果独立ID、创造者、所有者、共同参与者、时间、成本、领域、状态、收入凭证",
+    "M30": "跨年研发构想、立项、研发、验证、暂停、失败、完成、商业化；阶段实际投入与失败保留",
+    "M31": "权利申请、审查、归属、有效期、授权及转让；申请不等于授权，合同履约后结算",
+    "M32": "研究证据、导师独立状态与同意、实验室资格及实际项目参与",
+    "M33": "时代地区资源及安全资格；未知历史资格不开放正式行动，未来明确虚构",
+    "M34": "实际质量检测、合格率、材料成本及订单履约决定收益",
+    "M35": "两个以上实际能力及需求证据生成跨界候选，不直接授予资产",
+    "M36": "技术验证、权属、市场需求、合同、交付、到账分别记录，个人企业账本隔离"
+  },
+  "records": [
+    {
+      "id": "T051",
+      "name": "技术天赋",
+      "legacy": {
+        "id": "T051",
+        "name": "技术天赋",
+        "kind": "aptitude",
+        "tag": "technology",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "technology",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "technology",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT011",
+          "ACT055",
+          "ACT056"
+        ],
+        "legacy_path_ids": [
+          "PATH-03"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "技术学习效率",
+      "mechanisms": [
+        "M28",
+        "M32",
+        "M33"
+      ],
+      "events": [
+        {
+          "id": "TAL-T051-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "理解机械玩具",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技术兴趣",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "掌握科技课程",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "时间红利",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "独立科技作品",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "竞赛候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "高级技术训练",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "导师候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "技术研发实践",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目履历",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业技术学习",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实习报酬",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "解决技术难题",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际奖金",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "核心技术研发",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技术专家候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T051-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T051-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "技术咨询传承",
+          "guard": {
+            "active_talent": "T051",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "服务收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T052",
+      "name": "动手能力强",
+      "legacy": {
+        "id": "T052",
+        "name": "动手能力强",
+        "kind": "aptitude",
+        "tag": "craft",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "craft",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "craft",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT011",
+          "ACT054",
+          "ACT059"
+        ],
+        "legacy_path_ids": [
+          "PATH-03",
+          "PATH-11"
+        ],
+        "binding": {
+          "action_id": "craft",
+          "status": "existing_action_to_verify",
+          "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+          "effect": "positive matching growth delta only"
+        },
+        "status": "implementation_candidate",
+        "reason": null,
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "制作维修",
+      "mechanisms": [
+        "M28",
+        "M29",
+        "M34",
+        "M36"
+      ],
+      "events": [
+        {
+          "id": "TAL-T052-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "积木手工",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "修复玩具",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "家庭实际节支",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "制作交换手工",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "交易收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "适龄机械维修",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "服务收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "技能比赛",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖项候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业维修制作",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技术报酬",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "维修加工工作室",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营利润",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "制造企业",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "设备及利润",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T052-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T052-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "培养徒弟",
+          "guard": {
+            "active_talent": "T052",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "教学收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T053",
+      "name": "创意无限",
+      "legacy": {
+        "id": "T053",
+        "name": "创意无限",
+        "kind": "aptitude",
+        "tag": "design",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "design",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "design",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT054"
+        ],
+        "legacy_path_ids": [
+          "PATH-03",
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "原创设计",
+      "mechanisms": [
+        "M29",
+        "M30",
+        "M31",
+        "M36"
+      ],
+      "events": [
+        {
+          "id": "TAL-T053-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "独特积木绘画",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "新颖手工",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品评价",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "个性商品设计",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "交易收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "创意比赛",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品集",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "实际产品设计",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "原型",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "商业设计",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "设计报酬",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "产品设计商业化",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖金授权",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "独立设计品牌",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营收益",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T053-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T053-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "原创指导",
+          "guard": {
+            "active_talent": "T053",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "咨询授权",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T054",
+      "name": "空间想象力",
+      "legacy": {
+        "id": "T054",
+        "name": "空间想象力",
+        "kind": "aptitude",
+        "tag": "spatial",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "spatial",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "spatial",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT054"
+        ],
+        "legacy_path_ids": [
+          "PATH-03",
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "空间结构",
+      "mechanisms": [
+        "M28",
+        "M29",
+        "M34"
+      ],
+      "events": [
+        {
+          "id": "TAL-T054-E001",
+          "age": [
+            4,
+            5
+          ],
+          "action": "复杂积木",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "立体作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "立体拼图",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "时间红利",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "建筑机械模型",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "竞赛候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "几何结构设计",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学科成果",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "建筑设计竞赛",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品集",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业设计实践",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目报酬",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "专业设计项目",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "设计收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "大型空间设计",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目声誉",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T054-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T054-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "专业指导",
+          "guard": {
+            "active_talent": "T054",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "咨询收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T055",
+      "name": "科学好奇心",
+      "legacy": {
+        "id": "T055",
+        "name": "科学好奇心",
+        "kind": "aptitude",
+        "tag": "experiment",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "experiment",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "experiment",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT005",
+          "ACT055"
+        ],
+        "legacy_path_ids": [
+          "PATH-03"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "科学研究",
+      "mechanisms": [
+        "M29",
+        "M30",
+        "M32"
+      ],
+      "events": [
+        {
+          "id": "TAL-T055-E001",
+          "age": [
+            4,
+            5
+          ],
+          "action": "自然观察",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "观察记录",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "安全启蒙实验",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实验记录",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "提出科学问题",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "研究候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "小型研究",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "报告",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "适龄科研项目",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "导师推荐候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "大学科研",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "助研报酬",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "专业研究",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "论文及工资",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "主持研究",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "科研成果",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T055-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T055-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "研究团队",
+          "guard": {
+            "active_talent": "T055",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "人才培养",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T056",
+      "name": "发明家潜质",
+      "legacy": {
+        "id": "T056",
+        "name": "发明家潜质",
+        "kind": "aptitude",
+        "tag": "invention",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "invention",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "invention",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT055"
+        ],
+        "legacy_path_ids": [
+          "PATH-03"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "发明创新",
+      "mechanisms": [
+        "M29",
+        "M30",
+        "M31",
+        "M36"
+      ],
+      "events": [
+        {
+          "id": "TAL-T056-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "生活小工具",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T056-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T056-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "改进用品",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "创新作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T056-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T056-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "发明比赛",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "导师候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T056-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T056-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "新颖原型",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "权利申请候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T056-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T056-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业发明",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "申请及合作",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T056-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T056-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "技术商业化",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "授权收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T056-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T056-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "多项技术成果",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技术资产",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T056-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T056-E008",
+          "age": [
+            46,
+            null
+          ],
+          "action": "重大创新",
+          "guard": {
+            "active_talent": "T056",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "转让授权",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T057",
+      "name": "数字化思维",
+      "legacy": {
+        "id": "T057",
+        "name": "数字化思维",
+        "kind": "aptitude",
+        "tag": "digital",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "digital",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "digital",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT056"
+        ],
+        "legacy_path_ids": [
+          "PATH-03"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "数字自动化",
+      "mechanisms": [
+        "M28",
+        "M29",
+        "M33",
+        "M36"
+      ],
+      "events": [
+        {
+          "id": "TAL-T057-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "数字逻辑游戏",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "逻辑能力",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T057-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T057-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "时代计算工具",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "时间红利",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T057-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T057-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "程序或自动化方案",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T057-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T057-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "实用数字工具",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "适龄收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T057-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T057-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "软件项目",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目报酬",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T057-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T057-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "企业数字改造",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖金",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T057-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T057-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "数字产品企业",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营资产",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T057-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T057-E008",
+          "age": [
+            46,
+            null
+          ],
+          "action": "技术升级事业",
+          "guard": {
+            "active_talent": "T057",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "时间及收益",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T058",
+      "name": "工程思维",
+      "legacy": {
+        "id": "T058",
+        "name": "工程思维",
+        "kind": "aptitude",
+        "tag": "engineering",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "engineering",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "engineering",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT018",
+          "ACT055"
+        ],
+        "legacy_path_ids": [
+          "PATH-03"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "工程交付",
+      "mechanisms": [
+        "M28",
+        "M30",
+        "M34"
+      ],
+      "events": [
+        {
+          "id": "TAL-T058-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "承重模型",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T058-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T058-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "结构材料优化",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "成本节省",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T058-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T058-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "复杂科技项目",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "成果",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T058-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T058-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "工程实践",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "履历",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T058-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T058-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "实际工程项目",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实习报酬",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T058-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T058-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "工程交付",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目奖金",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T058-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T058-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "大型工程",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "授权及成果",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T058-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T058-E008",
+          "age": [
+            46,
+            null
+          ],
+          "action": "工程咨询",
+          "guard": {
+            "active_talent": "T058",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "服务收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T059",
+      "name": "精密操作",
+      "legacy": {
+        "id": "T059",
+        "name": "精密操作",
+        "kind": "aptitude",
+        "tag": "precision",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "precision",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "precision",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT011",
+          "ACT018",
+          "ACT054"
+        ],
+        "legacy_path_ids": [
+          "PATH-03",
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "精密质量",
+      "mechanisms": [
+        "M28",
+        "M34",
+        "M36"
+      ],
+      "events": [
+        {
+          "id": "TAL-T059-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "精细拼装",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "高难度模型",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "质量评价",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "复杂精细作品",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "竞赛候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "适龄精密技能",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "职业技能比赛",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖项候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "加工检测",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "工资",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "高精度生产",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "绩效",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "精密专家",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "专业订单",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T059-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T059-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "人才培养",
+          "guard": {
+            "active_talent": "T059",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "教学收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T060",
+      "name": "跨界创新",
+      "legacy": {
+        "id": "T060",
+        "name": "跨界创新",
+        "kind": "aptitude",
+        "tag": "transfer",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "transfer",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "transfer",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT002",
+          "ACT014",
+          "ACT050"
+        ],
+        "legacy_path_ids": [
+          "PATH-02"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 8,
+      "primary_effect": "跨领域创新",
+      "mechanisms": [
+        "M28",
+        "M35",
+        "M36"
+      ],
+      "events": [
+        {
+          "id": "TAL-T060-E001",
+          "age": [
+            8,
+            8
+          ],
+          "action": "绘画数学组合",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T060-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T060-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "手工科学组合",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "科技作品",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T060-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T060-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "跨学科研究",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "成果",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T060-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T060-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "创新竞赛",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "推荐候选",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T060-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T060-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "跨专业项目",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "履历",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T060-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T060-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "跨行业问题",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "产品及收入",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T060-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T060-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "跨行业经营",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "企业利润",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": "TAL-T060-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T060-E008",
+          "age": [
+            46,
+            null
+          ],
+          "action": "整合多年能力",
+          "guard": {
+            "active_talent": "T060",
+            "actual_prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "professional_qualification_if_required": true,
+            "ownership_and_consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减，节省时间单次使用",
+            "money": "实际材料设备研发及交易成本，独立账本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "第二事业",
+              "settlement": "仅实际作品、履约、收入凭证；机会和奖项需独立审查"
+            },
+            "partial": {
+              "settlement": "阶段成果与实际成本",
+              "next": "继续验证或调整"
+            },
+            "failure": {
+              "settlement": "保留实际损失、失败记录及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未消耗资源保留"
+            }
+          },
+          "expiry": "时代、资源、资格、合同或权利窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    }
+  ],
+  "UI03": {
+    "fields": [
+      "artifact_ids",
+      "active_rights",
+      "actual_license_receipts",
+      "research_projects",
+      "project_stage",
+      "talent_time_savings",
+      "opportunity_evidence",
+      "commercialization_records",
+      "failure_history"
+    ],
+    "rules": [
+      "从实际凭证派生",
+      "作品与权利独立",
+      "研发经费非个人收入",
+      "不重复结算"
+    ]
+  },
+  "illustrative_parameters": {
+    "T051": {
+      "baseline_hours": 100,
+      "hours_by_rank": [
+        100,
+        85,
+        70,
+        50,
+        35,
+        20
+      ],
+      "course_hours": 2,
+      "service_hourly": 50
+    },
+    "T052": {
+      "shop_cost": 5,
+      "self_material": 1
+    },
+    "T053": {
+      "ordinary": [
+        10,
+        6,
+        500
+      ],
+      "original": [
+        18,
+        9,
+        2000
+      ]
+    },
+    "T056": {
+      "transfer": 500000,
+      "license_upfront": 100000,
+      "royalty": 0.03
+    },
+    "T057": {
+      "monthly_fixed": 3000,
+      "per_user": 3
+    },
+    "T058": {
+      "budget": 1200,
+      "minimum_load": 100,
+      "options": [
+        [
+          800,
+          60
+        ],
+        [
+          1100,
+          120
+        ],
+        [
+          1500,
+          160
+        ]
+      ]
+    },
+    "T059": {
+      "defect_rates": [
+        0.15,
+        0.12,
+        0.09,
+        0.06,
+        0.03,
+        0.01
+      ]
+    },
+    "status": "illustrative_not_runtime"
+  },
+  "pending": [
+    "等级金额概率时间平衡",
+    "原觉醒年龄迁移",
+    "craft与艺术手工、transfer与学习迁移标签拆分",
+    "正式行动及资产接口绑定",
+    "引擎及UI测试"
+  ],
+  "tests": [
+    "节点唯一年龄有效",
+    "作品权属与转让",
+    "跨年研发失败恢复",
+    "实际时间单次消费",
+    "历史资格阻断",
+    "导师同意",
+    "质量及实际交易结算",
+    "跨界资格",
+    "重复结算与回滚"
+  ],
+  "execution_enabled": false
+}

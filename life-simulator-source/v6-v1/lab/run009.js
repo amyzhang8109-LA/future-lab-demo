@@ -32,7 +32,7 @@ async function prepare(id, opt, on) {
   const key = crypto.randomUUID(),
     g = sandbox(key);
   await g.call("CREATE", {
-    ...randomLife(15),
+    ...randomLife(id === "T041" ? 58 : 15),
     birthYear: birth,
     startAge: Math.min(18, age),
     name: "小禾",

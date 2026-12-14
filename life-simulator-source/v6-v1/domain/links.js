@@ -120,8 +120,8 @@ export function recordLinks(s, id, r, before, after) {
       !t?.hidden_eligible ||
       trainingFor(card) !== a ||
       rule?.activity_tag !== a.tag ||
-      age < Math.max(rule.min_age, t.min_age) ||
-      (t.max_age != null && age > t.max_age)
+      age < rule.min_age ||
+      !fits(age,ts[t.id]?.age??[t.min_age,t.max_age])
     )
       continue;
     const evidence = (card.growthEvidence ??= []);

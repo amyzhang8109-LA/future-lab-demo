@@ -56,7 +56,7 @@ export function tick(s, emit) {
   }
   for (const [id, b] of Object.entries(s.world009.episodes)) {
     if (
-      id === "T001" &&
+      ["T001", "T011", "T051"].includes(id) &&
       s.year - s.person.birthYear === 6 &&
       b.step === "complete" &&
       b.node.endsWith("E001")
@@ -65,6 +65,7 @@ export function tick(s, emit) {
       delete s.world009.episodes[id];
       continue;
     }
+    if (b.role && b.until < s.year) b.role.active = false;
     if (!b.closed && b.until < s.year) {
       const r = emit(ts[id].name + " · 本次窗口已过，保留经历", [b.last], {
         expired: b.node,

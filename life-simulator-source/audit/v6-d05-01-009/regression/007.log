@@ -1,0 +1,112 @@
+✖ paired T001 (41.518161ms)
+✖ paired T002 (17.563221ms)
+✔ paired T003 (14.737245ms)
+✔ paired T005 (13.044404ms)
+✖ paired T006 (13.462627ms)
+✔ paired T009 (145.587643ms)
+✔ paired T052 (141.929606ms)
+✔ paired T061 (12.200337ms)
+✔ paired T062 (10.301105ms)
+✔ paired T063 (11.942384ms)
+✔ paired T069 (133.752091ms)
+✔ paired T071 (14.50861ms)
+✔ paired T078 (9.799458ms)
+✔ paired L001 (32.414719ms)
+✔ paired L010 (130.346338ms)
+✔ paired L011 (143.098413ms)
+✔ paired L013 (11.327883ms)
+✔ paired L014 (14.917367ms)
+✔ paired L018 (10.551334ms)
+✔ paired uncommon (9.472289ms)
+✔ paired rare (8.616467ms)
+✔ paired epic (8.999219ms)
+✔ paired legendary (14.443397ms)
+✔ same group, no arbitrary grant; cap unit test (6.538088ms)
+✖ age, tag, no rank, resources, locked 1977 (36.348956ms)
+awakening 1988 3-1 [ '3-1' ] 1
+awakening 1989 5-1 [ '3-1', '5-1' ] 2
+awakening 1990 7-1 [ '3-1', '5-1', '7-1' ] 3
+awakening 1991 9-1 [ '3-1', '5-1', '7-1' ] 4.35
+✔ hidden evidence, IO failure, replay, different command, no retroactive awards (65.288137ms)
+✔ ten fractional years and plan (73.419721ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 23
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1264.778394
+
+✖ failing tests:
+
+test at retest.zsFftxrm/007.js:87:3
+✖ paired T001 (41.518161ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  
+  2.1 !== 3
+  
+      at run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/retest.zsFftxrm/007.js:67:5)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/retest.zsFftxrm/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 2.1,
+    expected: 3,
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at retest.zsFftxrm/007.js:87:3
+✖ paired T002 (17.563221ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  
+  1.4 !== 2
+  
+      at run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/retest.zsFftxrm/007.js:67:5)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/retest.zsFftxrm/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1.4,
+    expected: 2,
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at retest.zsFftxrm/007.js:87:3
+✖ paired T006 (13.462627ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  
+  1.4 !== 2
+  
+      at run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/retest.zsFftxrm/007.js:67:5)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/retest.zsFftxrm/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1.4,
+    expected: 2,
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at retest.zsFftxrm/007.js:112:1
+✖ age, tag, no rank, resources, locked 1977 (36.348956ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(!deals(15, 0).some((x) => x.rank !== null))
+  
+      at TestContext.<anonymous> (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/retest.zsFftxrm/007.js:132:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

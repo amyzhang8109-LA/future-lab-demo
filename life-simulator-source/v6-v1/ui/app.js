@@ -15,7 +15,7 @@ function stories(root, full) {
     const box = card(
       talent.name +
         " · " +
-        (s.person.talents.find((c) => c.id === id)?.grade || "无天赋对照"),
+        (s.person.talents.find((c) => c.id === id)?.grade || (s.person.talents.some(c=>c.id===id)?"未定级":"无天赋对照")),
       root,
     );
     box.classList.add("path009");

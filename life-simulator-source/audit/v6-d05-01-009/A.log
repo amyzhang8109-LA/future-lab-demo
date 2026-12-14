@@ -112,6 +112,6 @@ L010 PASS [ 5, null ] [ 6, null ]
 PASS upgrade rollback, independent copy {
   id: 'a',
   revision: 1,
-  sha: '00d851e17de88fe1bb6be5998513a9a75593dbb549363ebeba65fef6e2d1c3a7',
+  sha: 'c1d9a6092dd8e0a3fa45f1bd73868dd7db1f93632bceb04d3c2c06f9d7bf560e',
   policy: '保留原等级及未定级状态，不追补'
 }

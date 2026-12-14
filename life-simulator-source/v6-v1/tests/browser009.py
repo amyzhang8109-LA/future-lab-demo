@@ -45,6 +45,10 @@ with sync_playwright() as pw:
   f.locator('.outcome').filter(has_text='完成拓展').first.wait_for()
   click('人生');click('结算并进入')
   p.wait_for_timeout(400);after=read(False);print(width,before,after);assert after[0]==before[0]+1
+  click("成长");f.get_by_role("button",name=re.compile("^参加校园数学挑战")).first.wait_for()
+  shot("contest","[data-talent=T001]")
+  step("T001","参加校园数学挑战","20")
+  f.locator(".outcome").filter(has_text="完成挑战").first.wait_for()
   p.frames[-1].goto('http://localhost:3000/lab/009.html')
   f.locator('#q').fill('T031');click('T031');click('有无天赋对照')
   p.wait_for_timeout(400);print(f.locator('#pair').inner_text());assert '有天赋' in f.locator('#pair').inner_text()

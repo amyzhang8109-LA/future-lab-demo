@@ -1,0 +1,4304 @@
+{
+  "version": "1.2-batch10",
+  "status": "approved_product_direction_detailed_design_pending_parameter_and_binding_review",
+  "source": "bbbee608f874de111bd9e5f7291c01748da4c138",
+  "approval": "all 21 confirmed in review UI; user requested continuation",
+  "mechanisms": [
+    {
+      "id": "M66",
+      "name": "时代趋势发现",
+      "guard": "时代线索来源及当年地区资格",
+      "failure": "趋势误判保留研究成本，重新验证"
+    },
+    {
+      "id": "M67",
+      "name": "隐藏机会池",
+      "guard": "真实提供者、名额、资格及有效期",
+      "failure": "机会过期或竞争失败，重新搜索"
+    },
+    {
+      "id": "M68",
+      "name": "逆境转型",
+      "guard": "不同真实失败实例、原因复盘及改进行动",
+      "failure": "保留债务和损失，禁止重复刷失败"
+    },
+    {
+      "id": "M69",
+      "name": "中晚年发展",
+      "guard": "既有经验、兴趣、实际学习与项目",
+      "failure": "正常成长不受限制，项目失败可调整"
+    },
+    {
+      "id": "M70",
+      "name": "少年专项发展",
+      "guard": "专项表现、适龄资格及监护同意",
+      "failure": "拒绝不扣属性，18岁后保留成果"
+    },
+    {
+      "id": "M71",
+      "name": "跨领域职业转换",
+      "guard": "两个领域真实能力及差距补足",
+      "failure": "原技能不自动转换，新职业资格独立"
+    },
+    {
+      "id": "M72",
+      "name": "潜在人才发现",
+      "guard": "观察证据、NPC独立同意、实际培养或合作",
+      "failure": "NPC可拒绝离开或失败，不保证回报"
+    },
+    {
+      "id": "M73",
+      "name": "成年持续学习",
+      "guard": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+      "failure": "不得重复领取，学习不自动授予资格"
+    },
+    {
+      "id": "M74",
+      "name": "地域开拓与迁移",
+      "guard": "地区机会、历史资格、费用、居住及家庭独立选择",
+      "failure": "考察不等于迁移，资格未知阻断"
+    },
+    {
+      "id": "M75",
+      "name": "多领域发展",
+      "guard": "独立技能及作品证据、统一时间资源",
+      "failure": "技能不自动增长，资源冲突调整"
+    }
+  ],
+  "records": [
+    {
+      "id": "T091",
+      "name": "时代敏锐",
+      "legacy": {
+        "id": "T091",
+        "name": "时代敏锐",
+        "kind": "aptitude",
+        "tag": "trend",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "trend",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "trend",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT021",
+          "ACT025"
+        ],
+        "legacy_path_ids": [
+          "PATH-04",
+          "PATH-05",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        12,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "trend",
+        "successful_distinct_actions": 3,
+        "min_age": 12
+      },
+      "mechanisms": [
+        "M66"
+      ],
+      "events": [
+        {
+          "id": "TAL-T091-E001",
+          "age": [
+            12,
+            14
+          ],
+          "action": "社会变化观察",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T091-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T091-E002",
+          "age": [
+            15,
+            17
+          ],
+          "action": "新兴专业探索",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T091-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T091-E003",
+          "age": [
+            18,
+            22
+          ],
+          "action": "产业技术学习",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T091-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T091-E004",
+          "age": [
+            23,
+            30
+          ],
+          "action": "新产业研究",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T091-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T091-E005",
+          "age": [
+            31,
+            40
+          ],
+          "action": "产业升级",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T091-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T091-E006",
+          "age": [
+            41,
+            50
+          ],
+          "action": "行业衰退调整",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T091-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T091-E007",
+          "age": [
+            51,
+            60
+          ],
+          "action": "第二事业研究",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T091-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T091-E008",
+          "age": [
+            61,
+            null
+          ],
+          "action": "趋势顾问",
+          "guard": {
+            "active_talent": "T091",
+            "evidence": "时代线索来源及当年地区资格",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "趋势误判保留研究成本，重新验证",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T092",
+      "name": "机会捕手",
+      "legacy": {
+        "id": "T092",
+        "name": "机会捕手",
+        "kind": "aptitude",
+        "tag": "exploration",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "exploration",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "exploration",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT009",
+          "ACT012",
+          "ACT021",
+          "ACT052"
+        ],
+        "legacy_path_ids": [
+          "PATH-01",
+          "PATH-02",
+          "PATH-03",
+          "PATH-05",
+          "PATH-09",
+          "PATH-10",
+          "PATH-11",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        6,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "exploration",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "mechanisms": [
+        "M67"
+      ],
+      "events": [
+        {
+          "id": "TAL-T092-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "免费课程",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "比赛活动",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "导师资源",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "奖学金实践",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "实习研究",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "招聘客户",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "商业资源",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "第二职业",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T092-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T092-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "学习传承",
+          "guard": {
+            "active_talent": "T092",
+            "evidence": "真实提供者、名额、资格及有效期",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "机会过期或竞争失败，重新搜索",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T093",
+      "name": "逆境成长",
+      "legacy": {
+        "id": "T093",
+        "name": "逆境成长",
+        "kind": "aptitude",
+        "tag": "recovery",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "recovery",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "recovery",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT024",
+          "ACT032",
+          "ACT065"
+        ],
+        "legacy_path_ids": [
+          "PATH-09",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        5,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "recovery",
+        "successful_distinct_actions": 3,
+        "min_age": 5
+      },
+      "mechanisms": [
+        "M68"
+      ],
+      "events": [
+        {
+          "id": "TAL-T093-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "兴趣失败",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "比赛失利",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "团队挫折",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "学习困难",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "升学失利",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "求职失败",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "职业创业受挫",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "重大经济失败",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T093-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T093-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "第二人生",
+          "guard": {
+            "active_talent": "T093",
+            "evidence": "不同真实失败实例、原因复盘及改进行动",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "保留债务和损失，禁止重复刷失败",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T094",
+      "name": "大器晚成",
+      "legacy": {
+        "id": "T094",
+        "name": "大器晚成",
+        "kind": "aptitude",
+        "tag": "late_learning",
+        "age": [
+          40,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "late_learning",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "late_learning",
+          "successful_distinct_actions": 3,
+          "min_age": 40
+        },
+        "legacy_action_ids": [
+          "ACT065"
+        ],
+        "legacy_path_ids": [
+          "PATH-09",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        40,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "late_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 40
+      },
+      "mechanisms": [
+        "M69"
+      ],
+      "events": [
+        {
+          "id": "TAL-T094-E001",
+          "age": [
+            40,
+            44
+          ],
+          "action": "发现第二方向",
+          "guard": {
+            "active_talent": "T094",
+            "evidence": "既有经验、兴趣、实际学习与项目",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "正常成长不受限制，项目失败可调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T094-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T094-E002",
+          "age": [
+            45,
+            49
+          ],
+          "action": "验证新能力",
+          "guard": {
+            "active_talent": "T094",
+            "evidence": "既有经验、兴趣、实际学习与项目",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "正常成长不受限制，项目失败可调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T094-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T094-E003",
+          "age": [
+            50,
+            54
+          ],
+          "action": "第二事业",
+          "guard": {
+            "active_talent": "T094",
+            "evidence": "既有经验、兴趣、实际学习与项目",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "正常成长不受限制，项目失败可调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T094-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T094-E004",
+          "age": [
+            55,
+            60
+          ],
+          "action": "专业成果",
+          "guard": {
+            "active_talent": "T094",
+            "evidence": "既有经验、兴趣、实际学习与项目",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "正常成长不受限制，项目失败可调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T094-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T094-E005",
+          "age": [
+            61,
+            70
+          ],
+          "action": "深化事业",
+          "guard": {
+            "active_talent": "T094",
+            "evidence": "既有经验、兴趣、实际学习与项目",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "正常成长不受限制，项目失败可调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T094-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T094-E006",
+          "age": [
+            71,
+            null
+          ],
+          "action": "持续发展",
+          "guard": {
+            "active_talent": "T094",
+            "evidence": "既有经验、兴趣、实际学习与项目",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "正常成长不受限制，项目失败可调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T095",
+      "name": "少年早慧",
+      "legacy": {
+        "id": "T095",
+        "name": "少年早慧",
+        "kind": "aptitude",
+        "tag": "early_learning",
+        "age": [
+          16,
+          17
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "early_learning",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "early_learning",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT001"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        3,
+        17
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "early_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 3
+      },
+      "mechanisms": [
+        "M70"
+      ],
+      "events": [
+        {
+          "id": "TAL-T095-E001",
+          "age": [
+            3,
+            4
+          ],
+          "action": "专项启蒙",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T095-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T095-E002",
+          "age": [
+            5,
+            5
+          ],
+          "action": "教师关注",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T095-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T095-E003",
+          "age": [
+            6,
+            7
+          ],
+          "action": "挑战任务",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T095-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T095-E004",
+          "age": [
+            8,
+            9
+          ],
+          "action": "适龄比赛",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T095-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T095-E005",
+          "age": [
+            10,
+            11
+          ],
+          "action": "导师关注",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T095-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T095-E006",
+          "age": [
+            12,
+            13
+          ],
+          "action": "高阶学习",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T095-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T095-E007",
+          "age": [
+            14,
+            15
+          ],
+          "action": "青少年活动",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T095-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T095-E008",
+          "age": [
+            16,
+            17
+          ],
+          "action": "专项培养",
+          "guard": {
+            "active_talent": "T095",
+            "evidence": "专项表现、适龄资格及监护同意",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "拒绝不扣属性，18岁后保留成果",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T096",
+      "name": "跨界达人",
+      "legacy": {
+        "id": "T096",
+        "name": "跨界达人",
+        "kind": "aptitude",
+        "tag": "transfer",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "transfer",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "transfer",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT002",
+          "ACT014",
+          "ACT050"
+        ],
+        "legacy_path_ids": [
+          "PATH-02"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        9,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "transfer",
+        "successful_distinct_actions": 3,
+        "min_age": 9
+      },
+      "mechanisms": [
+        "M71"
+      ],
+      "events": [
+        {
+          "id": "TAL-T096-E001",
+          "age": [
+            9,
+            11
+          ],
+          "action": "兴趣组合",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T096-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T096-E002",
+          "age": [
+            12,
+            14
+          ],
+          "action": "跨学科实践",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T096-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T096-E003",
+          "age": [
+            15,
+            17
+          ],
+          "action": "专业探索",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T096-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T096-E004",
+          "age": [
+            18,
+            22
+          ],
+          "action": "第二专业",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T096-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T096-E005",
+          "age": [
+            23,
+            30
+          ],
+          "action": "跨专业工作",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T096-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T096-E006",
+          "age": [
+            31,
+            45
+          ],
+          "action": "跨行业发展",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T096-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T096-E007",
+          "age": [
+            46,
+            60
+          ],
+          "action": "第二事业",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T096-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T096-E008",
+          "age": [
+            61,
+            null
+          ],
+          "action": "经验传承",
+          "guard": {
+            "active_talent": "T096",
+            "evidence": "两个领域真实能力及差距补足",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "原技能不自动转换，新职业资格独立",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T097",
+      "name": "伯乐之眼",
+      "legacy": {
+        "id": "T097",
+        "name": "伯乐之眼",
+        "kind": "aptitude",
+        "tag": "recruiting",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "recruiting",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "recruiting",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT019"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        9,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "recruiting",
+        "successful_distinct_actions": 3,
+        "min_age": 9
+      },
+      "mechanisms": [
+        "M72"
+      ],
+      "events": [
+        {
+          "id": "TAL-T097-E001",
+          "age": [
+            9,
+            11
+          ],
+          "action": "发现同学能力",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T097-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T097-E002",
+          "age": [
+            12,
+            14
+          ],
+          "action": "合作同伴",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T097-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T097-E003",
+          "age": [
+            15,
+            17
+          ],
+          "action": "共同项目",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T097-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T097-E004",
+          "age": [
+            18,
+            22
+          ],
+          "action": "创业伙伴",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T097-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T097-E005",
+          "age": [
+            23,
+            30
+          ],
+          "action": "青年人才",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T097-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T097-E006",
+          "age": [
+            31,
+            45
+          ],
+          "action": "关键人才培养",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T097-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T097-E007",
+          "age": [
+            46,
+            60
+          ],
+          "action": "新一代专家",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T097-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T097-E008",
+          "age": [
+            61,
+            null
+          ],
+          "action": "人才传承",
+          "guard": {
+            "active_talent": "T097",
+            "evidence": "观察证据、NPC独立同意、实际培养或合作",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "NPC可拒绝离开或失败，不保证回报",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T098",
+      "name": "终身学习者",
+      "legacy": {
+        "id": "T098",
+        "name": "终身学习者",
+        "kind": "acquired",
+        "tag": "adult_learning",
+        "age": [
+          18,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "adult_learning",
+        "rarity_fixed": null,
+        "draw_eligible": false,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "adult_learning",
+          "successful_distinct_actions": 3,
+          "min_age": 18
+        },
+        "legacy_action_ids": [
+          "ACT011",
+          "ACT065"
+        ],
+        "legacy_path_ids": [
+          "PATH-03",
+          "PATH-09",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        18,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": false,
+      "awakening": {
+        "activity_tag": "adult_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 18
+      },
+      "mechanisms": [
+        "M73"
+      ],
+      "events": [
+        {
+          "id": "TAL-T098-E001",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业外学习",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T098-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T098-E002",
+          "age": [
+            23,
+            30
+          ],
+          "action": "在职学习",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T098-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T098-E003",
+          "age": [
+            31,
+            40
+          ],
+          "action": "新技术",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T098-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T098-E004",
+          "age": [
+            41,
+            50
+          ],
+          "action": "系统再学习",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T098-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T098-E005",
+          "age": [
+            51,
+            60
+          ],
+          "action": "新兴技能",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T098-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T098-E006",
+          "age": [
+            61,
+            70
+          ],
+          "action": "新专业兴趣",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T098-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T098-E007",
+          "age": [
+            71,
+            80
+          ],
+          "action": "适龄学习",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T098-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T098-E008",
+          "age": [
+            81,
+            null
+          ],
+          "action": "交流传承",
+          "guard": {
+            "active_talent": "T098",
+            "evidence": "三次不同有效成人学习及真实成果，下一匹配行动生效",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "不得重复领取，学习不自动授予资格",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T099",
+      "name": "开拓精神",
+      "legacy": {
+        "id": "T099",
+        "name": "开拓精神",
+        "kind": "aptitude",
+        "tag": "migration",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "migration",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "migration",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT021",
+          "ACT022",
+          "ACT023",
+          "ACT024"
+        ],
+        "legacy_path_ids": [
+          "PATH-05",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        8,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "migration",
+        "successful_distinct_actions": 3,
+        "min_age": 8
+      },
+      "mechanisms": [
+        "M74"
+      ],
+      "events": [
+        {
+          "id": "TAL-T099-E001",
+          "age": [
+            8,
+            11
+          ],
+          "action": "新活动环境",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T099-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T099-E002",
+          "age": [
+            12,
+            14
+          ],
+          "action": "异地交流",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T099-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T099-E003",
+          "age": [
+            15,
+            17
+          ],
+          "action": "外地实践",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T099-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T099-E004",
+          "age": [
+            18,
+            22
+          ],
+          "action": "异地求学",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T099-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T099-E005",
+          "age": [
+            23,
+            30
+          ],
+          "action": "跨城就业创业",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T099-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T099-E006",
+          "age": [
+            31,
+            45
+          ],
+          "action": "新市场",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T099-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T099-E007",
+          "age": [
+            46,
+            60
+          ],
+          "action": "新生活环境",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T099-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T099-E008",
+          "age": [
+            61,
+            null
+          ],
+          "action": "旅行迁居",
+          "guard": {
+            "active_talent": "T099",
+            "evidence": "地区机会、历史资格、费用、居住及家庭独立选择",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "考察不等于迁移，资格未知阻断",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T100",
+      "name": "多才多艺",
+      "legacy": {
+        "id": "T100",
+        "name": "多才多艺",
+        "kind": "aptitude",
+        "tag": "general_learning",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "general_learning",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "general_learning",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT003",
+          "ACT052"
+        ],
+        "legacy_path_ids": [
+          "PATH-11",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        6,
+        null
+      ],
+      "channel": "opportunity_weight",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "general_learning",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "mechanisms": [
+        "M75"
+      ],
+      "events": [
+        {
+          "id": "TAL-T100-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "多兴趣",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "基础技能",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "多类作品",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "核心优势",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "第二技能",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "主业兴趣",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "能力组合",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "第二事业",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": "TAL-T100-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T100-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "持续创作",
+          "guard": {
+            "active_talent": "T100",
+            "evidence": "独立技能及作品证据、统一时间资源",
+            "era_region_eligibility": true,
+            "resources": true,
+            "consent_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整",
+            "观察",
+            "拒绝"
+          ],
+          "cost": {
+            "time": "实际统一时间",
+            "money": "实际费用或有来源的免费资源",
+            "parameters": "pending"
+          },
+          "outcomes": {
+            "success": "实际行动凭证及独立状态结算，下一机会重审",
+            "partial": "保留阶段成果及成本",
+            "failure": "技能不自动增长，资源冲突调整",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "窗口、资源、资格及意愿变化重审",
+          "next_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    }
+  ],
+  "UI07": {
+    "fields": [
+      "turning_point_ids",
+      "discovered_opportunity_ids",
+      "career_route_ids",
+      "actual_transition_ids",
+      "action_receipts",
+      "talent_contribution_records"
+    ],
+    "rules": [
+      "no single life score",
+      "unselected routes not certain outcomes",
+      "actual evidence only"
+    ]
+  },
+  "combinations": [
+    [
+      "T091",
+      "T031",
+      "T040"
+    ],
+    [
+      "T092",
+      "T021",
+      "T028"
+    ],
+    [
+      "T093",
+      "T011",
+      "T020"
+    ],
+    [
+      "T094",
+      "T098",
+      "T018"
+    ],
+    [
+      "T095",
+      "T001",
+      "T007"
+    ],
+    [
+      "T095",
+      "T061",
+      "T067"
+    ],
+    [
+      "T096",
+      "T060",
+      "T057"
+    ],
+    [
+      "T097",
+      "T085",
+      "T041"
+    ],
+    [
+      "T099",
+      "T017",
+      "T006"
+    ],
+    [
+      "T100",
+      "T004",
+      "T090"
+    ]
+  ],
+  "case": {
+    "fictional": true,
+    "birth": 1970,
+    "talents": [
+      "T094",
+      "T091",
+      "T051"
+    ],
+    "awakening_candidate": "T098",
+    "milestones": [
+      [
+        1988,
+        "工厂就业"
+      ],
+      [
+        1995,
+        "技术骨干"
+      ],
+      [
+        2002,
+        "计算机学习"
+      ],
+      [
+        2008,
+        "职业危机"
+      ],
+      [
+        2010,
+        "第二事业候选"
+      ],
+      [
+        2015,
+        "实际技术项目"
+      ],
+      [
+        2020,
+        "企业经营"
+      ],
+      [
+        2025,
+        "专业品牌"
+      ],
+      [
+        2035,
+        "人才培养"
+      ]
+    ],
+    "future_fiction": true,
+    "settlement": "企业与个人账本独立，分红实际支付"
+  },
+  "illustrative_parameters": {
+    "trend_years": [
+      2008,
+      2007,
+      2006,
+      2005,
+      2004,
+      2003
+    ],
+    "opportunity_counts": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "learning_weeks": 48,
+    "combination_threshold": 60,
+    "status": "pending_balance"
+  },
+  "pending": [
+    "逐节点具体行动ID及参数",
+    "历史证据",
+    "等级平衡",
+    "引擎绑定",
+    "运行测试"
+  ],
+  "execution_enabled": false
+}

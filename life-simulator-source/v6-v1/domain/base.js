@@ -14,7 +14,7 @@ export function rng(seed) {
     return items[Math.floor((n / 4294967296) * items.length)];
   };
 }
-// New-mode policy disables the legacy rarity sampler. No rarity is assigned.
+// Versioned grade stream is independent of card order and gameplay RNG.
 export function deals(seed, round) {
   if (!Number.isInteger(round) || round < 0 || round > 2)
     throw Error("刷新次数已用尽");
@@ -28,7 +28,8 @@ export function deals(seed, round) {
     pool.splice(pool.indexOf(t), 1);
     list.push({ id: t.id, name: t.name, grade: "免费候选", rank: null });
   }
-  return list.slice(round * 6, round * 6 + 6);
+  const premium=rng(seed ^ 0x90051 ^ Math.imul(round+1,0x9e3779b1))([0,1,2,3,4,5])
+ return list.slice(round*6,round*6+6).map((t,i)=>({...t,grade:i===premium?"优质":"普通",rank:i===premium?"uncommon":"common",gradeVersion:"009.1"}));
 }
 export function randomLife(seed) {
   const pick = rng(seed),

@@ -1,3 +1,4 @@
+import {ts,fits} from "./atlas.js";
 import tables from "../config/base.json" with { type: "json" };
 import config from "../config/growth.json" with { type: "json" };
 export const talents = tables["BASE-07"].records;
@@ -29,7 +30,7 @@ export function explainTalent(card, age, id) {
     rank = t.rarity_fixed || card.rank;
   const rate = Object.hasOwn(config.rates, rank) ? config.rates[rank] : 0;
   const reason =
-    age < t.min_age || (t.max_age != null && age > t.max_age)
+    !fits(age,ts[t.id]?.age??[t.min_age,t.max_age])
       ? "年龄不符"
       : !a
         ? "后续行动或效果渠道待绑定"
@@ -45,7 +46,7 @@ export function explainTalent(card, age, id) {
   return {
     reason,
     condition:
-      Math.max(t.min_age, a?.min_age || 0) +
+      Math.max(ts[t.id]?.age[0]??t.min_age, a?.min_age || 0) +
       "岁起 · " +
       (a?.name || t.activity_tag),
     field: a && labels[fieldOf(a)],

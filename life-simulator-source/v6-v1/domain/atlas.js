@@ -13,31 +13,24 @@ export function active(s, id) {
   return c &&
     t &&
     (!c.hidden || c.awakened) &&
-    fits(age, t.age) &&
-    fits(age, t.legacy)
+    fits(age, t.age)
     ? c
     : null;
 }
-export function quote(s, id, time) {
-  if (!s.qaOnly || !s.lab008) return { time };
-  const c = active(s, s.lab008),
-    i = ranks.indexOf(c?.rank);
-  if (
-    i < 0 ||
-    routes[c.id]?.action !== id ||
-    !["T001", "T002", "T006", "T042"].includes(c.id)
-  )
-    return { time };
-  const cost = Math.round(time * data.time.multipliers[i] * 100) / 100;
-  return {
-    time: cost,
-    efficiency: {
-      source: c.id,
-      original: time,
-      saved: Math.round((time - cost) * 100) / 100,
-      qa: true,
-    },
-  };
+export const samples="T001 T011 T024 T031 T041 T051 T061 T071 T085 T091 L003 L009".split(" ")
+export function price(s,ids,time){
+ check(Number.isFinite(time)&&time>=0,"非法耗时")
+ let i=-1,source
+ for(const id of ids){
+ const rank=ranks.indexOf(active(s,id)?.rank)
+ if(rank>i){i=rank;source=id}
+ }
+ if(i<0||!time)return {time}
+ const cost=Math.max(Math.ceil(time*20),Math.round(time*100*data.time.multipliers[i]))/100
+ return {time:cost,efficiency:{source,original:time,saved:Math.round((time-cost)*100)/100}}
+}
+export function quote(s,id,time){
+ return price(s,["T001","T002","T006","T042"].filter(k=>routes[k].action===id),time)
 }
 export function follow(s, id) {
   if (!Object.hasOwn(ts, id)) return null;

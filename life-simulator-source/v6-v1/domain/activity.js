@@ -48,10 +48,9 @@ export function stats(s) {
     绘画: h.art,
     邻里: h.community,
     剩余时间:
-      s.rules["TIME-TOTAL"] -
-      s.reservations
+      (s.rules["TIME-TOTAL"]*100 - s.reservations
         .filter((x) => x.period === s.year)
-        .reduce((a, x) => a + x.end - x.start, 0),
+        .reduce((a,x)=>a+Math.round((x.end-x.start)*100),0))/100,
   };
 }
 export function choices(s) {

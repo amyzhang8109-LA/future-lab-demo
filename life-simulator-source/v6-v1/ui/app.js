@@ -609,7 +609,7 @@ function wizard() {
     add(
       "small",
       base
-        ? "普通与优质免费候选 · 等级比例待定，未定级暂不加成。"
+        ? "每组六张，五张普通、一张优质。选择三张，刷新将更换整组。"
         : "本次仅开放普通与优质天赋，高级天赋暂未开放。",
     );
   }
@@ -1563,6 +1563,12 @@ function assets(root) {
 }
 async function memories(root) {
   const b = card("平行人生", root);
+ if(!qa&&s.base&&!s.talentVersion)button("创建升级副本",async()=>{
+ if(!await decide("升级到 009 副本？","保留原件、已有等级、未定级卡与历史记录。不会补发收益。","确认复制"))return
+ const lifeId=crypto.randomUUID()
+ await engine.dispatch({type:"UPGRADE009",lifeId,commandId:crypto.randomUUID(),expectedRevision:0,payload:{parent:s.lifeId,revision:s.revision}})
+ s=await db.load(lifeId);render()
+ },b);
   button(
     "从此刻分叉",
     async () => {

@@ -87,7 +87,7 @@ function birth(lifeId, p) {
   return {
     lifeId,
     rootLifeId: lifeId,
-    ...(base ? { base: initial(p) } : {}),
+    ...(base ? { base: initial(p),talentVersion:"009.1" } : {}),
     ...(modern
       ? {
           start: {
@@ -152,15 +152,15 @@ function birth(lifeId, p) {
   };
 }
 export function reserve(s, kind, cost, ref) {
-  const start = s.reservations
+  check(Number.isFinite(cost)&&cost>=0,"INVALID_COST");const start = s.reservations
     .filter((r) => r.period === s.year)
-    .reduce((n, r) => n + r.end - r.start, 0);
-  check(start + cost <= s.rules["TIME-TOTAL"], "TIME_CONFLICT");
+    .reduce((n,r)=>n+Math.round((r.end-r.start)*100),0)/100;
+  const end=Math.round((start+cost)*100)/100;check(end<=s.rules["TIME-TOTAL"],"TIME_CONFLICT");
   s.reservations.push({
     actor: "self",
     kind,
     start,
-    end: start + cost,
+    end,
     period: s.year,
     ref,
     status: "fulfilled",
@@ -203,6 +203,7 @@ function apply(s, type, p, emit) {
     case "SELL":
     case "TICKET":
       return trade(s, type, p, emit);
+    case "UPGRADE009": return emit("已创建升级副本",[],{...s.upgrade009});
     case "FORK":
       return emit("从此刻开启平行人生", [], s.parentBranchRef);
     case "START":
@@ -316,7 +317,7 @@ export class LifeCoordinator {
       return prior.receipt;
     }
     let branch;
-    if (type === "FORK") {
+    if (type === "FORK"||type==="UPGRADE009") {
       check(!old);
       const parent = await this.store.load(payload.parent);
       check(parent && parent.revision === payload.revision, "STALE_REVISION");
@@ -327,7 +328,12 @@ export class LifeCoordinator {
         revision: parent.revision,
         sha: await digest(parent),
       };
-      branch.commands = {};
+      if(type==="UPGRADE009"){
+ check(!parent.talentVersion&&parent.base&&!parent.qaOnly,"此存档不适用")
+ branch.talentVersion="009.1"
+ branch.upgrade009={...branch.parentBranchRef,policy:"保留原等级及未定级状态，不追补"}
+ }
+ branch.commands = {};
       for (const row of [...branch.receipts, ...branch.edges])
         row.lifeId = lifeId;
     }

@@ -1,0 +1,4935 @@
+{
+  "version": "1.2-batch03",
+  "status": "approved_product_direction_detailed_design_pending_parameter_and_binding_review",
+  "source": {
+    "path": "life-simulator-source/design/V6-D05/01-life-base/talent-causal-v1.1.json",
+    "blob": "bbbee608f874de111bd9e5f7291c01748da4c138"
+  },
+  "approved": [
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "T021",
+    "T022",
+    "T023",
+    "T024",
+    "T025",
+    "T026",
+    "T027",
+    "T028",
+    "T029",
+    "T030"
+  ],
+  "mechanisms": {
+    "M07": "NPC独立成长",
+    "M08": "真实互动扩展圈层",
+    "M09": "历史互动回溯触发",
+    "M10": "可核实隐藏线索",
+    "M11": "真实合法交易服务合同到账",
+    "M12": "团队创建招募分工经营解散重组"
+  },
+  "records": [
+    {
+      "id": "T021",
+      "name": "天性外向",
+      "legacy": {
+        "id": "T021",
+        "name": "天性外向",
+        "kind": "disposition",
+        "tag": "meet",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "meet",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "meet",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT044"
+        ],
+        "legacy_path_ids": [
+          "PATH-06"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "社交广度",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "events": [
+        {
+          "id": "TAL-T021-E001",
+          "age": [
+            3,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "邀请玩耍",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "联系人",
+              "opportunity_candidate": "朋友圈",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T021-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T021-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "跨班交流",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "联系人",
+              "opportunity_candidate": "活动",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T021-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T021-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "学校联谊",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "新朋友",
+              "opportunity_candidate": "兴趣圈",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T021-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T021-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "跨校交流",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "联系人",
+              "opportunity_candidate": "教育信息",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T021-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T021-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "社会实践",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "职业联系人",
+              "opportunity_candidate": "启蒙",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T021-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T021-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "大学社团",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "校友企业联系人",
+              "opportunity_candidate": "实习",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T021-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T021-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "行业交流",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "客户同行",
+              "opportunity_candidate": "商业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T021-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T021-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "跨行业交流",
+          "guard": {
+            "active_talent": "T021",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "人脉",
+              "opportunity_candidate": "转型",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T022",
+      "name": "善解人意",
+      "legacy": {
+        "id": "T022",
+        "name": "善解人意",
+        "kind": "disposition",
+        "tag": "empathy",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "empathy",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "empathy",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT040",
+          "ACT045",
+          "ACT061",
+          "ACT068",
+          "ACT073"
+        ],
+        "legacy_path_ids": [
+          "PATH-06",
+          "PATH-07",
+          "PATH-11",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "情感信任",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "events": [
+        {
+          "id": "TAL-T022-E001",
+          "age": [
+            4,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "安慰同伴",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "友谊",
+              "opportunity_candidate": "好友",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T022-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T022-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "帮助同学",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "信任",
+              "opportunity_candidate": "互助",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T022-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T022-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "帮助朋友",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "深度关系",
+              "opportunity_candidate": "成长",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T022-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T022-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "协调矛盾",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "修复记录",
+              "opportunity_candidate": "朋友圈",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T022-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T022-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "支持学习低谷",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "信任",
+              "opportunity_candidate": "学习伙伴",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T022-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T022-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "理解团队困难",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "协作记录",
+              "opportunity_candidate": "合作",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T022-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T022-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "核实客户需求",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "信任",
+              "opportunity_candidate": "成交",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T022-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T022-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "支持伙伴事业",
+          "guard": {
+            "active_talent": "T022",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "合作关系",
+              "opportunity_candidate": "资源支持",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T023",
+      "name": "能言善辩",
+      "legacy": {
+        "id": "T023",
+        "name": "能言善辩",
+        "kind": "disposition",
+        "tag": "debate",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "debate",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "debate",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT048"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "表达谈判",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M11"
+      ],
+      "events": [
+        {
+          "id": "TAL-T023-E001",
+          "age": [
+            5,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "故事比赛",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "成绩",
+              "opportunity_candidate": "培养",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T023-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T023-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "演讲比赛",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "荣誉",
+              "opportunity_candidate": "主持",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T023-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T023-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "适龄商品销售",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "交易收入",
+              "opportunity_candidate": "商业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T023-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T023-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "辩论比赛",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "成绩",
+              "opportunity_candidate": "团队",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T023-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T023-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "大型演讲",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "表现",
+              "opportunity_candidate": "专业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T023-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T023-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "路演面试",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "评价",
+              "opportunity_candidate": "就业融资",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T023-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T023-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "商务谈判",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "合同条件",
+              "opportunity_candidate": "收入",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T023-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T023-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "重大融资合作",
+          "guard": {
+            "active_talent": "T023",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "合同及到账",
+              "opportunity_candidate": "企业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T024",
+      "name": "亲和力强",
+      "legacy": {
+        "id": "T024",
+        "name": "亲和力强",
+        "kind": "disposition",
+        "tag": "rapport",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "rapport",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "rapport",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT044",
+          "ACT073"
+        ],
+        "legacy_path_ids": [
+          "PATH-06"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "贵人培养",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "events": [
+        {
+          "id": "TAL-T024-E001",
+          "age": [
+            3,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "老师指导",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习记录",
+              "opportunity_candidate": "培养",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T024-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T024-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "兴趣展示",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "活动邀请",
+              "opportunity_candidate": "技能",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T024-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T024-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "长辈指导",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "训练记录",
+              "opportunity_candidate": "师徒",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T024-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T024-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "校外导师交流",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "指导",
+              "opportunity_candidate": "专业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T024-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T024-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "学校推荐活动",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "资格证据",
+              "opportunity_candidate": "教育",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T024-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T024-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "教授交流",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目候选",
+              "opportunity_candidate": "科研",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T024-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T024-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "领导指导",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "职业经历",
+              "opportunity_candidate": "晋升",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T024-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T024-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "企业家交流",
+          "guard": {
+            "active_talent": "T024",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "引荐",
+              "opportunity_candidate": "创业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T025",
+      "name": "察言观色",
+      "legacy": {
+        "id": "T025",
+        "name": "察言观色",
+        "kind": "disposition",
+        "tag": "observation",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "observation",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "observation",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT019",
+          "ACT025",
+          "ACT045"
+        ],
+        "legacy_path_ids": [
+          "PATH-04"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "隐藏线索",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10"
+      ],
+      "events": [
+        {
+          "id": "TAL-T025-E001",
+          "age": [
+            5,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "观察同伴情绪",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "线索",
+              "opportunity_candidate": "帮助",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T025-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T025-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "观察老师兴趣",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "线索",
+              "opportunity_candidate": "展示",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T025-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T025-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "核实同学需求",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "需求证据",
+              "opportunity_candidate": "交易",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T025-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T025-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "观察团队矛盾",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "线索",
+              "opportunity_candidate": "协调",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T025-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T025-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "核实组织需求",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "信息",
+              "opportunity_candidate": "实践",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T025-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T025-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "核实面试重点",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "反馈",
+              "opportunity_candidate": "就业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T025-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T025-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "核实客户需求",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "证据",
+              "opportunity_candidate": "订单",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T025-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T025-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "核实伙伴异常",
+          "guard": {
+            "active_talent": "T025",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "调查",
+              "opportunity_candidate": "止损",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T026",
+      "name": "重情重义",
+      "legacy": {
+        "id": "T026",
+        "name": "重情重义",
+        "kind": "disposition",
+        "tag": "loyalty",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "loyalty",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "loyalty",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT041",
+          "ACT049",
+          "ACT068",
+          "ACT074"
+        ],
+        "legacy_path_ids": [
+          "PATH-06",
+          "PATH-07"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "长期互助",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "events": [
+        {
+          "id": "TAL-T026-E001",
+          "age": [
+            5,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "分享玩具",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "互动",
+              "opportunity_candidate": "伙伴",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T026-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T026-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "帮助同学",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "信任",
+              "opportunity_candidate": "朋友",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T026-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T026-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "共同挑战",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经历",
+              "opportunity_candidate": "伙伴",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T026-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T026-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "帮助困难同学",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "帮助记录",
+              "opportunity_candidate": "互助",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T026-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T026-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "共同备考",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习关系",
+              "opportunity_candidate": "网络",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T026-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T026-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "求职互助",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "职业关系",
+              "opportunity_candidate": "人脉",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T026-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T026-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "支持创业伙伴",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "合作记录",
+              "opportunity_candidate": "事业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T026-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T026-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "故人重逢",
+          "guard": {
+            "active_talent": "T026",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "推荐或合作",
+              "opportunity_candidate": "转折",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T027",
+      "name": "善于倾听",
+      "legacy": {
+        "id": "T027",
+        "name": "善于倾听",
+        "kind": "disposition",
+        "tag": "listening",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "listening",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "listening",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT040",
+          "ACT045"
+        ],
+        "legacy_path_ids": [
+          "PATH-06",
+          "PATH-07"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "经验传承",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09"
+      ],
+      "events": [
+        {
+          "id": "TAL-T027-E001",
+          "age": [
+            4,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "听长辈故事",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "知识",
+              "opportunity_candidate": "传承",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T027-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T027-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "听老师讲解",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习成果",
+              "opportunity_candidate": "指导",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T027-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T027-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "请教技能",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实践知识",
+              "opportunity_candidate": "免费学习",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T027-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T027-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "倾听同学",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "信任",
+              "opportunity_candidate": "友谊",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T027-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T027-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "职业访谈",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "行业信息",
+              "opportunity_candidate": "探索",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T027-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T027-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "导师分享",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "专业经验",
+              "opportunity_candidate": "实习",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T027-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T027-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "客户访谈",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "需求证据",
+              "opportunity_candidate": "产品",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T027-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T027-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "资深人士指导",
+          "guard": {
+            "active_talent": "T027",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营知识",
+              "opportunity_candidate": "传承",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T028",
+      "name": "社交桥梁",
+      "legacy": {
+        "id": "T028",
+        "name": "社交桥梁",
+        "kind": "disposition",
+        "tag": "introduction",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "introduction",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "introduction",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT046"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "资源撮合",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M11"
+      ],
+      "events": [
+        {
+          "id": "TAL-T028-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "二手交换撮合",
+          "guard": {
+            "active_talent": "T028",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "交易经历",
+              "opportunity_candidate": "商业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T028-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T028-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "连接兴趣伙伴",
+          "guard": {
+            "active_talent": "T028",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "跨班关系",
+              "opportunity_candidate": "活动",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T028-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T028-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "连接特长同学",
+          "guard": {
+            "active_talent": "T028",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "团队",
+              "opportunity_candidate": "竞赛",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T028-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T028-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "企业学生合作",
+          "guard": {
+            "active_talent": "T028",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目经历",
+              "opportunity_candidate": "人脉",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T028-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T028-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "客户人才匹配",
+          "guard": {
+            "active_talent": "T028",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "服务收入",
+              "opportunity_candidate": "商务",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T028-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T028-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "投资创业撮合",
+          "guard": {
+            "active_talent": "T028",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "合法顾问费",
+              "opportunity_candidate": "投融资",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T028-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T028-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "产业连接",
+          "guard": {
+            "active_talent": "T028",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目收入",
+              "opportunity_candidate": "生态",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T029",
+      "name": "幽默风趣",
+      "legacy": {
+        "id": "T029",
+        "name": "幽默风趣",
+        "kind": "disposition",
+        "tag": "humor",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "humor",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "humor",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT044"
+        ],
+        "legacy_path_ids": [
+          "PATH-06"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "影响力变现",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M11"
+      ],
+      "events": [
+        {
+          "id": "TAL-T029-E001",
+          "age": [
+            4,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "趣味游戏",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "朋友",
+              "opportunity_candidate": "表演",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T029-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T029-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "校园表演",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "评价",
+              "opportunity_candidate": "主持",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T029-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T029-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "文艺活动",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "表演经历",
+              "opportunity_candidate": "伙伴",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T029-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T029-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "活动主持",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "知名度",
+              "opportunity_candidate": "邀请",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T029-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T029-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "幽默创作",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "opportunity_candidate": "受众",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T029-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T029-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "演出创作",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "报酬",
+              "opportunity_candidate": "媒体",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T029-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T029-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "个人品牌",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际收入",
+              "opportunity_candidate": "合作",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T029-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T029-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "专业主持创作",
+          "guard": {
+            "active_talent": "T029",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "收入影响力",
+              "opportunity_candidate": "事业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T030",
+      "name": "组织达人",
+      "legacy": {
+        "id": "T030",
+        "name": "组织达人",
+        "kind": "disposition",
+        "tag": "organize",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "organize",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "organize",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT020",
+          "ACT047"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "组织成长",
+      "mechanisms": [
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M12"
+      ],
+      "events": [
+        {
+          "id": "TAL-T030-E001",
+          "age": [
+            5,
+            5
+          ],
+          "status": "pending_binding",
+          "action": "组织游戏",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "组织经历",
+              "opportunity_candidate": "认可",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T030-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T030-E002",
+          "age": [
+            6,
+            8
+          ],
+          "status": "pending_binding",
+          "action": "小组活动",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "协作记录",
+              "opportunity_candidate": "班干部",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T030-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T030-E003",
+          "age": [
+            9,
+            11
+          ],
+          "status": "pending_binding",
+          "action": "兴趣小组",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "成员成果",
+              "opportunity_candidate": "社团",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T030-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T030-E004",
+          "age": [
+            12,
+            14
+          ],
+          "status": "pending_binding",
+          "action": "校园义卖",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "活动账本",
+              "opportunity_candidate": "项目",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T030-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T030-E005",
+          "age": [
+            15,
+            17
+          ],
+          "status": "pending_binding",
+          "action": "团队竞赛",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "成绩",
+              "opportunity_candidate": "领导",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T030-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T030-E006",
+          "age": [
+            18,
+            22
+          ],
+          "status": "pending_binding",
+          "action": "社团创业团队",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "项目成果",
+              "opportunity_candidate": "创业",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T030-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T030-E007",
+          "age": [
+            23,
+            30
+          ],
+          "status": "pending_binding",
+          "action": "企业项目管理",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "绩效",
+              "opportunity_candidate": "管理岗位",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": "TAL-T030-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T030-E008",
+          "age": [
+            31,
+            null
+          ],
+          "status": "pending_binding",
+          "action": "企业团队经营",
+          "guard": {
+            "active_talent": "T030",
+            "age_eligible": true,
+            "era_region_resource_check": true,
+            "actual_trigger_evidence_required": true,
+            "prior_evidence": "相关真实经历或等效证据，非强制线性链",
+            "npc_consent_and_capacity_if_applicable": true,
+            "legal_age_and_guardian_if_applicable": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "放弃"
+          ],
+          "cost": {
+            "time": "实际统一时间扣减",
+            "money": "实际成本或已核实免费名额",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营成果",
+              "opportunity_candidate": "企业家",
+              "settlement": "按实际行动证据写入状态，资金仅实际到账"
+            },
+            "failure": {
+              "settlement": "保留实际损失及经历",
+              "next": "复盘、重试或转型"
+            },
+            "decline": {
+              "settlement": "不扣未发生费用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            }
+          },
+          "expiry": "活动窗口、NPC意愿、资源或资格失效时重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    }
+  ],
+  "pending": [
+    "具体成本、概率、等级阈值",
+    "早期表现年龄与原隐藏觉醒年龄迁移分开审查",
+    "下游正式行动及事件ID",
+    "运行测试"
+  ],
+  "tests": [
+    "年龄与时代资格",
+    "真实行动证据",
+    "NPC独立意愿与身份",
+    "实际损失保留",
+    "时间不重复结算",
+    "资金账本守恒",
+    "跨年重审",
+    "重复提交去重",
+    "失败和拒绝分支",
+    "旧档兼容"
+  ],
+  "execution_enabled": false
+}

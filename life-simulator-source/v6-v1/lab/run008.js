@@ -24,7 +24,8 @@ export async function run(id,options=defaults(id),on=true,key="trial"){
  await g.call("ACCEPT",{id:offer.id});await g.call("REPORT",{id:offer.id})
  }
  state.qaOnly=true;state.lab008=id
- const kind= ["T031","T035","T039","T040","L003"].includes(id)?"order":["T041","T045","T049","L004"].includes(id)?"team":/^T05[1-9]|^T060|^L005/.test(id)?"tech":null
+ state.practiceContext={ready:options.ready!==false,guardian:options.guardian!==false,consent:options.consent!==false,need:true}
+ const kind= ["T031","T035","T039","T040","L003"].includes(id)?"order":["T041","T045","T049","L004"].includes(id)?"team":/^T05[1-9]|^T060|^L005/.test(id)?"tech":/^T06|^T070|^T082$/.test(id)?"art":null
  if(kind)state.testIssuer={id:"QA-workshop",kind,scope:state.job?.id,consent:options.consent!==false,guardian:options.guardian!==false,units:3,sets:2,budget:3}
  const level=id.startsWith('L')?'legendary':rank
  state.person.talents=on?[{id,name:t.name,rank:level,grade:"测试 · "+["普通","优质","稀有","史诗","传奇"][ranks.indexOf(level)]}]:[]

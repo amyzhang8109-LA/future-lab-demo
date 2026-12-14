@@ -1,0 +1,6 @@
+T062 ok [{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"2-1":{"id":"trial/work/2-1","kind":"art","creator":"self","custodian":"self","rights":"未审定","history":["3-1","4-1"],"title":"星空草图","status":"complete"}}]
+T062 adjust [{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"2-1":{"id":"trial/work/2-1","kind":"art","creator":"self","custodian":"self","rights":"未审定","history":["3-1","4-1","5-1"],"title":"星图再版","status":"complete","revision":"星空草图"}}]
+T062 PASS QA 7 paths
+T082 ok [{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"2-1":{"id":"trial/work/2-1","kind":"art","creator":"self","custodian":"self","rights":"未审定","history":["3-1","4-1"],"title":"星空草图","status":"complete"}}]
+T082 adjust [{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"personal":10,"family":53,"exchange":1000,"employer":1000,"market":7},{"2-1":{"id":"trial/work/2-1","kind":"art","creator":"self","custodian":"self","rights":"未审定","history":["3-1","4-1","5-1"],"title":"星图再版","status":"complete","revision":"星空草图"}}]
+T082 PASS QA 7 paths

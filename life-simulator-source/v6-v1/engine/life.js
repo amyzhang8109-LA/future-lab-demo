@@ -1,3 +1,4 @@
+import {makeWorld,tick,perform} from "../domain/story/core.js";
 import { mentor, approach } from "../domain/mentor.js";
 import { submit } from "../domain/lesson.js";
 import { review } from "../domain/recovery.js";
@@ -188,6 +189,7 @@ function apply(s, type, p, emit) {
       return train(s, p, emit);
     case "PROJECT008":
       return advance(s, p, emit);
+    case "STORY009":return perform(s,p,emit);
     case "DECLINE_PATH":
       return decision(s, p, emit);
     case "ACTIVITY": {
@@ -287,6 +289,7 @@ function apply(s, type, p, emit) {
             summary: s.receipts.at(-1).id,
           });
         s.year++;
+        tick(s,emit);
         familyYear(s, emit);
         syncFamily(s);
         mature(s, emit);
@@ -331,6 +334,7 @@ export class LifeCoordinator {
       if(type==="UPGRADE009"){
  check(!parent.talentVersion&&parent.base&&!parent.qaOnly,"此存档不适用")
  branch.talentVersion="009.1"
+ branch.world009=makeWorld(branch)
  branch.upgrade009={...branch.parentBranchRef,policy:"保留原等级及未定级状态，不追补"}
  }
  branch.commands = {};
@@ -415,6 +419,7 @@ export class LifeCoordinator {
       s.outbox.push(id);
       return receipt;
     }
+    if(type==="CREATE"&&s.talentVersion)s.world009=makeWorld(s)
     let receipt = apply(s, type, payload, emit);
     if (type === "CREATE" && s.start) {
       initFamily(s, payload, emit);

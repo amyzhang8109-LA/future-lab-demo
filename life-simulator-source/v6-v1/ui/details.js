@@ -1,6 +1,6 @@
 // Read-only projections. Counterparties never contribute to the player's cash.
 export const accounts = {
-  personal: "个人",
+  personal: "个人",customer:"社区顾客（模拟）",
   family: "家庭",
   employer: "企业（雇主）",
   market: "日用品市场",

@@ -8,7 +8,7 @@ import {definition} from "../links.js"
 import config from "../../config/atlas.json" with {type:"json"}
 export function makeWorld(s){
  const y=s.person.birthYear
- return {episodes:{},skills:{},works:[],records:[],contacts:{},orders:[],version:"009.sim1",npcs:Object.fromEntries([
+ return {school:{region:s.base.residence,place:s.person.region,permit:true,stall:true},episodes:{},skills:{},works:[],records:[],contacts:{},orders:[],version:"009.sim1",npcs:Object.fromEntries([
  ["coach","林老师","社区辅导员",27,4],["peer","小宁","同伴",0,3],["buyer","周同学","社区顾客",0,3]
  ].map(([key,name,job,gap,slots])=>[key,{id:s.lifeId+"/"+key,name,job,born:y-gap,age:gap,place:s.person.region,available:true,slots,used:0,trust:0,skills:{},history:[]}]))}
 }
@@ -20,7 +20,7 @@ export function tick(s,emit){
  if(!b.closed&&b.until<s.year){
  const r=emit(ts[id].name+" · 本次窗口已过，保留经历",[b.last],{expired:b.node,stage:b.step})
  b.closed=true;b.expired=r.id
- if(b.role)b.role.active=false
+ if(b.role)b.role.active=false;const order=s.world009.orders.find(x=>x.id===b.order);if(order&&!order.paid)order.state="已过期"
  }
  }
 }
@@ -46,7 +46,7 @@ export function options(s,id){
  }
  const ctx={s,b,w,age,id,card,event,add,held}
  learning(ctx);people(ctx);business(ctx)
- if(list.length&&held)add("decline","放弃本次机会",0,({end,b})=>{if(b.role)b.role.active=false;end("declined","不再继续，已投入的成本保留")})
+ if(list.length&&held)add("decline","放弃本次机会",0,({end,b})=>{if(b.role)b.role.active=false;const order=s.world009.orders.find(x=>x.id===b.order);if(order&&!order.paid)order.state="已取消";end("declined","不再继续，已投入的成本保留")})
  return list
 }
 export function perform(s,p,emit){

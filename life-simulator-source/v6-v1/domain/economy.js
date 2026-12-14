@@ -1,14 +1,14 @@
 import { check, reserve } from "../engine/life.js";
-export function transfer(s, from, to, amount, receipt) {
+export function transfer(s, from, to, amount, receipt, gameCents=false) {
   check(
-    Number.isSafeInteger(amount) &&
+    (Number.isSafeInteger(amount)||gameCents&&Number.isSafeInteger(amount*100)) &&
       amount > 0 &&
       s.accounts[from] >= amount &&
       from !== to,
     "INSUFFICIENT_FUNDS",
   );
-  s.accounts[from] -= amount;
-  s.accounts[to] += amount;
+  s.accounts[from] = Math.round((s.accounts[from]-amount)*100)/100;
+  s.accounts[to] = Math.round((s.accounts[to]+amount)*100)/100;
   s.journal.push({ from, to, amount, receipt: receipt.id, period: s.year });
 }
 export function work(s, emit) {

@@ -130,6 +130,7 @@ function birth(lifeId, p) {
     npc: { id: "mother", reserve: 20, bond: 0, goal: "保留家用，支持实际学习" },
     accounts: {
       personal: rules["PERSON-OPEN"],
+      ...(base?{customer:rules["PERSON-OPEN"]}:{}),
       family: modern
         ? (backgrounds[family]?.[0] ?? rules["FAMILY-OPEN"])
         : rules["FAMILY-OPEN"],

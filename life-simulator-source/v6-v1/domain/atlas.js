@@ -23,6 +23,8 @@ export function follow(s,id){
 }
 export function track(s,x,r,emit){
  if(r.detail.simulation||x.actor!=="self")return
+ const review=s.receipts.findLast(v=>v.detail.direction===x.id&&v.year>=s.year-1&&!s.receipts.some(z=>z.detail.improvedFrom===v.id))
+ if(review)r.detail.improvedFrom=review.id
  if(x.efficiency)r.detail.efficiency=x.efficiency
  const ids=[],links=[]
  for(const c of s.person.talents){

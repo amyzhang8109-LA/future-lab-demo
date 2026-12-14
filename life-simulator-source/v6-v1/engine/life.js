@@ -1,3 +1,4 @@
+import {review} from "../domain/recovery.js";
 import {train} from "../domain/practice.js";
 import {advance} from "../domain/project.js";
 import {decision} from "../domain/atlas.js";
@@ -173,6 +174,7 @@ function apply(s, type, p, emit) {
     case "CANCEL_PLAN":
     case "EXEC_PLAN":
       return planChange(s, type, p, emit, (t, x, e) => apply(s, t, x, e));
+    case "REVIEW008": return review(s,p,emit);
     case "DRILL008": return train(s,p,emit);
     case "PROJECT008": return advance(s,p,emit);
     case "DECLINE_PATH": return decision(s,p,emit);

@@ -1,0 +1,6 @@
+[1, 2, 3]
+Traceback (most recent call last):
+  File "/workspace/work/v52/repo/life-simulator-source/v6-v1/tests/tabs008.py", line 18, in <module>
+    assert c.evaluate(js,None)==[2,3.2,1]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

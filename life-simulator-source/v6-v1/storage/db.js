@@ -19,7 +19,10 @@ export class BrowserStore {
   recovered = new WeakMap();
   async open(qa = false) {
     this.db = await new Promise((resolve, reject) => {
-      const r = indexedDB.open(qa === true ? "v6-qa-007" : "v6-v1", 1);
+      const r = indexedDB.open(
+        qa === "008" ? "v6-qa-008" : qa === true ? "v6-qa-007" : "v6-v1",
+        1,
+      );
       r.onupgradeneeded = () => r.result.createObjectStore("lives");
       r.onsuccess = () => resolve(r.result);
       r.onerror = () => reject(r.error);

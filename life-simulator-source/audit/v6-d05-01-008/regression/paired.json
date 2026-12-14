@@ -1,0 +1,692 @@
+[
+  {
+    "id": "T001",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "homework",
+      "tag": "study",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0,
+      "before": 2,
+      "after": 3,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "homework",
+      "tag": "study",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 2,
+      "after": 3.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T002",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-memory",
+      "tag": "memory",
+      "label": "记忆",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-memory",
+      "tag": "memory",
+      "label": "记忆",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "T003",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-math",
+      "tag": "math",
+      "label": "数学",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-math",
+      "tag": "math",
+      "label": "数学",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "T005",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-reading",
+      "tag": "reading",
+      "label": "阅读",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-reading",
+      "tag": "reading",
+      "label": "阅读",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "T006",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-language",
+      "tag": "language",
+      "label": "语言",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-language",
+      "tag": "language",
+      "label": "语言",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "T009",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "research",
+      "tag": "research",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0,
+      "before": 11,
+      "after": 12,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "research",
+      "tag": "research",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 11,
+      "after": 12.1,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T052",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "craft",
+      "tag": "craft",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0,
+      "before": 11,
+      "after": 12,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "craft",
+      "tag": "craft",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 11,
+      "after": 12.1,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T061",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-music",
+      "tag": "music",
+      "label": "音乐",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-music",
+      "tag": "music",
+      "label": "音乐",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "T062",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T063",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-writing",
+      "tag": "writing",
+      "label": "写作",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-writing",
+      "tag": "writing",
+      "label": "写作",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "T069",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "craft",
+      "tag": "craft",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0,
+      "before": 11,
+      "after": 12,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "craft",
+      "tag": "craft",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 11,
+      "after": 12.1,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T071",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "run",
+      "tag": "endurance",
+      "label": "体能",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "run",
+      "tag": "endurance",
+      "label": "体能",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T078",
+    "rank": "common",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-sports",
+      "tag": "sports",
+      "label": "运动",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-sports",
+      "tag": "sports",
+      "label": "运动",
+      "base": 1,
+      "bonus": 0.1,
+      "before": 0,
+      "after": 1.1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "L001",
+    "rank": "legendary",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "homework",
+      "tag": "study",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0,
+      "before": 2,
+      "after": 3,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "homework",
+      "tag": "study",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0.8,
+      "before": 2,
+      "after": 3.8,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "L010",
+    "rank": "legendary",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "craft",
+      "tag": "craft",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0,
+      "before": 11,
+      "after": 12,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "craft",
+      "tag": "craft",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0.8,
+      "before": 11,
+      "after": 12.8,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "L011",
+    "rank": "legendary",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "research",
+      "tag": "research",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0,
+      "before": 11,
+      "after": 12,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "research",
+      "tag": "research",
+      "label": "能力",
+      "base": 1,
+      "bonus": 0.8,
+      "before": 11,
+      "after": 12.8,
+      "awakened": [],
+      "source": "15-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "L013",
+    "rank": "legendary",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-music",
+      "tag": "music",
+      "label": "音乐",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-music",
+      "tag": "music",
+      "label": "音乐",
+      "base": 1,
+      "bonus": 0.8,
+      "before": 0,
+      "after": 1.8,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "L014",
+    "rank": "legendary",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "talent-language",
+      "tag": "language",
+      "label": "语言",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "talent-language",
+      "tag": "language",
+      "label": "语言",
+      "base": 1,
+      "bonus": 0.8,
+      "before": 0,
+      "after": 1.8,
+      "awakened": [],
+      "source": "2-1",
+      "qa": true
+    }
+  },
+  {
+    "id": "L018",
+    "rank": "legendary",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "run",
+      "tag": "endurance",
+      "label": "体能",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "run",
+      "tag": "endurance",
+      "label": "体能",
+      "base": 1,
+      "bonus": 0.8,
+      "before": 0,
+      "after": 1.8,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T062",
+    "rank": "uncommon",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0.2,
+      "before": 0,
+      "after": 1.2,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T062",
+    "rank": "rare",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0.35,
+      "before": 0,
+      "after": 1.35,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T062",
+    "rank": "epic",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0.5,
+      "before": 0,
+      "after": 1.5,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  },
+  {
+    "id": "T062",
+    "rank": "legendary",
+    "off": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0,
+      "before": 0,
+      "after": 1,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    },
+    "on": {
+      "version": "D05-01/1.1",
+      "id": "draw",
+      "tag": "painting",
+      "label": "绘画",
+      "base": 1,
+      "bonus": 0.8,
+      "before": 0,
+      "after": 1.8,
+      "awakened": [],
+      "source": "2-1",
+      "qa": false
+    }
+  }
+]

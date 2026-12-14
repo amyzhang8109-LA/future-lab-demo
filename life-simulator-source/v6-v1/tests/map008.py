@@ -27,7 +27,7 @@ for i,d in enumerate(ds,1):
    eid=e['id'];assert eid not in ns and k in eid and not e['execution_enabled']
    nxt=e.get('next_candidate',e.get('next_event_candidate'))
    ns[eid]=k
-   ts[k]['events'].append(dict(id=eid,age=e['age'],action=e['action'],next=nxt))
+   ts[k]['events'].append(dict(id=eid,age=e['age'],action=e['action'],next=nxt,guard=e['guard'],cost=e['cost'],expiry=e['expiry']))
    rows.append([eid,k,i,e['age'],e['action'],e['guard'],e['cost'],e['choices'],e['outcomes'],e['expiry'],nxt])
  if i==10:assert len(ns)==838
 assert len(ns)==931 and set(ts)==set(old)-{'L%03d'%i for i in range(11,21)}

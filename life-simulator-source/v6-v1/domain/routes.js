@@ -1,52 +1,61 @@
 // Deliberately narrow bridges. Suggestions are not historical event handlers.
-export const routes={}
-export function route(ids,action,next){
- for(const id of ids.split(" "))routes[id]={action,next}
+export const routes = {};
+export function route(ids, action, next) {
+  for (const id of ids.split(" ")) routes[id] = { action, next };
 }
-route("T001 T007 T014","homework","talent-math")
-route("T002","talent-memory","talent-reading")
-route("T003 T008","talent-math","talent-memory")
-route("T004","talent-math","draw")
-route("T005 T010","talent-reading","talent-writing")
-route("T006","talent-language","talent-reading")
-route("T009","research","talent-writing")
-route("T012 T021 T029 T030","community","community")
-route("T015","draw","talent-music")
-route("T018 T019","talent-music","talent-music")
-route("T022 T026","chores","father")
-route("T027","father","chores")
-route("T031 T035 T039 T040","draw","talent-math")
-route("T032 T037 T038","talent-math","shop")
-route("T033 T034 T036","shop","talent-math")
-route("T041 T045 T049","community","community")
-route("T042 T048 T050","prepare","talent-math")
-route("T043","chores","community")
-route("T044 T046","talent-math","prepare")
-route("T051 T052 T058 T059","craft","craft")
-route("T053 T054","draw","talent-math")
-route("T055","research","talent-writing")
-route("T056","draw","craft")
-route("T057","talent-math","prepare")
-route("T060","draw","talent-math")
-route("T061","talent-music","talent-music")
-route("T062 T065 T066","draw","draw")
-route("T063 T067","talent-writing","talent-reading")
-route("T064","talent-language","talent-writing")
-route("T068","talent-sports","talent-music")
-route("T069","craft","draw")
-route("T070","talent-reading","talent-writing")
-route("T071 T072 T079","run","talent-sports")
-route("T073 T074 T075 T076 T077 T078 T080","talent-sports","run")
-route("T081 T086","shop","chores")
-route("T082 T084 T087","chores","shop")
-route("T088 T089","father","chores")
-route("T090","talent-reading","talent-writing")
-route("T091 T092 T098 L002","talent-reading","prepare")
-route("T094 L007","talent-writing","draw")
-route("T095 L001","talent-math","talent-reading")
-route("T096 T100 L008","draw","talent-writing")
-route("T099","community","prepare")
-route("L003","draw","talent-math")
-route("L004","community","community")
-route("L005","talent-math","draw")
-route("L010","craft","draw")
+route("T001 T007 T014", "homework", "talent-math");
+route("T002", "talent-memory", "talent-reading");
+route("T003 T008", "talent-math", "talent-memory");
+route("T004", "talent-math", "draw");
+route("T005 T010", "talent-reading", "talent-writing");
+route("T006", "talent-language", "talent-reading");
+route("T009", "research", "talent-writing");
+route("T012 T021 T029 T030", "community", "community");
+route("T015", "draw", "talent-music");
+route("T018 T019", "talent-music", "talent-music");
+route("T022 T026", "chores", "father");
+route("T027", "father", "chores");
+route("T031 T035 T039 T040", "draw", "talent-math");
+route("T032 T037 T038", "talent-math", "shop");
+route("T033 T034 T036", "shop", "talent-math");
+route("T041 T045 T049", "community", "community");
+route("T042 T048 T050", "prepare", "talent-math");
+route("T043", "chores", "community");
+route("T044 T046", "talent-math", "prepare");
+route("T051 T052 T058 T059", "craft", "craft");
+route("T053 T054", "draw", "talent-math");
+route("T055", "research", "talent-writing");
+route("T056", "draw", "craft");
+route("T057", "talent-math", "prepare");
+route("T060", "draw", "talent-math");
+route("T061", "talent-music", "talent-music");
+route("T062 T065 T066", "draw", "draw");
+route("T063 T067", "talent-writing", "talent-reading");
+route("T064", "talent-language", "talent-writing");
+route("T068", "talent-sports", "talent-music");
+route("T069", "craft", "draw");
+route("T070", "talent-reading", "talent-writing");
+route("T071 T072 T079", "run", "talent-sports");
+route("T073 T074 T075 T076 T077 T078 T080", "talent-sports", "run");
+route("T081 T086", "shop", "chores");
+route("T082 T084 T087", "chores", "shop");
+route("T088 T089", "father", "chores");
+route("T090", "talent-reading", "talent-writing");
+route("T091 T092 T098 L002", "talent-reading", "prepare");
+route("T094 L007", "talent-writing", "draw");
+route("L001","homework","talent-math");
+route("T095", "talent-math", "talent-reading");
+route("T096 T100 L008", "draw", "talent-writing");
+route("T099", "community", "prepare");
+route("L003", "draw", "talent-math");
+route("L004", "community", "community");
+route("L005", "talent-math", "draw");
+route("L010", "craft", "draw");
+route("T016 T025", "prepare", "talent-math");
+route("T017", "prepare", "talent-reading");
+route("T023", "talent-language", "prepare");
+route("T024 L009", "father", "talent-reading");
+route("T083", "talent-writing", "father");
+route("T085", "talent-reading", "talent-language");
+route("T013", "talent-math", "prepare");
+route("T028 T047 T097", "siblings", "community");

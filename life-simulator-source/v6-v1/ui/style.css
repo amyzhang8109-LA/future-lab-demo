@@ -372,3 +372,4 @@ summary {
 .cultivate small,.outcome small{display:block}
 .cultivate strong,.growthResult{color:#f7d193}
 .qaBanner{position:fixed;top:0;left:50%;transform:translateX(-50%);background:#efd09b;color:#182932;font-size:12px;white-space:nowrap;pointer-events:none;z-index:7;padding:1px 10px;border-radius:0 0 8px 8px}
+.paths008{grid-column:1/-1;overflow-wrap:anywhere}.paths008 small{display:block;margin:6px 0}.paths008 button,.paths008 input{margin:4px 0;max-width:100%}.paths008 summary{padding:10px 0;cursor:pointer}

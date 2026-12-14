@@ -1,0 +1,145 @@
+D05-CHAIN-001-T1 GAME PASS 
+D05-CHAIN-001-T2 GAME PASS 
+D05-CHAIN-001-T3 FIXTURE PASS 
+D05-CHAIN-001-T4 GAME PASS 
+D05-CHAIN-002-T1 GAME PASS 
+D05-CHAIN-002-T2 GAME PASS 
+D05-CHAIN-002-T3 FIXTURE PASS 
+D05-CHAIN-002-T4 GAME PASS 
+D05-CHAIN-003-T1 FIXTURE PASS 
+D05-CHAIN-003-T2 FIXTURE PASS 
+D05-CHAIN-003-T3 FIXTURE PASS 
+D05-CHAIN-003-T4 FIXTURE PASS 
+D05-CHAIN-004-T1 GAME PASS 
+D05-CHAIN-004-T2 GAME PASS 
+D05-CHAIN-004-T3 FIXTURE PASS 
+D05-CHAIN-004-T4 GAME PASS 
+D05-CHAIN-005-T1 GAME PASS 
+D05-CHAIN-005-T2 GAME PASS 
+D05-CHAIN-005-T3 FIXTURE PASS 
+D05-CHAIN-005-T4 GAME PASS 
+D05-CHAIN-006-T1 GAME PASS 
+D05-CHAIN-006-T2 GAME PASS 
+D05-CHAIN-006-T3 FIXTURE PASS 
+D05-CHAIN-006-T4 GAME PASS 
+D05-CHAIN-007-T1 GAME PASS 
+D05-CHAIN-007-T2 GAME PASS 
+D05-CHAIN-007-T3 FIXTURE PASS 
+D05-CHAIN-007-T4 GAME PASS 
+D05-CHAIN-008-T1 GAME PASS 
+D05-CHAIN-008-T2 GAME PASS 
+D05-CHAIN-008-T3 FIXTURE PASS 
+D05-CHAIN-008-T4 GAME PASS 
+D05-CHAIN-009-T1 GAME PASS 
+D05-CHAIN-009-T2 GAME PASS 
+D05-CHAIN-009-T3 FIXTURE PASS 
+D05-CHAIN-009-T4 GAME PASS 
+D05-CHAIN-010-T1 GAME PASS 
+D05-CHAIN-010-T2 GAME PASS 
+D05-CHAIN-010-T3 FIXTURE PASS 
+D05-CHAIN-010-T4 GAME PASS 
+D05-CHAIN-011-T1 GAME PASS 
+D05-CHAIN-011-T2 GAME PASS 
+D05-CHAIN-011-T3 FIXTURE PASS 
+D05-CHAIN-011-T4 GAME PASS 
+D05-CHAIN-012-T1 GAME PASS 
+D05-CHAIN-012-T2 GAME PASS 
+D05-CHAIN-012-T3 FIXTURE PASS 
+D05-CHAIN-012-T4 GAME PASS 
+D05-BASE-K FIXTURE PASS 
+D05-BASE-L FIXTURE PASS 
+D05-BASE-M FIXTURE PASS 
+D05-BASE-N FIXTURE PASS 
+D05-BASE-O FIXTURE PASS 
+D05-BASE-P FIXTURE PASS 
+D05-BASE-X1 FIXTURE PASS 
+D05-BASE-X2 GAME PASS 
+D05-BASE-X3 GAME PASS 
+D05-BASE-X4 GAME PASS 
+IF-D05-02 {
+  outcome_id: 3,
+  state_effects: { time: 1 },
+  ledger_entries: [],
+  history_id: 1
+}
+IF-D05-03 {
+  event_instance_id: 1,
+  choice_id: 2,
+  outcome_id: null,
+  next_candidates: []
+}
+IF-D05-04 {
+  relation_id: '2:1',
+  interaction_id: true,
+  npc_state_delta: { contact: true }
+}
+IF-D05-05 {
+  ledger_entries: [
+    {
+      from: 'a',
+      to: 'external',
+      amount: 2,
+      receipt: 'tx',
+      period: 2000
+    }
+  ],
+  balance: 3,
+  liability_id: null
+}
+IF-D05-06 {
+  education_record: null,
+  career_record: null,
+  eligibility_result: 'blocked'
+}
+IF-D05-07 { candidate_id: 3, causal_trace: [ 2, 3 ], cancel_reason: null }
+random 0 1980
+random 123 1983
+random 999999 2026
+random 4294967295 1985
+A 2020 60 { personal: 10, family: 60, exchange: 1000, employer: 1000, market: 0 }
+B 2035 55 { personal: 18, family: 48, exchange: 1000, employer: 992, market: 12 }
+C 2050 50 { personal: 18, family: 140, exchange: 1000, employer: 992, market: 0 }
+free preview observed 93 eligible 93 256 seeds
+FAM001 { personal: 10, family: 30, exchange: 1000, employer: 1000, market: 0 }
+FAM002 { personal: 10, family: 60, exchange: 1000, employer: 1000, market: 0 }
+FAM003 { personal: 10, family: 60, exchange: 1000, employer: 1000, market: 0 }
+FAM004 { personal: 10, family: 60, exchange: 1000, employer: 1000, market: 0 }
+FAM005 { personal: 10, family: 90, exchange: 1000, employer: 1000, market: 0 }
+FAM006 {
+  personal: 10,
+  family: 140,
+  exchange: 1000,
+  employer: 1000,
+  market: 0
+}
+FAM007 { personal: 10, family: 60, exchange: 1000, employer: 1000, market: 0 }
+BG001 context only
+BG002 context only
+BG003 context only
+BG004 context only
+BG005 context only
+BG006 context only
+BG007 context only
+BG008 context only
+BG009 context only
+BG010 context only
+BG011 context only
+BG012 context only
+BG013 context only
+BG014 context only
+BG015 context only
+BG016 context only
+BG017 context only
+BG018 context only
+BG019 context only
+BG020 context only
+expiry + no settled parent PASS
+✔ retest.I0hyrOhu/004.js (3577.487541ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3596.721571

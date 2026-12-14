@@ -1,0 +1,18 @@
+ID,任务书主题顺序,结果,已验证,证据,限制
+LT-01,年龄,PARTIAL,110个零岁反例及39和40岁边界,E.log recovery.log,未逐节点遍历
+LT-02,固定稀有度,PARTIAL,工作台传奇固定且不改抽取,select.log regression/007.log,正式分档待定
+LT-03,成长,PARTIAL,既有成长及五档对照,proofs.log E.log,非全员倍率
+LT-04,时间,PARTIAL,五档扣时释放再投入,proofs.log E.log,仅隔离测试成本
+LT-05,历史,PARTIAL,开关关闭与虚构申请,E.log regression/browser006.log,未启用历史机会
+LT-06,企业,BLOCKED,仅有模拟订单与双边账,projects.log,企业生命周期未接
+LT-07,授权,FIXTURE,当前工作ID及拒绝,projects.log,无正式人事授权
+LT-08,研发,FIXTURE,方案及交付核对,projects.log,科研资格及项目阶段待审
+LT-09,危机,PARTIAL,真实交易损失只复盘一次,recovery.log,不等于事业重建
+LT-10,晚年,PARTIAL,年龄边界和方向草稿,recovery.log lessons.log,非第二事业
+LT-11,跨界,BLOCKED,仅有跨年建议,E.log,未批准技能等价和项目要求
+LT-12,NPC,FIXTURE,家人ID和许可次年重审,mentor.log,缺独立导师生涯
+LT-13,工艺,PARTIAL,手艺成长及原型数量验证,E.log projects.log,缺专业资格和权属
+LT-14,里程碑,PARTIAL,首阶段凭证去重,proofs.log mentor.log recovery.log,五阶段未贯通
+LT-15,存档,PARTIAL,刷新和旧档,regression/legacy006.log tabs.log,未覆盖所有历史版本
+LT-16,事务,PARTIAL,重放与失败回滚及版本冲突,E.log tabs.log,保存失败为注入
+LT-17,界面,PARTIAL,桌面Chromium双视口点击,ui.log regression/browser007.log,真机与外部认证未测

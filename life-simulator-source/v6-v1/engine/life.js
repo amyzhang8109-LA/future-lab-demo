@@ -1,7 +1,9 @@
-import {review} from "../domain/recovery.js";
-import {train} from "../domain/practice.js";
-import {advance} from "../domain/project.js";
-import {decision} from "../domain/atlas.js";
+import { mentor, approach } from "../domain/mentor.js";
+import { submit } from "../domain/lesson.js";
+import { review } from "../domain/recovery.js";
+import { train } from "../domain/practice.js";
+import { advance } from "../domain/project.js";
+import { decision } from "../domain/atlas.js";
 import { recordLinks } from "../domain/links.js";
 import {
   deals,
@@ -174,10 +176,20 @@ function apply(s, type, p, emit) {
     case "CANCEL_PLAN":
     case "EXEC_PLAN":
       return planChange(s, type, p, emit, (t, x, e) => apply(s, t, x, e));
-    case "REVIEW008": return review(s,p,emit);
-    case "DRILL008": return train(s,p,emit);
-    case "PROJECT008": return advance(s,p,emit);
-    case "DECLINE_PATH": return decision(s,p,emit);
+    case "PARTNER008":
+      return approach(s, p, emit);
+    case "MENTOR008":
+      return mentor(s, p, emit);
+    case "LESSON008":
+      return submit(s, p, emit);
+    case "REVIEW008":
+      return review(s, p, emit);
+    case "DRILL008":
+      return train(s, p, emit);
+    case "PROJECT008":
+      return advance(s, p, emit);
+    case "DECLINE_PATH":
+      return decision(s, p, emit);
     case "ACTIVITY": {
       const snapshot = stats(s);
       const r = activity(s, type, p, emit);

@@ -1,3 +1,217 @@
+import { guidance, candidate } from "../domain/mentor.js";
+import { lesson } from "../domain/lesson.js";
+import { ts, follow, active, fits } from "../domain/atlas.js";
+import { routes } from "../domain/routes.js";
+import { project } from "../domain/project.js";
+import { practice } from "../domain/practice.js";
+import { reviewable, progress } from "../domain/recovery.js";
+import { archives, profileTitles } from "../domain/profiles.js";
+function paths008(root, full = false) {
+  const ids = qa8
+    ? [s.lab008]
+    : s.person.talents.map((t) => t.id).filter((id) => ts[id]);
+  if (!ids.length) return;
+  const box = card(qa8 ? "天赋实验 · 独立存档" : "天赋与行动", root);
+  box.classList.add("paths008");
+  if (qa8)
+    button("重选天赋 · 110 项", () => (location.href = "./lab/008.html"), box);
+  const period = s.year;
+  function recommend(id, prefix) {
+    const x = choices(s).find((v) => v.id === id);
+    if (!x || x.reason) {
+      add("small", x?.reason || "当前阶段不适用或本年已做", box);
+      return;
+    }
+    action(
+      box,
+      prefix +
+        " · " +
+        x.name +
+        " · " +
+        x.time +
+        " 点" +
+        (x.efficiency ? "（原 " + x.efficiency.original + " 点）" : ""),
+      "ACTIVITY",
+      { period, id },
+    );
+  }
+  for (const id of ids) {
+    const t = ts[id];
+    if (!t) continue;
+    const focus = active(s, id),
+      route = routes[id],
+      prev = follow(s, id);
+    add(
+      "p",
+      t.name +
+        " · " +
+        (focus
+          ? (/^[a-z_]+$/.test(t.effect)?(t.channel==="opportunity_weight"?"机会方向":"成长方向"):t.effect)
+          : !s.person.talents.length
+            ? "无天赋对照"
+            : "年龄或觉醒条件未满足"),
+      box,
+    );
+    if (prev) {
+      add(
+        "small",
+        prev.year + " 年的行动 " + prev.source + " · " + prev.status,
+        box,
+      );
+      if (prev.status === "待选择") {
+        recommend(route.next, "延续行动");
+        action(box, "放弃这条建议", "DECLINE_PATH", {
+          period,
+          source: prev.source,
+          talent: id,
+        });
+      }
+    }
+    if (route && (focus || qa8)) recommend(route.action, "基础行动");
+    if (qa8&&focus&&!trainingFor(focus))add("small","本项未绑定等级成长倍率，优先看建议、资格和后续回执。",box);
+    if (full) {
+      const n = t.events.filter((e) => fits(age(s), e.age));
+      add(
+        "small",
+        (n.map((e) => e.action).join("、") || "本年龄暂无节点") +
+          " · 剧情待绑定，基础行动独立结算",
+        box,
+      );
+      for (const stage of progress(s, id))
+        add("p", stage.name + " · " + (stage.proof || "缺少成果凭证"), box);
+    }
+  }
+  if (qa8) {
+    const partner = candidate(s);
+    if (partner) {
+      if (partner.reason) add("p", partner.reason, box);
+      else
+        action(
+          box,
+          partner.name + " · 社区劳动" + partner.scope + "（测试许可）1 点",
+          "PARTNER008",
+          { period, source: partner.source },
+        );
+    }
+    const guide = guidance(s);
+    if (guide) {
+      if (guide.reason) add("p", "父亲指导 · " + guide.reason, box);
+      else
+        action(box, "请父亲指导复习 · 1 点", "MENTOR008", {
+          period,
+          source: guide.source,
+        });
+    }
+    const task = lesson(s);
+    if (task) {
+      add("h3", task.event.action + " · 练习 1 点", box);
+      add("p", task.prompt, box);
+      const field = add("input", "", box);
+      field.placeholder = "输入练习内容";
+      button(
+        "提交练习",
+        () =>
+          act("LESSON008", { source: task.source, period, value: field.value }),
+        box,
+      );
+      action(box, "放弃练习", "LESSON008", {
+        source: task.source,
+        period,
+        mode: "decline",
+      });
+    }
+    const v = project(s);
+    if (v) {
+      const payload = { period, source: v.source, stage: v.stage };
+      add(
+        "h3",
+        {
+          order: "工坊订单",
+          art: "作品草稿",
+          tech: "技术方案",
+          team: "团队排期",
+        }[v.kind] + " · 测试条件",
+        box,
+      );
+      if (v.reason) add("p", v.reason, box);
+      else {
+        add(
+          "p",
+          "提交、修订和核验各耗 1 点。" +
+            (v.kind === "order"
+              ? "提交付 1，交货后可收 3。"
+              : "不授予版权或职位。"),
+          box,
+        );
+        if (v.stage !== "delivered") {
+          const title = add("input", "", box);
+          title.placeholder = "作品或方案名（至少两字）";
+          button(
+            v.stage === "draft" ? "调整方案" : "提交初稿",
+            () =>
+              act("PROJECT008", {
+                ...payload,
+                mode: "adjust",
+                title: title.value,
+              }),
+            box,
+          );
+        }
+        if (v.stage === "draft") {
+          add(
+            "p",
+            v.row.title + " · 3 组，每组 2 件，合计多少？答错将结束本次尝试。",
+            box,
+          );
+          const amount = add("input", "", box);
+          amount.type = "number";
+          amount.placeholder = "数量";
+          button(
+            "核验数量",
+            () =>
+              act("PROJECT008", { ...payload, answer: amount.valueAsNumber }),
+            box,
+          );
+        }
+        if (v.stage === "delivered")
+          action(box, "确认收款", "PROJECT008", payload);
+        action(box, "放弃后续", "PROJECT008", { ...payload, mode: "decline" });
+      }
+    }
+    const d = practice(s);
+    if (d) {
+      if (d.reason) add("p", d.reason, box);
+      else
+        action(
+          box,
+          d.rest ? "恢复 · 1 点" : d.name + "专项 · 2 点",
+          "DRILL008",
+          { period, rest: d.rest, source: d.src },
+        );
+    }
+    for (const loss of reviewable(s))
+      for (const direction of ["talent-math", "talent-reading"])
+        action(
+          box,
+          loss.text +
+            " · 复盘后改学" +
+            (direction === "talent-math" ? "数学" : "阅读") +
+            " · 1 点",
+          "REVIEW008",
+          { period, direction, source: loss.id },
+        );
+  }
+  if (full) {
+    const panel = add("details", "", box);
+    add("summary", "八类成长档案 · 查看真实回执", panel);
+    archives(s).forEach((items, i) => {
+      const part = add("details", "", panel);
+      add("summary", profileTitles[i] + " · " + items.length + " 条", part);
+      for (const x of items.reverse())
+        add("p", x.year + " · " + x.text + " #" + x.source, part);
+    });
+  }
+}
 import {
   explainTalent,
   trainingFor,
@@ -26,12 +240,14 @@ import { BrowserStore } from "../storage/db.js";
 import { regions, backgrounds, wishes, validate } from "../domain/start.js";
 import { allowed } from "../domain/market.js";
 import { freeDraw } from "../domain/draw.js";
-const qa = new URLSearchParams(location.search).get("profile") === "qa007";
-const lastKey = qa ? "qa007-last" : "v6-v1-last";
-const db = await new BrowserStore().open(qa),
+const qa8 = new URLSearchParams(location.search).get("profile") === "qa008";
+const qa =
+  qa8 || new URLSearchParams(location.search).get("profile") === "qa007";
+const lastKey = qa8 ? "qa008-last" : qa ? "qa007-last" : "v6-v1-last";
+const db = await new BrowserStore().open(qa8 ? "008" : qa),
   engine = new LifeCoordinator(db),
   main = document.querySelector("main");
-const draftKey = qa ? "qa007-draft" : "v6-v1-creation-2";
+const draftKey = qa8 ? "qa008-draft" : qa ? "qa007-draft" : "v6-v1-creation-2";
 function persist() {
   sessionStorage.setItem(draftKey, JSON.stringify({ step, draft }));
 }
@@ -833,6 +1049,18 @@ function outcome(root) {
     phase ? d.change.from + " → 进入" + d.change.to + "阶段" : r.text,
     b,
   );
+  if (d.efficiency)
+    add(
+      "p",
+      "实际用时 " +
+        d.time +
+        " 点 · 节省 " +
+        d.efficiency.saved +
+        " 点，留在本年可用时间中",
+      b,
+    );
+  if (d.track?.length)
+    add("p", "下一年可查看延续建议 · " + d.track.join("、"), b);
   if (d.growth) {
     const g = d.growth;
     add(
@@ -914,6 +1142,7 @@ function life(root) {
     );
   if (s.challenge) return opportunities(root);
   outcome(root);
+  paths008(root);
   const plan = add("details", "", root);
   plan.className = "planner";
   plan.open =
@@ -1391,7 +1620,7 @@ async function memories(root) {
 function cultivation(root) {
   const panel = card("天赋培养", root);
   panel.className = "cultivate";
-  if (qa)
+  if (qa && !qa8)
     button(
       "重新选择天赋 · 19 项",
       () => (location.href = "./lab/?version=007b#train"),
@@ -1583,7 +1812,8 @@ function render() {
   if (tab === "社交") social(root);
   if (tab === "资产") assets(root);
   if (tab === "成长") {
-    if (s.receipts.at(-1)?.detail.growth) outcome(root);
+    if (qa8 || s.receipts.at(-1)?.detail.growth) outcome(root);
+    paths008(root, true);
     cultivation(root);
     if (s.base) {
       const panel = card("人生愿望", root),
@@ -1687,8 +1917,11 @@ function render() {
   add("footer", "虚构游戏模拟" + "　·　自动保存 " + s.revision);
 }
 if (qa)
-  add("aside", "007 显式等级测试档 · 独立存储", document.body).className =
-    "qaBanner";
+  add(
+    "aside",
+    qa8 ? "008 · 虚构测试参数 · 独立存储" : "007 显式等级测试档 · 独立存储",
+    document.body,
+  ).className = "qaBanner";
 const saved = sessionStorage.getItem(draftKey);
 if (saved) {
   ({ step, draft } = JSON.parse(saved));

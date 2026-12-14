@@ -1,0 +1,6099 @@
+{
+  "version": "1.2-batch09",
+  "status": "approved_product_direction_detailed_design_pending_parameter_and_binding_review",
+  "source": {
+    "path": "life-simulator-source/design/V6-D05/01-life-base/talent-causal-v1.1.json",
+    "blob": "bbbee608f874de111bd9e5f7291c01748da4c138"
+  },
+  "approved": [
+    "M56",
+    "M57",
+    "M58",
+    "M59",
+    "M60",
+    "M61",
+    "M62",
+    "M63",
+    "M64",
+    "M65",
+    "T081",
+    "T082",
+    "T083",
+    "T084",
+    "T085",
+    "T086",
+    "T087",
+    "T088",
+    "T089",
+    "T090",
+    "UI06"
+  ],
+  "mechanisms": {
+    "M56": "实际采购、维修、共享、安排等优化同等需求成本和时间；不凭空生成现金，不削减必要保障",
+    "M57": "菜品与菜谱独立作品ID、版本、评价、制作、传播、合同及实际收入；版权依实际权利",
+    "M58": "情绪状态、触发事件、本人表达、应对行动及反馈独立；不诊断、不保证改善",
+    "M59": "照护需求、服务能力、时段、费用、独立同意及专业资格；不强制家庭成员承担责任",
+    "M60": "教学方案、学习者同意、实际学习行动、前后证据及教学贡献；成就归学习者",
+    "M61": "长期目标、预算、真实储蓄、执行里程碑、调整中断取消；主愿望不被覆盖",
+    "M62": "房屋权属使用权、空间、设施、施工验收、功能及实际使用；估值独立",
+    "M63": "双方意愿、共同事件、互动、关系变化、修复或结束；NPC自主",
+    "M64": "八维生活质量，最多三项可变优先目标仅用于推荐与解释，不直接改变属性，不设唯一人生总分",
+    "M65": "记忆来自实际事件；知识技能通过教学，资产通过合法交易或传承，关系通过实际介绍；不自动继承成就"
+  },
+  "records": [
+    {
+      "id": "T081",
+      "name": "善于经营生活",
+      "legacy": {
+        "id": "T081",
+        "name": "善于经营生活",
+        "kind": "disposition",
+        "tag": "living",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "living",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "living",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT033",
+          "ACT036",
+          "ACT042",
+          "ACT058",
+          "ACT060",
+          "ACT066"
+        ],
+        "legacy_path_ids": [
+          "PATH-07",
+          "PATH-08",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "生活资源优化",
+      "proposed_tag": "living",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "living",
+        "successful_distinct_actions": 3,
+        "min_age": 5
+      },
+      "mechanisms": [
+        "M56",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T081-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "利用现有玩具创造玩法",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "整理利用闲置物品",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "策划家庭活动",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "管理用品及零花钱",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "低成本旅行或集体活动",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "经营独立生活",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "建立个人生活方式",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "优化家庭资源",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T081-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T081-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "生活顾问或经验传承",
+          "guard": {
+            "active_talent": "T081",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际资源使用、采购或维修凭证；节约为同等需求基准与实际支出之差，不另发现金",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "资源不足则缩减非必要方案，保留必要保障"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T082",
+      "name": "烹饪天赋",
+      "legacy": {
+        "id": "T082",
+        "name": "烹饪天赋",
+        "kind": "disposition",
+        "tag": "cooking",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "cooking",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "cooking",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT059"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "烹饪",
+      "proposed_tag": "cooking",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "cooking",
+        "successful_distinct_actions": 3,
+        "min_age": 5
+      },
+      "mechanisms": [
+        "M57",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T082-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "成人指导制作食物",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "基础料理",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "原创点心",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "校园美食活动",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "适龄烹饪比赛",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业训练或特色菜",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "厨师或餐饮创业",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "招牌产品及餐饮体系",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T082-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T082-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "教学出版或美食传承",
+          "guard": {
+            "active_talent": "T082",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际菜品作品、评价、制作及订单；收入须履约到账，菜谱不自动独占版权",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "失败菜品消耗材料，食品安全不合格阻断销售"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T083",
+      "name": "情绪觉察",
+      "legacy": {
+        "id": "T083",
+        "name": "情绪觉察",
+        "kind": "disposition",
+        "tag": "emotion",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "emotion",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "emotion",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT045",
+          "ACT058"
+        ],
+        "legacy_path_ids": [
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "自我情绪觉察",
+      "proposed_tag": "emotion",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "emotion",
+        "successful_distinct_actions": 3,
+        "min_age": 4
+      },
+      "mechanisms": [
+        "M58",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T083-E001",
+          "age": [
+            4,
+            5
+          ],
+          "action": "表达感受",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "识别学习挫折",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "同伴矛盾",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "成长情绪变化",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "考试选择压力",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "独立生活变化",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "工作关系冲突",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "事业家庭低谷",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T083-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T083-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "人生阶段变化",
+          "guard": {
+            "active_talent": "T083",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际表达、反思或支持行动记录；情绪状态与事实原因分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "可暂停、寻求支持或调整目标，不保证情绪改善"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T084",
+      "name": "善于照顾他人",
+      "legacy": {
+        "id": "T084",
+        "name": "善于照顾他人",
+        "kind": "disposition",
+        "tag": "care",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "care",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "care",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT041",
+          "ACT042",
+          "ACT075"
+        ],
+        "legacy_path_ids": [
+          "PATH-07"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "照护",
+      "proposed_tag": "care",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "care",
+        "successful_distinct_actions": 3,
+        "min_age": 5
+      },
+      "mechanisms": [
+        "M59",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T084-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "成人指导帮助",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "简单互助",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "适龄家庭互助",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "基础照护知识",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "志愿服务",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业照护学习",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "家庭照护或职业",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "协调家庭及外部资源",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T084-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T084-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "社区照护或传承",
+          "guard": {
+            "active_talent": "T084",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "照护需求、双方同意、实际服务时段及质量；专业服务需资格",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "需求未覆盖则寻找服务或调整分工，不强制占用他人时间"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T085",
+      "name": "教育潜质",
+      "legacy": {
+        "id": "T085",
+        "name": "教育潜质",
+        "kind": "disposition",
+        "tag": "teaching",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "teaching",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "teaching",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT061",
+          "ACT075"
+        ],
+        "legacy_path_ids": [
+          "PATH-07",
+          "PATH-11",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "教学",
+      "proposed_tag": "teaching",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "teaching",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "mechanisms": [
+        "M60",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T085-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "讲解简单知识",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "帮助同学理解难题",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "学习互助小组",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "适龄志愿教学",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业教育学习",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "教师培训师或导师",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "培养学生子女或人才",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "课程及教师培养",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T085-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T085-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "经验传授",
+          "guard": {
+            "active_talent": "T085",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "学习者独立行动及前后学习证据，教学贡献单独记录",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "进展慢则调整方法，兴趣改变尊重退出；不直接授予成绩"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T086",
+      "name": "生活规划",
+      "legacy": {
+        "id": "T086",
+        "name": "生活规划",
+        "kind": "acquired",
+        "tag": "planning",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "planning",
+        "rarity_fixed": null,
+        "draw_eligible": false,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "planning",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT007",
+          "ACT023",
+          "ACT026",
+          "ACT033",
+          "ACT034",
+          "ACT035",
+          "ACT043",
+          "ACT051",
+          "ACT062",
+          "ACT066",
+          "ACT068"
+        ],
+        "legacy_path_ids": [
+          "PATH-01",
+          "PATH-04",
+          "PATH-05",
+          "PATH-07",
+          "PATH-08",
+          "PATH-10",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "生活规划",
+      "proposed_tag": "life_planning",
+      "draw_eligible": false,
+      "awakening": {
+        "activity_tag": "life_planning",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "mechanisms": [
+        "M61",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T086-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "学习游戏安排",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "兴趣目标",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "学习运动兴趣安排",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "升学职业探索",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "独立生活职业准备",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "财务生活目标",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "协调事业家庭愿望",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "第二事业退休规划",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T086-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T086-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "实现长期愿望",
+          "guard": {
+            "active_talent": "T086",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际计划、预算、执行凭证及目标里程碑；保留主愿望",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "收入变化或责任冲突则调整延期取消，资金未到账不得使用"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T087",
+      "name": "环境营造",
+      "legacy": {
+        "id": "T087",
+        "name": "环境营造",
+        "kind": "disposition",
+        "tag": "home",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "home",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "home",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT060"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "环境营造",
+      "proposed_tag": "home",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "home",
+        "successful_distinct_actions": 3,
+        "min_age": 4
+      },
+      "mechanisms": [
+        "M62",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T087-E001",
+          "age": [
+            4,
+            5
+          ],
+          "action": "布置游戏空间",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "学习角",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "闲置物品改造",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "家庭活动空间",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "设计园艺活动",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "独立居住改造",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "梦想家园",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "设计民宿园艺事业",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T087-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T087-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "长期生活环境",
+          "guard": {
+            "active_talent": "T087",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "空间使用权、实际材料施工及功能验收；房产价值与功能分离",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "预算不足分期或调整；安全或权限不足阻断"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T088",
+      "name": "珍惜关系",
+      "legacy": {
+        "id": "T088",
+        "name": "珍惜关系",
+        "kind": "disposition",
+        "tag": "loyalty",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "loyalty",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "loyalty",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT041",
+          "ACT049",
+          "ACT068",
+          "ACT074"
+        ],
+        "legacy_path_ids": [
+          "PATH-06",
+          "PATH-07"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "长期关系维护",
+      "proposed_tag": "relationship_maintenance",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "relationship_maintenance",
+        "successful_distinct_actions": 3,
+        "min_age": 5
+      },
+      "mechanisms": [
+        "M63",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T088-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "童年伙伴互动",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "维护同伴关系",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "朋友矛盾",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "转学后友情",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "共同成长记录",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "成年独立关系",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "平衡工作关系",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "重大关系变化",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T088-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T088-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "跨年代关系",
+          "guard": {
+            "active_talent": "T088",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "双方参与事件、独立意愿、共同记忆及关系历史",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "允许疏远、修复、拒绝或结束，不保证关系持续"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T089",
+      "name": "知足常乐",
+      "legacy": {
+        "id": "T089",
+        "name": "知足常乐",
+        "kind": "disposition",
+        "tag": "contentment",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "contentment",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "contentment",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT052",
+          "ACT058"
+        ],
+        "legacy_path_ids": [
+          "PATH-11",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 5,
+      "primary_effect": "价值一致与满足",
+      "proposed_tag": "contentment",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "contentment",
+        "successful_distinct_actions": 3,
+        "min_age": 5
+      },
+      "mechanisms": [
+        "M64",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T089-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "简单游戏家庭活动",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "发现兴趣",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "完成小目标",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "物质比较",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "个人成长目标",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "兴趣学习生活选择",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "收入职业权衡",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "调整事业生活追求",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T089-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T089-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "回顾成果发展兴趣",
+          "guard": {
+            "active_talent": "T089",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际体验与个人价值目标一致性；基本保障独立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "困难不因天赋消失，可改变目标或寻求资源"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T090",
+      "name": "独处自在",
+      "legacy": {
+        "id": "T090",
+        "name": "独处自在",
+        "kind": "disposition",
+        "tag": "solitude",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "solitude",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "solitude",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT052",
+          "ACT058"
+        ],
+        "legacy_path_ids": [
+          "PATH-11",
+          "PATH-12"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "独立兴趣成长",
+      "proposed_tag": "solitude",
+      "draw_eligible": true,
+      "awakening": {
+        "activity_tag": "solitude",
+        "successful_distinct_actions": 3,
+        "min_age": 6
+      },
+      "mechanisms": [
+        "M64",
+        "M65"
+      ],
+      "events": [
+        {
+          "id": "TAL-T090-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "独立阅读游戏",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "个人作品",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "长期爱好",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "独立学习目标",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "独立居住学习",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "第二技能",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "长期创作研究",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "自由职业兴趣",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": "TAL-T090-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T090-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "阅读创作园艺探索",
+          "guard": {
+            "active_talent": "T090",
+            "age_appropriate": true,
+            "guardian_if_required": true,
+            "actual_trigger_and_resources": true,
+            "era_region_eligibility": true,
+            "npc_consent_if_involved": true,
+            "prior_or_equivalent_evidence": true,
+            "professional_qualification_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案或寻求支持",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减",
+            "money": "实际材料、服务、交通或合同费用；免费须有来源",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际时间、技能及作品证据；独处不等于孤立",
+              "settlement": "仅提交实际成果、账本及状态；后续机会重新审查"
+            },
+            "partial": {
+              "settlement": "实际阶段成果及成本",
+              "next": "调整或继续"
+            },
+            "failure": {
+              "settlement": "保留实际损失与有效经验",
+              "next": "未完成作品保留阶段成果，允许休息、社交或改变兴趣"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "未投入资源不扣减"
+            }
+          },
+          "expiry": "资源、意愿、年龄、资格或事件窗口变化重新审查",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "talents": [
+        "T081",
+        "T033",
+        "T086"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T082",
+        "T031",
+        "T035"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T082",
+        "T067",
+        "T070"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T083",
+        "T020",
+        "T013"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T084",
+        "T045",
+        "T036"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T085",
+        "T047",
+        "T022"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T087",
+        "T065",
+        "T054"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T088",
+        "T026",
+        "T027"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T089",
+        "T080",
+        "T086"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    },
+    {
+      "talents": [
+        "T090",
+        "T063",
+        "T018"
+      ],
+      "guard": "真实行动证据及资格资源",
+      "effect": "条件机会，不自动发放成果"
+    }
+  ],
+  "UI06": {
+    "fields": [
+      "fulfilled_wish_ids",
+      "ongoing_interests",
+      "memory_event_ids",
+      "relationship_history",
+      "life_quality_dimensions",
+      "recipe_ids",
+      "garden_records",
+      "reading_records",
+      "design_works",
+      "milestones"
+    ],
+    "dimensions": [
+      "基本生活保障",
+      "经济安全感",
+      "时间自主性",
+      "身体生活质量",
+      "重要关系",
+      "兴趣满足",
+      "成长与成就",
+      "人生意义"
+    ],
+    "priority_max": 3,
+    "priority_options": [
+      "财富积累",
+      "事业成就",
+      "家庭及重要关系",
+      "健康生活",
+      "时间自由",
+      "知识与创造",
+      "旅行与探索",
+      "社会贡献"
+    ],
+    "rules": [
+      "真实凭证派生",
+      "不以婚育为必选成就",
+      "优先目标不改变属性或主愿望"
+    ]
+  },
+  "family_decisions": [
+    "伴侣异地工作",
+    "子女专业选择",
+    "父母照护",
+    "购房租房",
+    "收入下降",
+    "关系冲突",
+    "退休"
+  ],
+  "family_npc_rule": "独立身份、目标、资产、行动、职业及关系；共同决策需双方意愿",
+  "illustrative_parameters": {
+    "status": "fictional_pending_balance",
+    "living": {
+      "fixed": 0.35,
+      "optimizable": 0.4,
+      "other": 0.25,
+      "savings": [
+        0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.3
+      ]
+    },
+    "restaurant": {
+      "days": 26,
+      "small": [
+        35,
+        14,
+        12000
+      ],
+      "special": [
+        88,
+        35,
+        35000
+      ],
+      "premium": [
+        268,
+        100,
+        100000
+      ]
+    },
+    "care_hourly": 60,
+    "goal": "ceil(target/monthly_actual_saving)",
+    "home": {
+      "base": [
+        45000,
+        35000,
+        60000,
+        55000
+      ],
+      "discount": [
+        0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25
+      ]
+    },
+    "solo_weeks": 48
+  },
+  "tests": [
+    "90节点唯一及年龄检查",
+    "T086不参与出生抽取",
+    "实际节约不重复入账",
+    "餐饮收入履约",
+    "照护时间及同意",
+    "NPC学习成果独立",
+    "计划资金实际到账",
+    "房屋功能与估值分离",
+    "关系允许结束",
+    "八维无唯一总分",
+    "记忆真实事件",
+    "传承合法账本",
+    "原子回滚"
+  ],
+  "pending": [
+    "逐节点具体行动ID及参数",
+    "标签迁移",
+    "等级平衡",
+    "时间转换",
+    "历史资格",
+    "运行时与UI测试"
+  ],
+  "execution_enabled": false
+}

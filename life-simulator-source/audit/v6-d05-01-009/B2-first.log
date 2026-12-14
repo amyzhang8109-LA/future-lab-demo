@@ -1,0 +1,13 @@
+{"id":"T024","seed":21,"source":"CREATE","year":1986,"receipts":[["2-1","亲和力强 · 向林老师展示兴趣 · 建立初步信任，可以询问指导时间","TAL-T024-E002","progress",1,10,10],["3-1","亲和力强 · 询问林老师能否指导 · 老师答应本年辅导一次","TAL-T024-E002","progress",1,10,10],["4-1","亲和力强 · 赴约研习观察方法 · 可整理学习笔记继续交流","TAL-T024-E002","progress",2,10,10],["5-1","亲和力强 · 整理观察笔记 · 笔记入档","TAL-T024-E002","complete",1,10,10]],"skills":{"观察记录":1},"ledger":[{"from":"family","to":"market","amount":3,"receipt":"1-14","period":1981},{"from":"family","to":"market","amount":2,"receipt":"1-34","period":1983},{"from":"family","to":"market","amount":3,"receipt":"1-54","period":1985}],"progress":{"step":"complete","visits":4,"contact":"ordinary-21/coach","until":1986,"last":"5-1","node":"TAL-T024-E002","permission":null,"first":"4-1","since":1986,"closed":true}}
+file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/story/people.js:60
+ if(step==="assign"&&b.role.active)add("assign","安排积木顺序",1,({answer,interact,end,detail})=>{
+                            ^
+
+TypeError: Cannot read properties of undefined (reading 'active')
+    at people (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/story/people.js:60:29)
+    at options (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/story/core.js:48:16)
+    at Object.opts (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/helpers009.js:21:72)
+    at Object.step (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/helpers009.js:23:12)
+    at file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/people009.js:11:77
+
+Node.js v24.22.3

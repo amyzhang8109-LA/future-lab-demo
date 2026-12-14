@@ -1,0 +1,18 @@
+{"id":"T024","seed":21,"source":"CREATE","year":1986,"receipts":[["2-1","亲和力强 · 向林老师展示兴趣 · 建立初步信任，可以询问指导时间","TAL-T024-E002","progress",1,10,10],["3-1","亲和力强 · 询问林老师能否指导 · 老师答应本年辅导一次","TAL-T024-E002","progress",1,10,10],["4-1","亲和力强 · 赴约研习观察方法 · 可整理学习笔记继续交流","TAL-T024-E002","progress",2,10,10],["5-1","亲和力强 · 整理观察笔记 · 笔记入档","TAL-T024-E002","complete",1,10,10]],"skills":{"观察记录":1},"ledger":[{"from":"family","to":"market","amount":3,"receipt":"1-14","period":1981},{"from":"family","to":"market","amount":2,"receipt":"1-34","period":1983},{"from":"family","to":"market","amount":3,"receipt":"1-54","period":1985}],"progress":{"step":"complete","visits":4,"contact":"ordinary-21/coach","until":1986,"last":"5-1","node":"TAL-T024-E002","permission":null,"first":"4-1","since":1986,"closed":true}}
+{"id":"T041","seed":58,"source":"CREATE","year":1984,"receipts":[["2-1","领导潜质 · 邀请小宁一起搭积木 · 小宁同意让你安排搭建顺序","TAL-T041-E001","progress",1,10,10],["3-1","领导潜质 · 安排积木顺序 · 小塔搭好了，保留本轮组长记录","TAL-T041-E001","complete",1,10,10]],"skills":{},"ledger":[{"from":"employer","to":"family","amount":6,"receipt":"1-3","period":1980},{"from":"family","to":"market","amount":4,"receipt":"1-23","period":1982}],"progress":{"step":"complete","visits":2,"role":{"member":"ordinary-58/peer","authority":"安排搭建顺序","active":true,"source":"2-1"},"until":1984,"last":"3-1","node":"TAL-T041-E001","closed":true}}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: T085 teach unavailable age 6
+    at Object.step (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/helpers009.js:24:2)
+    at file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/people009.js:11:77 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: undefined,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

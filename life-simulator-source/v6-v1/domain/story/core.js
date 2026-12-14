@@ -42,7 +42,7 @@ export function options(s,id){
  const {time,efficiency}=price(s,efficient?[id]:[],cost)
  const until=Math.min(s.person.birthYear+(event.age[1]??age),opts.until??Infinity)
  const blocked=reason||(!s.household.members.mother?.available&&!s.household.members.father?.available&&age<18?"监护人不在":stats(s).剩余时间<time?"本年时间不足":"")
- list.push({id,key,label,cost,time,efficiency,question,reason:blocked,source:source||b.last||null,node:event.id,until,step:b.step,settle,token:[event.id,b.last||"new",s.year,key].join("/")})
+ list.push({draft:b,id,key,label,cost,time,efficiency,question,reason:blocked,source:source||b.last||null,node:event.id,until,step:b.step,settle,token:[event.id,b.last||"new",s.year,key].join("/")})
  }
  const ctx={s,b,w,age,id,card,event,add,held}
  learning(ctx);people(ctx);business(ctx)
@@ -56,7 +56,7 @@ export function perform(s,p,emit){
  const {id}=x,w=s.world009,t=ts[id],card=active(s,id)
  const answer=typeof p.answer==="string"?p.answer.trim():""
  if(x.question)check(answer&&answer.length<=120&&!/[<>]/.test(answer),"请填写有效答案")
- const b=w.episodes[id]??={step:"start",visits:0}
+ const b=w.episodes[id]??=x.draft
  const detail={story:id,node:x.node,action:x.key,token:x.token,actor:"self",time:x.time,baseline:x.cost,efficiency:x.efficiency,outcome:"progress",year:s.year}
  const r=emit(t.name+" · "+x.label,[...new Set([b.last,x.source].filter(Boolean))],detail)
  if(x.time)reserve(s,x.label,x.time,r.id)

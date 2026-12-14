@@ -1,0 +1,5798 @@
+{
+  "version": "1.2-batch07",
+  "status": "approved_product_direction_detailed_design_pending_parameter_and_binding_review",
+  "source": {
+    "path": "life-simulator-source/design/V6-D05/01-life-base/talent-causal-v1.1.json",
+    "blob": "bbbee608f874de111bd9e5f7291c01748da4c138"
+  },
+  "approved": [
+    "M37",
+    "M38",
+    "M39",
+    "M40",
+    "M41",
+    "M42",
+    "M43",
+    "M44",
+    "M45",
+    "T061",
+    "T062",
+    "T063",
+    "T064",
+    "T065",
+    "T066",
+    "T067",
+    "T068",
+    "T069",
+    "T070",
+    "UI04"
+  ],
+  "mechanisms": {
+    "M37": "复用M29作品ID、作者、所有者、共同参与者、创作成本；草稿、修改、完成、发表、收藏、传播、再利用独立状态",
+    "M38": "复用M31权利结构；按媒介、地域、期限、独占性、份额及权利类型检查授权冲突，转让后不得重复结算",
+    "M39": "公众知名度、专业声誉、商业信誉、文化影响力分别依据实际传播、评价、履约及成果更新，可下降",
+    "M40": "观众群体聚合去重，粉丝增长流失及忠诚度独立；重要合作方为独立NPC，实际购买才结算",
+    "M41": "原作所有权与版权分离；估值依据质量稀缺性声誉需求及成交证据，可下降；成交才入账",
+    "M42": "试镜、资格、签约、排期、演出、验收及到账分离；经纪NPC独立同意；未成年合规",
+    "M43": "传播热度随时间变化，重新传播需实际渠道及有效权利，按结算周期去重",
+    "M44": "表演创作幕后教学经营及退休路线按真实能力、资源、资格和健康条件转换",
+    "M45": "文化需求及媒介时代地区适配，原创及许可审查，未知历史资格阻断，未来明确虚构"
+  },
+  "records": [
+    {
+      "id": "T061",
+      "name": "音乐天赋",
+      "legacy": {
+        "id": "T061",
+        "name": "音乐天赋",
+        "kind": "aptitude",
+        "tag": "music",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "music",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "music",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT053"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": {
+          "action_id": "talent-music",
+          "status": "minimal_action_to_implement",
+          "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+          "effect": "positive matching growth delta only"
+        },
+        "status": "implementation_candidate",
+        "reason": null,
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "音乐学习与原创",
+      "events": [
+        {
+          "id": "TAL-T061-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "音准节奏",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "兴趣与试听候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "乐器基础",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技能及时间红利",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "音乐比赛",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖项候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "原创歌曲",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "大型比赛",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖学金候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "发行原创",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "版权及听众",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "专辑演出",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "音乐品牌",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "工作室",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T061-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T061-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "教学创作",
+          "guard": {
+            "active_talent": "T061",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "传承与版权",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T062",
+      "name": "绘画天赋",
+      "legacy": {
+        "id": "T062",
+        "name": "绘画天赋",
+        "kind": "aptitude",
+        "tag": "painting",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "painting",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "painting",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT053"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": {
+          "action_id": "draw",
+          "status": "existing_action_to_verify",
+          "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+          "effect": "positive matching growth delta only"
+        },
+        "status": "implementation_candidate",
+        "reason": null,
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "绘画与艺术品",
+      "events": [
+        {
+          "id": "TAL-T062-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "第一幅画",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "儿童比赛",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖项候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "作品展示",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品集",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "地区展览",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "声誉",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "个人风格",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "升学候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "个人画展",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际销售",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "独立绘画",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "创作收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "大型画展",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "交易",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T062-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T062-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "代表作品及教学",
+          "guard": {
+            "active_talent": "T062",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "传承",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T063",
+      "name": "文学才华",
+      "legacy": {
+        "id": "T063",
+        "name": "文学才华",
+        "kind": "aptitude",
+        "tag": "writing",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "writing",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "writing",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT053"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": {
+          "action_id": "talent-writing",
+          "status": "minimal_action_to_implement",
+          "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+          "effect": "positive matching growth delta only"
+        },
+        "status": "implementation_candidate",
+        "reason": null,
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "文学创作",
+      "events": [
+        {
+          "id": "TAL-T063-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "作文短篇",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "作文比赛",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖项候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "投稿",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "稿费",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "长篇作品",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "原创资产",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "出版连载",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "版税",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "畅销作品",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "读者及收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "影视改编",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "授权",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "成熟代表作",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "版权",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T063-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T063-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "回忆录及指导",
+          "guard": {
+            "active_talent": "T063",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "传承",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T064",
+      "name": "表演天赋",
+      "legacy": {
+        "id": "T064",
+        "name": "表演天赋",
+        "kind": "aptitude",
+        "tag": "acting",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "acting",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "acting",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT053"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "角色表演",
+      "events": [
+        {
+          "id": "TAL-T064-E001",
+          "age": [
+            4,
+            5
+          ],
+          "action": "幼儿角色表演",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "兴趣",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "校园节目",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "履历",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "儿童戏剧比赛",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "试镜候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "适龄戏剧影视",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "合规报酬",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "专业训练",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "升学候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "正式表演合同",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "片酬",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "重要角色",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "公众认可",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "主演或工作室",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T064-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T064-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "成熟角色导演教学",
+          "guard": {
+            "active_talent": "T064",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "职业转型",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T065",
+      "name": "审美敏锐",
+      "legacy": {
+        "id": "T065",
+        "name": "审美敏锐",
+        "kind": "aptitude",
+        "tag": "aesthetics",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "aesthetics",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "aesthetics",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT053",
+          "ACT060"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "审美设计",
+      "events": [
+        {
+          "id": "TAL-T065-E001",
+          "age": [
+            4,
+            5
+          ],
+          "action": "色彩搭配",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "兴趣",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "手工设计",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "校园视觉设计",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "认可",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "服装空间方案",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品集",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "设计竞赛",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "推荐候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "商业设计",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "报酬",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "品牌设计",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "工资",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "设计工作室",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营利润",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T065-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T065-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "顾问教学",
+          "guard": {
+            "active_talent": "T065",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "传承",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T066",
+      "name": "摄影眼光",
+      "legacy": {
+        "id": "T066",
+        "name": "摄影眼光",
+        "kind": "aptitude",
+        "tag": "photography",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "photography",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "photography",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT053"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 6,
+      "primary_effect": "摄影影像",
+      "events": [
+        {
+          "id": "TAL-T066-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "构图观察",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技能",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "摄影组作",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "影像档案",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "摄影比赛",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "发表候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "专题摄影",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品集",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "摄影委托",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "报酬",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "专业摄影",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "授权收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "摄影展出版",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "时代纪实",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "影像资产",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T066-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T066-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "人生影像整理",
+          "guard": {
+            "active_talent": "T066",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "出版候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T067",
+      "name": "故事表达",
+      "legacy": {
+        "id": "T067",
+        "name": "故事表达",
+        "kind": "aptitude",
+        "tag": "storytelling",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "storytelling",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "storytelling",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT048",
+          "ACT053"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 4,
+      "primary_effect": "跨媒介叙事",
+      "events": [
+        {
+          "id": "TAL-T067-E001",
+          "age": [
+            4,
+            5
+          ],
+          "action": "原创口述",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "表达",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "讲故事比赛",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖项候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "校园戏剧",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "广播剧本",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "观众",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "时代适配短片",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "传播成果",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "媒体编剧",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "报酬",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "原创内容",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "粉丝与收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "内容制作事业",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营收益",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T067-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T067-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "人生故事",
+          "guard": {
+            "active_talent": "T067",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "文化传承",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T068",
+      "name": "舞蹈潜质",
+      "legacy": {
+        "id": "T068",
+        "name": "舞蹈潜质",
+        "kind": "aptitude",
+        "tag": "dance",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "dance",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "dance",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT053"
+        ],
+        "legacy_path_ids": [
+          "PATH-11"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "舞蹈表达",
+      "events": [
+        {
+          "id": "TAL-T068-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "节奏身体表达",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "兴趣",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "基础舞蹈",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技能时间红利",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "舞蹈比赛",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "奖项候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "地区演出",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "履历",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "专业选拔",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "升学候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业舞团",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际报酬",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "舞台角色编舞",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "舞团学校",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T068-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T068-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "编舞教学",
+          "guard": {
+            "active_talent": "T068",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "传承",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T069",
+      "name": "手工匠心",
+      "legacy": {
+        "id": "T069",
+        "name": "手工匠心",
+        "kind": "aptitude",
+        "tag": "craft",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "craft",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "craft",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT011",
+          "ACT054",
+          "ACT059"
+        ],
+        "legacy_path_ids": [
+          "PATH-03",
+          "PATH-11"
+        ],
+        "binding": {
+          "action_id": "craft",
+          "status": "existing_action_to_verify",
+          "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+          "effect": "positive matching growth delta only"
+        },
+        "status": "implementation_candidate",
+        "reason": null,
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 3,
+      "primary_effect": "原创艺术工艺",
+      "events": [
+        {
+          "id": "TAL-T069-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "独特手工",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "工艺学习",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "技能",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "适龄手工交换",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "实际交易",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "工艺比赛",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "导师候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "高级工艺",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "精品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "定制订单",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "手工品牌",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "收藏级工艺",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "交易",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T069-E009",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T069-E009",
+          "age": [
+            46,
+            null
+          ],
+          "action": "培养徒弟",
+          "guard": {
+            "active_talent": "T069",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "传承",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "T070",
+      "name": "文化洞察",
+      "legacy": {
+        "id": "T070",
+        "name": "文化洞察",
+        "kind": "aptitude",
+        "tag": "culture",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "culture",
+        "rarity_fixed": null,
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "culture",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT003"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "minimum_age": 8,
+      "primary_effect": "文化理解与需求发现",
+      "events": [
+        {
+          "id": "TAL-T070-E001",
+          "age": [
+            8,
+            8
+          ],
+          "action": "地方文化观察",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "记录",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T070-E002",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T070-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "文化调查",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "作品",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T070-E003",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T070-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "跨地区研究",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "报告",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T070-E004",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T070-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "文化交流",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "履历",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T070-E005",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T070-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "文化项目",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "报酬",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T070-E006",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T070-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "文化需求验证",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "创业候选",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T070-E007",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T070-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "文化品牌IP",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "经营收入",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": "TAL-T070-E008",
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-T070-E008",
+          "age": [
+            46,
+            null
+          ],
+          "action": "文化保护传承",
+          "guard": {
+            "active_talent": "T070",
+            "prior_skill_or_equivalent_evidence": true,
+            "era_region_resources": true,
+            "minor_guardian_safety": true,
+            "rights_consent_if_required": true,
+            "qualification_if_required": true,
+            "actual_audience_or_counterparty_if_required": true
+          },
+          "choices": [
+            "执行",
+            "调整方案",
+            "延期或拒绝"
+          ],
+          "cost": {
+            "time": "统一时间实际扣减，红利不得重复消费",
+            "money": "实际创作训练材料设备合同成本",
+            "parameter_status": "pending"
+          },
+          "outcomes": {
+            "success": {
+              "evidence": "专业成果",
+              "settlement": "实际作品、履约、交易及到账凭证；候选不等于获奖或录取"
+            },
+            "partial": {
+              "settlement": "阶段作品及实际成本",
+              "next": "修改或继续"
+            },
+            "failure": {
+              "settlement": "实际损失及有效经验",
+              "next": "复盘、转型或停止"
+            },
+            "blocked": {
+              "settlement": "不提交，显示缺失条件"
+            },
+            "decline": {
+              "settlement": "不消耗未投入资源"
+            }
+          },
+          "expiry": "资格、资源、排期、权利、合同或传播窗口变化重审",
+          "next_event_candidate": null,
+          "downstream": [
+            "D05-02",
+            "D05-03",
+            "D05-04",
+            "D05-05",
+            "D05-06",
+            "D05-07"
+          ],
+          "execution_enabled": false
+        }
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "talents": [
+        "T061",
+        "T067",
+        "T053"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T062",
+        "T065",
+        "T031"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T063",
+        "T067",
+        "T044"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T064",
+        "T021",
+        "T023"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T066",
+        "T070",
+        "T055"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T068",
+        "T011",
+        "T041"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T069",
+        "T059",
+        "T031"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T070",
+        "T057",
+        "T060"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T063",
+        "T009",
+        "T005"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    },
+    {
+      "talents": [
+        "T065",
+        "T054",
+        "T058"
+      ],
+      "guard": "实际能力、作品及需求证据",
+      "effect": "生成独特机会候选，不自动授予收益"
+    }
+  ],
+  "UI04": {
+    "fields": [
+      "artwork_ids",
+      "rights_held",
+      "audience_count",
+      "public_recognition",
+      "professional_reputation",
+      "audience_loyalty",
+      "commercial_reputation",
+      "cultural_impact",
+      "actual_income_by_type",
+      "achievement_evidence",
+      "life_history"
+    ],
+    "rules": [
+      "从实际凭证派生",
+      "估值与现金分离",
+      "群体观众与NPC分离",
+      "不重复结算"
+    ]
+  },
+  "illustrative_parameters": {
+    "status": "fictional_pending_balance",
+    "music": {
+      "per_play": 0.02,
+      "transfer": 50000
+    },
+    "book": {
+      "price": 50,
+      "royalty": 0.08,
+      "adaptation_options": [
+        300000,
+        100000,
+        120000,
+        0
+      ]
+    },
+    "design": {
+      "ordinary": [
+        80,
+        50,
+        1000
+      ],
+      "original": [
+        160,
+        75,
+        8000
+      ]
+    },
+    "craft": {
+      "hours": 100,
+      "options": [
+        [
+          1,
+          100,
+          40
+        ],
+        [
+          10,
+          2000,
+          500
+        ],
+        [
+          50,
+          15000,
+          4000
+        ]
+      ]
+    },
+    "music_training_hours": [
+      100,
+      85,
+      70,
+      50,
+      35,
+      20
+    ]
+  },
+  "pending": [
+    "具体节点条件及数值平衡",
+    "与M01/M02统一时间等级参数",
+    "觉醒年龄迁移",
+    "craft标签与技术维修拆分",
+    "权利历史资格与正式行动绑定",
+    "运行时及UI测试"
+  ],
+  "tests": [
+    "89节点唯一及年龄检查",
+    "权利冲突与转让",
+    "原作和版权分离",
+    "估值不入账",
+    "观众去重",
+    "跨年传播及重复结算",
+    "试镜失败和排期冲突",
+    "未成年与时代资格",
+    "转型及原子回滚"
+  ],
+  "execution_enabled": false
+}

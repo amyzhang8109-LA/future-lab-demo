@@ -1,0 +1,106 @@
+✔ paired T001 (89.450833ms)
+✔ paired T002 (16.171781ms)
+✔ paired T003 (22.670121ms)
+✔ paired T005 (36.603772ms)
+✔ paired T006 (27.153573ms)
+✖ paired T009 (220.255483ms)
+✖ paired T052 (194.348812ms)
+✔ paired T061 (15.272135ms)
+✔ paired T062 (25.337996ms)
+✔ paired T063 (11.201784ms)
+✖ paired T069 (150.640923ms)
+✔ paired T071 (12.230833ms)
+✔ paired T078 (33.682463ms)
+✔ paired L001 (10.108739ms)
+✖ paired L010 (220.904844ms)
+✖ paired L011 (184.751688ms)
+✔ paired L013 (11.705164ms)
+✔ paired L014 (12.089318ms)
+✔ paired L018 (14.048384ms)
+✔ paired uncommon (40.794261ms)
+✔ paired rare (15.507402ms)
+✔ paired epic (12.604227ms)
+✔ paired legendary (23.601857ms)
+✔ same group, no arbitrary grant; cap unit test (5.708395ms)
+✔ age, tag, no rank, resources, locked 1977 (45.813592ms)
+awakening 1988 3-1 [ '3-1' ] 1
+awakening 1989 5-1 [ '3-1', '5-1' ] 2
+awakening 1990 7-1 [ '3-1', '5-1', '7-1' ] 3
+awakening 1991 9-1 [ '3-1', '5-1', '7-1' ] 4.35
+✔ hidden evidence, IO failure, replay, different command, no retroactive awards (56.21233ms)
+✔ ten fractional years and plan (93.642138ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 22
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1830.609512
+
+✖ failing tests:
+
+test at tests/007.js:87:3
+✖ paired T009 (220.255483ms)
+  Error: INVALID_STATE
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:45:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:53:3)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:189:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:392:19)
+      at async trial (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/lab/cases.js:26:3)
+      at async run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:49:22)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests/007.js:87:3
+✖ paired T052 (194.348812ms)
+  Error: INVALID_STATE
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:45:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:53:3)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:189:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:392:19)
+      at async trial (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/lab/cases.js:26:3)
+      at async run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:49:22)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests/007.js:87:3
+✖ paired T069 (150.640923ms)
+  Error: INVALID_STATE
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:45:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:53:3)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:189:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:392:19)
+      at async trial (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/lab/cases.js:26:3)
+      at async run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:49:22)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests/007.js:87:3
+✖ paired L010 (220.904844ms)
+  Error: INVALID_STATE
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:45:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:53:3)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:189:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:392:19)
+      at async trial (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/lab/cases.js:26:3)
+      at async run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:49:22)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)
+
+test at tests/007.js:87:3
+✖ paired L011 (184.751688ms)
+  Error: INVALID_STATE
+      at check (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:45:18)
+      at start (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/domain/opportunity.js:53:3)
+      at apply (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:189:14)
+      at LifeCoordinator.dispatch (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/engine/life.js:392:19)
+      at async trial (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/lab/cases.js:26:3)
+      at async run (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:49:22)
+      at async paired (file:///workspace/work/v52/repo/life-simulator-source/v6-v1/tests/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7)

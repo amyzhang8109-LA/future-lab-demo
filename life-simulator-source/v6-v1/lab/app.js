@@ -1,4 +1,5 @@
-import { launch } from "./graded.js";
+import { launch } from "./graded.js?v=007b";
+import { talents, trainingFor } from "../domain/links.js";
 import { demo } from "./talent.js";
 import d from "./design.json" with { type: "json" };
 import tables from "../config/base.json" with { type: "json" };
@@ -228,12 +229,68 @@ for (const [label, fn] of Object.entries({
   人生案例: cases,
   契约报告: report,
   培养试玩: () => {
-    add("h2", "007 · 显式等级测试档");
+    add("h2", "选择天赋 · 19 项");
+    add(
+      "small",
+      "点选一项直接进入培养。每次新建独立测试档，不影响普通人生。18 岁档自动完成模拟考核和报到。",
+    );
+    const bar = add("section");
+    add("label", "测试等级", bar).htmlFor = "rank";
+    const rank = select(
+      ["普通 +10%", "优质 +20%", "稀有 +35%", "史诗 +50%", "传奇 +80%"],
+      () => {},
+      bar,
+    );
+    rank.id = "rank";
+    add("small", "传奇天赋固定 +80%。", bar);
+    const msg = add("p");
+    msg.role = "alert";
+    let busy = false;
+    async function start(card) {
+      if (busy) return;
+      busy = true;
+      msg.textContent = "正在准备独立人生…";
+      try {
+        await launch(card);
+      } catch (e) {
+        busy = false;
+        msg.textContent = "开启失败：" + e.message;
+        msg.scrollIntoView();
+      }
+    }
+    const list = add("div");
+    list.className = "picker";
+    for (const t of talents.filter(trainingFor)) {
+      const a = trainingFor(t);
+      const n = btn(
+        "",
+        () =>
+          start([
+            t.id,
+            t.rarity_fixed ||
+              ["common", "uncommon", "rare", "epic", "legendary"][
+                rank.selectedIndex
+              ],
+          ]),
+        list,
+      );
+      n.dataset.id = t.id;
+      add("b", t.name + " · " + t.id, n);
+      add(
+        "small",
+        ({ craft: "18 岁上岗", research: "18 岁在读" }[a.id] || "8 岁") +
+          " · " +
+          a.name +
+          (t.rarity_fixed ? " · 传奇" : ""),
+        n,
+      );
+    }
+    add("h2", "组合测试 · 隐藏觉醒");
     add(
       "p",
-      "8岁 · 普通学习、优质绘画、隐藏稀有数学。进入成长页执行训练。数学完成三个不同年度后觉醒，第四次开始加成。独立 IndexedDB，不改普通存档。",
+      "8岁 · 普通学习、优质绘画、隐藏稀有数学。数学连续练习三年后觉醒，第四次开始加成。",
     );
-    btn("开启独立测试档", launch);
+    btn("开启独立测试档", () => start());
   },
   天赋验证: () => {
     add("h2", "绘画天赋 · 仅限隔离夹具");
@@ -273,4 +330,10 @@ for (const [label, fn] of Object.entries({
     nav,
   );
 }
-nav.firstChild.click();
+if (location.hash === "#train") {
+  document.querySelector("header").hidden = true;
+  nav.style.display = "none";
+  Array.from(nav.children)
+    .find((n) => n.textContent === "培养试玩")
+    .click();
+} else nav.firstChild.click();

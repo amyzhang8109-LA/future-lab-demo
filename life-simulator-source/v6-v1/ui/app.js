@@ -1391,6 +1391,12 @@ async function memories(root) {
 function cultivation(root) {
   const panel = card("天赋培养", root);
   panel.className = "cultivate";
+  if (qa)
+    button(
+      "重新选择天赋 · 19 项",
+      () => (location.href = "./lab/?version=007b#train"),
+      panel,
+    );
   add(
     "small",
     "同一行动每年一次。当前可用 " +
@@ -1690,6 +1696,8 @@ if (saved) {
 } else if (
   qa &&
   (s = await db.load(localStorage.getItem(lastKey) || "missing"))
-)
+) {
+  if (new URLSearchParams(location.search).get("view") === "train")
+    tab = "成长";
   render();
-else home();
+} else home();

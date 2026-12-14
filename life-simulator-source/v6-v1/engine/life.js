@@ -1,3 +1,4 @@
+import {advance} from "../domain/project.js";
 import {decision} from "../domain/atlas.js";
 import { recordLinks } from "../domain/links.js";
 import {
@@ -171,6 +172,7 @@ function apply(s, type, p, emit) {
     case "CANCEL_PLAN":
     case "EXEC_PLAN":
       return planChange(s, type, p, emit, (t, x, e) => apply(s, t, x, e));
+    case "PROJECT008": return advance(s,p,emit);
     case "DECLINE_PATH": return decision(s,p,emit);
     case "ACTIVITY": {
       const snapshot = stats(s);

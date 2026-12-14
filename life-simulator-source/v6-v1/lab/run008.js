@@ -6,7 +6,7 @@ import {routes} from "../domain/routes.js"
 import {choices} from "../domain/activity.js"
 export function defaults(id){
  const t=ts[id],a=routes[id]?.action
- const age=Math.max(t.age[0],t.legacy[0],["craft","research"].includes(a)?18:8)
+ const age=Math.max(/^T03|^T040|^T04|^L003/.test(id)?18:0,t.age[0],t.legacy[0],["craft","research"].includes(a)?18:8)
  return {age,birth:1980,rank:"uncommon"}
 }
 export async function run(id,options=defaults(id),on=true,key="trial"){
@@ -19,11 +19,13 @@ export async function run(id,options=defaults(id),on=true,key="trial"){
  await g.call("CREATE",{...randomLife(15),birthYear:birth,startAge:Math.min(18,age),name:"小禾"})
  state.person.talents=[]
  while(state.year<birth+age)await g.call("YEAR",{period:state.year})
- if(age===18&&["research","craft"].includes(routes[id]?.action)){
- const offer=await trial(g,routes[id].action==="craft"?"job":"school")
+ if(age===18&&(["research","craft"].includes(routes[id]?.action)||["T041","T045","T049","L004"].includes(id))){
+ const offer=await trial(g,routes[id].action==="research"?"school":"job")
  await g.call("ACCEPT",{id:offer.id});await g.call("REPORT",{id:offer.id})
  }
  state.qaOnly=true;state.lab008=id
+ const kind= ["T031","T035","T039","T040","L003"].includes(id)?"order":["T041","T045","T049","L004"].includes(id)?"team":/^T05[1-9]|^T060|^L005/.test(id)?"tech":null
+ if(kind)state.testIssuer={id:"QA-workshop",kind,scope:state.job?.id,consent:options.consent!==false,guardian:options.guardian!==false,units:3,sets:2,budget:3}
  const level=id.startsWith('L')?'legendary':rank
  state.person.talents=on?[{id,name:t.name,rank:level,grade:"测试 · "+["普通","优质","稀有","史诗","传奇"][ranks.indexOf(level)]}]:[]
  g.do=(action=routes[id]?.action)=>g.call("ACTIVITY",{id:action,period:state.year})

@@ -1,0 +1,3251 @@
+{
+  "version": "1.2-batch11",
+  "source": "bbbee608f874de111bd9e5f7291c01748da4c138",
+  "status": "approved_product_direction_pending_binding",
+  "approval": "用户提交21项全部确认，并要求暂停L011-L020优先开发110项",
+  "mechanisms": [
+    {
+      "id": "M76",
+      "name": "传奇成长里程碑机制",
+      "rule": "五阶段实际成果证据"
+    },
+    {
+      "id": "M77",
+      "name": "卓越学术发展机制",
+      "rule": "实际学习成果、导师意愿、研究证据"
+    },
+    {
+      "id": "M78",
+      "name": "时代产业影响机制",
+      "rule": "当年地区历史资格、真实市场验证"
+    },
+    {
+      "id": "M79",
+      "name": "商业模式创造机制",
+      "rule": "实际交易、成本、资金、资格、现金流"
+    },
+    {
+      "id": "M80",
+      "name": "卓越组织传承机制",
+      "rule": "真实任命、NPC同意、权限、绩效及监督"
+    },
+    {
+      "id": "M81",
+      "name": "原创科技成果机制",
+      "rule": "研究问题、实验、原型、验证、资格、交付逐阶段证据"
+    },
+    {
+      "id": "M82",
+      "name": "传奇危机重建机制",
+      "rule": "真实危机ID、既有积累、实际损失、每危机一次评估"
+    },
+    {
+      "id": "M83",
+      "name": "晚年事业创造机制",
+      "rule": "既有技能、作品、实际资源及需求"
+    },
+    {
+      "id": "M84",
+      "name": "多领域创新融合机制",
+      "rule": "多个独立能力证据及项目验证，三领域组合候选"
+    },
+    {
+      "id": "M85",
+      "name": "长期贵人与大师传承机制",
+      "rule": "NPC关系与工艺成果独立子模块"
+    }
+  ],
+  "records": [
+    {
+      "id": "L001",
+      "name": "百年一遇",
+      "legacy": {
+        "id": "L001",
+        "name": "百年一遇",
+        "kind": "legendary_special",
+        "tag": "study",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "study",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "study",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT001",
+          "ACT006",
+          "ACT007",
+          "ACT008",
+          "ACT009",
+          "ACT010"
+        ],
+        "legacy_path_ids": [
+          "PATH-01"
+        ],
+        "binding": {
+          "action_id": "homework",
+          "status": "existing_action_to_verify",
+          "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+          "effect": "positive matching growth delta only"
+        },
+        "status": "implementation_candidate",
+        "reason": null,
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        3,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "growth_multiplier",
+      "mechanisms": [
+        "M76",
+        "M77"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "突出学习",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "专项成果",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "独立研究",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "原创成果",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "学术体系",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L001-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "认知启蒙",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "高挑战学习",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "独特解题研究",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "青少年科研",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "高阶学术活动",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业研究",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "独立研究问题",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "原创方向",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E009",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E009",
+          "age": [
+            46,
+            60
+          ],
+          "action": "研究团队",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L001-E010",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L001-E010",
+          "age": [
+            61,
+            null
+          ],
+          "action": "学术传承",
+          "guard": "实际学习成果、导师意愿、研究证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L002",
+      "name": "时代弄潮儿",
+      "legacy": {
+        "id": "L002",
+        "name": "时代弄潮儿",
+        "kind": "legendary_special",
+        "tag": "trend",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "trend",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "trend",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT021",
+          "ACT025"
+        ],
+        "legacy_path_ids": [
+          "PATH-04",
+          "PATH-05",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        12,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "opportunity_weight",
+      "mechanisms": [
+        "M76",
+        "M78"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "趋势线索",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "产业实践",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "新型业务",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "行业创新",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "长期影响",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L002-E001",
+          "age": [
+            12,
+            14
+          ],
+          "action": "社会技术观察",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L002-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L002-E002",
+          "age": [
+            15,
+            17
+          ],
+          "action": "新兴学习方向",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L002-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L002-E003",
+          "age": [
+            18,
+            22
+          ],
+          "action": "产业实践",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L002-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L002-E004",
+          "age": [
+            23,
+            30
+          ],
+          "action": "早期产业机会",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L002-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L002-E005",
+          "age": [
+            31,
+            40
+          ],
+          "action": "新型业务",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L002-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L002-E006",
+          "age": [
+            41,
+            50
+          ],
+          "action": "行业创新",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L002-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L002-E007",
+          "age": [
+            51,
+            60
+          ],
+          "action": "下一轮产业研究",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L002-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L002-E008",
+          "age": [
+            61,
+            null
+          ],
+          "action": "产业传承",
+          "guard": "当年地区历史资格、真实市场验证",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L003",
+      "name": "商业奇才",
+      "legacy": {
+        "id": "L003",
+        "name": "商业奇才",
+        "kind": "legendary_special",
+        "tag": "business",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "business",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "business",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT025",
+          "ACT027",
+          "ACT071"
+        ],
+        "legacy_path_ids": [
+          "PATH-04"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        6,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "opportunity_weight",
+      "mechanisms": [
+        "M76",
+        "M79"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "第一笔收入",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "经营项目",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "独立企业",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "商业体系",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "企业传承",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L003-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "身边需求",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "适龄交换服务",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "合作项目",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "适龄商业验证",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "持续经营模式",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "正式企业",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E007",
+          "age": [
+            31,
+            40
+          ],
+          "action": "复制模式",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E008",
+          "age": [
+            41,
+            50
+          ],
+          "action": "多业务体系",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E009",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E009",
+          "age": [
+            51,
+            60
+          ],
+          "action": "新业务投资",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L003-E010",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L003-E010",
+          "age": [
+            61,
+            null
+          ],
+          "action": "治理传承",
+          "guard": "实际交易、成本、资金、资格、现金流",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L004",
+      "name": "天生领袖",
+      "legacy": {
+        "id": "L004",
+        "name": "天生领袖",
+        "kind": "legendary_special",
+        "tag": "lead",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "lead",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "lead",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT016",
+          "ACT020",
+          "ACT047"
+        ],
+        "legacy_path_ids": [
+          "PATH-02"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        5,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "growth_multiplier",
+      "mechanisms": [
+        "M76",
+        "M80"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "集体活动",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "团队项目",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "独立组织",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "管理体系",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "组织传承",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L004-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "伙伴活动",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "学习小组",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "集体项目",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "学生团队",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "复杂活动",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "学生组织",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "专业团队",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "多层组织",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E009",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E009",
+          "age": [
+            46,
+            60
+          ],
+          "action": "培养管理者",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L004-E010",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L004-E010",
+          "age": [
+            61,
+            null
+          ],
+          "action": "组织传承",
+          "guard": "真实任命、NPC同意、权限、绩效及监督",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L005",
+      "name": "科技先驱",
+      "legacy": {
+        "id": "L005",
+        "name": "科技先驱",
+        "kind": "legendary_special",
+        "tag": "technology",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "technology",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "technology",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT011",
+          "ACT055",
+          "ACT056"
+        ],
+        "legacy_path_ids": [
+          "PATH-03"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        6,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "growth_multiplier",
+      "mechanisms": [
+        "M76",
+        "M81"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "科学作品",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "技术原型",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "独立研发",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "技术应用",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "科技影响",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L005-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "科学作品",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "科学问题",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "创新原型",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "专业指导",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "研发项目",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "独立研发",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E007",
+          "age": [
+            31,
+            40
+          ],
+          "action": "技术产品化",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E008",
+          "age": [
+            41,
+            50
+          ],
+          "action": "技术体系",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E009",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E009",
+          "age": [
+            51,
+            60
+          ],
+          "action": "下一代技术",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L005-E010",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L005-E010",
+          "age": [
+            61,
+            null
+          ],
+          "action": "技术传承",
+          "guard": "研究问题、实验、原型、验证、资格、交付逐阶段证据",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L006",
+      "name": "绝处逢生",
+      "legacy": {
+        "id": "L006",
+        "name": "绝处逢生",
+        "kind": "legendary_special",
+        "tag": "recovery",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "recovery",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "recovery",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT024",
+          "ACT032",
+          "ACT065"
+        ],
+        "legacy_path_ids": [
+          "PATH-09",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        6,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "opportunity_weight",
+      "mechanisms": [
+        "M76",
+        "M82"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "挫折应对",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "有效复盘",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "实际转型",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "事业重建",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "持续恢复",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L006-E001",
+          "age": [
+            6,
+            8
+          ],
+          "action": "兴趣挫折",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E002",
+          "age": [
+            9,
+            11
+          ],
+          "action": "比赛失败",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E003",
+          "age": [
+            12,
+            14
+          ],
+          "action": "环境变化",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E004",
+          "age": [
+            15,
+            17
+          ],
+          "action": "升学失败",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E005",
+          "age": [
+            18,
+            22
+          ],
+          "action": "求职受阻",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E006",
+          "age": [
+            23,
+            30
+          ],
+          "action": "创业职业失败",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E007",
+          "age": [
+            31,
+            45
+          ],
+          "action": "重大经济危机",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E008",
+          "age": [
+            46,
+            60
+          ],
+          "action": "事业终止",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L006-E009",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L006-E009",
+          "age": [
+            61,
+            null
+          ],
+          "action": "生活变化",
+          "guard": "真实危机ID、既有积累、实际损失、每危机一次评估",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留全部真实损失与债务，禁止同危机重复评估",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L007",
+      "name": "晚年新星",
+      "legacy": {
+        "id": "L007",
+        "name": "晚年新星",
+        "kind": "legendary_special",
+        "tag": "late_learning",
+        "age": [
+          40,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "late_learning",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "late_learning",
+          "successful_distinct_actions": 3,
+          "min_age": 40
+        },
+        "legacy_action_ids": [
+          "ACT065"
+        ],
+        "legacy_path_ids": [
+          "PATH-09",
+          "PATH-10"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        40,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "opportunity_weight",
+      "mechanisms": [
+        "M76",
+        "M83"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "新方向",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "新作品",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "第二事业",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "专业品牌",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "晚年贡献",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L007-E001",
+          "age": [
+            40,
+            44
+          ],
+          "action": "第二方向",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L007-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L007-E002",
+          "age": [
+            45,
+            49
+          ],
+          "action": "独立作品",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L007-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L007-E003",
+          "age": [
+            50,
+            54
+          ],
+          "action": "第二事业",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L007-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L007-E004",
+          "age": [
+            55,
+            59
+          ],
+          "action": "专业品牌",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L007-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L007-E005",
+          "age": [
+            60,
+            64
+          ],
+          "action": "长期体系",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L007-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L007-E006",
+          "age": [
+            65,
+            69
+          ],
+          "action": "拓展事业",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L007-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L007-E007",
+          "age": [
+            70,
+            79
+          ],
+          "action": "适龄事业",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L007-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L007-E008",
+          "age": [
+            80,
+            null
+          ],
+          "action": "持续创作传承",
+          "guard": "既有技能、作品、实际资源及需求",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L008",
+      "name": "跨界天才",
+      "legacy": {
+        "id": "L008",
+        "name": "跨界天才",
+        "kind": "legendary_special",
+        "tag": "transfer",
+        "age": [
+          16,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "transfer",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "transfer",
+          "successful_distinct_actions": 3,
+          "min_age": 16
+        },
+        "legacy_action_ids": [
+          "ACT002",
+          "ACT014",
+          "ACT050"
+        ],
+        "legacy_path_ids": [
+          "PATH-02"
+        ],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        8,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "opportunity_weight",
+      "mechanisms": [
+        "M76",
+        "M84"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "多领域兴趣",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "跨界作品",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "创新项目",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "复合事业",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "独特体系",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L008-E001",
+          "age": [
+            8,
+            11
+          ],
+          "action": "兴趣组合",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L008-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L008-E002",
+          "age": [
+            12,
+            14
+          ],
+          "action": "跨学科项目",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L008-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L008-E003",
+          "age": [
+            15,
+            17
+          ],
+          "action": "专业组合",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L008-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L008-E004",
+          "age": [
+            18,
+            22
+          ],
+          "action": "跨专业研究",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L008-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L008-E005",
+          "age": [
+            23,
+            30
+          ],
+          "action": "跨界产品",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L008-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L008-E006",
+          "age": [
+            31,
+            45
+          ],
+          "action": "复合事业",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L008-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L008-E007",
+          "age": [
+            46,
+            60
+          ],
+          "action": "多行业融合",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L008-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L008-E008",
+          "age": [
+            61,
+            null
+          ],
+          "action": "知识传承",
+          "guard": "多个独立能力证据及项目验证，三领域组合候选",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L009",
+      "name": "贵人缘",
+      "legacy": {
+        "id": "L009",
+        "name": "贵人缘",
+        "kind": "legendary_special",
+        "tag": "introduction",
+        "age": [
+          12,
+          null
+        ],
+        "channel": "opportunity_weight",
+        "stack_group": "introduction",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "introduction",
+          "successful_distinct_actions": 3,
+          "min_age": 12
+        },
+        "legacy_action_ids": [
+          "ACT046"
+        ],
+        "legacy_path_ids": [],
+        "binding": null,
+        "status": "deferred",
+        "reason": "对应正式行动待后续数据库",
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        3,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "opportunity_weight",
+      "mechanisms": [
+        "M76",
+        "M85"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "真实指导",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "长期关系",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "重要合作",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "人才网络",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "双向传承",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L009-E001",
+          "age": [
+            3,
+            5
+          ],
+          "action": "启蒙老师",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "长辈指导",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "专业导师",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "长期关系",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "学习推荐",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "职业导师",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "合作伙伴",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "新合作",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E009",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E009",
+          "age": [
+            46,
+            60
+          ],
+          "action": "旧关系支持",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L009-E010",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L009-E010",
+          "age": [
+            61,
+            null
+          ],
+          "action": "帮助他人",
+          "guard": "NPC独立意愿、真实关系历史、资源及权限",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "L010",
+      "name": "传奇匠人",
+      "legacy": {
+        "id": "L010",
+        "name": "传奇匠人",
+        "kind": "legendary_special",
+        "tag": "craft",
+        "age": [
+          6,
+          null
+        ],
+        "channel": "growth_multiplier",
+        "stack_group": "craft",
+        "rarity_fixed": "legendary",
+        "draw_eligible": true,
+        "hidden_eligible": true,
+        "awakening": {
+          "activity_tag": "craft",
+          "successful_distinct_actions": 3,
+          "min_age": 6
+        },
+        "legacy_action_ids": [
+          "ACT011",
+          "ACT054",
+          "ACT059"
+        ],
+        "legacy_path_ids": [
+          "PATH-03",
+          "PATH-11"
+        ],
+        "binding": {
+          "action_id": "craft",
+          "status": "existing_action_to_verify",
+          "guard": "age, era, actual action eligibility, resources, matching subtype, active talent",
+          "effect": "positive matching growth delta only"
+        },
+        "status": "implementation_candidate",
+        "reason": null,
+        "downstream": "真实成长证据→资格重审→条件机会；不得直接发放成就"
+      },
+      "age": [
+        5,
+        null
+      ],
+      "rarity_fixed": "legendary",
+      "channel": "growth_multiplier",
+      "mechanisms": [
+        "M76",
+        "M85"
+      ],
+      "milestones": [
+        {
+          "stage": 1,
+          "name": "初次作品",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 2,
+          "name": "专业技艺",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 3,
+          "name": "个人风格",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 4,
+          "name": "代表作品",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        },
+        {
+          "stage": 5,
+          "name": "工艺传承",
+          "requires": "真实成果ID及结算凭证，不按年龄自动升级"
+        }
+      ],
+      "events": [
+        {
+          "id": "TAL-L010-E001",
+          "age": [
+            5,
+            5
+          ],
+          "action": "简单作品",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E002",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E002",
+          "age": [
+            6,
+            8
+          ],
+          "action": "特色作品",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E003",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E003",
+          "age": [
+            9,
+            11
+          ],
+          "action": "工艺指导",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E004",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E004",
+          "age": [
+            12,
+            14
+          ],
+          "action": "复杂作品",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E005",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E005",
+          "age": [
+            15,
+            17
+          ],
+          "action": "专业培养",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E006",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E006",
+          "age": [
+            18,
+            22
+          ],
+          "action": "专业工艺",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E007",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E007",
+          "age": [
+            23,
+            30
+          ],
+          "action": "个人风格",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E008",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E008",
+          "age": [
+            31,
+            45
+          ],
+          "action": "代表作",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E009",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E009",
+          "age": [
+            46,
+            60
+          ],
+          "action": "独特工艺体系",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": "TAL-L010-E010",
+          "execution_enabled": false
+        },
+        {
+          "id": "TAL-L010-E010",
+          "age": [
+            61,
+            null
+          ],
+          "action": "人才传承",
+          "guard": "材料、时间、质量、所有权、实际交易及到账",
+          "choices": [
+            "执行",
+            "调整",
+            "拒绝"
+          ],
+          "cost": "实际统一时间及费用，参数待平衡",
+          "outcomes": {
+            "success": "实际成果凭证，独立状态结算及后续候选重审",
+            "partial": "保留阶段成果及实际成本",
+            "failure": "保留成本和失败记录，允许复盘及替代路线",
+            "blocked": "不提交",
+            "decline": "未投入不扣减"
+          },
+          "expiry": "资格、窗口、资源、意愿变化重审",
+          "next_candidate": null,
+          "execution_enabled": false
+        }
+      ]
+    }
+  ],
+  "UI08": {
+    "fields": [
+      "talent_id",
+      "milestone_evidence",
+      "actual_assets",
+      "actual_income",
+      "impact_evidence",
+      "failed_projects",
+      "abandoned_goals"
+    ],
+    "rules": "真实凭证，独立账本，不重复计数"
+  },
+  "combinations": [
+    [
+      "L001",
+      "L005"
+    ],
+    [
+      "L002",
+      "L003"
+    ],
+    [
+      "L003",
+      "L004"
+    ],
+    [
+      "L005",
+      "L008"
+    ],
+    [
+      "L006",
+      "L007"
+    ],
+    [
+      "L009",
+      "L004"
+    ],
+    [
+      "L010",
+      "L003"
+    ],
+    [
+      "L010",
+      "L005"
+    ],
+    [
+      "L001",
+      "L008"
+    ],
+    [
+      "L007",
+      "L010"
+    ]
+  ],
+  "examples": {
+    "learning": {
+      "baseline_hours": 10,
+      "legendary_multiplier": 0.2,
+      "pending_balance": true
+    },
+    "business": {
+      "stores": 5,
+      "revenue_per_store": 100,
+      "cost_per_store": 80,
+      "central_cost": 30,
+      "investment_per_store": 25,
+      "unit": "万元",
+      "illustrative": true
+    },
+    "crisis": {
+      "cash": 50000,
+      "debt": 800000,
+      "experience_years": 25,
+      "contacts": 18,
+      "illustrative": true
+    },
+    "craft": {
+      "material": 500,
+      "hours": 40,
+      "time_value": 50,
+      "price": 5000,
+      "quality": 85,
+      "illustrative": true
+    }
+  },
+  "tests": [
+    "LT-01",
+    "LT-02",
+    "LT-03",
+    "LT-04",
+    "LT-05",
+    "LT-06",
+    "LT-07",
+    "LT-08",
+    "LT-09",
+    "LT-10",
+    "LT-11",
+    "LT-12",
+    "LT-13",
+    "LT-14",
+    "LT-15",
+    "LT-16",
+    "LT-17"
+  ],
+  "execution_enabled": false
+}

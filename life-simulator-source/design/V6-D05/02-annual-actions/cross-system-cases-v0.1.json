@@ -1,0 +1,253 @@
+{
+  "version": "0.1",
+  "status": "DRAFT_EXECUTION_DISABLED",
+  "cases": [
+    {
+      "id": "C01",
+      "title": "幼年照护",
+      "nodes": [
+        "guardian_available",
+        "home_action",
+        "family_ledger_if_cost",
+        "early_experience_receipt",
+        "age6_review"
+      ],
+      "negative": [
+        "guardian_unavailable:no_execution",
+        "source_invalid:no_maturation"
+      ],
+      "existing": "activity.js home-*; exact age action mapping pending",
+      "edges": [
+        {
+          "source": "guardian_available",
+          "target": "home_action",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "home_action",
+          "target": "family_ledger_if_cost",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "family_ledger_if_cost",
+          "target": "early_experience_receipt",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "early_experience_receipt",
+          "target": "age6_review",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        }
+      ],
+      "note": "Ordered review checkpoints, not automatic transition; alternatives require explicit branch binding."
+    },
+    {
+      "id": "C02",
+      "title": "数学天赋时间红利",
+      "nodes": [
+        "T001_eligible",
+        "homework_quote",
+        "actual_reservation",
+        "remaining_time",
+        "draw_quote",
+        "draw_receipt",
+        "challenge_candidate"
+      ],
+      "negative": [
+        "insufficient_time:block",
+        "no_double_bonus",
+        "no_automatic_award"
+      ],
+      "existing": "activity.js homework/draw; story/learning.js T001; exact quote runtime pending",
+      "edges": [
+        {
+          "source": "T001_eligible",
+          "target": "homework_quote",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "homework_quote",
+          "target": "actual_reservation",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "actual_reservation",
+          "target": "remaining_time",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "remaining_time",
+          "target": "draw_quote",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "draw_quote",
+          "target": "draw_receipt",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "draw_receipt",
+          "target": "challenge_candidate",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        }
+      ],
+      "note": "Ordered review checkpoints, not automatic transition; alternatives require explicit branch binding."
+    },
+    {
+      "id": "C03",
+      "title": "儿童商业实践",
+      "nodes": [
+        "survey",
+        "guardian_permission",
+        "invest_or_help",
+        "delivery",
+        "acceptance",
+        "receivable",
+        "cross_year_collection",
+        "resale_candidate"
+      ],
+      "negative": [
+        "refused:no_invest",
+        "partial:actual_delivery_only",
+        "duplicate_collect:block",
+        "expiry:preserve_accepted_claim"
+      ],
+      "existing": "story/business.js T031/L003; PR4 label fix unmerged",
+      "edges": [
+        {
+          "source": "survey",
+          "target": "guardian_permission",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "guardian_permission",
+          "target": "invest_or_help",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "invest_or_help",
+          "target": "delivery",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "delivery",
+          "target": "acceptance",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "acceptance",
+          "target": "receivable",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "receivable",
+          "target": "cross_year_collection",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "cross_year_collection",
+          "target": "resale_candidate",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        }
+      ],
+      "note": "Ordered review checkpoints, not automatic transition; alternatives require explicit branch binding."
+    },
+    {
+      "id": "C04",
+      "title": "升学就业分流",
+      "nodes": [
+        "prepare",
+        "practice_receipt",
+        "fictional_application",
+        "challenge",
+        "offer",
+        "accept",
+        "report",
+        "study_or_work",
+        "graduate_or_wage_due",
+        "payment_if_work"
+      ],
+      "negative": [
+        "failed_challenge:no_offer",
+        "expired_offer:block",
+        "no_graduation_before_requirements",
+        "no_cash_before_payment"
+      ],
+      "existing": "opportunity.js/path.js/economy.js; fictional qualification only",
+      "edges": [
+        {
+          "source": "prepare",
+          "target": "practice_receipt",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "practice_receipt",
+          "target": "fictional_application",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "fictional_application",
+          "target": "challenge",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "challenge",
+          "target": "offer",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "offer",
+          "target": "accept",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "accept",
+          "target": "report",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "report",
+          "target": "study_or_work",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "study_or_work",
+          "target": "graduate_or_wage_due",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        },
+        {
+          "source": "graduate_or_wage_due",
+          "target": "payment_if_work",
+          "condition": "verified predecessor evidence AND target-specific guard; not sufficient by itself",
+          "execution_enabled": false
+        }
+      ],
+      "note": "Ordered review checkpoints, not automatic transition; alternatives require explicit branch binding."
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+failed.py 7
+passed.py 0
+PASS mixed run exited 1, both logs retained, all-pass run exited 0

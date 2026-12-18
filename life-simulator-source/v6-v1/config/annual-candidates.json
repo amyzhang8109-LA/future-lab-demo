@@ -1,0 +1,5850 @@
+{
+  "source": "02-annual-actions/annual-action-spec-v0.3.json",
+  "actions": [
+    {
+      "action_id": "D02-C-care-1",
+      "name": "亲子阅读",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_available",
+        "guardian_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "guardian",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "阅读互动记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-care-2",
+      "name": "语言互动",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_available",
+        "guardian_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "guardian",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "语言互动记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-care-3",
+      "name": "户外探索",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_available",
+        "guardian_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "guardian",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "探索记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-care-4",
+      "name": "日常照护",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_available",
+        "guardian_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "guardian",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "照护记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-play-1",
+      "name": "积木搭建",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_arrangement",
+        "materials_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "搭建作品",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-play-2",
+      "name": "绘画启蒙",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_arrangement",
+        "materials_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "draw",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "绘画作品",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "draw"
+    },
+    {
+      "action_id": "D02-C-play-3",
+      "name": "音乐启蒙",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_arrangement",
+        "materials_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "节奏练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-play-4",
+      "name": "同伴游戏",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_arrangement",
+        "materials_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "同伴互动记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-study-1",
+      "name": "课后练习",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "homework",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "学习练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "homework"
+    },
+    {
+      "action_id": "D02-C-study-2",
+      "name": "数学训练",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "talent-math",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "数学练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "talent-math"
+    },
+    {
+      "action_id": "D02-C-study-3",
+      "name": "阅读训练",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "talent-reading",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "阅读练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "talent-reading"
+    },
+    {
+      "action_id": "D02-C-study-4",
+      "name": "语言练习",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "talent-language",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "语言练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "talent-language"
+    },
+    {
+      "action_id": "D02-C-sport-1",
+      "name": "跑步训练",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "venue_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "run",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "跑步记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "run"
+    },
+    {
+      "action_id": "D02-C-sport-2",
+      "name": "球类练习",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "venue_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "球类练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-sport-3",
+      "name": "体能恢复",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "venue_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "恢复活动记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-sport-4",
+      "name": "运动测验",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "venue_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "测验成绩记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-trade-1",
+      "name": "需求调查",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_consent_if_minor",
+        "actual_demand"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "STORY009:T031:survey",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "需求调查记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "STORY009:T031:survey"
+    },
+    {
+      "action_id": "D02-C-trade-2",
+      "name": "免费帮助",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_consent_if_minor",
+        "actual_demand"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "STORY009:T031:help",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "服务记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "STORY009:T031:help"
+    },
+    {
+      "action_id": "D02-C-trade-3",
+      "name": "材料准备",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_consent_if_minor",
+        "actual_demand"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "材料清单",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-trade-4",
+      "name": "服务交付",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "guardian_consent_if_minor",
+        "actual_demand"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "STORY009:T031:deliver",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "交付验收记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "STORY009:T031:deliver"
+    },
+    {
+      "action_id": "D02-C-teen-1",
+      "name": "专项学习",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "专项练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-teen-2",
+      "name": "作品制作",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "作品记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-teen-3",
+      "name": "升学准备",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "申请准备记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-teen-4",
+      "name": "职业探索",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "learning_resource",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "职业调查记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-social-1",
+      "name": "同伴交流",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "npc_available",
+        "npc_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "互动记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-social-2",
+      "name": "社团合作",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "npc_available",
+        "npc_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "合作成果",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-social-3",
+      "name": "导师请教",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "npc_available",
+        "npc_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "指导记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-social-4",
+      "name": "志愿服务",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "npc_available",
+        "npc_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "服务记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-adult-1",
+      "name": "专业实践",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "qualification_if_application",
+        "employment_if_work"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "实践成果",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-adult-2",
+      "name": "求职准备",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "qualification_if_application",
+        "employment_if_work"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "求职材料",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-adult-3",
+      "name": "岗位申请",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "qualification_if_application",
+        "employment_if_work"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "申请回执",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-adult-4",
+      "name": "完成工作",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "qualification_if_application",
+        "employment_if_work"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": "WORK",
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": null,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "工作履历及工资义务",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "REUSE_REVIEW",
+      "semantic_reference": "WORK"
+    },
+    {
+      "action_id": "D02-C-independent-1",
+      "name": "生活预算",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "account_available",
+        "contract_if_transaction"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "预算方案",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-independent-2",
+      "name": "租住调查",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "account_available",
+        "contract_if_transaction"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "住房调查记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-independent-3",
+      "name": "储蓄规划",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "account_available",
+        "contract_if_transaction"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "储蓄方案",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-independent-4",
+      "name": "消费选择",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "account_available",
+        "contract_if_transaction"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "消费决策记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-career-1",
+      "name": "项目交付",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "employment_or_training"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "项目验收记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-career-2",
+      "name": "技能进修",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "employment_or_training"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "学习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-career-3",
+      "name": "岗位竞争",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "employment_or_training"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "考核记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-career-4",
+      "name": "转岗准备",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "employment_or_training"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "转岗准备记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-family-1",
+      "name": "家庭协商",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "family_relation",
+        "participant_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "协商记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-family-2",
+      "name": "共同预算",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "family_relation",
+        "participant_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "预算方案",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-family-3",
+      "name": "照护安排",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "family_relation",
+        "participant_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "照护安排记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-family-4",
+      "name": "家庭陪伴",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "family_relation",
+        "participant_consent"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "陪伴记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-business-1",
+      "name": "市场调查",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "legal_eligibility",
+        "actual_resources"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "市场调查记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-business-2",
+      "name": "合作洽谈",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "legal_eligibility",
+        "actual_resources"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "洽谈记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-business-3",
+      "name": "经营复盘",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "legal_eligibility",
+        "actual_resources"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "复盘报告",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-business-4",
+      "name": "项目经营",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "legal_eligibility",
+        "actual_resources"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": null,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "经营交易记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-midlife-1",
+      "name": "管理实践",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "role_or_collaboration"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "管理任务记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-midlife-2",
+      "name": "专业进修",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "role_or_collaboration"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "学习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-midlife-3",
+      "name": "职业转型准备",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "role_or_collaboration"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "转型方案",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-midlife-4",
+      "name": "团队指导",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "role_or_collaboration"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "指导记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-renew-1",
+      "name": "技能更新",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "resource_available",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "技能练习记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-renew-2",
+      "name": "职业复盘",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "resource_available",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "职业复盘报告",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-renew-3",
+      "name": "再就业准备",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "resource_available",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "求职准备记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-renew-4",
+      "name": "兴趣探索",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "resource_available",
+        "qualification_if_application"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "兴趣体验记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-health-1",
+      "name": "日常运动",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "resource_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "运动记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-health-2",
+      "name": "休息安排",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "resource_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "休息计划",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-health-3",
+      "name": "健康记录",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "resource_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "健康自述记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-health-4",
+      "name": "家庭照护",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "health_eligible",
+        "resource_available"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "照护记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-later-1",
+      "name": "继续工作",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "institutional_eligibility_if_retirement",
+        "npc_consent_if_guidance"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": null,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "工作履历",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-later-2",
+      "name": "退休资格核查",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "institutional_eligibility_if_retirement",
+        "npc_consent_if_guidance"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "资格核查记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-later-3",
+      "name": "经验整理",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "institutional_eligibility_if_retirement",
+        "npc_consent_if_guidance"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "经验文档",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-later-4",
+      "name": "指导后辈",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "institutional_eligibility_if_retirement",
+        "npc_consent_if_guidance"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "指导记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-legacy-1",
+      "name": "社区参与",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "participation_eligible"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "社区活动记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-legacy-2",
+      "name": "回忆录创作",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "participation_eligible"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "回忆录作品",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-legacy-3",
+      "name": "兴趣作品",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "participation_eligible"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 3,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "作品记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-legacy-4",
+      "name": "经验分享",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "participation_eligible"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "分享记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-travel-1",
+      "name": "旅行规划",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "transport_available",
+        "funding_if_travel"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "行程方案",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-travel-2",
+      "name": "探亲安排",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "transport_available",
+        "funding_if_travel"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 1,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "探亲计划",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-travel-3",
+      "name": "居住选择",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "transport_available",
+        "funding_if_travel"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "居住比较方案",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    },
+    {
+      "action_id": "D02-C-travel-4",
+      "name": "社区探索",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect",
+        "unknown_cost_blocks",
+        "expired_candidate_blocks",
+        "failure_retains_actual_cost",
+        "no_automatic_qualification"
+      ],
+      "guard_keys": [
+        "current_period",
+        "actor_authorized",
+        "resource_check",
+        "conflict_check",
+        "transport_available",
+        "funding_if_travel"
+      ],
+      "guard_binding_status": "UNBOUND",
+      "existing_handler_candidate": null,
+      "cost_policy": {
+        "time": "quote_existing_or_block",
+        "cash": "ledger_quote_or_block",
+        "unknown": "BLOCKED",
+        "preview_mutates": false
+      },
+      "branches": {
+        "SUCCESS": "commit verified action receipt and actual result",
+        "PARTIAL": "commit only verified completed portion",
+        "FAILED": "retain actual incurred costs and failure receipt",
+        "REFUSED": "retain only actual request costs if any",
+        "BLOCKED": "no mutation"
+      },
+      "causal_policy": {
+        "trigger": "verified receipt",
+        "target_status": "CANDIDATE_UNBOUND",
+        "automatic_reward": false,
+        "expiry": "explicit rule required",
+        "dedup": "source receipt + rule version + target"
+      },
+      "proposed_time": 2,
+      "time_actor": "player",
+      "time_status": "PROPOSED_NOT_APPROVED",
+      "specific_receipt": "社区调查记录",
+      "cash_policy": "no automatic transfer; actual transaction requires verified quote and payer/payee",
+      "delivery_scope": "CATALOG_ONLY",
+      "semantic_reference": null
+    }
+  ],
+  "contracts": [
+    {
+      "id": "GUARDIAN_EXPERIENCE",
+      "guard": "guardian availability and consent; actual care action",
+      "cost": "guardian time only; existing home quote",
+      "result": "experience receipt; no automatic skill",
+      "causal": "age6 review requires original receipt and available guardian",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PRACTICE_ARTIFACT",
+      "guard": "materials and actual task completion",
+      "cost": "existing quote or approved proposed points; materials separately",
+      "result": "artifact with author and source receipt",
+      "causal": "portfolio candidate requires artifact verification",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "LEARNING_PRACTICE",
+      "guard": "learning resource and completed exercise",
+      "cost": "existing learning quote and approved talent effect",
+      "result": "practice receipt; growth only via existing links",
+      "causal": "challenge candidate requires independent eligibility",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PHYSICAL_PRACTICE",
+      "guard": "health eligibility and actual exercise",
+      "cost": "existing time quote; no inferred health benefit",
+      "result": "training record",
+      "causal": "event candidate requires qualifying record and availability",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "BUSINESS_EXISTING_OR_BLOCK",
+      "guard": "actual demand, permission, valid order and domain eligibility",
+      "cost": "existing domain quote and ledger",
+      "result": "domain receipt only",
+      "causal": "accepted claim survives expiry; no duplicate collection",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PREPARATION",
+      "guard": "available resource and completed preparation task",
+      "cost": "approved time quote",
+      "result": "preparation record, no qualification",
+      "causal": "application requires independent qualification",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "NPC_INTERACTION",
+      "guard": "specific NPC available, willing, actual interaction",
+      "cost": "actor time and explicit consent",
+      "result": "interaction receipt; no generic trust increment",
+      "causal": "future cooperation rechecks NPC consent",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "CAREER_EXISTING_OR_BLOCK",
+      "guard": "actual qualification or employment, valid domain state",
+      "cost": "existing domain quote",
+      "result": "domain receipt only",
+      "causal": "offer/report/work/pay remain separate",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PLAN_ONLY",
+      "guard": "valid intent and editable plan",
+      "cost": "no execution cost",
+      "result": "plan only; no growth or actual transaction",
+      "causal": "execution requires separately confirmed action",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "WORK_PRACTICE",
+      "guard": "actual job or project authorization, completed task",
+      "cost": "existing work quote or approved practice quote",
+      "result": "task evidence; no automatic promotion or wages",
+      "causal": "career opportunity independently checks role and performance",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PERSONAL_RECORD",
+      "guard": "actual self report or completed activity",
+      "cost": "approved quote if actual activity; record alone no growth",
+      "result": "self report or activity receipt distinguished",
+      "causal": "no diagnosis or automatic health change",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    }
+  ],
+  "contract_references": [
+    {
+      "id": "D02-C-care-1",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-care-2",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-care-3",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-care-4",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-1",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-2",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": "draw",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-3",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-4",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-1",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "homework",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-2",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "talent-math",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-3",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "talent-reading",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-4",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "talent-language",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-1",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": "run",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-2",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-3",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-4",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-1",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": "STORY009:T031:survey",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-2",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": "STORY009:T031:help",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-3",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-4",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": "STORY009:T031:deliver",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-1",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-2",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-3",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-4",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-1",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-2",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-3",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-4",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-1",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-2",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-3",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-4",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": "WORK",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-1",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-2",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-3",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-4",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-1",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-2",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-3",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-4",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-1",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-2",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-3",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-4",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-1",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-2",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-3",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-4",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-1",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-2",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-3",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-4",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-1",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-2",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-3",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-4",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-1",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-2",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-3",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-4",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-1",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-2",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-3",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-4",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-1",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-2",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-3",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-4",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-1",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-2",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-3",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-4",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    }
+  ]
+}

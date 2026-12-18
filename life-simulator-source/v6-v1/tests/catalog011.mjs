@@ -75,3 +75,11 @@ assert(annualEntries(crowded).find(row=>row.id==="draw").reason);
 await assert.rejects(noTime.call("ACTIVITY",{period:crowded.year,id:"draw"}));
 assert.deepEqual(noTime.get(),crowded);
 console.log("PASS guardian availability, zero player time for household care, stale year, eligibility, time conflict");
+
+const {readFileSync}=await import("node:fs");
+const commandsFrom=file=>[...readFileSync(new URL(file,import.meta.url),"utf8").matchAll(/case "([A-Z0-9_]+)":/g)].map(hit=>hit[1]);
+const commandRows=[...new Set(catalog.static.map(row=>row.command)),...catalog.dynamic.map(row=>row.command),...catalog.controls.map(row=>row.command)];
+assert.deepEqual(commandRows.sort(),[...new Set([...commandsFrom("../engine/life.js"),...commandsFrom("../domain/path.js")])].sort());
+assert.equal(catalog.dynamic.filter(row=>row.realm==="qa008_only").length,6);
+assert(catalog.controls.some(row=>row.command==="QUIT"&&row.realm==="ordinary_conditional"));
+console.log("PASS exact dispatcher coverage, including QUIT and six QA-only commands");

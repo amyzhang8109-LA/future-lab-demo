@@ -30,31 +30,38 @@ talent-sports,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#acti
 talent-music,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
 talent-writing,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
 talent-memory,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
-,PLAN,,ordinary_conditional,domain/activity.js#activity,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,PLAN · 原处理器回执,005.js / browser005.py
-,EDIT_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,EDIT_PLAN · 原处理器回执,005.js / browser005.py
-,CANCEL_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,CANCEL_PLAN · 原处理器回执,005.js / browser005.py
-,EXEC_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,EXEC_PLAN · 原处理器回执,005.js / browser005.py
-,START,,ordinary_conditional,domain/opportunity.js#start,ui/app.js 三机构考核,17岁与1977年起，只能申请虚构机会，年度锁与考核状态,publish,START · 原处理器回执,browser006.py / legacy006.py
-,ANSWER,,ordinary_conditional,domain/opportunity.js#answer,ui/app.js 三机构考核,17岁与1977年起，只能申请虚构机会，年度锁与考核状态,publish,ANSWER · 原处理器回执,browser006.py / legacy006.py
-,PRACTICE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,6岁起，本年未准备,path / 人生规则配置,PRACTICE · 原处理器回执,core.test.js / 004.js
-,ACCEPT,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,本年有效录取，无岗位或在读,path / 人生规则配置,ACCEPT · 原处理器回执,core.test.js / 004.js
-,DECLINE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,本年待接受机会,path / 人生规则配置,DECLINE · 原处理器回执,core.test.js / 004.js
-,REPORT,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,本年待报到且无岗位或在读,path / 人生规则配置,REPORT · 原处理器回执,core.test.js / 004.js
-,STUDY,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,在读、本年未学习且学年未满,path / 人生规则配置,STUDY · 原处理器回执,core.test.js / 004.js
-,GRADUATE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,学年已满且下一年,path / 人生规则配置,GRADUATE · 原处理器回执,core.test.js / 004.js
-,ASK,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,6岁起、当年首次；答应与否取决于准备与家庭预留,path / 人生规则配置,ASK · 原处理器回执,core.test.js / 004.js
-,SUPPORT,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,当年已同意的学习资助、用途及金额匹配,path / 人生规则配置,SUPPORT · 原处理器回执,core.test.js / 004.js
-,CARE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,10岁起及原家庭条件,path / 人生规则配置,CARE · 原处理器回执,core.test.js / 004.js
-,WORK,,ordinary_conditional,domain/economy.js#work,ui/app.js 工作与工资,实际在岗工作、已确认的应付分期，PAY 防重,economy / 人生规则配置,WORK · 原处理器回执,core.test.js
-,PAY,,ordinary_conditional,domain/economy.js#pay,ui/app.js 工作与工资,实际在岗工作、已确认的应付分期，PAY 防重,economy / 人生规则配置,PAY · 原处理器回执,core.test.js
-,BUY,,ordinary_conditional,domain/market.js#trade,ui/app.js 资产,18岁起，股票1990及彩票1987起；当年购买限制、持仓与余额,exchange.price / marketRules,BUY · 原处理器回执,catalog011.mjs
-,SELL,,ordinary_conditional,domain/market.js#trade,ui/app.js 资产,18岁起，股票1990及彩票1987起；当年购买限制、持仓与余额,exchange.price / marketRules,SELL · 原处理器回执,catalog011.mjs
-,TICKET,,ordinary_conditional,domain/market.js#trade,ui/app.js 资产,18岁起，股票1990及彩票1987起；当年购买限制、持仓与余额,exchange.price / marketRules,TICKET · 原处理器回执,catalog011.mjs
-,PARTNER008,,qa008_only,domain/mentor.js#approach,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,PARTNER008 · 原处理器回执,mentor008.js
-,MENTOR008,,qa008_only,domain/mentor.js#mentor,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,MENTOR008 · 原处理器回执,mentor008.js
-,LESSON008,,qa008_only,domain/lesson.js#submit,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,LESSON008 · 原处理器回执,lesson008.js
-,REVIEW008,,qa008_only,domain/recovery.js#review,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,REVIEW008 · 原处理器回执,special008.js
-,DRILL008,,qa008_only,domain/practice.js#train,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,DRILL008 · 原处理器回执,drill008.js
-,PROJECT008,,qa008_only,domain/project.js#advance,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,PROJECT008 · 原处理器回执,project008.js
-,STORY009,,ordinary_conditional,domain/story/core.js#perform,ui/app.js 人生、成长及资产,当前节点、token、年度和资格；传奇以独立档已有证据验证,options,STORY009 · 原处理器回执,learn009.js / people009.js / trade009.js / browser009.py
-,DECLINE_PATH,,ordinary_conditional,domain/atlas.js#decision,ui/app.js paths008,匹配可放弃的既有机会,原展示，无新增报价,DECLINE_PATH · 原处理器回执,008.js
+,PLAN,,ordinary_conditional,domain/activity.js#activity,ui/app.js 计划输入,当前年度、合法文本，不重复,无,PLAN_ONLY,005.js / browser005.py
+,EDIT_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 编辑计划,未关闭计划；年度、旧文本和来源匹配；新文本合法且唯一,无,修改计划，关联原计划,005.js / browser005.py
+,CANCEL_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 取消计划,未关闭计划；年度、旧文本和来源匹配,无,取消计划，关联原计划,005.js / browser005.py
+,EXEC_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 执行计划,未关闭计划；年度、旧文本和来源匹配；无考核；重新匹配当前 ACTIVITY 或 WORK,suggest；沿用具体行动报价,原行动回执，关联计划证据,005.js / browser005.py
+,START,,ordinary_conditional,domain/opportunity.js#start,ui/app.js 申请三机构机会,publish 资格及年度锁，名额检查,使用原考核条款,报名与考核实例,browser006.py / legacy006.py
+,ANSWER,,ordinary_conditional,domain/opportunity.js#answer,ui/app.js 提交考核答案,当前考核、期限、题序、合法答案,沿用考核，无逐答独立报价,作答；末题记录成绩和结果,browser006.py / legacy006.py
+,PRACTICE,,ordinary_conditional,domain/path.js#path,ui/app.js 年度图书室或技能培训,6岁起，本年未准备,TIME-PRACTICE,练习与准备证据,core.test.js / 004.js
+,ACCEPT,,ordinary_conditional,domain/path.js#path,ui/app.js 接受机会,本年有效录取，无岗位或在读,无,待报到，关联录取,core.test.js / 004.js
+,DECLINE,,ordinary_conditional,domain/path.js#path,ui/app.js 放弃录取,本年待接受机会,无,放弃，释放名额,core.test.js / 004.js
+,REPORT,,ordinary_conditional,domain/path.js#path,ui/app.js 正式报到,本年待报到且无岗位或在读,无,报到及在读或岗位来源,core.test.js / 004.js
+,STUDY,,ordinary_conditional,domain/path.js#path,ui/app.js 完成本学年,在读、本年未学习且学年未满,TIME-FULL,完成学年，关联在读或前学年,core.test.js / 004.js
+,GRADUATE,,ordinary_conditional,domain/path.js#path,ui/app.js 领取毕业证,学年已满且下一年,无,毕业，关联报到及学年,core.test.js / 004.js
+,ASK,,ordinary_conditional,domain/path.js#path,ui/app.js 申请学习资助,6岁起、当年首次；答应与否取决于准备与家庭预留,无,同意或拒绝资助、当年范围,core.test.js / 004.js
+,SUPPORT,,ordinary_conditional,domain/path.js#path,ui/app.js 领取资助,当年已同意的学习资助、用途及金额匹配,已核准限额,实际到账，关联资助与准备,core.test.js / 004.js
+,CARE,,ordinary_conditional,domain/path.js#path,ui/app.js 陪母亲复诊,10岁起，本年未照护且时间足够,TIME-CARE,照护与关系变化,core.test.js / 004.js
+,WORK,,ordinary_conditional,domain/economy.js#work,ui/app.js 完成本期工作,在岗、同年未产生应付、期间匹配且时间足够,TIME-FULL；WAGE-DUE 为应付,工作、工资应付与分期,core.test.js
+,PAY,,ordinary_conditional,domain/economy.js#pay,ui/app.js 领取分期,真实雇主分期及应付匹配、未支付且不超额，雇主余额足够,分期金额，无时间报价,工资到账与 paymentInstanceId,core.test.js
+,BUY,,ordinary_conditional,domain/market.js#trade,ui/app.js 买入一股,18岁起，股票1990年起；当前年度未购买且余额足够,exchange.price,买入一股，成本与持仓,catalog011.mjs
+,SELL,,ordinary_conditional,domain/market.js#trade,ui/app.js 卖出,18岁起，股票1990年起；当前年度命令且持仓未售，对手余额足够,exchange.price,卖出回执、盈亏与持仓来源,catalog011.mjs
+,TICKET,,ordinary_conditional,domain/market.js#trade,ui/app.js 购买彩票,18岁起，彩票1987年起；当前年度未购买且余额足够,marketRules.cost,购买回执及票据,catalog011.mjs
+,PARTNER008,,qa008_only,domain/mentor.js#approach,ui/app.js 测试许可下社区劳动,qaOnly、lab008 和对应的前因 / 有效期,candidate；1点,同伴行动与原证据,mentor008.js
+,MENTOR008,,qa008_only,domain/mentor.js#mentor,ui/app.js 请父亲指导复习,qaOnly、lab008 和对应的前因 / 有效期,guidance；1点,指导完成与父亲证据,mentor008.js
+,LESSON008,,qa008_only,domain/lesson.js#submit,ui/app.js 练习提交或放弃,qaOnly、lab008 和对应的前因 / 有效期,lesson 原报价,练习结果或放弃,lesson008.js
+,REVIEW008,,qa008_only,domain/recovery.js#review,ui/app.js 失败复盘,qaOnly、lab008 和对应的前因 / 有效期,review 原报价,失败复盘，保留原损失,special008.js
+,DRILL008,,qa008_only,domain/practice.js#train,ui/app.js 专项活动或恢复,qaOnly、lab008 和对应的前因 / 有效期,practice 原报价,专项实践或恢复，关联来源,drill008.js
+,PROJECT008,,qa008_only,domain/project.js#advance,ui/app.js 项目执行、交付、收款或放弃,qaOnly、lab008 和对应的前因 / 有效期,project 原阶段报价,项目阶段结果与来源,project008.js
+,STORY009,,ordinary_conditional,domain/story/core.js#perform,ui/app.js 人生、成长及资产剧情,当前节点、token、年度和资格；传奇以独立档已有证据验证,options 的当前时间与资格,节点回执及后续因果,learn009.js / people009.js / trade009.js / browser009.py
+,DECLINE_PATH,,ordinary_conditional,domain/atlas.js#decision,ui/app.js 放弃这条建议,匹配可放弃的既有机会,无新增报价,放弃建议，关联来源,008.js
+,QUIT,控制命令,ordinary_conditional,engine/life.js#apply:QUIT,ui/app.js 退出挑战,存在当前考核；释放名额但保留年度互斥锁,无时间或资金报价,退出挑战，关联考核回执,browser006.py / browser005.py
+,CREATE,控制命令,ordinary_conditional,engine/life.js#apply:CREATE,ui/app.js 创建向导,合法创建参数与新人生ID,无时间或资金报价,开启人生,core.test.js / legacy009.py / browser004.py
+,NEXT,控制命令,ordinary_conditional,engine/life.js#apply:NEXT,ui/app.js 下一阶段,无进行中考核；末阶段结算年度,无独立报价；年度命令使用原结算,阶段回执,core.test.js / legacy009.py / browser004.py
+,YEAR,控制命令,ordinary_conditional,engine/life.js#apply:YEAR,ui/app.js 结算并进入下一年,无考核且当前年度匹配,无独立报价；年度命令使用原结算,推进至下一年并保留阶段回执,core.test.js / legacy009.py / browser004.py
+,WISH,控制命令,ordinary_conditional,engine/life.js#apply:WISH,ui/app.js 成长页更改愿望,当前年度及前值复核,无时间或资金报价,愿望变更,core.test.js / legacy009.py / browser004.py
+,FORK,控制命令,ordinary_conditional,engine/life.js#apply:FORK,ui/app.js 回忆页从此刻分叉,新ID、父档存在且版本匹配,无时间或资金报价,分叉及父档引用,core.test.js / legacy009.py / browser004.py
+,UPGRADE009,控制命令,ordinary_conditional,engine/life.js#apply:UPGRADE009,ui/app.js 回忆页创建升级副本,旧普通档、父版本匹配、目标ID未占用,无时间或资金报价,升级副本及来源引用,core.test.js / legacy009.py / browser004.py

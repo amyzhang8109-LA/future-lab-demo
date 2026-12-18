@@ -1,0 +1,60 @@
+id,command,category,realm,handler,ui,guard,quote,receipt,evidence
+home-0-0,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,0岁，每年一次家庭决定；father 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-0-1,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,0岁，每年一次家庭决定；father 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-1-0,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,1岁，每年一次家庭决定；mother 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-1-1,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,1岁，每年一次家庭决定；mother 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-2-0,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,2岁，每年一次家庭决定；father 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-2-1,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,2岁，每年一次家庭决定；mother 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-3-0,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,3岁，每年一次家庭决定；mother 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-3-1,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,3岁，每年一次家庭决定；father 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-4-0,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,4岁，每年一次家庭决定；mother 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-4-1,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,4岁，每年一次家庭决定；father 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-5-0,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,5岁，每年一次家庭决定；father 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+home-5-1,ACTIVITY,家庭照护,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,5岁，每年一次家庭决定；mother 可用；家庭预留与雇主余额,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / ux.js
+chores,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+father,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+draw,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+run,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+shop,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，个人余额；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+play,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6–11岁；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+community,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,12岁起；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+craft,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起且有岗位；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+research,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起且无岗位并在读；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+homework,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6–14岁，无岗位及在读；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+prepare,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,15岁起，无岗位及在读；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+siblings,ACTIVITY,日常行动,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起且有兄弟姐妹；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 005.js / 007.js
+talent-math,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
+talent-reading,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
+talent-language,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
+talent-sports,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
+talent-music,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
+talent-writing,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
+talent-memory,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#activity,ui/app.js 年度行动,6岁起，年份至少1950；本年未做且时间足够,domain/activity.js#choices,ACTIVITY · detail.actionName/actor/time/cash,catalog011.mjs / 007.js
+,PLAN,,ordinary_conditional,domain/activity.js#activity,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,PLAN · 原处理器回执,005.js / browser005.py
+,EDIT_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,EDIT_PLAN · 原处理器回执,005.js / browser005.py
+,CANCEL_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,CANCEL_PLAN · 原处理器回执,005.js / browser005.py
+,EXEC_PLAN,,ordinary_conditional,domain/activity.js#planChange,ui/app.js 行动预览和人生规划,计划仅意图；执行重新核对本年匹配、资源及资格,suggest/choices,EXEC_PLAN · 原处理器回执,005.js / browser005.py
+,START,,ordinary_conditional,domain/opportunity.js#start,ui/app.js 三机构考核,17岁与1977年起，只能申请虚构机会，年度锁与考核状态,publish,START · 原处理器回执,browser006.py / legacy006.py
+,ANSWER,,ordinary_conditional,domain/opportunity.js#answer,ui/app.js 三机构考核,17岁与1977年起，只能申请虚构机会，年度锁与考核状态,publish,ANSWER · 原处理器回执,browser006.py / legacy006.py
+,PRACTICE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,6岁起，本年未准备,path / 人生规则配置,PRACTICE · 原处理器回执,core.test.js / 004.js
+,ACCEPT,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,本年有效录取，无岗位或在读,path / 人生规则配置,ACCEPT · 原处理器回执,core.test.js / 004.js
+,DECLINE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,本年待接受机会,path / 人生规则配置,DECLINE · 原处理器回执,core.test.js / 004.js
+,REPORT,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,本年待报到且无岗位或在读,path / 人生规则配置,REPORT · 原处理器回执,core.test.js / 004.js
+,STUDY,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,在读、本年未学习且学年未满,path / 人生规则配置,STUDY · 原处理器回执,core.test.js / 004.js
+,GRADUATE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,学年已满且下一年,path / 人生规则配置,GRADUATE · 原处理器回执,core.test.js / 004.js
+,ASK,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,6岁起、当年首次；答应与否取决于准备与家庭预留,path / 人生规则配置,ASK · 原处理器回执,core.test.js / 004.js
+,SUPPORT,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,当年已同意的学习资助、用途及金额匹配,path / 人生规则配置,SUPPORT · 原处理器回执,core.test.js / 004.js
+,CARE,,ordinary_conditional,domain/path.js#path,ui/app.js 机会、教育及家庭,10岁起及原家庭条件,path / 人生规则配置,CARE · 原处理器回执,core.test.js / 004.js
+,WORK,,ordinary_conditional,domain/economy.js#work,ui/app.js 工作与工资,实际在岗工作、已确认的应付分期，PAY 防重,economy / 人生规则配置,WORK · 原处理器回执,core.test.js
+,PAY,,ordinary_conditional,domain/economy.js#pay,ui/app.js 工作与工资,实际在岗工作、已确认的应付分期，PAY 防重,economy / 人生规则配置,PAY · 原处理器回执,core.test.js
+,BUY,,ordinary_conditional,domain/market.js#trade,ui/app.js 资产,18岁起，股票1990及彩票1987起；当年购买限制、持仓与余额,exchange.price / marketRules,BUY · 原处理器回执,catalog011.mjs
+,SELL,,ordinary_conditional,domain/market.js#trade,ui/app.js 资产,18岁起，股票1990及彩票1987起；当年购买限制、持仓与余额,exchange.price / marketRules,SELL · 原处理器回执,catalog011.mjs
+,TICKET,,ordinary_conditional,domain/market.js#trade,ui/app.js 资产,18岁起，股票1990及彩票1987起；当年购买限制、持仓与余额,exchange.price / marketRules,TICKET · 原处理器回执,catalog011.mjs
+,PARTNER008,,qa008_only,domain/mentor.js#approach,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,PARTNER008 · 原处理器回执,mentor008.js
+,MENTOR008,,qa008_only,domain/mentor.js#mentor,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,MENTOR008 · 原处理器回执,mentor008.js
+,LESSON008,,qa008_only,domain/lesson.js#submit,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,LESSON008 · 原处理器回执,lesson008.js
+,REVIEW008,,qa008_only,domain/recovery.js#review,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,REVIEW008 · 原处理器回执,special008.js
+,DRILL008,,qa008_only,domain/practice.js#train,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,DRILL008 · 原处理器回执,drill008.js
+,PROJECT008,,qa008_only,domain/project.js#advance,ui/app.js paths008（qa8）,qaOnly、lab008 和对应的前因 / 有效期,原专项报价,PROJECT008 · 原处理器回执,project008.js
+,STORY009,,ordinary_conditional,domain/story/core.js#perform,ui/app.js 人生、成长及资产,当前节点、token、年度和资格；传奇以独立档已有证据验证,options,STORY009 · 原处理器回执,learn009.js / people009.js / trade009.js / browser009.py
+,DECLINE_PATH,,ordinary_conditional,domain/atlas.js#decision,ui/app.js paths008,匹配可放弃的既有机会,原展示，无新增报价,DECLINE_PATH · 原处理器回执,008.js

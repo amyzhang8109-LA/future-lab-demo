@@ -1,0 +1,2401 @@
+{
+  "version": "0.1",
+  "status": "DRAFT_EXECUTION_DISABLED",
+  "note": "72 candidate records, not 72 implemented actions. Age bands are design placement, not hard eligibility. Existing IDs must be mapped before registration; no new numeric rules approved.",
+  "stages": [
+    {
+      "min": 0,
+      "max": 3
+    },
+    {
+      "min": 4,
+      "max": 6
+    },
+    {
+      "min": 7,
+      "max": 12
+    },
+    {
+      "min": 13,
+      "max": 18
+    },
+    {
+      "min": 19,
+      "max": 25
+    },
+    {
+      "min": 26,
+      "max": 35
+    },
+    {
+      "min": 36,
+      "max": 45
+    },
+    {
+      "min": 46,
+      "max": 55
+    },
+    {
+      "min": 56,
+      "max": 65
+    },
+    {
+      "min": 66,
+      "max": null
+    }
+  ],
+  "actions": [
+    {
+      "action_id": "D02-C-care-1",
+      "name": "亲子阅读",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-care-2",
+      "name": "语言互动",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-care-3",
+      "name": "户外探索",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-care-4",
+      "name": "日常照护",
+      "category": "照护启蒙",
+      "age_min": 0,
+      "age_max": 3,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "照护者可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "照护经历",
+      "followup_candidate": "兴趣探索",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-play-1",
+      "name": "积木搭建",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-play-2",
+      "name": "绘画启蒙",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-play-3",
+      "name": "音乐启蒙",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-play-4",
+      "name": "同伴游戏",
+      "category": "照护启蒙",
+      "age_min": 4,
+      "age_max": 6,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "适龄且照护安排有效",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或互动记录",
+      "followup_candidate": "专项培养",
+      "dependencies": [
+        "D05-01",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-study-1",
+      "name": "课后练习",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-study-2",
+      "name": "数学训练",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-study-3",
+      "name": "阅读训练",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-study-4",
+      "name": "语言练习",
+      "category": "学习教育",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "学习资源可用",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习成果",
+      "followup_candidate": "专项挑战候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-sport-1",
+      "name": "跑步训练",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-sport-2",
+      "name": "球类练习",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-sport-3",
+      "name": "体能恢复",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-sport-4",
+      "name": "运动测验",
+      "category": "运动健康",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "健康及场地条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "训练记录",
+      "followup_candidate": "赛事候选",
+      "dependencies": [
+        "D05-03",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-trade-1",
+      "name": "需求调查",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-trade-2",
+      "name": "免费帮助",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-trade-3",
+      "name": "材料准备",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-trade-4",
+      "name": "服务交付",
+      "category": "投资经营",
+      "age_min": 7,
+      "age_max": 12,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "监护许可及实际需求",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "订单或服务记录",
+      "followup_candidate": "后续交易候选",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-teen-1",
+      "name": "专项学习",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-teen-2",
+      "name": "作品制作",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-teen-3",
+      "name": "升学准备",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-teen-4",
+      "name": "职业探索",
+      "category": "学习教育",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或准备回执",
+      "followup_candidate": "申请候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-social-1",
+      "name": "同伴交流",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-social-2",
+      "name": "社团合作",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-social-3",
+      "name": "导师请教",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-social-4",
+      "name": "志愿服务",
+      "category": "社交关系",
+      "age_min": 13,
+      "age_max": 18,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "对方可用及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "互动或合作记录",
+      "followup_candidate": "合作候选",
+      "dependencies": [
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-adult-1",
+      "name": "专业实践",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-adult-2",
+      "name": "求职准备",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-adult-3",
+      "name": "岗位申请",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-adult-4",
+      "name": "完成工作",
+      "category": "职业工作",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "岗位资格或实际任职",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或工作回执",
+      "followup_candidate": "职业机会",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-independent-1",
+      "name": "生活预算",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-independent-2",
+      "name": "租住调查",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-independent-3",
+      "name": "储蓄规划",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-independent-4",
+      "name": "消费选择",
+      "category": "消费资产",
+      "age_min": 19,
+      "age_max": 25,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "账户及实际合同条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "预算或交易回执",
+      "followup_candidate": "独立生活选择",
+      "dependencies": [
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-career-1",
+      "name": "项目交付",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-career-2",
+      "name": "技能进修",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-career-3",
+      "name": "岗位竞争",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-career-4",
+      "name": "转岗准备",
+      "category": "职业工作",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际工作或学习条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "项目成果或履历",
+      "followup_candidate": "晋升转岗候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-family-1",
+      "name": "家庭协商",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-family-2",
+      "name": "共同预算",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-family-3",
+      "name": "照护安排",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-family-4",
+      "name": "家庭陪伴",
+      "category": "家庭生活",
+      "age_min": 26,
+      "age_max": 35,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际家庭关系及同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "协商或照护记录",
+      "followup_candidate": "责任安排",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-business-1",
+      "name": "市场调查",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-business-2",
+      "name": "合作洽谈",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-business-3",
+      "name": "经营复盘",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-business-4",
+      "name": "项目经营",
+      "category": "投资经营",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "合法资格及真实资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "调查或经营记录",
+      "followup_candidate": "经营机会",
+      "dependencies": [
+        "D05-04",
+        "D05-05",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-midlife-1",
+      "name": "管理实践",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-midlife-2",
+      "name": "专业进修",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-midlife-3",
+      "name": "职业转型准备",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-midlife-4",
+      "name": "团队指导",
+      "category": "职业工作",
+      "age_min": 36,
+      "age_max": 45,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际岗位或合作条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "成果或履历",
+      "followup_candidate": "转型候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-renew-1",
+      "name": "技能更新",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-renew-2",
+      "name": "职业复盘",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-renew-3",
+      "name": "再就业准备",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-renew-4",
+      "name": "兴趣探索",
+      "category": "复盘转型",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "资源及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "学习或复盘记录",
+      "followup_candidate": "第二职业候选",
+      "dependencies": [
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-health-1",
+      "name": "日常运动",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-health-2",
+      "name": "休息安排",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-health-3",
+      "name": "健康记录",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-health-4",
+      "name": "家庭照护",
+      "category": "运动健康",
+      "age_min": 46,
+      "age_max": 55,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及资源",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "生活经历",
+      "followup_candidate": "后续生活安排",
+      "dependencies": [
+        "D05-03",
+        "D05-04"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-later-1",
+      "name": "继续工作",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-later-2",
+      "name": "退休资格核查",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-later-3",
+      "name": "经验整理",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-later-4",
+      "name": "指导后辈",
+      "category": "职业工作",
+      "age_min": 56,
+      "age_max": 65,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "实际制度及对方同意",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "履历或指导记录",
+      "followup_candidate": "退休或传承候选",
+      "dependencies": [
+        "D05-04",
+        "D05-06"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-legacy-1",
+      "name": "社区参与",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-legacy-2",
+      "name": "回忆录创作",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-legacy-3",
+      "name": "兴趣作品",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-legacy-4",
+      "name": "经验分享",
+      "category": "公益传承",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "个人状态及参与条件",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "作品或贡献记录",
+      "followup_candidate": "人生记忆",
+      "dependencies": [
+        "D05-04",
+        "D05-07"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-travel-1",
+      "name": "旅行规划",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-travel-2",
+      "name": "探亲安排",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-travel-3",
+      "name": "居住选择",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    },
+    {
+      "action_id": "D02-C-travel-4",
+      "name": "社区探索",
+      "category": "旅行迁移",
+      "age_min": 66,
+      "age_max": null,
+      "age_scope": "initial_design_band_not_exclusive_eligibility",
+      "guard_candidate": "交通资金及实际资格",
+      "base_time": null,
+      "cash_cost": null,
+      "immediate_effect_candidate": "规划或出行记录",
+      "followup_candidate": "生活选择",
+      "dependencies": [
+        "D05-04",
+        "D05-05"
+      ],
+      "existing_handler_ref": null,
+      "execution_enabled": false,
+      "status": "DRAFT_UNBOUND",
+      "outcomes": [
+        "SUCCESS",
+        "PARTIAL",
+        "FAILED",
+        "REFUSED",
+        "BLOCKED"
+      ],
+      "test_contracts": [
+        "guard_recheck",
+        "no_effect_when_blocked",
+        "atomic_receipt",
+        "no_duplicate_effect"
+      ]
+    }
+  ]
+}

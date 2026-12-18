@@ -1,0 +1,2 @@
+L003 390 [1992, {'step': 'pilot', 'visits': 5, 'verified': 'e8604031-d251-4417-9773-364a674e6dec/buyer', 'until': 1997, 'last': '10-1', 'node': 'TAL-L003-E003', 'order': '3-1', 'partner': 'e8604031-d251-4417-9773-364a674e6dec/peer'}, 11.8]
+L009 1440 [1992, {'step': 'refer', 'visits': 4, 'contact': '5b392b5a-d5eb-4842-98b0-1d1d0f97d277/coach', 'until': 1997, 'last': '11-1', 'node': 'TAL-L009-E004', 'permission': None, 'first': '4-1', 'since': 1986, 'portfolio': '5b392b5a-d5eb-4842-98b0-1d1d0f97d277/11-1'}, 10]

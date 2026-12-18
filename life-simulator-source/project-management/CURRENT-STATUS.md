@@ -1,9 +1,9 @@
 # 当前项目状态｜2026-12-15
 
-- 当前任务：[010 收尾修复与阶段验收](tasks/TASK-20261215-010.md)，测试环境已发布，业务修复及完整回归待执行。009静态审查PARTIAL，用户试玩未完成；4组旧回归非零。代码基线dde8f4b。
-- 用户要求暂停98项扩展及第二批传奇，仅修现有功能、试玩和回归。D05-02–07冻结，最终验收0/7。[010 部署报告](codex-feedback/TASK-20261215-010-REPORT.md)。
+- 当前任务：[010 收尾修复与阶段验收](tasks/TASK-20261215-010.md)，第一阶段部署已复核，第二阶段 010 RC 已发布，代码 7bc27cc。T031 跨年待收修复，历史 19 组及 009 专项 11 组通过，原 27/105 节点仍为部分证据。等待 ChatGPT 复审和用户试玩。
+- 用户要求暂停98项扩展及第二批传奇，仅修现有功能、试玩和回归。D05-02–07冻结，最终验收0/7。[010 修复与部署报告](codex-feedback/TASK-20261215-010-REPORT.md)。
 
-- 009 固定入口 [普通游戏](https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/index.html) · [工作台](https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/lab/009.html)。gh-pages 9563938，公网文件 52/52 一致，390 触控模拟和 1440 桌面通过基本操作。旧域存档不自动迁移。
+- 010 RC 固定入口 [普通游戏](https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/index.html) · [工作台](https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/lab/009.html)。gh-pages 486a1de，公网文件 52/52 一致，390 触控模拟和 1440 桌面通过基本操作。旧域存档不自动迁移。
 
 ## 当前任务009（PARTIAL · 等待复核与试玩）
 - [009正式整改任务](tasks/TASK-20261214-009.md)，任务提交9564e34dfd69141cb319b0cbb84af37810e33373；A–H全部确认。

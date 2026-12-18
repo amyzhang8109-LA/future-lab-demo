@@ -7,3 +7,6 @@ for pair in 'learn009.js B1' 'people009.js B2' 'trade009.js B3' 'D009.js D' 'ord
  set -- $pair;cp "$d/current/$1/run.log" "$d/current/$2.log"
 done
 sed -e 's@v6-d05-01-009@v6-d05-01-010/phase2/current@' -e "s@old=d.with_name@old=d.parents[2].joinpath@" tests/status009.py | python >$d/current/status.log
+for pair in 'browser009.py C-final' 'tabs009.py tabs' 'select009.py select';do
+ set -- $pair;cp "$d/current/$1/run.log" "$d/current/$2.log"
+done

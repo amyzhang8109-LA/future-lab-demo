@@ -1,0 +1,4 @@
+156.0.8078.79
+{'usage': 40366, 'quota': 65536, 'overrideActive': True, 'usageBreakdown': [{'storageType': 'file_systems', 'usage': 0}, {'storageType': 'indexeddb', 'usage': 40366}, {'storageType': 'cache_storage', 'usage': 0}, {'storageType': 'service_workers', 'usage': 0}]}
+[None, False, False]
+NOT_VERIFIED

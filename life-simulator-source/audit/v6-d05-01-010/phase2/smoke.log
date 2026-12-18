@@ -1,0 +1,9 @@
+156.0.8078.79
+390 https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/index.html 200
+['77e17fa7-2f26-4232-bc19-25bcc8e81679', 1968, 1, [['T036', 'uncommon'], ['T072', 'common'], ['T083', 'common']], 10] ['77e17fa7-2f26-4232-bc19-25bcc8e81679', 1969, 2, [['T036', 'uncommon'], ['T072', 'common'], ['T083', 'common']], 10]
+390 https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/lab/009.html 200
+390 PASS create talents YEAR reload resume lab isolation
+1440 https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/index.html 200
+['49ba840c-2684-46a2-b23d-b85516b19bef', 1968, 1, [['T069', 'common'], ['T023', 'common'], ['T084', 'uncommon']], 10] ['49ba840c-2684-46a2-b23d-b85516b19bef', 1969, 2, [['T069', 'common'], ['T023', 'common'], ['T084', 'uncommon']], 10]
+1440 https://amyzhang8109-la.github.io/future-lab-demo/life-simulator-v6/lab/009.html 200
+1440 PASS create talents YEAR reload resume lab isolation

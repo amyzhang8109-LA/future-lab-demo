@@ -1,0 +1,4 @@
+abort 其他页面已更新存档，请刷新后再试。
+BR07 injected quota + IDB abort rollback ff1a9dd3b9f983f317f8d1816445e58943cd1975e11b64c66919588a90144881
+390 http://localhost:3000/ 1969 [{'id': '3-1', 'owner': 'self', 'customer': '58cd8de3-53c8-4727-8a64-0dd4d8f2bc90/buyer', 'issuer': 'T031', 'units': 20, 'cost': 0.2, 'amount': 2, 'phase': 'child', 'state': '已到账', 'year': 1968, 'actual': 20, 'delivery': '4-1', 'paid': '6-1'}] {'from': 'customer', 'to': 'personal', 'amount': 2, 'receipt': '6-1', 'period': 1969}
+1440 http://localhost:3000/ 1969 [{'id': '3-1', 'owner': 'self', 'customer': '240f7485-126a-489b-ae58-4fb40452c7f8/buyer', 'issuer': 'T031', 'units': 20, 'cost': 0.2, 'amount': 2, 'phase': 'child', 'state': '已到账', 'year': 1968, 'actual': 20, 'delivery': '4-1', 'paid': '6-1'}] {'from': 'customer', 'to': 'personal', 'amount': 2, 'receipt': '6-1', 'period': 1969}

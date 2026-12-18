@@ -1,0 +1,13 @@
+﻿ID,名称,档案节点,触及节点（非通过数）,机制,处理器,普通浏览器最小片段,独立引擎最小路径,负向与到期,工作台,未闭合
+T001,聪慧好学,8,3,M01/M02 局部,domain/story/learning.js,PASS 8→9 C-final.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T011,坚韧不拔,8,3,"['M04', 'M05', 'M06']",domain/story/learning.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T024,亲和力强,8,2,"['M06', 'M07', 'M08', 'M09']",domain/story/people.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T031,商业嗅觉,8,2,"['M13', 'M14', 'M15', 'M17']",domain/story/business.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T041,领导潜质,9,1,"['M20', 'M21', 'M22']",domain/story/people.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T051,技术天赋,9,2,"['M28', 'M32', 'M33']",domain/story/learning.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T061,音乐天赋,9,1,M02/M37 局部,domain/story/learning.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T071,耐力出众,9,1,M02/M46/M52 局部,domain/story/learning.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T085,教育潜质,9,1,"['M60', 'M65']",domain/story/people.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+T091,时代敏锐,8,1,['M66'],domain/story/learning.js,PASS 浏览器CREATE+操作首段 ordinary.log,PASS 普通CREATE,D.log B1–B3.log,select009.log tabs.log,全生命周期；其余节点见nodes.csv
+L003,商业奇才,10,4,"['M76', 'M79']",domain/story/business.js,BLOCKED 免费池不含传奇,PASS 显式传奇档,D.log B1–B3.log,select009.log tabs.log,全生命周期；第3–5阶段缺企业权属与传承
+L009,贵人缘,10,6,"['M76', 'M85']",domain/story/people.js,BLOCKED 免费池不含传奇,PASS 显式传奇档,D.log B1–B3.log,select009.log tabs.log,全生命周期；第4–5阶段缺网络及传承

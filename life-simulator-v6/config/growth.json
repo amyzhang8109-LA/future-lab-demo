@@ -1,0 +1,141 @@
+{
+  "rates": {
+    "common": 0.1,
+    "uncommon": 0.2,
+    "rare": 0.35,
+    "epic": 0.5,
+    "legendary": 0.8
+  },
+  "cap": 1,
+  "ids": {
+    "T001": "homework",
+    "T002": "talent-memory",
+    "T003": "talent-math",
+    "T005": "talent-reading",
+    "T006": "talent-language",
+    "T009": "research",
+    "T052": "craft",
+    "T061": "talent-music",
+    "T062": "draw",
+    "T063": "talent-writing",
+    "T069": "craft",
+    "T071": "run",
+    "T078": "talent-sports",
+    "L001": "homework",
+    "L010": "craft",
+    "L011": "research",
+    "L013": "talent-music",
+    "L014": "talent-language",
+    "L018": "run"
+  },
+  "actions": [
+    {
+      "id": "homework",
+      "tag": "study",
+      "name": "课后练习",
+      "time": 3,
+      "min_age": 6,
+      "status": "verify_existing",
+      "target": "skill"
+    },
+    {
+      "id": "draw",
+      "tag": "painting",
+      "name": "学画画",
+      "time": 2,
+      "min_age": 6,
+      "status": "verify_existing",
+      "target": "art"
+    },
+    {
+      "id": "craft",
+      "tag": "craft",
+      "name": "跟师傅练手艺",
+      "time": 3,
+      "min_age": 17,
+      "status": "verify_existing",
+      "target": "skill"
+    },
+    {
+      "id": "research",
+      "tag": "research",
+      "name": "读书研讨",
+      "time": 3,
+      "min_age": 6,
+      "status": "verify_existing",
+      "target": "skill"
+    },
+    {
+      "id": "talent-math",
+      "tag": "math",
+      "name": "数学训练",
+      "time": 2,
+      "min_age": 6,
+      "status": "minimal_proposed",
+      "target": "skill"
+    },
+    {
+      "id": "talent-reading",
+      "tag": "reading",
+      "name": "阅读训练",
+      "time": 2,
+      "min_age": 6,
+      "status": "minimal_proposed",
+      "target": "skill"
+    },
+    {
+      "id": "talent-language",
+      "tag": "language",
+      "name": "语言练习",
+      "time": 2,
+      "min_age": 6,
+      "status": "minimal_proposed",
+      "target": "skill"
+    },
+    {
+      "id": "run",
+      "tag": "endurance",
+      "name": "跑步训练",
+      "time": 2,
+      "min_age": 6,
+      "status": "verify_existing",
+      "target": "health"
+    },
+    {
+      "id": "talent-sports",
+      "tag": "sports",
+      "name": "基础运动训练",
+      "time": 2,
+      "min_age": 6,
+      "status": "minimal_proposed",
+      "target": "health"
+    },
+    {
+      "id": "talent-music",
+      "tag": "music",
+      "name": "音乐练习",
+      "time": 2,
+      "min_age": 6,
+      "status": "minimal_proposed",
+      "target": "music"
+    },
+    {
+      "id": "talent-writing",
+      "tag": "writing",
+      "name": "写作练习",
+      "time": 2,
+      "min_age": 6,
+      "status": "minimal_proposed",
+      "target": "writing"
+    },
+    {
+      "id": "talent-memory",
+      "tag": "memory",
+      "name": "记忆练习",
+      "time": 2,
+      "min_age": 6,
+      "status": "minimal_proposed",
+      "target": "memory"
+    }
+  ]
+}

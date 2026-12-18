@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>天赋实验室 · 009</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #131f28;
+      color: #f3ebdd;
+      font: 16px/1.65 system-ui;
+      margin: auto;
+      padding: 18px;
+      max-width: 1050px;
+    }
+    h1,
+    h2,
+    p {
+      margin: 6px 0 12px;
+    }
+    h1,
+    b,
+    h2 {
+      color: #f3d39a;
+    }
+    small,
+    a {
+      color: #afd8ce;
+    }
+    button,
+    input,
+    select,
+    article {
+      font: inherit;
+      border: 1px solid #425767;
+      background: #253642;
+      color: inherit;
+      border-radius: 12px;
+      padding: 10px;
+      min-height: 46px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    article {
+      padding: 18px;
+      margin: 14px 0;
+      background: #1b2b35;
+    }
+    button,
+    summary {
+      cursor: pointer;
+    }
+    button:hover,
+    button[aria-pressed="true"],
+    #start {
+      background: #e8c387;
+      color: #19262f;
+    }
+    button:disabled {
+      opacity: 0.5;
+    }
+    section,
+    #list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr));
+      gap: 8px;
+    }
+    input,
+    select {
+      width: 100%;
+    }
+    #list {
+      max-height: 345px;
+      overflow: auto;
+    }
+    #list button {
+      text-align: left;
+      font-size: 15px;
+    }
+    #pair {
+      white-space: pre-line;
+      color: #abdac7;
+    }
+    details {
+      border-top: 1px solid #425767;
+      padding: 10px 0;
+      margin-top: 8px;
+    }
+    summary {
+      padding: 10px 0;
+    }
+    #chart {
+      overflow-wrap: anywhere;
+    }
+    #start {
+      font-weight: bold;
+    }
+    label {
+      font-size: 14px;
+    }
+  </style>
+  <small>D05-01　/　009　 ·　独立测试档</small>
+  <h1>天赋实验室</h1>
+  <p>110 项天赋 · 931 个设计节点　<a href="../?version=009">普通游戏</a></p>
+  <input id="q" placeholder="输入名称或编号查找，如 T031、绘画" type="search" />
+  <p></p>
+  <div id="list"></div>
+  <article>
+    <h2 id="name"></h2>
+    <p id="intro"></p>
+    <section>
+      <label
+        >出生年份<input type="number" id="birth" min="1950" max="2030" /></label
+      ><label>年龄<input type="number" id="age" min="0" max="75" /></label
+      ><label
+        >测试等级<select id="rank">
+          <option>普通</option>
+          <option>优质</option>
+          <option>稀有</option>
+          <option>史诗</option>
+          <option>传奇</option>
+        </select></label
+      ><label
+        >测试条件<select id="consent">
+          <option>具备测试资源</option>
+          <option>拒绝或缺少许可</option>
+        </select></label
+      >
+    </section>
+    <p>
+      <small
+        >固定种子 15。★
+        为正式样板，独立开局只设置天赋和起点，与普通游戏共用处理器。其他 98
+        项继续使用 008 隔离演练，部分带测试许可与模拟考核。</small
+      >
+    </p>
+    <section>
+      <button id="start">进入培养</button
+      ><button id="compare">有无天赋对照</button
+      ><button id="off">开无天赋对照档</button>
+    </section>
+    <p id="pair" role="status"></p>
+  </article>
+  <h2>因果图谱</h2>
+  <small>箭头表示下一候选，仅部分样板可执行。可展开核对原始条件。</small>
+  <div id="chart"></div>
+  <script type="module" src="desk008.js?v=009"></script>
+</html>

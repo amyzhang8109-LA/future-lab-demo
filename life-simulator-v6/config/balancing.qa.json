@@ -1,0 +1,63 @@
+{
+  "mode": "FICTIONAL_GAME_SIMULATION",
+  "status": "BALANCING_DRAFT",
+  "profiles": {
+    "A": {
+      "EXAM-Q": 10,
+      "EDU-NORMAL": 50,
+      "EDU-COMP": 70,
+      "JOB-NORMAL": 40,
+      "JOB-SKILL": 60,
+      "EDU-CAP": 3,
+      "JOB-CAP": 3,
+      "TIME-TOTAL": 12,
+      "TIME-FULL": 7,
+      "TIME-CARE": 3,
+      "TIME-PRACTICE": 2,
+      "WAGE-DUE": 22,
+      "LIVING": 10,
+      "FAMILY-OPEN": 70,
+      "PERSON-OPEN": 15,
+      "STUDY-YEARS": 3,
+      "NPC-SUPPORT-MAX": 15
+    },
+    "B": {
+      "EXAM-Q": 10,
+      "EDU-NORMAL": 60,
+      "EDU-COMP": 80,
+      "JOB-NORMAL": 50,
+      "JOB-SKILL": 70,
+      "EDU-CAP": 2,
+      "JOB-CAP": 2,
+      "TIME-TOTAL": 12,
+      "TIME-FULL": 8,
+      "TIME-CARE": 4,
+      "TIME-PRACTICE": 2,
+      "WAGE-DUE": 20,
+      "LIVING": 12,
+      "FAMILY-OPEN": 60,
+      "PERSON-OPEN": 10,
+      "STUDY-YEARS": 4,
+      "NPC-SUPPORT-MAX": 10
+    },
+    "C": {
+      "EXAM-Q": 10,
+      "EDU-NORMAL": 70,
+      "EDU-COMP": 90,
+      "JOB-NORMAL": 60,
+      "JOB-SKILL": 80,
+      "EDU-CAP": 1,
+      "JOB-CAP": 1,
+      "TIME-TOTAL": 12,
+      "TIME-FULL": 9,
+      "TIME-CARE": 5,
+      "TIME-PRACTICE": 3,
+      "WAGE-DUE": 18,
+      "LIVING": 14,
+      "FAMILY-OPEN": 50,
+      "PERSON-OPEN": 5,
+      "STUDY-YEARS": 5,
+      "NPC-SUPPORT-MAX": 5
+    }
+  }
+}

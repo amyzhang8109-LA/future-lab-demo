@@ -3,7 +3,7 @@ import { reserve, check } from "../../engine/life.js";
 import { stats } from "../activity.js";
 import { learning } from "./learning.js";
 import { people } from "./people.js";
-import { business } from "./business.js";
+import { business, claim } from "./business.js";
 import { definition } from "../links.js";
 import config from "../../config/atlas.json" with { type: "json" };
 export function makeWorld(s) {
@@ -66,7 +66,7 @@ export function tick(s, emit) {
       continue;
     }
     if (b.role && b.until < s.year) b.role.active = false;
-    if (!b.closed && b.until < s.year) {
+    if (!claim(s, id) && !b.closed && b.until != null && b.until < s.year) {
       const r = emit(ts[id].name + " · 本次窗口已过，保留经历", [b.last], {
         expired: b.node,
         stage: b.step,
@@ -101,19 +101,47 @@ export function options(s, id) {
   const card = active(s, id),
     held = s.person.talents.find((c) => c.id === id);
   const prior = w.episodes[id];
-  if (prior?.closed || prior?.until < s.year) return [];
-  const b = prior || { step: "start", visits: 0 };
+  const due = claim(s, id);
+  // A different failed recruitment is fresh evidence, never reopen its predecessor.
+  const loss =
+    id === "T011" &&
+    age >= 17 &&
+    age <= 22 &&
+    card &&
+    s.offers.findLast((o) => o.status === "未通过" && o.terms.era === s.year);
+  const fresh =
+    prior?.closed &&
+    loss &&
+    s.receipts.findIndex((r) => r.id === loss.id) >
+      s.receipts.findIndex((r) => r.id === prior.last);
+  if (
+    !due &&
+    !fresh &&
+    (prior?.closed || (prior?.until != null && prior.until < s.year))
+  )
+    return [];
+  const b = fresh
+    ? { step: "start", visits: 0, previous: prior.last, last: loss.id }
+    : due
+      ? { ...prior, step: "collect" }
+      : prior || { step: "start", visits: 0 };
   const list = [];
   const add = (key, label, cost, settle, opts = {}) => {
     const { question, reason, source, efficient = false } = opts;
     const { time, efficiency } = price(s, efficient ? [id] : [], cost);
-    const until = Math.min(
-      s.person.birthYear + (event.age[1] ?? age),
-      opts.until ?? Infinity,
-    );
+    const until = due
+      ? null
+      : loss && b.step === "start"
+        ? s.year
+        : (b.until ??
+          Math.min(
+            s.person.birthYear + (event.age[1] ?? age),
+            opts.until ?? Infinity,
+          ));
     const blocked =
       reason ||
-      (!s.household.members.mother?.available &&
+      (!due &&
+      !s.household.members.mother?.available &&
       !s.household.members.father?.available &&
       age < 18
         ? "监护人不在"
@@ -131,7 +159,7 @@ export function options(s, id) {
       question,
       reason: blocked,
       source: source || b.last || w.prior?.[id] || null,
-      node: event.id,
+      node: due?.node ?? event.id,
       until,
       step: b.step,
       settle,
@@ -142,7 +170,7 @@ export function options(s, id) {
   learning(ctx);
   people(ctx);
   business(ctx);
-  if (list.length && held)
+  if (!due && list.length && held)
     add("decline", "放弃本次机会", 0, ({ end, b }) => {
       if (b.role) b.role.active = false;
       const order = s.world009.orders.find((x) => x.id === b.order);
@@ -166,6 +194,10 @@ export function perform(s, p, emit) {
       answer && answer.length <= 120 && !/[<>]/.test(answer),
       "请填写有效答案",
     );
+  if (x.draft.previous && w.episodes[id]?.closed) {
+    (w.archive ??= []).push({ id, ...w.episodes[id] });
+    w.episodes[id] = x.draft;
+  }
   const b = (w.episodes[id] ??= x.draft);
   const detail = {
     story: id,
@@ -175,6 +207,7 @@ export function perform(s, p, emit) {
     actor: "self",
     time: x.time,
     baseline: x.cost,
+    offeredUntil: x.until,
     efficiency: x.efficiency,
     outcome: "progress",
     year: s.year,
@@ -186,7 +219,10 @@ export function perform(s, p, emit) {
   );
   if (x.time) reserve(s, x.label, x.time, r.id);
   const advance = (step, until, text, result = "progress") => {
-    check(Number.isInteger(until) && until >= s.year);
+    check(
+      (step === "collect" && until === null) ||
+        (Number.isInteger(until) && until >= s.year),
+    );
     b.step = step;
     b.until = until;
     detail.outcome = result;
@@ -209,6 +245,7 @@ export function perform(s, p, emit) {
       Math.round((before + base + bonus) * 100) / 100);
     detail.growth = {
       label: key,
+      field: "world009.skills." + key,
       before,
       base,
       bonus,

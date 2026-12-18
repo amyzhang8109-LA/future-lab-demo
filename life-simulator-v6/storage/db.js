@@ -63,7 +63,8 @@ export class BrowserStore {
         store = tx.objectStore("lives"),
         r = store.get(s.lifeId);
       tx.oncomplete = () => resolve();
-      tx.onabort = () => reject(tx.error || Error("STALE_REVISION"));
+      let stale=false;
+      tx.onabort = () => reject(stale ? Error("STALE_REVISION") : tx.error || Error("AbortError"));
       r.onsuccess = () => {
         const row = r.result;
         const head = this.recovered.get(previous);
@@ -71,8 +72,10 @@ export class BrowserStore {
           head
             ? JSON.stringify(row) !== head
             : (row?.current?.sha ?? null) !== previousHash
-        )
+        ) {
+          stale=true;
           return tx.abort();
+        }
         store.put(
           { current, backup: head ? row.backup : row?.current },
           s.lifeId,

@@ -1,3 +1,4 @@
+import { claim } from "../domain/story/business.js";
 import { samples } from "../domain/atlas.js";
 import { options } from "../domain/story/core.js";
 function stories(root, full) {
@@ -15,7 +16,10 @@ function stories(root, full) {
     const box = card(
       talent.name +
         " · " +
-        (s.person.talents.find((c) => c.id === id)?.grade || (s.person.talents.some(c=>c.id===id)?"未定级":"无天赋对照")),
+        (s.person.talents.find((c) => c.id === id)?.grade ||
+          (s.person.talents.some((c) => c.id === id)
+            ? "未定级"
+            : "无天赋对照")),
       root,
     );
     box.classList.add("path009");
@@ -37,11 +41,13 @@ function stories(root, full) {
         (r?.text || "") +
           " #" +
           b.last +
-          (b.expired
-            ? " · 已过期"
-            : b.closed
-              ? " · 已结束"
-              : " · 有效至 " + b.until + " 年"),
+          (claim(s, id)
+            ? " · 已验收，待收款"
+            : b.expired
+              ? " · 已过期"
+              : b.closed
+                ? " · 已结束"
+                : " · 有效至 " + b.until + " 年"),
         box,
       );
     }
@@ -886,7 +892,8 @@ function feedback(code) {
     TIME_CONFLICT: "时间不够了。可以保留已完成的安排，明年再行动。",
     STALE_REVISION: "其他页面已更新存档，请刷新后再试。",
     INVALID_STATE: "当前条件不满足",
-    QuotaExceededError: "存储空间不足，请保留当前存档。",
+    QuotaExceededError:
+      "存储空间不足，本次未保存。保留本站数据，释放设备空间后重试。",
   };
   main.querySelector(".error")?.remove();
   const bar = add(
@@ -1615,6 +1622,37 @@ function social(root) {
   }
 }
 function assets(root) {
+  for (const o of s.world009?.orders || []) {
+    if (!o.delivery || o.actual !== o.units) continue;
+    const due = claim(s, o.issuer);
+    const box = card(
+      o.paid ? "已到账 " + o.amount : "待收款 " + o.amount + " · 未计入现金",
+      root,
+    );
+    add(
+      "p",
+      o.year +
+        " 年 · " +
+        o.issuer +
+        " · 订单 #" +
+        o.id +
+        " · 验收 #" +
+        o.delivery +
+        (o.paid ? " · 到账 #" + o.paid : ""),
+      box,
+    );
+    if (o.paid) continue;
+    const x = options(s, o.issuer).find((v) => v.key === "collect");
+    if (due?.reason || !x)
+      add("small", due?.reason || "当前无法办理，保留待收记录", box);
+    else
+      action(box, x.label, "STORY009", {
+        id: o.issuer,
+        period: s.year,
+        token: x.token,
+      });
+  }
+
   const ledger = card("资产详情与收支账本", root);
   ledger.className = "ledger";
   add("small", "按账户查看收支。企业为雇主账户，不计入个人资产。", ledger);
@@ -1758,7 +1796,7 @@ async function memories(root) {
         if (
           !(await decide(
             "升级到 009 副本？",
-            "保留原件、已有等级、未定级卡与历史记录。不会补发收益。",
+            "保留原件、已有等级和历史记录。未定级卡保持未定级，冻结倍率。不会补发收益。",
             "确认复制",
           ))
         )
@@ -2027,6 +2065,32 @@ function render() {
   if (tab === "社交") social(root);
   if (tab === "资产") assets(root);
   if (tab === "成长") {
+    if (Object.keys(s.world009?.skills || {}).length) {
+      const panel = card("专项能力 · 独立记录", root);
+      for (const [key, val] of Object.entries(s.world009.skills)) {
+        const rows = s.receipts.filter(
+          (r) => r.detail.story && r.detail.growth?.label === key,
+        );
+        add(
+          "p",
+          key +
+            " " +
+            val +
+            " · " +
+            rows
+              .map(
+                (r) =>
+                  r.year +
+                  " #" +
+                  r.id +
+                  " +" +
+                  (r.detail.growth.base + r.detail.growth.bonus),
+              )
+              .join("、"),
+          panel,
+        );
+      }
+    }
     if (
       qa8 ||
       s.receipts.at(-1)?.detail.story ||

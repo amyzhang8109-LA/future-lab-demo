@@ -3,6 +3,46 @@ import { willing, free } from "./people.js";
 import { transfer } from "../economy.js";
 // Fictional, non-historical community trading. Amounts are in game units.
 // All cash moves through the shared journal, with independently funded demand.
+// Reconstruct old 009 claims from persisted acceptance, including mistaken expiry.
+export function claim(s, id) {
+  const w = s.world009,
+    b = w?.episodes[id],
+    o = w?.orders.find((o) => o.id === b?.order && o.issuer === id);
+  if (!o || o.paid || !o.delivery || o.actual !== o.units) return null;
+  const receipt = s.receipts.find(
+    (r) => r.id === o.delivery && r.lifeId === s.lifeId,
+  );
+  const proof = receipt?.detail;
+  const linked = s.edges.some(
+    (e) => e.sourceReceiptId === o.id && e.effectReceiptId === o.delivery,
+  );
+  const funded = s.journal.some(
+    (j) =>
+      j.receipt === o.id &&
+      j.from === "personal" &&
+      j.to === "market" &&
+      j.amount === o.cost,
+  );
+  const issue =
+    proof?.story !== id ||
+    proof.action !== "deliver" ||
+    proof.next !== "collect" ||
+    !linked ||
+    !funded ||
+    o.customer !== w.npcs.buyer.id ||
+    o.owner !== s.person.id ||
+    !Number.isFinite(o.amount) ||
+    o.amount <= 0;
+  return {
+    o,
+    node: proof?.node,
+    reason: issue
+      ? "凭证争议，暂停收款"
+      : !(s.accounts.customer >= o.amount)
+        ? "买方余额不足，保留待收权益"
+        : "",
+  };
+}
 export function business({ s, b, w, id, age, card, add }) {
   if (!["T031", "L003"].includes(id)) return;
   const long = id === "L003",
@@ -100,9 +140,36 @@ export function business({ s, b, w, id, age, card, add }) {
     const funds = s.accounts.personal >= cost && budget >= amount;
     add(
       "invest",
-      label + " · 投入 " + cost + "，验收后可收 " + amount,
+      label +
+        (age < 18 ? " · 模拟监护与场地审核" : "") +
+        " · 投入 " +
+        cost +
+        "，验收后可收 " +
+        amount,
       1,
       ({ r, interact, advance, end, detail }) => {
+        if (age < 18) {
+          const guardian = [
+            s.household.members.mother,
+            s.household.members.father,
+          ].find((x) => x?.available);
+          const consent =
+            !!guardian &&
+            guardian.residenceId === s.base.residence &&
+            w.school.permit &&
+            w.school.region === s.base.residence;
+          detail.permission = {
+            version: "010.sim1",
+            guardian: guardian?.id,
+            source: guardian?.source,
+            scope: phase,
+            year: y,
+            school: w.school.permit,
+            consent,
+          };
+          if (!consent) return end("refused", "模拟监护人未同意，不扣材料费");
+          r.text += " · 模拟" + guardian.name + "同意 · 场地许可已核对";
+        }
         if (!willing(s, buyer) || b.verified !== buyer.id)
           return end("refused", "对方未同意，不扣材料费");
         if (
@@ -159,12 +226,12 @@ export function business({ s, b, w, id, age, card, add }) {
           );
         }
         o.state = "已验收";
-        advance("collect", y, "已验收，等待收款");
+        advance("collect", null, "已验收，等待收款");
       },
       { reason, question: "输入本次实际完成数量（未完成整批将损失投入）" },
     );
   }
-  if (step === "collect") {
+  if (step === "collect" && claim(s, id)) {
     const o = book(b.order);
     add(
       "collect",
@@ -174,29 +241,33 @@ export function business({ s, b, w, id, age, card, add }) {
         check(
           o.customer === buyer.id &&
             o.owner === s.person.id &&
-            o.state === "已验收" &&
+            !claim(s, id).reason &&
             o.delivery &&
             !o.paid,
           "无有效交付",
         );
+        detail.order = o.id;
+        detail.delivery = o.delivery;
+        delete b.closed;
+        delete b.expired;
         transfer(s, "customer", "personal", o.amount, r, true);
         o.paid = r.id;
         o.state = "已到账";
         detail.cash = o.amount;
         detail.profit = o.amount - o.cost;
-        if (o.phase === "child") {
+        if (o.phase === "child" && age <= (long ? 14 : 11)) {
           b.first = r.id;
           advance(
             long ? "youth" : "resale",
             at(long ? 14 : 11),
             long ? "12 至 14 岁可与同伴合作" : "9 至 11 岁可尝试旧书交易",
           );
-        } else if (o.phase === "adult") {
+        } else if (o.phase === "adult" && age <= 22) {
           b.project = r.id;
           advance("expand", at(22), "经营已有现金流，可选择扩大一批订单");
         } else end("complete", "本批已到账，未授予企业所有权");
       },
-      { reason: reason || (budget < o.amount ? "买方余额不足" : "") },
+      { reason: claim(s, id).reason, source: o.delivery },
     );
   }
 }

@@ -16,7 +16,7 @@ export async function game(id, age, on = true, settings = {}) {
     .map((x) => x.id);
   const p = {
     ...randomLife(seed),
-    birthYear: 1980,
+    birthYear: settings.birthYear ?? 1980,
     startAge: age,
     talents: [...others.slice(0, 2), on && !legendary ? id : others[2]],
   };

@@ -1,0 +1,562 @@
+{
+  "version": "0.2",
+  "status": "REVIEW_DRAFT",
+  "source_blob": "5a14629e891354b48d260199eadd90832666c1b2",
+  "contracts": [
+    {
+      "id": "GUARDIAN_EXPERIENCE",
+      "guard": "guardian availability and consent; actual care action",
+      "cost": "guardian time only; existing home quote",
+      "result": "experience receipt; no automatic skill",
+      "causal": "age6 review requires original receipt and available guardian",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PRACTICE_ARTIFACT",
+      "guard": "materials and actual task completion",
+      "cost": "existing quote or approved proposed points; materials separately",
+      "result": "artifact with author and source receipt",
+      "causal": "portfolio candidate requires artifact verification",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "LEARNING_PRACTICE",
+      "guard": "learning resource and completed exercise",
+      "cost": "existing learning quote and approved talent effect",
+      "result": "practice receipt; growth only via existing links",
+      "causal": "challenge candidate requires independent eligibility",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PHYSICAL_PRACTICE",
+      "guard": "health eligibility and actual exercise",
+      "cost": "existing time quote; no inferred health benefit",
+      "result": "training record",
+      "causal": "event candidate requires qualifying record and availability",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "BUSINESS_EXISTING_OR_BLOCK",
+      "guard": "actual demand, permission, valid order and domain eligibility",
+      "cost": "existing domain quote and ledger",
+      "result": "domain receipt only",
+      "causal": "accepted claim survives expiry; no duplicate collection",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PREPARATION",
+      "guard": "available resource and completed preparation task",
+      "cost": "approved time quote",
+      "result": "preparation record, no qualification",
+      "causal": "application requires independent qualification",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "NPC_INTERACTION",
+      "guard": "specific NPC available, willing, actual interaction",
+      "cost": "actor time and explicit consent",
+      "result": "interaction receipt; no generic trust increment",
+      "causal": "future cooperation rechecks NPC consent",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "CAREER_EXISTING_OR_BLOCK",
+      "guard": "actual qualification or employment, valid domain state",
+      "cost": "existing domain quote",
+      "result": "domain receipt only",
+      "causal": "offer/report/work/pay remain separate",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PLAN_ONLY",
+      "guard": "valid intent and editable plan",
+      "cost": "no execution cost",
+      "result": "plan only; no growth or actual transaction",
+      "causal": "execution requires separately confirmed action",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "WORK_PRACTICE",
+      "guard": "actual job or project authorization, completed task",
+      "cost": "existing work quote or approved practice quote",
+      "result": "task evidence; no automatic promotion or wages",
+      "causal": "career opportunity independently checks role and performance",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    },
+    {
+      "id": "PERSONAL_RECORD",
+      "guard": "actual self report or completed activity",
+      "cost": "approved quote if actual activity; record alone no growth",
+      "result": "self report or activity receipt distinguished",
+      "causal": "no diagnosis or automatic health change",
+      "blocked": "no mutation",
+      "failure": "actual incurred cost only; evidence required",
+      "atomic": "existing transaction boundary",
+      "execution_enabled": false
+    }
+  ],
+  "actions": [
+    {
+      "id": "D02-C-care-1",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-care-2",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-care-3",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-care-4",
+      "contract": "GUARDIAN_EXPERIENCE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-1",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-2",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": "draw",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-3",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-play-4",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-1",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "homework",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-2",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "talent-math",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-3",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "talent-reading",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-study-4",
+      "contract": "LEARNING_PRACTICE",
+      "handler_candidate": "talent-language",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-1",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": "run",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-2",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-3",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-sport-4",
+      "contract": "PHYSICAL_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-1",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": "STORY009:T031:survey",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-2",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": "STORY009:T031:help",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-3",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-trade-4",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": "STORY009:T031:deliver",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-1",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-2",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-3",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-teen-4",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-1",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-2",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-3",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-social-4",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-1",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-2",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-3",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-adult-4",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": "WORK",
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-1",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-2",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-3",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-independent-4",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-1",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-2",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-3",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-career-4",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-1",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-2",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-3",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-family-4",
+      "contract": "NPC_INTERACTION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-1",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-2",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-3",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-business-4",
+      "contract": "BUSINESS_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-1",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-2",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-3",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-midlife-4",
+      "contract": "WORK_PRACTICE",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-1",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-2",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-3",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-renew-4",
+      "contract": "PREPARATION",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-1",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-2",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-3",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-health-4",
+      "contract": "PERSONAL_RECORD",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-1",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-2",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-3",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-later-4",
+      "contract": "CAREER_EXISTING_OR_BLOCK",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-1",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-2",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-3",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-legacy-4",
+      "contract": "PRACTICE_ARTIFACT",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-1",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-2",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-3",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    },
+    {
+      "id": "D02-C-travel-4",
+      "contract": "PLAN_ONLY",
+      "handler_candidate": null,
+      "execution_enabled": false
+    }
+  ]
+}

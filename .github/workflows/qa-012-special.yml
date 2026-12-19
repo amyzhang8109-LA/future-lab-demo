@@ -1,0 +1,387 @@
+name: QA-20261219-012 targeted independent browser
+on:
+  push:
+    branches: [qa/browser-011]
+    paths: [.github/workflows/qa-012-special.yml]
+permissions:
+  contents: read
+jobs:
+  chromium:
+    if: github.run_attempt == 1 && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CANDIDATE: a12950dfe8bd0815509ff2b4921ed45421dd67e7
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a12950dfe8bd0815509ff2b4921ed45421dd67e7
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.12.0'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065b
+        with:
+          python-version: '3.12.12'
+      - name: Verify versions and launch Chromium
+        working-directory: life-simulator-source/v6-v1
+        run: |
+          set -euo pipefail
+          echo "QA-20261219-012 Configuration $GITHUB_SHA, Run $GITHUB_RUN_ID, Candidate $CANDIDATE"
+          test "$(git rev-parse HEAD)" = "$CANDIDATE"
+          git ls-remote origin refs/pull/5/head | awk '{print $1}' | grep -Fx "$CANDIDATE"
+          git cat-file -e 78dddf1e5d516ea4d1c911ee2c835c31fe4adf51^{commit}
+          node --version
+          python --version
+          python -m pip install --retries 0 playwright==1.57.0 pyee==13.0.0 greenlet==3.3.0 typing-extensions==4.15.0
+          python -m playwright install --with-deps chromium
+          executable=$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')
+          test -x "$executable"
+          sudo ln -sfn "$executable" /usr/bin/chromium
+          /usr/bin/chromium --version
+          python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(executable_path="/usr/bin/chromium",args=["--no-sandbox"]); print("CHROMIUM_LAUNCH_PASS",b.version); b.close(); p.stop()'
+      - name: Execute targeted QA-authored UI matrix
+        working-directory: life-simulator-source/v6-v1
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          python -m http.server 3011 --bind 127.0.0.1 > "$out/server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; tail -n 40 "$out/server.log"; rm -rf "$out"' EXIT
+          sleep 2
+          curl -fsS http://localhost:3011/ -o "$out/index.html"
+          cmp index.html "$out/index.html"
+          cat > "$out/ui012.py" <<'PY_QA_012'
+          """Independent QA-20261219-012 UI tests. Synthetic browser contexts only.
+          Positive assertions from real Playwright clicks; state setup through exact engine
+          or explicitly marked isolated QA008/legacy fixtures. No product modification.
+          """
+          import json, re, time, os, subprocess, tempfile, hashlib, traceback
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright
+          URL='http://localhost:3011/'
+          OLD='78dddf1e5d516ea4d1c911ee2c835c31fe4adf51'
+          catalog=json.load(open('config/annual-actions.json'))
+          EXPECTED={x['command']:x['realm'] for x in catalog['dynamic']+catalog['controls']}
+          results=[]; checks=[]; failures=[]; screenshots=0
+          def emit(kind, **d):
+              print(kind,json.dumps(d,ensure_ascii=False,separators=(',',':')),flush=True)
+          def approx(x,y): assert abs(x-y)<0.001,(x,y)
+          def used(s):return round(sum(r['end']-r['start'] for r in s['reservations'] if r['period']==s['year']),4)
+          def diff(before,after):
+              return {k:round(after['accounts'][k]-before['accounts'].get(k,0),4) for k in after['accounts'] if abs(after['accounts'][k]-before['accounts'].get(k,0))>0.0001}
+          def must(x,msg): assert x,msg
+          READ="""async ()=>{const {BrowserStore}=await import('/storage/db.js');const qa=new URLSearchParams(location.search).get('profile')==='qa008';const d=await new BrowserStore().open(qa?'008':false);const id=localStorage.getItem(qa?'qa008-last':'v6-v1-last');const s=id?await d.load(id):null;d.db.close();return s}"""
+          SETUP="""async ({seed,age,birth,talent,rich,track})=>{
+           const {BrowserStore}=await import('/storage/db.js'),{LifeCoordinator}=await import('/engine/life.js'),{randomLife,deals}=await import('/domain/base.js');
+           const db=await new BrowserStore().open(),id=crypto.randomUUID(),e=new LifeCoordinator(db);let s;
+           if(talent){seed=1;while(seed<5000&&!deals(seed,0).some(t=>t.id===talent))seed++;if(seed===5000)throw Error('seed not found')}
+           const cards=deals(seed,0).map(t=>t.id);const talents=talent?[talent,...cards.filter(k=>k!==talent).slice(0,2)]:cards.slice(0,3);
+           const call=async(type,payload={})=>{const r=await e.dispatch({type,payload,lifeId:id,commandId:crypto.randomUUID(),expectedRevision:s?.revision||0});s=await db.load(id);return r};
+           await call('CREATE',{...randomLife(seed),name:'QA012 合成人生',birthYear:birth,startAge:age,talents,...(rich?{family:'富裕'}:{})});
+           if(track){await call('START',{track});let c=s.challenge;for(let [index,q] of c.questions.entries())await call('ANSWER',{id:c.id,index,value:q.correct});let o=s.offers.at(-1);await call('ACCEPT',{id:o.id});await call('REPORT',{id:o.id})}
+           if(s.qaOnly||s.lab008||s.focus009||s.historyOpportunityEnabled)throw Error('non-ordinary fixture');
+           localStorage.setItem('v6-v1-last',id);db.db.close();return {seed,age,birth,year:s.year,track,talents};
+          }"""
+          QA_SETUP="""async ({id,deny,stage})=>{
+           const {run,defaults}=await import('/lab/run008.js'),{BrowserStore}=await import('/storage/db.js');
+           const key=crypto.randomUUID();const g=await run(id,{...defaults(id),consent:!deny,ready:!deny,guardian:!deny,crisis:stage==='review'},true,key);
+           if(stage!=='review')await g.do();if(stage==='mentor')await g.year();
+           const s=g.get();if(!s.qaOnly||s.lab008!==id)throw Error('not QA-only');
+           const db=await new BrowserStore().open('008');await db.save(s);db.db.close();localStorage.setItem('qa008-last',key);
+           return {id,year:s.year,age:s.year-s.person.birthYear,stage,deny};
+          }"""
+          class Case:
+              def __init__(self,browser,width,name,realm='ordinary_conditional'):
+                  self.w=width;self.name=name;self.realm=realm
+                  self.p=browser.new_page(viewport={'width':width,'height':900},is_mobile=width==390,has_touch=width==390,reduced_motion='reduce')
+                  self.p.set_default_timeout(6500);self.errors=[];self.p.on('pageerror',lambda e:self.errors.append(str(e)))
+                  self.p.goto(URL+('?profile=qa008' if realm=='qa008_only' else ''))
+                  self.p.get_by_role('button',name='开启新的人生').wait_for()
+                  self.s=None
+              def state(self):return self.p.evaluate(READ)
+              def button(self,pattern,root=None,exact=False):
+                  return (root or self.p).get_by_role('button',name=pattern if exact else re.compile(pattern)).first
+              def click(self,pattern,root=None,exact=False):
+                  b=self.button(pattern,root,exact);b.wait_for();b.scroll_into_view_if_needed();b.click()
+              def tab(self,name):self.click(name,exact=True)
+              def resume(self):
+                  self.p.reload();self.click('^继续我的人生');self.p.locator('main.game').wait_for()
+                  self.s=self.state()
+              def setup(self,age=12,birth=1960,seed=52,talent=None,rich=False,track=None):
+                  info=self.p.evaluate(SETUP,dict(seed=seed,age=age,birth=birth,talent=talent,rich=rich,track=track))
+                  emit('SETUP',case=self.name,width=self.w,source='ordinary engine CREATE; optional real prerequisite commands (not test-injected flags)',**info)
+                  self.resume();must(not self.s.get('qaOnly'), 'ordinary realm')
+              def setupqa(self,id,stage,deny=False):
+                  info=self.p.evaluate(QA_SETUP,dict(id=id,stage=stage,deny=deny))
+                  emit('SETUP',case=self.name,width=self.w,source='isolated QA008 generated fixture, NOT ordinary access',**info)
+                  self.resume();must(self.s['qaOnly'] and self.s['lab008']==id,'qa realm')
+              def wait_state(self,before=None,newlife=False):
+                  end=time.monotonic()+7
+                  while time.monotonic()<end:
+                      s=self.state()
+                      if s and ((before is None) or (s['revision']>before['revision'] and (not newlife or s['lifeId']!=before['lifeId']))):
+                          self.p.wait_for_timeout(100);return s
+                      self.p.wait_for_timeout(100)
+                  raise AssertionError('no committed revision after UI click')
+              def measure(self,stage,shot=False):
+                  global screenshots
+                  metrics=self.p.evaluate("""()=>{let d=document.documentElement,w=innerWidth;
+           const visible=e=>{let r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none'};
+           const pageWidth=d.scrollWidth,viewport=d.clientWidth;
+           const clipped=[...document.querySelectorAll('main button,main h1,main h2,main h3,main p,main small,main strong,main label,main summary')].filter(visible).filter(e=>e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).display!=='inline').map(e=>({text:e.innerText.slice(0,100),scroll:e.scrollWidth,client:e.clientWidth}));
+           const bad=[];for(let e of document.querySelectorAll('main button')){if(!visible(e))continue;let r=e.getBoundingClientRect();if(r.right>viewport+2||r.left< -2)bad.push(e.innerText.slice(0,90))}
+           return {innerWidth:w,clientWidth:viewport,scrollWidth:pageWidth,clipped:clipped.slice(0,20),outOfBoundsButtons:bad.slice(0,20),visibleButtons:[...document.querySelectorAll('main button')].filter(visible).length,nav:[...document.querySelectorAll('nav button')].map(e=>e.textContent)} }""")
+                  emit('LAYOUT',width=self.w,case=self.name,stage=stage,**metrics)
+                  passed=(metrics['innerWidth']==self.w and metrics['scrollWidth']<=metrics['clientWidth']+1 and not metrics['clipped'] and not metrics['outOfBoundsButtons'])
+                  checks.append((self.w,self.name,stage,passed))
+                  if shot:
+                      f=Path(SHOTDIR)/f'{self.w}-{self.name}-{stage}.png';self.p.screenshot(path=f)
+                      # No persisted screenshots and no image data in logs. Hash only confirms temporary capture.
+                      emit('SCREENSHOT_TEMP_ONLY',width=self.w,case=self.name,stage=stage,bytes=f.stat().st_size,sha256=hashlib.sha256(f.read_bytes()).hexdigest());screenshots+=1
+              def action(self,cmd,pattern,root=None,confirm=None,timecost=None,cash=None,verify=None,newlife=False,record=True):
+                  before=self.state();b=self.button(pattern,root);b.wait_for();b.scroll_into_view_if_needed()
+                  label=b.inner_text();context=b.evaluate("(e)=>e.parentElement.innerText.slice(0,520)")
+                  must(b.is_enabled(),'button disabled')
+                  b.click(trial=True);b.click()
+                  if confirm:self.click(confirm)
+                  after=self.wait_state(before,newlife)
+                  must(after['revision']==before['revision']+1,'revision must increment once')
+                  rs=[r for r in after['receipts'] if r['commitRevision']==after['revision'] and r['sourceHandler']==cmd]
+                  must(rs,f'no actual {cmd} receipt')
+                  must(not after.get('qaOnly') if self.realm!='qa008_only' else after.get('qaOnly'),'wrong realm')
+                  dt=round(used(after)-used(before),4) if before['year']==after['year'] else None
+                  delta=diff(before,after)
+                  if timecost is not None:approx(dt,timecost)
+                  if cash is not None:must(delta==cash,(delta,cash))
+                  if verify:verify(before,after,rs)
+                  body=self.p.locator('main').inner_text()
+                  receipt_visible=any(r['text'] in body for r in rs)
+                  history_visible=None
+                  if cmd not in ('START','ANSWER','NEXT','YEAR') and not receipt_visible:
+                      active=self.p.locator('nav button.active').inner_text()
+                      self.tab('回忆')
+                      history_visible=any(self.p.get_by_text(r['text'],exact=False).first.is_visible() for r in rs)
+                      self.tab(active)
+                  evidence={'command':cmd,'width':self.w,'case':self.name,'realm':self.realm,'label':label,'entryContext':context,'year':before['year'],'age':before['year']-before['person']['birthYear'],'beforeRev':before['revision'],'afterRev':after['revision'],'timeDelta':dt,'cashDelta':delta,'receipts':[[r['id'],r['text']] for r in rs[-3:]],'resultTextVisible':receipt_visible,'receiptInHistory':history_visible}
+                  if record:results.append(evidence);emit('UI_PASS',**evidence)
+                  self.s=after;return after
+              def absent(self,patterns,reason):
+                  for p in patterns:must(self.button(p).count()==0,f'unexpected button {p}')
+                  if reason:self.p.get_by_text(reason,exact=False).first.wait_for()
+                  emit('UI_GATE',width=self.w,case=self.name,absent=patterns,reason=reason)
+              def reject(self,pattern,reason,root=None):
+                  before=self.state();self.click(pattern,root)
+                  alert=self.p.get_by_role('alert');alert.wait_for()
+                  msg=alert.inner_text();must(reason in msg,(reason,msg));must(self.state()==before,'rejection modified persisted state')
+                  emit('UI_REJECT',width=self.w,case=self.name,label=pattern,reason=msg,unchanged=True)
+              def assert_resume(self):
+                  before=self.state();self.resume();must(self.s==before,'reload state differs');emit('RESUME_PASS',width=self.w,case=self.name,revision=before['revision'],year=before['year'])
+              def close(self):
+                  if self.errors:failures.append([self.w,self.name,'pageerror',self.errors]);emit('PAGEERROR',width=self.w,case=self.name,errors=self.errors)
+                  self.p.close()
+
+          def wizard(c,age=17,birth=1960,record=True):
+              c.click('^开启新的人生');c.p.select_option('#birthYear',str(birth));c.p.select_option('#startAge',str(age))
+              c.click('^下一步');c.click('^下一步');c.p.get_by_placeholder('姓名').fill('QA012 合成玩家');c.p.get_by_placeholder('性别或称呼').fill('她')
+              c.click('^下一步');c.click('^下一步')
+              for j in range(3):c.p.locator('button').nth(j).click()
+              c.click('^下一步');c.click('^下一步')
+              if record:c.measure('wizard-review',True)
+              c.click('^开启这一生')
+              c.p.locator('main.game').wait_for();c.s=c.state();must(c.s['revision']==1 and c.s['year']==birth+age,'create revision/year')
+              r=next(r for r in c.s['receipts'] if r['sourceHandler']=='CREATE')
+              evidence=dict(command='CREATE',width=c.w,case=c.name,realm=c.realm,label='开启这一生',year=c.s['year'],age=age,afterRev=1,receipts=[[r['id'],r['text']]])
+              if record:
+                  results.append(evidence);emit('UI_PASS',**evidence);c.measure('created',True)
+              else:emit('SETUP',case=c.name,width=c.w,source='genuine old source CREATE (not candidate UI evidence)',sha=OLD,revision=c.s['revision'])
+
+          def plans(c):
+              c.setup();c.measure('annual-actions',True)
+              if not c.p.locator('.planner').evaluate('(e)=>e.open'):c.p.locator('.planner summary').click()
+              c.p.get_by_placeholder('新计划，如学画画').fill('画画')
+              c.action('PLAN','^保存计划$',timecost=0,cash={})
+              c.p.get_by_placeholder('新计划，如学画画').fill('画画');c.reject('^保存计划$','已经记入计划')
+              # Error toast can disappear during subsequent render; existing save retained.
+              row=c.p.locator('.goalRow').filter(has_text='画画').first
+              c.reject('^保存修改$','计划未改变或已存在',root=row)
+              row.get_by_label('编辑计划').fill('跑步')
+              c.action('EDIT_PLAN','^保存修改$',root=row,timecost=0,cash={})
+              row=c.p.locator('.goalRow').filter(has_text='跑步').first
+              c.action('EXEC_PLAN','^执行计划',root=row,timecost=2,cash={})
+              c.p.get_by_placeholder('新计划，如学画画').fill('阅读计划')
+              c.action('PLAN','^保存计划$',timecost=0,cash={})
+              row=c.p.locator('.goalRow').filter(has_text='阅读计划').first
+              c.action('CANCEL_PLAN','^取消计划$',root=row,timecost=0,cash={})
+              c.measure('plan-result',True);c.assert_resume()
+              c.action('NEXT','^下一阶段',cash={})
+              c.action('YEAR','^结算并进入',verify=lambda b,a,r:must(a['year']==b['year']+1,'year failed'))
+
+          def soc(c):
+              c.setup(rich=True)
+              c.action('PRACTICE','^去图书室读书',timecost=c.s['rules']['TIME-PRACTICE'],cash={})
+              c.absent(['^去图书室读书'],None)
+              c.tab('社交');c.measure('social',True)
+              c.action('CARE','^陪母亲复诊',timecost=c.s['rules']['TIME-CARE'],cash={})
+              c.action('ASK','^申请学习资助',timecost=0,cash={},verify=lambda b,a,r:must(a['requests'][-1]['status']=='同意','support not granted'))
+              n=c.s['requests'][-1]['amountLimit']
+              c.action('SUPPORT','^领取资助',timecost=0,cash={'family':-n,'personal':n})
+              c.absent(['^申请学习资助','^领取资助','^陪母亲复诊'],'母亲的回复 · 已领取')
+              c.assert_resume()
+          def refused(c):
+              c.setup();c.tab('社交')
+              c.action('ASK','^申请学习资助',timecost=0,cash={},verify=lambda b,a,r:must(a['requests'][-1]['status']=='拒绝','expected refusal'))
+              c.absent(['^领取资助'],'母亲的回复 · 拒绝')
+          def start_exam(c,label):
+              c.absent(['^退出挑战','^接受机会','^正式报到','^领取毕业证'],None)
+              b=c.state();c.click(label);c.p.get_by_role('dialog').wait_for();c.click('^取消，返回选择');c.p.get_by_role('dialog').wait_for(state='detached')
+              must(c.state()==b,'cancel changed state')
+              c.action('START',label,confirm='^确认申请，进入考核',timecost=0,cash={})
+              c.measure('exam',True)
+          def answers(c):
+              for i in range(10):
+                  q=c.s['challenge']['questions'][i];series=q['series'];value=series[-1]+series[1]-series[0]
+                  must(value in q['choices'],'misread arithmetic')
+                  c.action('ANSWER','^'+str(value)+'$',timecost=0,cash={},record=(i in [0,9]))
+              must(c.s['offers'][-1]['status']=='待接受','no offer')
+          def school(c):
+              wizard(c);start_exam(c,'^申请保障名额');answers(c)
+              c.action('ACCEPT','^接受机会',timecost=0,cash={},verify=lambda b,a,r:must(a['offers'][-1]['status']=='待报到','accept status'))
+              c.absent(['^接受机会','^放弃$'],None)
+              c.action('REPORT','^正式报到',timecost=0,cash={},verify=lambda b,a,r:must(bool(a.get('enrolled')),'not enrolled'))
+              for i in range(4):
+                  c.action('STUDY','^完成本学年',timecost=c.s['rules']['TIME-FULL'],cash={},record=(i in [0,3]))
+                  c.absent(['^完成本学年','^领取毕业证'],None)
+                  c.action('YEAR','^结算并进入',record=False)
+              c.action('GRADUATE','^领取毕业证',timecost=0,cash={},verify=lambda b,a,r:must(bool(a.get('degree')) and not a.get('enrolled'),'graduation missing'))
+              c.measure('graduation',True);c.assert_resume()
+          def decline(c):
+              c.setup(age=17,birth=1960);start_exam(c,'^申请保障名额');answers(c)
+              c.action('DECLINE','^放弃$',timecost=0,cash={},verify=lambda b,a,r:must(a['offers'][-1]['status']=='放弃','decline missing'))
+              c.absent(['^申请保障名额','^参加排名挑战','^应聘机械厂'],'本轮其他申请已关闭')
+          def quitcase(c):
+              c.setup(age=17,birth=1960);start_exam(c,'^应聘机械厂')
+              c.action('QUIT','^退出挑战',timecost=0,cash={},verify=lambda b,a,r:must(not a.get('challenge') and not a['capacityLocks'],'quit not released'))
+              c.absent(['^申请保障名额','^参加排名挑战','^应聘机械厂'],'本轮其他申请已关闭')
+              c.assert_resume()
+          def job(c):
+              c.setup(age=18,birth=1980,track='job')
+              c.action('WORK','^完成本期工作',timecost=c.s['rules']['TIME-FULL'],cash={},verify=lambda b,a,r:must(a['obligations'][-1]['amountPaid']==0,'premature cash'))
+              c.absent(['^完成本期工作'],None)
+              c.click('^查看待领工资');c.measure('wage-due',True)
+              part=c.s['installments'][0]['amount'];n=c.p.get_by_role('button',name=re.compile('^领取分期')).count()
+              c.action('PAY','^领取分期',timecost=0,cash={'employer':-part,'personal':part},verify=lambda b,a,r:must(a['installments'][0]['status']=='paid','not paid'))
+              must(c.p.get_by_role('button',name=re.compile('^领取分期')).count()==n-1,'paid part not removed')
+              c.measure('wage-paid',True);c.assert_resume()
+              c.tab('社交');c.action('CARE','^陪母亲复诊',timecost=c.s['rules']['TIME-CARE'],cash={},record=False)
+              c.tab('人生');c.reject('^参加技能培训','时间不够了')
+          def market(c):
+              c.setup(age=18,birth=1980);c.tab('资产');c.measure('market-before',True)
+              price=c.s['exchange']['price'];c.p.get_by_text('每股 '+str(price)+' 点',exact=False).first.wait_for()
+              c.action('BUY','^买入一股',timecost=0,cash={'personal':-price,'exchange':price})
+              c.absent(['^买入一股'],None)
+              c.action('SELL','^卖出 ',timecost=0,cash={'personal':price,'exchange':-price})
+              c.absent(['^卖出 '],None)
+              c.p.get_by_text('2点一张',exact=False).first.wait_for()
+              c.action('TICKET','^购买彩票',timecost=0,cash={'personal':-2,'exchange':2})
+              c.absent(['^购买彩票'],'等待开奖');c.measure('market-after',True);c.assert_resume()
+          def market_gate(c):
+              c.setup(age=12,birth=1960);c.tab('资产')
+              c.absent(['^买入一股','^购买彩票','^卖出 '],'1990 年起，年满18岁')
+          def story(c):
+              c.setup(age=3,birth=1980,talent='T001')
+              c.absent(['^去图书室读书','^申请保障名额','^应聘机械厂'],None)
+              c.tab('社交');c.absent(['^申请学习资助','^陪母亲复诊'],'六岁起可以申请学习资助')
+              c.tab('人生')
+              box=c.p.locator('[data-talent="T001"]');box.wait_for()
+              target=box.locator('section button').first
+              box.get_by_placeholder('输入内容').fill('3')
+              label=target.inner_text();must('0.7' in label,'T001 expected advertised actual time')
+              c.action('STORY009','^'+re.escape(label)+'$',root=box,timecost=0.7,cash={},verify=lambda b,a,r:must(r[-1]['detail']['story']=='T001','wrong story'))
+              c.measure('story-result',True);c.assert_resume()
+          def decline_path(c):
+              c.setup(age=12,birth=1980,talent='T015');box=c.p.locator('.paths008')
+              c.action('ACTIVITY','^基础行动 · .*画画',root=box,record=False)
+              c.action('YEAR','^结算并进入',record=False)
+              n=c.p.get_by_role('button',name='放弃这条建议',exact=True).count()
+              c.action('DECLINE_PATH','^放弃这条建议',root=box,timecost=0,cash={})
+              must(c.p.get_by_role('button',name='放弃这条建议',exact=True).count()==n-1,'decline did not close selected suggestion')
+          def controls(c):
+              c.setup(age=8);c.tab('成长');sel=c.p.get_by_label('主要愿望');old=sel.input_value();goal='WISH002' if old=='WISH001' else 'WISH001';c.reject('^确认修改愿望','愿望未改变或已过期');sel.select_option(goal)
+              c.action('WISH','^确认修改愿望',timecost=0,cash={},verify=lambda b,a,r:must(a['base']['wish']==goal,'wish not changed'))
+              c.tab('回忆');parent=c.state()
+              c.action('FORK','^从此刻分叉',newlife=True,timecost=0,cash={},verify=lambda b,a,r:must(a['parentBranchRef']['id']==b['lifeId'],'branch parent mismatch'))
+              original=c.p.evaluate("""async id=>{const {BrowserStore}=await import('/storage/db.js');const db=await new BrowserStore().open();const s=await db.load(id);db.db.close();return s}""",parent['lifeId'])
+              must(original==parent,'fork modified parent');c.measure('branch',True);c.assert_resume()
+          def upgrade(c):
+              def old_route(route):
+                  path=urlsplit(route.request.url).path
+                  if path=='/':path='/index.html'
+                  ext=Path(path).suffix
+                  if ext in ['.js','.json','.html','.css']:
+                      route.fulfill(body=subprocess.check_output(['git','show',OLD+':life-simulator-source/v6-v1'+path]),content_type={'.js':'text/javascript','.html':'text/html','.css':'text/css','.json':'application/json'}[ext])
+                  else:route.continue_()
+              c.p.route('**/*',old_route);c.p.goto(URL);wizard(c,record=False)
+              c.p.unroute('**/*',old_route);c.p.goto(URL);c.click('^继续我的人生');c.tab('回忆')
+              parent=c.state();must(not parent.get('talentVersion'),'not genuine old state')
+              c.click('^创建升级副本');c.click('^取消，返回选择');c.p.get_by_role('dialog').wait_for(state='detached');must(c.state()==parent,'cancel modified old')
+              c.action('UPGRADE009','^创建升级副本',confirm='^确认复制',newlife=True,timecost=0,cash={},verify=lambda b,a,r:must(a['upgrade009']['id']==b['lifeId'] and a['accounts']==b['accounts'] and a['person']==b['person'] and a['journal']==b['journal'],'upgrade diff'))
+              original=c.p.evaluate("""async id=>{const {BrowserStore}=await import('/storage/db.js');const db=await new BrowserStore().open();const s=await db.load(id);db.db.close();return s}""",parent['lifeId'])
+              must(original==parent,'upgrade original modified');c.measure('upgrade',True);c.assert_resume()
+          def qa_group(c,cmd,id,stage,label):
+              c.setupqa(id,stage);c.measure('qa-before',True)
+              root=c.p.locator('.paths008')
+              if cmd=='LESSON008':root.get_by_placeholder('输入练习内容').fill('9')
+              if cmd=='PROJECT008':
+                  c.reject('^提交初稿','请填写作品名或方案',root=root)
+                  root.get_by_placeholder('作品或方案名（至少两字）').fill('QA测试订单')
+              c.action(cmd,label,root=root,timecost=2 if cmd=='DRILL008' else 1,cash={'personal':-1,'market':1} if cmd=='PROJECT008' else {})
+              if cmd=='PROJECT008':
+                  root.get_by_placeholder('数量').fill('6');c.action(cmd,'^核验数量',root=root,timecost=1,cash={})
+                  c.action(cmd,'^确认收款',root=root,cash={'personal':3,'employer':-3})
+              c.absent([label],None);c.measure('qa-result',True);c.assert_resume()
+          def qa_denied(c):
+              c.setupqa('T028','partner',True);c.absent(['社区劳动.*测试许可'],'对方拒绝或不可用')
+          def ordinary_qa_guard(c):
+              c.setup(age=18,birth=1980,talent='T015')
+              c.absent(['社区劳动.*测试许可','^请父亲指导复习','^提交练习','^放弃练习','复盘后改学','专项 · 2 点','^提交初稿','^核验数量','^确认收款'],None)
+
+          def main():
+              global SHOTDIR
+              with tempfile.TemporaryDirectory(prefix='qa012-synthetic-') as SHOTDIR, sync_playwright() as pw:
+                  browser=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+                  print('CHROMIUM',browser.version,flush=True)
+                  cases=[('plans',plans),('social',soc),('social-denied',refused),('school',school),('decline',decline),('quit',quitcase),('job',job),('market',market),('market-gate',market_gate),('story',story),('decline-path',decline_path),('controls',controls),('upgrade',upgrade),('ordinary-qa-guard',ordinary_qa_guard)]
+                  qa=[('PARTNER008','T028','partner','社区劳动.*测试许可'),('MENTOR008','T024','mentor','^请父亲指导复习'),('LESSON008','T001','lesson','^提交练习'),('REVIEW008','T020','review','复盘后改学数学'),('DRILL008','T071','drill','专项 · 2 点'),('PROJECT008','T031','project','^提交初稿')]
+                  for width in [390,1440]:
+                      for name,fn,realm in [(n,f,'ordinary_conditional') for n,f in cases]+[(cmd,lambda c,x=(cmd,id,stage,label):qa_group(c,*x),'qa008_only') for cmd,id,stage,label in qa]+[('qa-denied',qa_denied,'qa008_only')]:
+                          c=None
+                          try:c=Case(browser,width,name,realm);fn(c);emit('CASE_PASS',width=width,case=name)
+                          except Exception as e:
+                              failures.append([width,name,str(e)])
+                              emit('CASE_FAIL',width=width,case=name,error=str(e)[:600]);print(traceback.format_exc(limit=3),flush=True)
+                          finally:
+                              if c:c.close()
+                  browser.close()
+              for width in [390,1440]:
+                  for cmd,realm in EXPECTED.items():
+                      rows=[r for r in results if r['width']==width and r['command']==cmd and r['realm']==realm]
+                      emit('MATRIX',width=width,command=cmd,realm=realm,status='PASS_UI_COMMIT' if rows else 'NOT_VERIFIED',commits=len(rows))
+                      if not rows:failures.append([width,cmd,'missing UI commit'])
+              emit('SUMMARY',passUICommits=len(results),expectedDistinct=len(EXPECTED),layoutChecks=len(checks),layoutFailures=[x for x in checks if not x[-1]],temporaryScreenshots=screenshots,persistentScreenshotArtifacts=0,failures=failures)
+              return int(bool(failures or any(not x[-1] for x in checks)))
+          if __name__=='__main__':raise SystemExit(main())
+          PY_QA_012
+          sha256sum "$out/ui012.py"
+          echo "python -u <temporary QA>/ui012.py"
+          rc=0
+          python -u "$out/ui012.py" || rc=$?
+          echo "QA012 EXIT $rc"
+          exit "$rc"
+      - name: Verify PR head after run
+        if: always()
+        run: |
+          set -euo pipefail
+          git ls-remote https://github.com/amyzhang8109-LA/future-lab-demo.git refs/pull/5/head | awk '{print $1}' | grep -Fx "$CANDIDATE"

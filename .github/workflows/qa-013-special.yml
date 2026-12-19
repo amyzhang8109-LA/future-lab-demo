@@ -1,0 +1,366 @@
+name: QA-20261219-013 targeted independent browser
+on:
+  push:
+    branches: [qa/browser-011]
+    paths: [.github/workflows/qa-013-special.yml]
+permissions:
+  contents: read
+jobs:
+  chromium:
+    if: github.run_attempt == 1 && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CANDIDATE: a12950dfe8bd0815509ff2b4921ed45421dd67e7
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a12950dfe8bd0815509ff2b4921ed45421dd67e7
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.12.0'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.12'
+      - name: Verify versions and launch Chromium
+        working-directory: life-simulator-source/v6-v1
+        run: |
+          set -euo pipefail
+          echo "QA-20261219-013 Configuration $GITHUB_SHA, Run $GITHUB_RUN_ID, Candidate $CANDIDATE"
+          test "$(git rev-parse HEAD)" = "$CANDIDATE"
+          git ls-remote origin refs/pull/5/head | awk '{print $1}' | grep -Fx "$CANDIDATE"
+          node --version
+          python --version
+          python -m pip install --retries 0 playwright==1.57.0 pyee==13.0.0 greenlet==3.3.0 typing-extensions==4.15.0
+          python -m playwright install --with-deps chromium
+          executable=$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')
+          test -x "$executable"
+          sudo ln -sfn "$executable" /usr/bin/chromium
+          /usr/bin/chromium --version
+          python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(executable_path="/usr/bin/chromium",args=["--no-sandbox"]); print("CHROMIUM_LAUNCH_PASS",b.version); b.close(); p.stop()'
+      - name: Execute targeted QA-authored UI matrix
+        working-directory: life-simulator-source/v6-v1
+        run: |
+          set -euo pipefail
+          out=$(mktemp -d)
+          python -m http.server 3011 --bind 127.0.0.1 > "$out/server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; tail -n 40 "$out/server.log"; rm -rf "$out"' EXIT
+          sleep 2
+          curl -fsS http://localhost:3011/ -o "$out/index.html"
+          cmp index.html "$out/index.html"
+          cat > "$out/ui013.py" <<'PY_QA_013'
+          import json, re, time, os, subprocess, tempfile, hashlib, traceback
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright
+          URL='http://localhost:3011/'
+          results=[]; checks=[]; failures=[]; screenshots=0
+          def emit(event_name, **d):
+              print(event_name,json.dumps(d,ensure_ascii=False,separators=(',',':')),flush=True)
+          def approx(x,y): assert abs(x-y)<0.001,(x,y)
+          def used(s):return round(sum(r['end']-r['start'] for r in s['reservations'] if r['period']==s['year']),4)
+          def diff(before,after):
+              return {k:round(after['accounts'][k]-before['accounts'].get(k,0),4) for k in after['accounts'] if abs(after['accounts'][k]-before['accounts'].get(k,0))>0.0001}
+          def must(x,msg): assert x,msg
+          READ="""async ()=>{const {BrowserStore}=await import('/storage/db.js');const qa=new URLSearchParams(location.search).get('profile')==='qa008';const d=await new BrowserStore().open(qa?'008':false);const id=localStorage.getItem(qa?'qa008-last':'v6-v1-last');const s=id?await d.load(id):null;d.db.close();return s}"""
+          SETUP="""async ({age,birth,rich,prep})=>{
+           const {BrowserStore}=await import('/storage/db.js'),{LifeCoordinator}=await import('/engine/life.js'),{randomLife,deals}=await import('/domain/base.js');
+           const db=await new BrowserStore().open(),id=crypto.randomUUID(),e=new LifeCoordinator(db);let s;
+           const seed=52,talents=deals(seed,0).slice(0,3).map(t=>t.id), applied=[];
+           const call=async(type,payload={})=>{await e.dispatch({type,payload,lifeId:id,commandId:crypto.randomUUID(),expectedRevision:s?.revision||0});s=await db.load(id);applied.push(type)};
+           await call('CREATE',{...randomLife(seed),name:'QA013 合成人生',birthYear:birth,startAge:age,talents,...(rich?{family:'富裕'}:{})});
+           if(prep==='edit'||prep==='cancel'||prep==='exec')await call('PLAN',{period:s.year,text:prep==='exec'?'跑步':'画画'});
+           if(prep==='ask'||prep==='support'||prep==='year'){await call('PRACTICE');if(prep==='support')await call('ASK')}
+           if(['pay','answer-first','answer-final'].includes(prep)){
+            await call('START',{track:prep==='pay'?'job':'school'});
+            const c=s.challenge,n=prep==='pay'?c.questions.length:prep==='answer-final'?c.questions.length-1:0;
+            for(let index=0;index<n;index++)await call('ANSWER',{id:c.id,index,value:c.questions[index].correct});
+            if(prep==='pay'){const o=s.offers.at(-1);await call('ACCEPT',{id:o.id});await call('REPORT',{id:o.id});await call('WORK',{period:s.year})}
+           }
+           if(s.qaOnly||s.lab008||s.focus009||s.historyOpportunityEnabled)throw Error('non-ordinary fixture');
+           localStorage.setItem('v6-v1-last',id);db.db.close();
+           return {lifeId:id,seed,age,birth,year:s.year,applied,revision:s.revision,talents};
+          }"""
+          QA_SETUP="""async ({id,deny,stage})=>{
+           const {run,defaults}=await import('/lab/run008.js'),{BrowserStore}=await import('/storage/db.js');
+           const {candidate,guidance}=await import('/domain/mentor.js'),{lesson}=await import('/domain/lesson.js'),{reviewable}=await import('/domain/recovery.js'),{practice}=await import('/domain/practice.js'),{project}=await import('/domain/project.js');
+           const key=crypto.randomUUID();const g=await run(id,{...defaults(id),consent:!deny,ready:!deny,guardian:!deny,crisis:stage==='review'},true,key);
+           if(stage!=='review')await g.do();if(stage==='mentor')await g.year();
+           const s=g.get();if(!s.qaOnly||s.lab008!==id)throw Error('not QA-only');
+           const entry={partner:candidate,mentor:guidance,lesson,review:reviewable,drill:practice,project}[stage](s);
+           if(!entry||(Array.isArray(entry)&&!entry.length)||(!deny&&entry.reason)||(deny&&!entry.reason))throw Error('unexpected eligibility '+JSON.stringify(entry));
+           const db=await new BrowserStore().open('008');await db.save(s);db.db.close();localStorage.setItem('qa008-last',key);
+           return {lifeId:key,id,year:s.year,age:s.year-s.person.birthYear,stage,deny,entry,revision:s.revision};
+          }"""
+          class Case:
+              def __init__(self,browser,width,name,realm):
+                  self.w=width;self.name=name;self.realm=realm;self.errors=[];self.s=None
+                  self.p=browser.new_page(viewport={'width':width,'height':900},is_mobile=width==390,has_touch=width==390,reduced_motion='reduce')
+                  self.p.set_default_timeout(9000);self.p.on('pageerror',lambda e:self.errors.append(str(e)))
+              def event(self,event_name,**d):emit(event_name,width=self.w,case=self.name,realm=self.realm,**d)
+              def state(self):return self.p.evaluate(READ)
+              def button(self,pattern,root=None):
+                  return (root if root is not None else self.p).get_by_role('button',name=re.compile(pattern)).first
+              def click(self,pattern,root=None):
+                  b=self.button(pattern,root);b.wait_for();b.scroll_into_view_if_needed();b.click()
+              def tab(self,name):self.click('^'+re.escape(name)+'$')
+              def open(self):
+                  self.p.goto(URL+('?profile=qa008' if self.realm=='qa008_only' else ''))
+                  self.p.get_by_role('button',name='开启新的人生').wait_for()
+              def ready(self,rev):
+                  self.p.locator('main.game').wait_for()
+                  self.p.locator('footer').filter(has_text=re.compile(r'自动保存\s+'+str(rev)+r'$')).wait_for()
+              def resume(self):
+                  self.p.reload()
+                  if self.realm!='qa008_only':self.click('^继续我的人生')
+                  else:self.p.locator('.qaBanner').wait_for()
+                  self.p.locator('main.game').wait_for()
+                  self.s=self.state();must(self.s is not None,'resume missing state')
+                  self.ready(self.s['revision'])
+              def setup(self,age=12,birth=1960,rich=False,prep=''):
+                  info=self.p.evaluate(SETUP,dict(age=age,birth=birth,rich=rich,prep=prep))
+                  self.event('SETUP',source='ordinary engine prerequisites; not UI execution evidence',**info)
+                  self.resume();must(self.s['lifeId']==info['lifeId'] and self.s['revision']==info['revision'] and not self.s.get('qaOnly'),'ordinary resume')
+              def setupqa(self,id,stage,deny=False):
+                  info=self.p.evaluate(QA_SETUP,dict(id=id,stage=stage,deny=deny))
+                  self.event('SETUP',source='isolated QA008 fixture, NOT ordinary access',**info)
+                  self.resume();must(self.s['lifeId']==info['lifeId'] and self.s['revision']==info['revision'] and self.s['qaOnly'] and self.s['lab008']==id,'qa resume')
+              def wait_state(self,before):
+                  end=time.monotonic()+9
+                  while time.monotonic()<end:
+                      s=self.state()
+                      if s and s['revision']>before['revision']:
+                          self.ready(s['revision']);return s
+                      self.p.wait_for_timeout(80)
+                  raise AssertionError('no committed revision after click; alert='+str(self.p.get_by_role('alert').all_text_contents()))
+              def reject(self,pattern,reason,root=None):
+                  before=self.state();old=self.p.get_by_role('alert')
+                  if old.is_visible():old.click()
+                  old.wait_for(state='detached')
+                  self.click(pattern,root)
+                  alert=self.p.get_by_role('alert').filter(has_text=reason)
+                  alert.wait_for();msg=alert.inner_text()
+                  must(self.state()==before,'rejection changed state')
+                  self.event('UI_REJECT',label=pattern,reason=msg,unchanged=True)
+                  alert.click();alert.wait_for(state='detached')
+              def absent(self,pattern,reason=None):
+                  must(self.button(pattern).count()==0,'unexpected button '+pattern)
+                  if reason:self.p.get_by_text(reason,exact=False).first.wait_for()
+                  self.event('UI_GATE',absent=pattern,reason=reason)
+              def action(self,cmd,pattern,root=None,confirm=None,timecost=None,cash=None):
+                  before=self.state();b=self.button(pattern,root);b.wait_for()
+                  b.scroll_into_view_if_needed();label=b.inner_text();context=b.evaluate('(e)=>e.parentElement.innerText.slice(0,900)')
+                  must(b.is_enabled(),'disabled');b.click(trial=True);b.click()
+                  if confirm:self.click(confirm)
+                  after=self.wait_state(before)
+                  must(after['lifeId']==before['lifeId'] and after['revision']==before['revision']+1,'single same-life commit')
+                  rs=[r for r in after['receipts'] if r['commitRevision']==after['revision']]
+                  must(rs and all(r['sourceHandler']==cmd for r in rs),'missing or wrong handler')
+                  dt=round(used(after)-used(before),4) if before['year']==after['year'] else None
+                  delta=diff(before,after)
+                  if timecost is not None:approx(dt,timecost)
+                  if cash is not None:must(delta==cash,(delta,cash))
+                  self.event('UI_COMMIT',command=cmd,label=label,entryContext=context,beforeRev=before['revision'],afterRev=after['revision'],yearBefore=before['year'],yearAfter=after['year'],phaseBefore=before['phase'],phaseAfter=after['phase'],usedBefore=used(before),usedAfter=used(after),timeDelta=dt,cashDelta=delta,receipts=[{k:r[k] for k in ['id','year','text','sourceHandler','commitRevision','detail']} for r in rs])
+                  self.s=after;return before,after,rs
+              def visible(self,locator,kind,receipt=None):
+                  node=locator.first;node.wait_for(state='visible')
+                  value=node.inner_text()
+                  self.event('FEEDBACK',kind=kind,receiptId=receipt['id'] if receipt else None,visibleText=value)
+                  return value
+              def history(self,rs,restore='人生'):
+                  self.tab('回忆')
+                  h=self.p.get_by_role('heading',name='私人回忆',exact=True);h.wait_for()
+                  card=h.locator('..')
+                  for r in rs:
+                      if not re.match(r'^完成第 ',r['text']) and r['text'] not in PHASES:
+                          pattern=r'^\s*'+str(r['year'])+r'\s+'+re.escape(r['text'])+r'\s*$'
+                          self.visible(card.locator('p').filter(has_text=re.compile(pattern)),'memory',r)
+                  self.tab(restore)
+              def outcome(self,rs):
+                  r=rs[-1];d=r['detail'];expected=d['change']['from']+' → 进入'+d['change']['to']+'阶段' if r['sourceHandler'] in ('NEXT','YEAR') else r['text']
+                  self.visible(self.p.locator('.outcome strong').filter(has_text=re.compile('^'+re.escape(expected)+'$')),'life outcome',r)
+              def social_receipt(self,rs):
+                  for r in rs:
+                      row=self.p.locator('details.personRow').filter(has_text=r['text']).first
+                      row.wait_for()
+                      if not row.evaluate('(e)=>e.open'):row.locator('summary').click()
+                      self.visible(row.locator('p').filter(has_text=re.compile(re.escape(r['text'])+r'\s+#'+re.escape(r['id'])+r'$')),'social common experience',r)
+                  self.history(rs,'社交')
+              def ledger_receipt(self,rs):
+                  row=self.p.locator('.ledger details[data-account="personal"]')
+                  if not row.evaluate('(e)=>e.open'):row.locator('summary').click()
+                  for r in rs:self.visible(row.locator('small').filter(has_text=re.compile(re.escape(r['text'])+r' · 回执 #'+re.escape(r['id'])+r'$')),'personal ledger',r)
+                  self.history(rs,'资产')
+              def assert_resume(self):
+                  before=self.state();self.resume();must(self.s==before,'reload state differs')
+                  self.event('RESUME_PASS',revision=before['revision'],year=before['year'])
+              def measure(self,stage,shot=False):
+                  global screenshots
+                  metrics=self.p.evaluate("""()=>{let d=document.documentElement,w=innerWidth;
+           const visible=e=>{let r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none'};
+           const pageWidth=d.scrollWidth,viewport=d.clientWidth;
+           const clipped=[...document.querySelectorAll('main button,main h1,main h2,main h3,main p,main small,main strong,main label,main summary')].filter(visible).filter(e=>e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).display!=='inline').map(e=>({text:e.innerText.slice(0,100),scroll:e.scrollWidth,client:e.clientWidth}));
+           const bad=[];for(let e of document.querySelectorAll('main button')){if(!visible(e))continue;let r=e.getBoundingClientRect();if(r.right>viewport+2||r.left< -2)bad.push(e.innerText.slice(0,90))}
+           return {innerWidth:w,clientWidth:viewport,scrollWidth:pageWidth,clipped:clipped.slice(0,20),outOfBoundsButtons:bad.slice(0,20),visibleButtons:[...document.querySelectorAll('main button')].filter(visible).length,nav:[...document.querySelectorAll('nav button')].map(e=>e.textContent)} }""")
+                  emit('LAYOUT',width=self.w,case=self.name,stage=stage,**metrics)
+                  passed=(metrics['innerWidth']==self.w and metrics['scrollWidth']<=metrics['clientWidth']+1 and not metrics['clipped'] and not metrics['outOfBoundsButtons'])
+                  checks.append((self.w,self.name,stage,passed))
+                  if shot:
+                      f=Path(SHOTDIR)/f'{self.w}-{self.name}-{stage}.png';self.p.screenshot(path=f)
+                      # No persisted screenshots and no image data in logs. Hash only confirms temporary capture.
+                      emit('SCREENSHOT_TEMP_ONLY',width=self.w,case=self.name,stage=stage,bytes=f.stat().st_size,sha256=hashlib.sha256(f.read_bytes()).hexdigest());screenshots+=1
+          PHASES=['年度开启','人生规划','主动行动','世界变化','重大决策','行动结算','年度回顾','未来伏笔']
+          def plan(c,cmd):
+              c.setup(prep={'EDIT_PLAN':'edit','CANCEL_PLAN':'cancel','EXEC_PLAN':'exec'}[cmd])
+              if not c.p.locator('.planner').evaluate('(e)=>e.open'):c.p.locator('.planner summary').click()
+              row=c.p.locator('.goalRow').filter(has_text='跑步' if cmd=='EXEC_PLAN' else '画画').first
+              if cmd=='EDIT_PLAN':
+                  c.p.get_by_placeholder('新计划，如学画画').fill('画画')
+                  c.reject('^保存计划$','已经记入计划')
+                  c.reject('^保存修改$','计划未改变或已存在',row)
+                  row.get_by_label('编辑计划').fill('跑步')
+                  b,a,rs=c.action(cmd,'^保存修改$',row,timecost=0,cash={})
+                  must(a['household']['plans'][0]['text']=='跑步' and not a['household']['plans'][0].get('status'),'edit incorrect')
+                  c.visible(c.p.locator('.goalRow strong').filter(has_text='待办 · 跑步'),'plan status')
+              else:
+                  b,a,rs=c.action(cmd,'^取消计划$' if cmd=='CANCEL_PLAN' else '^执行计划',row,timecost=0 if cmd=='CANCEL_PLAN' else 2,cash={})
+                  status='已取消' if cmd=='CANCEL_PLAN' else '已执行'
+                  item=a['household']['plans'][0];must(item['status']==status and item['result'] in [r['id'] for r in rs],'plan status/link')
+                  c.visible(c.p.locator('.goalRow strong').filter(has_text=status),'plan status')
+                  c.visible(c.p.locator('.goalRow small').filter(has_text=item['result']),'plan linked receipt')
+                  c.absent('^执行计划' if cmd=='EXEC_PLAN' else '^取消计划$')
+              c.outcome(rs);c.history(rs)
+          def phase(c,cmd):
+              c.setup(prep='year' if cmd=='YEAR' else '')
+              b,a,rs=c.action(cmd,'^下一阶段' if cmd=='NEXT' else '^结算并进入',timecost=0 if cmd=='NEXT' else None,cash={} if cmd=='NEXT' else None)
+              if cmd=='NEXT':
+                  must(a['year']==b['year'] and a['phase']==b['phase']+1 and len(rs)==1,'NEXT phase/year')
+              else:
+                  must(a['year']==b['year']+1 and a['phase']==0 and used(b)>0 and used(a)==0 and len(rs)>=8,'YEAR settlement')
+                  must(a['lastYear']['year']==b['year'],'annual summary')
+                  c.visible(c.p.locator('.outcome p').filter(has_text='年度结算 · 新一年时间已重置'),'annual reset',rs[-1])
+              c.outcome(rs);c.history(rs)
+          def social(c,cmd):
+              c.setup(rich=cmd!='ASK-denied',prep={'CARE':'','ASK':'ask','ASK-denied':'','SUPPORT':'support'}[cmd])
+              c.tab('社交')
+              if cmd=='CARE':
+                  b,a,rs=c.action(cmd,'^陪母亲复诊',timecost=c.s['rules']['TIME-CARE'],cash={})
+                  must(a['npc']['careYear']==a['year'] and a['npc']['bond']==b['npc']['bond']+1,'care')
+                  c.visible(c.p.get_by_text('陪诊 '+str(a['npc']['bond'])+' 次。',exact=False),'social care count');c.absent('^陪母亲复诊')
+              elif cmd.startswith('ASK'):
+                  b,a,rs=c.action('ASK','^申请学习资助',timecost=0,cash={})
+                  status='拒绝' if cmd=='ASK-denied' else '同意'
+                  must(a['requests'][-1]['status']==status,'ASK status')
+                  c.visible(c.p.get_by_text('母亲的回复 · '+status,exact=True),'social reply')
+                  if status=='拒绝':c.absent('^领取资助')
+                  else:c.button('^领取资助').wait_for()
+              else:
+                  q=c.s['requests'][-1];n=q['amountLimit'];must(q['status']=='同意','consent prerequisite')
+                  b,a,rs=c.action(cmd,'^领取资助',timecost=0,cash={'family':-n,'personal':n})
+                  must(a['requests'][-1]['status']=='已领取','support status')
+                  c.visible(c.p.get_by_text('母亲的回复 · 已领取',exact=True),'social reply');c.absent('^领取资助')
+              c.social_receipt(rs)
+          def finance(c,cmd):
+              c.setup(age=18,birth=1980,prep='pay' if cmd=='PAY' else '')
+              if cmd=='PAY':
+                  must(c.s['installments'][0]['status']!='paid','pay prerequisite')
+                  c.click('^查看待领工资');n=c.s['installments'][0]['amount'];num=c.p.get_by_role('button',name=re.compile('^领取分期')).count()
+                  b,a,rs=c.action(cmd,'^领取分期',timecost=0,cash={'employer':-n,'personal':n})
+                  must(a['installments'][0]['status']=='paid' and c.p.get_by_role('button',name=re.compile('^领取分期')).count()==num-1,'pay status')
+              else:
+                  c.tab('资产')
+                  n=c.s['exchange']['price'] if cmd=='BUY' else 2
+                  c.visible(c.p.get_by_text('每股 '+str(n)+' 点' if cmd=='BUY' else '2点一张',exact=False),'price quote')
+                  b,a,rs=c.action(cmd,'^买入一股' if cmd=='BUY' else '^购买彩票',timecost=0,cash={'personal':-n,'exchange':n})
+                  if cmd=='BUY':
+                      must(len([x for x in a['exchange']['lots'] if not x.get('sale')])==1,'stock lot')
+                      c.visible(c.p.get_by_text('持仓 1 股',exact=False),'stock holding');c.absent('^买入一股')
+                  else:
+                      c.visible(c.p.get_by_text('等待开奖',exact=False),'lottery status');c.absent('^购买彩票')
+              c.ledger_receipt(rs)
+          def exam(c,cmd):
+              c.setup(age=17,birth=1960,prep='' if cmd=='START' else cmd.lower())
+              if cmd=='START':
+                  b,a,rs=c.action(cmd,'^申请保障名额',confirm='^确认申请，进入考核',timecost=0,cash={})
+                  must(a['challenge']['terms']['track']=='school' and len(a['challenge']['answers'])==0,'challenge state')
+                  c.visible(c.p.locator('.exam006 h2').filter(has_text='第 1 题'),'first question',rs[-1])
+                  c.history(rs)
+              else:
+                  ch=c.s['challenge'];i=len(ch['answers']);q=ch['questions'][i];series=q['series'];v=series[-1]+series[1]-series[0]
+                  must(v in q['choices'] and i==(0 if cmd=='ANSWER-first' else len(ch['questions'])-1),'question prerequisite')
+                  c.visible(c.p.locator('.exam006 h2').filter(has_text='第 '+str(i+1)+' 题'),'question before')
+                  b,a,rs=c.action('ANSWER','^'+str(v)+'$',timecost=0,cash={})
+                  if cmd=='ANSWER-first':
+                      must(a['challenge']['answers']==[v],'first answer');c.visible(c.p.locator('.exam006 h2').filter(has_text='第 2 题'),'next question',rs[-1])
+                      c.event('FEEDBACK_POLICY',note='intermediate 完成第 N 题 intentionally excluded from private memories; next question is applicable feedback')
+                  else:
+                      must(not a.get('challenge') and a['offers'][-1]['score']==100 and a['offers'][-1]['status']=='待接受' and len(rs)==2,'final scoring/offer')
+                      c.visible(c.p.get_by_role('heading',name='云杉工学院 · 待接受',exact=True),'offer',rs[-1])
+                      c.visible(c.p.get_by_text('100 分',exact=True).first,'score',rs[0]);c.history(rs)
+          QA=[('PARTNER008','T028','partner','社区劳动.*测试许可'),('MENTOR008','T024','mentor','^请父亲指导复习'),('LESSON008','T001','lesson','^提交练习'),('REVIEW008','T020','review','复盘后改学数学'),('DRILL008','T071','drill','专项 · 2 点'),('PROJECT008','T031','project','^提交初稿')]
+          def qa(c,cmd,id,stage,label):
+              c.setupqa(id,stage);root=c.p.locator('.paths008')
+              if cmd=='LESSON008':
+                  c.reject(label,'请输入有效答案',root);root.get_by_placeholder('输入练习内容').fill('9')
+              if cmd=='PROJECT008':
+                  c.reject(label,'请填写作品名或方案',root);root.get_by_placeholder('作品或方案名（至少两字）').fill('QA测试订单')
+              b,a,rs=c.action(cmd,label,root,timecost=2 if cmd=='DRILL008' else 1,cash={'personal':-1,'market':1} if cmd=='PROJECT008' else {})
+              c.outcome(rs);c.history(rs)
+              if cmd=='PROJECT008':
+                  root.get_by_placeholder('数量').fill('6')
+                  b,a,rs=c.action(cmd,'^核验数量',root,timecost=1,cash={});c.outcome(rs);c.history(rs)
+                  b,a,rs=c.action(cmd,'^确认收款',root,timecost=0,cash={'personal':3,'employer':-3});c.outcome(rs);c.history(rs)
+              c.absent(label)
+          def denied(c):
+              c.setupqa('T028','partner',True);c.absent('社区劳动.*测试许可','对方拒绝或不可用')
+          def main():
+              global SHOTDIR
+              cases=[(n,lambda c,n=n:plan(c,n),'ordinary_conditional') for n in ['EDIT_PLAN','CANCEL_PLAN','EXEC_PLAN']]
+              cases += [(n,lambda c,n=n:phase(c,n),'ordinary_conditional') for n in ['NEXT','YEAR']]
+              cases += [(n,lambda c,n=n:social(c,n),'ordinary_conditional') for n in ['CARE','ASK','SUPPORT','ASK-denied']]
+              cases += [(n,lambda c,n=n:finance(c,n),'ordinary_conditional') for n in ['PAY','BUY','TICKET']]
+              cases += [(n,lambda c,n=n:exam(c,n),'ordinary_conditional') for n in ['START','ANSWER-first','ANSWER-final']]
+              cases += [(x[0],lambda c,x=x:qa(c,*x),'qa008_only') for x in QA]+[('PARTNER008-denied',denied,'qa008_only')]
+              with tempfile.TemporaryDirectory(prefix='qa013-synthetic-') as SHOTDIR, sync_playwright() as pw:
+                  browser=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+                  print('CHROMIUM',browser.version,flush=True)
+                  for width in [390,1440]:
+                      for name,fn,realm in cases:
+                          head=subprocess.check_output(['git','ls-remote','origin','refs/pull/5/head'],text=True,timeout=15).split()[0]
+                          if head!=os.environ['CANDIDATE']:
+                              emit('HEAD_BLOCKED',expected=os.environ['CANDIDATE'],actual=head,width=width,case=name);return 2
+                          c=None
+                          try:
+                              c=Case(browser,width,name,realm);c.open();fn(c)
+                              c.measure('result',True);c.assert_resume()
+                              must(not c.errors,'page errors '+str(c.errors))
+                              must(checks[-1][-1],'layout metrics failed')
+                              results.append([width,name,realm]);c.event('CASE_PASS')
+                          except Exception as e:
+                              failures.append([width,name,str(e)])
+                              emit('CASE_FAIL',width=width,case=name,realm=realm,error=str(e)[:900]);print(traceback.format_exc(limit=4),flush=True)
+                          finally:
+                              if c:
+                                  if c.errors:c.event('PAGEERROR',errors=c.errors)
+                                  c.p.close()
+                  browser.close()
+              for width in [390,1440]:
+                  for name,_,realm in cases:emit('MATRIX',width=width,case=name,realm=realm,status='PASS' if [width,name,realm] in results else 'NOT_VERIFIED')
+              emit('SUMMARY',cases=len(cases)*2,passed=len(results),layoutChecks=len(checks),layoutFailures=[x for x in checks if not x[-1]],temporaryScreenshots=screenshots,persistentScreenshotArtifacts=0,failures=failures)
+              return int(bool(failures))
+          if __name__=='__main__':raise SystemExit(main())
+          PY_QA_013
+          sha256sum "$out/ui013.py"
+          echo "python -u <temporary QA>/ui013.py"
+          rc=0
+          python -u "$out/ui013.py" || rc=$?
+          echo "QA013 EXIT $rc"
+          exit "$rc"
+      - name: Verify PR head after run
+        if: always()
+        run: |
+          set -euo pipefail
+          git ls-remote https://github.com/amyzhang8109-LA/future-lab-demo.git refs/pull/5/head | awk '{print $1}' | grep -Fx "$CANDIDATE"

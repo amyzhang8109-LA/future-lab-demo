@@ -1,0 +1,8 @@
+390 游戏模拟 · 二手书交易 · 余 12 点
+Traceback (most recent call last):
+  File "/workspace/work/v52/repo/life-simulator-source/v6-v1/tests/browser010.py", line 53, in <module>
+    title('削铅笔服务')
+  File "/workspace/work/v52/repo/life-simulator-source/v6-v1/tests/browser010.py", line 52, in title
+    assert expected in label,label
+           ^^^^^^^^^^^^^^^^^
+AssertionError: 游戏模拟 · 二手书交易 · 余 12 点

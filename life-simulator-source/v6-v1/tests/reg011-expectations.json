@@ -1,0 +1,16 @@
+{
+  "005.js": {
+    "[0, 1, 2]": "[0, 1.1, 2.1]"
+  },
+  "007.js": {
+    "start, a.time);": "start, cards.length && [\"T001\",\"T002\",\"T006\"].includes(t.id) ? Math.round(a.time*70)/100 : a.time);",
+    "assert(!deals(15, 0).some((x) => x.rank !== null));": "eq(deals(15,0).map(x=>x.rank).sort(),[...Array(5).fill(\"common\"),\"uncommon\"]);"
+  },
+  "browser005.py": {
+    "绘画 0 → 1 · 天赋额外 +0": "绘画 0 → 1.1 · 天赋额外 +0.1",
+    "夹具结果 2\"": "夹具结果 2.1\""
+  },
+  "browser007.py": {
+    "normal[2]==1 and all(x[1] is None for x in normal[5])": "normal[2]==1.1 and normal[5]==[['T057','uncommon',None],['T084','common',None],['T062','common',None]]"
+  }
+}

@@ -1,0 +1,39 @@
+✔ paired T001 (41.056558ms)
+✔ paired T002 (17.670322ms)
+✔ paired T003 (15.661964ms)
+✔ paired T005 (15.515571ms)
+✔ paired T006 (13.181618ms)
+✔ paired T009 (160.474947ms)
+✔ paired T052 (132.578949ms)
+✔ paired T061 (12.750494ms)
+✔ paired T062 (11.795917ms)
+✔ paired T063 (11.596244ms)
+✔ paired T069 (126.587062ms)
+✔ paired T071 (10.558808ms)
+✔ paired T078 (9.293998ms)
+✔ paired L001 (10.351373ms)
+✔ paired L010 (124.715172ms)
+✔ paired L011 (206.659224ms)
+✔ paired L013 (10.204584ms)
+✔ paired L014 (8.801036ms)
+✔ paired L018 (14.145533ms)
+✔ paired uncommon (9.003249ms)
+✔ paired rare (9.317846ms)
+✔ paired epic (10.045642ms)
+✔ paired legendary (10.987671ms)
+✔ same group, no arbitrary grant; cap unit test (4.774891ms)
+✔ age, tag, no rank, resources, locked 1977 (25.756137ms)
+awakening 1988 3-1 [ '3-1' ] 1
+awakening 1989 5-1 [ '3-1', '5-1' ] 2
+awakening 1990 7-1 [ '3-1', '5-1', '7-1' ] 3
+awakening 1991 9-1 [ '3-1', '5-1', '7-1' ] 4.35
+✔ hidden evidence, IO failure, replay, different command, no retroactive awards (53.597252ms)
+✔ ten fractional years and plan (70.161974ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1162.149456

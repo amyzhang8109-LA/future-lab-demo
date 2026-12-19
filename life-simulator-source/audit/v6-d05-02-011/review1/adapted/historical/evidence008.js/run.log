@@ -1,0 +1,39 @@
+UI01 L003 {"year":1998,"source":"3-1","text":"personal → market 1"}
+UI01 L003 {"year":1998,"source":"5-1","text":"employer → personal 3"}
+UI04 L003 {"year":1998,"source":"2-1","text":"学画画"}
+UI07 L003 {"year":1998,"source":"2-1","text":"学画画 · L003"}
+UI08 L003 {"year":1998,"source":"2-1","text":"学画画 · 行动证据"}
+UI08 L003 {"year":1998,"source":"5-1","text":"第一笔收入"}
+UI02 T041 {"year":1998,"source":"16-1","text":"提交初稿 · 未来的家"}
+UI02 T041 {"year":1998,"source":"17-1","text":"数量核验通过 · 未来的家"}
+UI07 T041 {"year":1998,"source":"15-1","text":"参加社区劳动 · T041"}
+UI03 T053 {"year":1996,"source":"3-1","text":"提交初稿 · 未来的家"}
+UI03 T053 {"year":1996,"source":"4-1","text":"数量核验通过 · 未来的家"}
+UI04 T053 {"year":1996,"source":"2-1","text":"学画画"}
+UI07 T053 {"year":1996,"source":"2-1","text":"学画画 · T053"}
+UI04 T062 {"year":1988,"source":"2-1","text":"学画画"}
+UI04 T062 {"year":1988,"source":"3-1","text":"提交初稿 · 未来的家"}
+UI04 T062 {"year":1988,"source":"4-1","text":"数量核验通过 · 未来的家"}
+UI07 T062 {"year":1988,"source":"2-1","text":"学画画 · T062"}
+UI05 T071 {"year":1988,"source":"2-1","text":"去操场跑步"}
+UI07 T071 {"year":1988,"source":"2-1","text":"去操场跑步 · T071"}
+UI06 T084 {"year":1992,"source":"2-1","text":"帮妈妈做家务"}
+UI07 T084 {"year":1992,"source":"2-1","text":"帮妈妈做家务 · T084"}
+UI03 T001 {"year":1988,"source":"2-1","text":"完成课后练习 · 节省 1.5 点"}
+UI07 T001 {"year":1988,"source":"2-1","text":"完成课后练习 · T001"}
+UI02 L004 {"year":1998,"source":"16-1","text":"提交初稿 · 未来的家"}
+UI02 L004 {"year":1998,"source":"17-1","text":"数量核验通过 · 未来的家"}
+UI07 L004 {"year":1998,"source":"15-1","text":"参加社区劳动 · L004"}
+UI08 L004 {"year":1998,"source":"15-1","text":"参加社区劳动 · 行动证据"}
+UI08 L004 {"year":1998,"source":"15-1","text":"集体活动"}
+UI03 L010 {"year":1998,"source":"16-1","text":"提交初稿 · 未来的家"}
+UI03 L010 {"year":1998,"source":"17-1","text":"数量核验通过 · 未来的家"}
+UI07 L010 {"year":1998,"source":"15-1","text":"跟师傅练手艺 · L010"}
+UI08 L010 {"year":1998,"source":"15-1","text":"跟师傅练手艺 · 行动证据"}
+UI08 L010 {"year":1998,"source":"17-1","text":"初次作品"}
+PASS shared-source independent advice unit
+common 2.1 0.1
+uncommon 1.5 0.2
+rare 1.2 0.35
+epic 1 0.5
+legendary 0.6 0.8

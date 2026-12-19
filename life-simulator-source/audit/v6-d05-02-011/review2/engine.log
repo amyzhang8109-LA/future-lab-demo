@@ -1,0 +1,56 @@
+✔ 七步起点和年度恢复 (25.175319ms)
+✔ 重放与冲突 (5.846741ms)
+✔ PAY-QA / PAY-QB · 受信分期和跨年重放 (13.585936ms)
+✔ 同一保障席仅一位持有者 (0.473783ms)
+✔ 达线候补、条件录取与历史隔离 (30.582617ms)
+✔ 毕业需四学年和跨年 (17.522713ms)
+✔ NPC拒绝、时间互斥和独立分支 (16.742564ms)
+1982 云杉工学院 青川机械厂 [
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 8,
+    receipt: '56-1',
+    period: 1981
+  }
+]
+✔ S01 S02 S06 · 1960→1981毕业再就业，跨局及旧年拒绝 (154.500722ms)
+✔ S03 S05 · 同分候补、拒绝、培训转岗、冲突后次年陪诊 (119.858926ms)
+{
+  contractId: '30-2',
+  obligationId: '33-2',
+  originalPeriod: 1977,
+  amountDue: 100,
+  amountPaid: 80,
+  workReceiptRef: '33-1'
+} [
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 40,
+    receipt: '34-1',
+    period: 1977
+  },
+  {
+    from: 'employer',
+    to: 'personal',
+    amount: 40,
+    receipt: '36-1',
+    period: 1978
+  }
+]
+✔ S04 · 真实直聘，夹具100/40/重试/40/欠20 (61.973853ms)
+✔ 家庭用途、限额、期限和转账守恒 (42.871799ms)
+✔ 保存失败回滚、种子重现、退出释放、过期失效 (82.945978ms)
+{ personal: 10, family: 50, employer: 994, market: 16 } { personal: 10, family: 60, employer: 1000, market: 0 } { '适应力': 2, '好奇心': 1, '活力': 1, '表达力': 1, '交往力': 1 } { '安全感': 1 }
+✔ UX102 103 111 六年家庭和分叉 (31.517662ms)
+✔ UX104 105 年龄、意图、支出和计划 (17.513881ms)
+✔ UX107 109 旧版投影、同命令重试、阶段切换 (2.763354ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 775.07261

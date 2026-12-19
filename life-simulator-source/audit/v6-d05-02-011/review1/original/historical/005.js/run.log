@@ -1,0 +1,74 @@
+✔ school 成功 (146.491483ms)
+✔ school 失败 (98.129348ms)
+✔ school 退出 (52.750281ms)
+✔ school 放弃 (91.039011ms)
+✔ rank 成功 (98.012385ms)
+✔ rank 失败 (113.232549ms)
+✔ rank 退出 (62.519119ms)
+✔ rank 放弃 (120.174127ms)
+✔ job 成功 (83.846347ms)
+✔ job 失败 (84.735771ms)
+✔ job 退出 (48.023544ms)
+✔ job 放弃 (78.226448ms)
+✔ time budget (46.119039ms)
+✔ plan edit run retry and cancel (37.38418ms)
+[
+  {
+    seed: 15,
+    matched: false,
+    receipt: '2-1',
+    before: 0,
+    actual: 1,
+    fixture: 1
+  },
+  {
+    seed: 15,
+    matched: true,
+    receipt: '2-1',
+    before: 0,
+    actual: 1.1,
+    fixture: 2.1
+  }
+]
+✖ 120 records + QA controls (18.636958ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 14
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1195.843814
+
+✖ failing tests:
+
+test at tmpugeplzah/005.js:101:1
+✖ 120 records + QA controls (18.636958ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  ... Skipped lines
+  
+    [
+      [
+        0,
+        1,
+        1
+  ...
+        0,
+  +     1.1,
+  +     2.1
+  -     1,
+  -     2
+      ]
+    ]
+  
+      at TestContext.<anonymous> (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/005.js:106:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [Array],
+    expected: [Array],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

@@ -1,0 +1,143 @@
+{
+  version: '010.sim1',
+  guardian: 'mother',
+  source: '1-2',
+  scope: 'child',
+  year: 1968,
+  school: true,
+  consent: true
+}
+PASS cross-year, permissions, time, rollback, idempotency {
+  personal: 9.8,
+  customer: 10,
+  family: 59,
+  exchange: 1000,
+  employer: 994,
+  market: 7.2
+} {
+  personal: 11.8,
+  customer: 8,
+  family: 59,
+  exchange: 1000,
+  employer: 994,
+  market: 7.2
+} {
+  story: 'T031',
+  node: 'TAL-T031-E001',
+  action: 'collect',
+  token: 'TAL-T031-E002/4-1/1969/collect',
+  actor: 'self',
+  time: 0,
+  baseline: 0,
+  offeredUntil: null,
+  efficiency: undefined,
+  outcome: 'progress',
+  year: 1969,
+  order: '3-1',
+  delivery: '4-1',
+  cash: 2,
+  profit: 1.8,
+  next: 'resale',
+  until: 1971,
+  change: {
+    before: {
+      '数学': 0,
+      '阅读': 0,
+      '语言': 0,
+      '运动': 0,
+      '音乐': 0,
+      '写作': 0,
+      '记忆': 0,
+      '个人': 9.8,
+      '家庭': 59,
+      '照护': '入园准备',
+      '亲情': 9,
+      '早期经历': 6,
+      '成长': 6,
+      '能力': 2,
+      '体能': 0,
+      '绘画': 0,
+      '邻里': 0,
+      '剩余时间': 12
+    },
+    after: {
+      '数学': 0,
+      '阅读': 0,
+      '语言': 0,
+      '运动': 0,
+      '音乐': 0,
+      '写作': 0,
+      '记忆': 0,
+      '个人': 11.8,
+      '家庭': 59,
+      '照护': '入园准备',
+      '亲情': 9,
+      '早期经历': 6,
+      '成长': 6,
+      '能力': 2,
+      '体能': 0,
+      '绘画': 0,
+      '邻里': 0,
+      '剩余时间': 12
+    },
+    from: '年度开启',
+    to: '年度开启'
+  }
+} {
+  from: 'customer',
+  to: 'personal',
+  amount: 2,
+  receipt: '6-1',
+  period: 1969
+}
+{
+  version: '010.sim1',
+  guardian: 'mother',
+  source: '1-2',
+  scope: 'child',
+  year: 1968,
+  school: true,
+  consent: true
+}
+PASS recovered 已过期
+{
+  version: '010.sim1',
+  guardian: 'mother',
+  source: '1-2',
+  scope: 'child',
+  year: 1968,
+  school: true,
+  consent: true
+}
+PASS recovered 已取消
+{
+  version: '010.sim1',
+  guardian: 'mother',
+  source: '1-2',
+  scope: 'child',
+  year: 1968,
+  school: true,
+  consent: true
+}
+PASS insufficient, disputed and refusal {
+  version: '010.sim1',
+  guardian: 'mother',
+  source: '1-2',
+  scope: 'child',
+  year: 1968,
+  school: true,
+  consent: false
+}
+{
+  version: '010.sim1',
+  guardian: 'mother',
+  source: '1-2',
+  scope: 'child',
+  year: 1968,
+  school: true,
+  consent: true
+}
+PASS late collection, M01 highest, M02 group cap
+PASS decline 2-1 25-2 26-1
+PASS failed 4-1 27-2 28-1
+PASS expiry 2-1 25-2 26-1

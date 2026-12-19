@@ -1,3 +1,4 @@
+import { annualEntries, annualQuote } from "../domain/annual-catalog.js";
 import { claim } from "../domain/story/business.js";
 import { samples } from "../domain/atlas.js";
 import { options } from "../domain/story/core.js";
@@ -1440,22 +1441,27 @@ function life(root) {
   const recommended = new Set(
     s.person.talents.map((t) => trainingFor(t)?.id).filter(Boolean),
   );
+  const entries = annualEntries(s);
   const extras = add("details", "", b);
   extras.hidden = age(s) < 6;
   add("summary", "更多训练 · 试玩时间参数", extras);
-  for (const x of choices(s).filter((v) => recommended.has(v.id) && !v.reason))
+  for (const x of entries.filter((v) => recommended.has(v.id) && !v.reason))
     trainingButton(b, x, "天赋推荐 · ");
-  for (const x of choices(s)) {
+  for (const x of entries) {
     if (x.id.startsWith("talent-")) {
-      if (x.reason) add("small", x.name + " · " + x.reason, extras);
-      else trainingButton(extras, x, "练习 · ");
+      if (x.reason) add("small", x.name + " · " + annualQuote(x) + " · " + x.reason, extras);
+      else {
+        trainingButton(extras, x, "练习 · ");
+        add("small", annualQuote(x), extras);
+      }
       continue;
     }
     if (x.reason) {
-      add("small", x.name + " · " + x.reason, b);
+      add("small", x.name + " · " + annualQuote(x) + " · " + x.reason, b);
       continue;
     }
     action(b, explain(x), "ACTIVITY", { period: s.year, id: x.id });
+    add("small", annualQuote(x), b);
   }
   ideas(root);
   if (age(s) >= 6 && s.preparedYear !== s.year)

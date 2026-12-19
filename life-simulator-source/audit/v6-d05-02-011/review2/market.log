@@ -1,0 +1,4 @@
+PASS serialized legacy save age 30/year 1990, all 3 commands rejected, complete state unchanged
+PASS BUY 2-1 买入一股 · 支出 4 personal exchange 4 no time charge
+PASS SELL 3-1 卖出一股 · 到账 4 · 盈亏 0 exchange personal 4 no time charge
+PASS TICKET 4-1 购买模拟彩票 · 支出 2 personal exchange 2 no time charge

@@ -1,0 +1,95 @@
+name: QA-B01 Chromium first run
+on:
+  push:
+    branches: [qa/browser-011]
+    paths: [.github/workflows/qa-b01-first-run.yml]
+permissions:
+  contents: read
+jobs:
+  chromium:
+    if: github.run_attempt == 1 && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CANDIDATE: a12950dfe8bd0815509ff2b4921ed45421dd67e7
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: a12950dfe8bd0815509ff2b4921ed45421dd67e7
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.12.0'
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065b
+        with:
+          python-version: '3.12.12'
+      - name: Verify versions and start Chromium
+        working-directory: life-simulator-source/v6-v1
+        run: |
+          echo "Configuration $GITHUB_SHA, run $GITHUB_RUN_ID"
+          test "$(git rev-parse HEAD)" = "$CANDIDATE"
+          git ls-remote origin refs/pull/5/head | awk '{print $1}' | grep -Fx "$CANDIDATE"
+          node --version
+          python --version
+          python -m pip install --retries 0 playwright==1.57.0 pyee==13.0.0 greenlet==3.3.0 typing-extensions==4.15.0
+          python -m playwright install --with-deps chromium
+          executable=$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')
+          test -x "$executable"
+          sudo ln -sfn "$executable" /usr/bin/chromium
+          /usr/bin/chromium --version
+          python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(executable_path="/usr/bin/chromium",args=["--no-sandbox"]); print("CHROMIUM_LAUNCH_PASS",b.version); b.close(); p.stop()'
+      - name: Execute browser and engine matrix
+        working-directory: life-simulator-source/v6-v1
+        run: |
+          out=$(mktemp -d)
+          python -m http.server 3011 --bind 127.0.0.1 > "$out/server.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" || true; cat "$out/server.log"' EXIT
+          sleep 2
+          curl -fsS http://localhost:3011/ -o "$out/index.html"
+          cmp index.html "$out/index.html"
+          status=0
+          run() {
+            printf '%q ' "$@"; printf '\n'
+            local rc=0
+            "$@" || rc=$?
+            echo "EXIT $rc"
+            if ((rc)); then status=1; fi
+          }
+          run node tests/market011.mjs
+          run node tests/catalog011.mjs
+          run node --test tests/ux.js
+          run python tests/runner011_test.py
+          run python -u tests/browser011.py
+          run python tests/reg011.py --output "$out/adapted"
+          run python tests/reg011.py --output "$out/sample" A009.js learn009.js people009.js trade009.js D009.js audit009.py tabs009.py legacy009.py ordinary009.py browser009.py select009.py
+          run python tests/reg011.py --output "$out/supplemental" browser010.py quota010.py legend010.py
+          original=0
+          python tests/reg011.py --original --output "$out/original" 005.js 007.js browser005.py browser007.py > "$out/original-summary.log" || original=$?
+          echo "ORIGINAL EXIT $original"
+          cat "$out/original-summary.log"
+          # Preserve each known original failure and verify its expected assertion site.
+          if ! { test "$original" = 1 &&
+            diff -u <(printf '005.js 1\n007.js 1\nbrowser005.py 1\nbrowser007.py 1\n') "$out/original-summary.log" &&
+            grep -Fq '[ERR_ASSERTION]' "$out/original/historical/005.js/run.log" &&
+            grep -Fq '2.1 !== 3' "$out/original/historical/007.js/run.log" &&
+            grep -Fq '绘画 0 → 1 · 天赋额外 +0' "$out/original/historical/browser005.py/run.log" &&
+            grep -Fq 'normal[2]==1 and all' "$out/original/historical/browser007.py/run.log"; }; then
+            echo 'Unexpected original assertion result'
+            status=1
+          fi
+          while IFS= read -r -d '' log; do
+            echo "::group::$log"
+            cat "$log"
+            echo "::endgroup::"
+          done < <(find "$out" -name run.log -print0)
+          if ! grep -Fq 'CDP controlled quota PASS' "$out/supplemental/current/quota010.py/run.log"; then status=1; fi
+          exit "$status"
+      - name: Verify PR head after run
+        if: always()
+        run: |
+          if ! git ls-remote https://github.com/amyzhang8109-LA/future-lab-demo.git refs/pull/5/head | awk '{print $1}' | grep -Fx "$CANDIDATE"; then
+            echo 'STALE or PR head unavailable'
+            exit 1
+          fi

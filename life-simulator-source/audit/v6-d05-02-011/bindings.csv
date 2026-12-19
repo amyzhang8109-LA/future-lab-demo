@@ -47,9 +47,9 @@ talent-memory,ACTIVITY,专项训练,ordinary_conditional,domain/activity.js#acti
 ,CARE,,ordinary_conditional,domain/path.js#path,ui/app.js 陪母亲复诊,10岁起，本年未照护且时间足够,TIME-CARE,照护与关系变化,core.test.js / 004.js
 ,WORK,,ordinary_conditional,domain/economy.js#work,ui/app.js 完成本期工作,在岗、同年未产生应付、期间匹配且时间足够,TIME-FULL；WAGE-DUE 为应付,工作、工资应付与分期,core.test.js
 ,PAY,,ordinary_conditional,domain/economy.js#pay,ui/app.js 领取分期,真实雇主分期及应付匹配、未支付且不超额，雇主余额足够,分期金额，无时间报价,工资到账与 paymentInstanceId,core.test.js
-,BUY,,ordinary_conditional,domain/market.js#trade,ui/app.js 买入一股,18岁起，股票1990年起；当前年度未购买且余额足够,exchange.price,买入一股，成本与持仓,catalog011.mjs
-,SELL,,ordinary_conditional,domain/market.js#trade,ui/app.js 卖出,18岁起，股票1990年起；当前年度命令且持仓未售，对手余额足够,exchange.price,卖出回执、盈亏与持仓来源,catalog011.mjs
-,TICKET,,ordinary_conditional,domain/market.js#trade,ui/app.js 购买彩票,18岁起，彩票1987年起；当前年度未购买且余额足够,marketRules.cost,购买回执及票据,catalog011.mjs
+,BUY,,ordinary_conditional,domain/market.js#trade,ui/app.js 买入一股,须有 exchange 模拟市场账户；无该账户的旧档不可达；18岁起，股票1990年起；当前年度未购买且余额足够,exchange.price,买入一股，成本与持仓,catalog011.mjs
+,SELL,,ordinary_conditional,domain/market.js#trade,ui/app.js 卖出,须有 exchange 模拟市场账户；无该账户的旧档不可达；18岁起，股票1990年起；当前年度命令且持仓未售，对手余额足够,exchange.price,卖出回执、盈亏与持仓来源,catalog011.mjs
+,TICKET,,ordinary_conditional,domain/market.js#trade,ui/app.js 购买彩票,须有 exchange 模拟市场账户；无该账户的旧档不可达；18岁起，彩票1987年起；当前年度未购买且余额足够,marketRules.cost,购买回执及票据,catalog011.mjs
 ,PARTNER008,,qa008_only,domain/mentor.js#approach,ui/app.js 测试许可下社区劳动,qaOnly、lab008 和对应的前因 / 有效期,candidate；1点,同伴行动与原证据,mentor008.js
 ,MENTOR008,,qa008_only,domain/mentor.js#mentor,ui/app.js 请父亲指导复习,qaOnly、lab008 和对应的前因 / 有效期,guidance；1点,指导完成与父亲证据,mentor008.js
 ,LESSON008,,qa008_only,domain/lesson.js#submit,ui/app.js 练习提交或放弃,qaOnly、lab008 和对应的前因 / 有效期,lesson 原报价,练习结果或放弃,lesson008.js

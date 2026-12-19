@@ -1,0 +1,3 @@
+# QA-B01 首跑处置
+用户提供2026-12-19仓库Actions设置两张截图：Allow all actions已选；默认只读contents/packages；自动创建/批准PR未勾选；保留90天。无需修改仓库设置。截图不证明集成凭据可写workflow或runner实际下载可用。
+依据已批准QA-B01-20261219-001，产品选择首跑仅日志，禁止upload-artifact及其他付费存储；持久截图未交付须明确标注，证据不足不通过。公开仓标准Ubuntu、30分钟、单次、无自动重试、contents:read、固定依赖及SHA，保留全部原任务限制。当前PR5 open head a12950dfe8bd0815509ff2b4921ed45421dd67e7，开测前再次核对。若创建workflow权限403或运行/下载受阻，停止并报告最小管理员操作，不扩大凭据权限。独立QA复核实际运行证据；Safari、用户试玩、010遗留及所有门禁保留。人工转交。

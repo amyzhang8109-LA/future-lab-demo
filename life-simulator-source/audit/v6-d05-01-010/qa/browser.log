@@ -1,0 +1,10 @@
+390 游戏模拟 · 削铅笔服务 · 余 12 点
+390 游戏模拟 · 削铅笔服务 · 余 12 点
+abort 保存中断，请刷新后核对原存档。
+BR07 injected quota + IDB abort rollback 4d230372a9cd458f6299f6ae14900f717b76275764eec66c9038d45843cfeaa2
+390 http://localhost:3000/ 1969 [{'id': '3-1', 'owner': 'self', 'customer': '0bf13a2f-f792-48ed-b71c-da79a1ac1f9c/buyer', 'issuer': 'T031', 'units': 20, 'cost': 0.2, 'amount': 2, 'phase': 'child', 'state': '已到账', 'year': 1968, 'actual': 20, 'delivery': '4-1', 'paid': '6-1'}] {'from': 'customer', 'to': 'personal', 'amount': 2, 'receipt': '6-1', 'period': 1969}
+390 游戏模拟 · 二手书交易 · 余 12 点
+1440 游戏模拟 · 削铅笔服务 · 余 12 点
+1440 游戏模拟 · 削铅笔服务 · 余 12 点
+1440 http://localhost:3000/ 1969 [{'id': '3-1', 'owner': 'self', 'customer': 'd97b3335-5a6d-4234-adcd-df54df7a241f/buyer', 'issuer': 'T031', 'units': 20, 'cost': 0.2, 'amount': 2, 'phase': 'child', 'state': '已到账', 'year': 1968, 'actual': 20, 'delivery': '4-1', 'paid': '6-1'}] {'from': 'customer', 'to': 'personal', 'amount': 2, 'receipt': '6-1', 'period': 1969}
+1440 游戏模拟 · 二手书交易 · 余 12 点

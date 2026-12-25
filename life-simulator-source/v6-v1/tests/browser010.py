@@ -4,6 +4,7 @@ import os,subprocess,mimetypes
 from urllib.parse import urlsplit
 from pathlib import Path
 out=Path('../audit/v6-d05-01-010/phase2')/('public' if os.getenv('GAME_URL') else 'legacy' if os.getenv('OLD009') else 'local')
+if os.getenv('QA010'):out=Path('../audit/v6-d05-01-010/qa')
 out.mkdir(exist_ok=True)
 cases={'T011':(6,['0',None,'72']),'T024':(6,['地理',None,None,'山林']),'T031':(8,[None,'invest','20',None]),'T041':(4,[None,'底座']),'T051':(6,['2','齿轮车','6','2']),'T061':(3,[None,'6','1353']),'T071':(4,[None,None,None,'匀速',None]),'T085':(7,[None,'4',None]),'T091':(12,[None,None,None])}
 with sync_playwright() as pw:
@@ -44,7 +45,15 @@ with sync_playwright() as pw:
    hit('资产');assert not p.get_by_text('待收款 2',exact=False).count()
    p.screenshot(path=out/f'prior-{width}.png')
    p.unroute('**/*',original)
-  resume();hit('资产')
+  resume()
+  def title(expected):
+   label=box.locator('small').first.inner_text()
+   print(width,label)
+   assert expected in label,label
+  title('削铅笔服务')
+  hit('人生');title('削铅笔服务')
+  box.scroll_into_view_if_needed();p.screenshot(path=out/f'source-{width}.png')
+  hit('资产')
   p.get_by_text('待收款 2',exact=False).first.wait_for()
   def snapshot():
    return p.evaluate("""async()=>{const {BrowserStore}=await import('./storage/db.js');const db=await new BrowserStore().open();return (await db.read(localStorage.getItem('v6-v1-last'))).current}""")
@@ -63,4 +72,5 @@ with sync_playwright() as pw:
   after=snapshot()['value'];assert after['accounts']['personal']==11.8 and after['accounts']['customer']==8
   assert not p.get_by_role('button',name='收取 2',exact=False).count()
   print(width,p.url,after['year'],after['world009']['orders'],after['journal'][-1]);p.screenshot(path=out/f'paid-{width}.png')
+  hit('人生');title('二手书交易')
   p.close()

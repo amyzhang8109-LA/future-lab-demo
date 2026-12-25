@@ -24,11 +24,14 @@ function stories(root, full) {
     );
     box.classList.add("path009");
     box.dataset.talent = id;
-    const event = talent.events.find((e) => fits(age(s), e.age));
+    const pending = claim(s, id);
+    const event = pending
+      ? talent.events.find((e) => e.id === pending.node)
+      : talent.events.find((e) => fits(age(s), e.age));
     add(
       "small",
       "游戏模拟 · " +
-        (event?.action || "未到适用阶段") +
+        (event?.action || (pending ? "待收订单" : "未到适用阶段")) +
         " · 余 " +
         stats(s).剩余时间 +
         " 点",
@@ -41,7 +44,7 @@ function stories(root, full) {
         (r?.text || "") +
           " #" +
           b.last +
-          (claim(s, id)
+          (pending
             ? " · 已验收，待收款"
             : b.expired
               ? " · 已过期"

@@ -1,0 +1,11 @@
+home-3-0 母亲为孩子买图画书 去年看图讲了故事。今年想试试集体托育吗？
+home-3-1 父亲陪孩子搭积木 去年一起搭了积木。今年想请家人陪你和邻居玩吗？
+2 3 我想试试什么？
+5 6 今年想自己探索什么？
+9 10 今年想完成什么计划？
+15 16 想先了解升学还是就业方向？
+17 18 今年想怎样安排自己和家人的生活？
+59 60 想怎样安排这一年的生活？
+99 100 人生终章
+PASS plan, stale direction, cancel, historical gate
+PASS 72 proposed actions remain disabled and cannot mutate a normal save

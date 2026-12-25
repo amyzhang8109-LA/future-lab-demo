@@ -232,6 +232,7 @@ function apply(s, type, p, emit) {
       });
     case "YEAR": {
       check(!s.challenge && p.period === s.year);
+      check(s.year - s.person.birthYear < 100, "已到人生终章");
       let result;
       do {
         result = apply(s, "NEXT", {}, emit);
@@ -240,6 +241,7 @@ function apply(s, type, p, emit) {
     }
     case "NEXT":
       check(!s.challenge);
+      check(s.year - s.person.birthYear < 100, "已到人生终章");
       if (s.phase === 7) {
         for (const o of s.offers)
           if (["待接受", "待报到"].includes(o.status)) {

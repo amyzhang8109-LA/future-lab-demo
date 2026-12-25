@@ -1,0 +1,7 @@
+T094 39 blocked, 40 eligible
+L007 39 blocked, 40 eligible
+loss -1 once 5-1 6-1
+T011 review {"off":{"year":1998,"id":"12-2","action":"青川机械厂 · 未通过","time":0,"track":[],"balance":10},"on":{"year":1998,"id":"13-1","action":"青川机械厂 · 未通过","time":1,"track":["T011 可复盘"],"balance":10}}
+T020 review {"off":{"year":1998,"id":"12-2","action":"青川机械厂 · 未通过","time":0,"track":[],"balance":10},"on":{"year":1998,"id":"13-1","action":"青川机械厂 · 未通过","time":1,"track":["T020 可复盘"],"balance":10}}
+T093 review {"off":{"year":1998,"id":"12-2","action":"青川机械厂 · 未通过","time":0,"track":[],"balance":10},"on":{"year":1998,"id":"13-1","action":"青川机械厂 · 未通过","time":1,"track":["T093 可复盘"],"balance":10}}
+L006 review {"off":{"year":1999,"id":"4-1","action":"卖出一股 · 到账 3 · 盈亏 -1","time":0,"track":[],"balance":9},"on":{"year":1999,"id":"5-1","action":"卖出一股 · 到账 3 · 盈亏 -1","time":1,"track":["L006 可复盘"],"balance":9}}

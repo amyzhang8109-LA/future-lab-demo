@@ -1,0 +1,112 @@
+✖ paired T001 (33.855633ms)
+✖ paired T002 (13.903473ms)
+✔ paired T003 (18.654671ms)
+✔ paired T005 (12.569101ms)
+✖ paired T006 (13.107781ms)
+✔ paired T009 (156.122352ms)
+✔ paired T052 (137.238173ms)
+✔ paired T061 (11.700649ms)
+✔ paired T062 (9.522699ms)
+✔ paired T063 (9.819952ms)
+✔ paired T069 (139.56723ms)
+✔ paired T071 (11.791821ms)
+✔ paired T078 (8.434504ms)
+✔ paired L001 (10.4092ms)
+✔ paired L010 (181.982703ms)
+✔ paired L011 (124.473433ms)
+✔ paired L013 (9.503809ms)
+✔ paired L014 (9.937126ms)
+✔ paired L018 (8.676066ms)
+✔ paired uncommon (8.618825ms)
+✔ paired rare (9.254068ms)
+✔ paired epic (8.508509ms)
+✔ paired legendary (15.40253ms)
+✔ same group, no arbitrary grant; cap unit test (3.693608ms)
+✖ age, tag, no rank, resources, locked 1977 (33.82671ms)
+awakening 1988 3-1 [ '3-1' ] 1
+awakening 1989 5-1 [ '3-1', '5-1' ] 2
+awakening 1990 7-1 [ '3-1', '5-1', '7-1' ] 3
+awakening 1991 9-1 [ '3-1', '5-1', '7-1' ] 4.35
+✔ hidden evidence, IO failure, replay, different command, no retroactive awards (71.197528ms)
+✔ ten fractional years and plan (95.459295ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 23
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1181.141583
+
+✖ failing tests:
+
+test at tmpugeplzah/007.js:87:3
+✖ paired T001 (33.855633ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  
+  2.1 !== 3
+  
+      at run (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/007.js:67:5)
+      at async paired (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 2.1,
+    expected: 3,
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tmpugeplzah/007.js:87:3
+✖ paired T002 (13.903473ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  
+  1.4 !== 2
+  
+      at run (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/007.js:67:5)
+      at async paired (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1.4,
+    expected: 2,
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tmpugeplzah/007.js:87:3
+✖ paired T006 (13.107781ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  
+  1.4 !== 2
+  
+      at run (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/007.js:67:5)
+      at async paired (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/007.js:74:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 1.4,
+    expected: 2,
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at tmpugeplzah/007.js:112:1
+✖ age, tag, no rank, resources, locked 1977 (33.82671ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert(!deals(15, 0).some((x) => x.rank !== null))
+  
+      at TestContext.<anonymous> (file:///workspace/work/task011/life-simulator-source/v6-v1/tmpugeplzah/007.js:132:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

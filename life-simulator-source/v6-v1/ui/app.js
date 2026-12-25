@@ -1,3 +1,4 @@
+import { annualView } from "../domain/annual-view.js";
 import { claim } from "../domain/story/business.js";
 import { samples } from "../domain/atlas.js";
 import { options } from "../domain/story/core.js";
@@ -1336,6 +1337,46 @@ function life(root) {
       root,
     );
   if (s.challenge) return opportunities(root);
+  const view = annualView(s);
+  const opening = card(view.question, root);
+  const region = s.person.city || s.person.region;
+  add("p", view.year + " 年 · " + view.age + " 岁 · " + region + " · " + view.actor, opening);
+  if (view.recap.text || view.recap.changes.length) {
+    const recap = add("p", view.recap.year + " 年 · " + (view.recap.text || "年度结果"), opening);
+    if (view.recap.receipt) recap.dataset.receipt = view.recap.receipt;
+    for (const { key, delta } of view.recap.changes)
+      add("small", key + " " + (delta > 0 ? "+" : "") + delta, opening);
+  } else add("small", "上一年尚无可展示的经历记录。", opening);
+  if (view.age >= 100) {
+    add("p", "这一生的年度推进已结束。可在回忆与资产页查看记录。", opening);
+    return;
+  }
+  add("p", "人生愿望 · " + view.wish, opening);
+  if (s.base) button("查看或调整人生愿望", () => { tab = "成长"; render(); }, opening);
+  add("p", view.next.text, opening);
+  const showPlans = () => {
+    plan.open = true;
+    plan.scrollIntoView({ block: "start" });
+  };
+  if (view.next.target === "plan") button("查看待续计划", showPlans, opening);
+  else if (view.next.source && view.choices.some(x => x.id === view.next.target))
+    button("查看建议行动", () => document.getElementById("annual-" + view.next.target)?.focus(), opening);
+  const direction = add("label", "近期方向 · 本次选择不保存", opening);
+  const pick = add("select", "", direction);
+  for (const value of ["自由探索", "学习与事业", "家庭与伙伴", "健康与兴趣", "资金安排"])
+    add("option", value, pick).value = value;
+  const hint = add("p", "", opening);
+  pick.onchange = () => {
+    const matches = view.choices.filter(row => row.available && (
+      pick.value === "学习与事业" ? row.field === "skill" || row.id.startsWith("talent-") :
+      pick.value === "家庭与伙伴" ? row.actor !== "self" || ["mother","father","sibling","community"].includes(row.field) :
+      pick.value === "健康与兴趣" ? ["art","health"].includes(row.field) :
+      pick.value === "资金安排" && row.cash
+    ));
+    hint.textContent = matches.length ? matches.map(x => x.name).join("、") :
+      pick.value === "自由探索" ? "" : "当前没有对应的可选日常行动，可调整方向或自由探索。";
+  };
+  button("查看今年计划", showPlans, opening);
   outcome(root);
   paths008(root);
   const plan = add("details", "", root);
@@ -1359,10 +1400,10 @@ function life(root) {
     () => act("PLAN", { period: s.year, text: entry.value }),
     plan,
   );
-  for (const x of household(s).plans.slice().reverse()) {
+  for (const x of view.annual.slice().reverse()) {
     const row = add("section", "", plan);
     row.className = "goalRow";
-    add("strong", (x.status || "待办") + " · " + x.text, row);
+    add("strong", (x.status || (x.current ? "待办" : "往年待续")) + " · " + x.text, row);
     add(
       "small",
       "创建回执 " +
@@ -1428,7 +1469,7 @@ function life(root) {
     add("p", stories[age(s)], b);
     add(
       "small",
-      "家长代为决定 · 家庭余额 " +
+      (view.actor === "共同" ? "孩子提出偏好，家里确认 · 家庭余额 " : "家里安排 · 家庭余额 ") +
         s.accounts.family +
         " · " +
         household(s).careEnvironment,
@@ -1445,7 +1486,7 @@ function life(root) {
   add("summary", "更多训练 · 试玩时间参数", extras);
   for (const x of choices(s).filter((v) => recommended.has(v.id) && !v.reason))
     trainingButton(b, x, "天赋推荐 · ");
-  for (const x of choices(s)) {
+  for (const x of view.choices) {
     if (x.id.startsWith("talent-")) {
       if (x.reason) add("small", x.name + " · " + x.reason, extras);
       else trainingButton(extras, x, "练习 · ");
@@ -1455,7 +1496,14 @@ function life(root) {
       add("small", x.name + " · " + x.reason, b);
       continue;
     }
-    action(b, explain(x), "ACTIVITY", { period: s.year, id: x.id });
+    const label = explain(x);
+    const control = view.actor === "共同"
+      ? button("我想试试 · " + label, async () => {
+          const yes = await decide("家里确认", label + (x.cash ? "" : "，不支出家庭资金") + "。玩家耗时 0 点，本年只能选一项照护安排。", "确认安排");
+          if (yes) await act(x.command, x.payload);
+        }, b)
+      : action(b, label, x.command, x.payload);
+    control.id = "annual-" + x.id;
   }
   ideas(root);
   if (age(s) >= 6 && s.preparedYear !== s.year)

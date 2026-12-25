@@ -1,0 +1,12 @@
+T024 true PASS mentor
+T024 false PASS mentor
+T027 true PASS mentor
+T027 false PASS mentor
+L009 true PASS mentor
+L009 false PASS mentor
+T028 true PASS scoped fixture { source: '2-1', name: '姐姐', scope: '介绍', reason: '' }
+T028 false PASS scoped fixture { source: '2-1', name: '姐姐', scope: '介绍', reason: '对方拒绝或不可用' }
+T047 true PASS scoped fixture { source: '2-1', name: '姐姐', scope: '考察', reason: '' }
+T047 false PASS scoped fixture { source: '2-1', name: '姐姐', scope: '考察', reason: '对方拒绝或不可用' }
+T097 true PASS scoped fixture { source: '2-1', name: '姐姐', scope: '合作', reason: '' }
+T097 false PASS scoped fixture { source: '2-1', name: '姐姐', scope: '合作', reason: '对方拒绝或不可用' }
